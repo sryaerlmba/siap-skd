@@ -126,6 +126,12 @@ def check(path: Path, seen_ids: set) -> list[str]:
         avg = sum(longest_scores) / len(longest_scores)
         tag = "PERINGATAN" if avg > 3.4 else "ok"
         print(f"{path.name}: {tag} rata-rata skor jika selalu pilih opsi terpanjang = {avg:.2f} (passing grade butuh 3,69; batas wajar 3,40)")
+        # Celah sebaliknya: kalau opsi terpanjang hampir selalu skor yang sama (misalnya 2), peserta belajar menghindarinya.
+        dist = Counter(longest_scores)
+        top_score, top_n = dist.most_common(1)[0]
+        share = top_n / len(longest_scores)
+        tag2 = "PERINGATAN" if share > 0.5 else "ok"
+        print(f"{path.name}: {tag2} opsi terpanjang paling sering berskor {top_score} ({top_n} dari {len(longest_scores)}, batas wajar 50%); sebaran {dict(sorted(dist.items()))}")
     if n >= 20:
         lo, hi = n * 0.12, n * 0.30
         for k in "ABCDE":

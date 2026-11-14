@@ -1,0 +1,3742 @@
+[
+  {
+    "id": "tiu-numerik-berhitung-0041",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari −15 + 8 × (−3) − (−20) ÷ 4 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−44",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "−39",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "−34",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "14",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "26",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kali dan bagi dikerjakan dulu: 8 × (−3) = −24 dan (−20) ÷ 4 = −5. Jadi −15 − 24 − (−5) = −15 − 24 + 5 = −34. Mengurangkan −5 seolah tetap −5 menghasilkan pengecoh −44; menjumlahkan −15 + 8 lebih dulu menghasilkan 26.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0042",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 2 1/4 + 3 2/3 − 1 5/6 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3 11/12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4 1/12",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "4 5/12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "5 1/12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "7 3/4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ubah ke pecahan biasa berpenyebut 12: 27/12 + 44/12 − 22/12 = 49/12 = 4 1/12. Pengecoh 7 3/4 muncul jika tanda kurang dibaca tambah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0043",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Nilai 20% dari 35% dari 800 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5,6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "56",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "160",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "280",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "440",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Persen berantai dikalikan, bukan dijumlahkan: 20% × 35% = 7%, dan 7% × 800 = 56. Menjumlahkan persennya (55%) menghasilkan pengecoh 440; 160 dan 280 hanya memakai salah satu persen.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0044",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari ∛343 + ∛(−216) − ∛8 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "11",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "15",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "∛343 = 7, ∛(−216) = −6 (akar pangkat tiga bilangan negatif tetap negatif), dan ∛8 = 2. Jadi 7 − 6 − 2 = −1. Menganggap ∛(−216) = 6 menghasilkan pengecoh 11; mengabaikan semua tanda negatif menghasilkan 15.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0045",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "KPK dari 14, 21, dan 35 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "105",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "210",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "420",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "10.290",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "14 = 2 × 7, 21 = 3 × 7, 35 = 5 × 7. KPK mengambil semua faktor: 2 × 3 × 5 × 7 = 210. Angka 7 adalah FPB-nya, dan 10.290 hasil mengalikan ketiga bilangan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0046",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 0,36 ÷ 0,04 − 1,5 × 0,6 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4,5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "8,1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "9,9",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "81",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "0,36 ÷ 0,04 = 36 ÷ 4 = 9 dan 1,5 × 0,6 = 0,9. Jadi 9 − 0,9 = 8,1. Mengurangkan dulu (9 − 1,5) lalu dikali 0,6 menghasilkan pengecoh 4,5.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0047",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari (−4)^3 + (−3)^2 − 2^3 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−81",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "−63",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "−47",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "65",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "81",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "(−4)^3 = −64 (pangkat ganjil, tanda tetap negatif), (−3)^2 = 9, dan 2^3 = 8. Jadi −64 + 9 − 8 = −63. Menganggap (−3)^2 = −9 menghasilkan pengecoh −81.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0048",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 1 3/5 × 2 1/2 ÷ 2/3 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2 3/10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "2 2/3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "6",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "6 2/3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "8/5 × 5/2 = 4, lalu 4 ÷ 2/3 = 4 × 3/2 = 6. Mengalikan bilangan bulat dan pecahannya terpisah (1 × 2 dan 3/5 × 1/2) menghasilkan 2 3/10; mengalikan dengan 2/3, bukannya membagi, menghasilkan 2 2/3.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0049",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Nilai 25% dari 360 dikurangi 3/8 dari 64 sama dengan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "66",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "78",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "90",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "114",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "138",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "25% × 360 = 90 dan 3/8 × 64 = 24, jadi 90 − 24 = 66. Menjumlahkan keduanya menghasilkan pengecoh 114; lupa suku kedua menghasilkan 90.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0050",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 5.003 − 2.998 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1.905",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1.995",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "2.001",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2.003",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "2.005",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bulatkan 2.998 menjadi 3.000: 5.003 − 3.000 = 2.003. Karena yang dikurangkan kelebihan 2, hasilnya ditambah 2: 2.003 + 2 = 2.005. Berhenti di 2.003 berarti lupa koreksi; mengurangkan 2 lagi menghasilkan pengecoh 2.001.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0051",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "FPB dari 108 dan 162 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "18",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "27",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "54",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "324",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "108 = 2^2 × 3^3 dan 162 = 2 × 3^4. FPB mengambil faktor sekutu dengan pangkat terkecil: 2 × 3^3 = 54. Angka 324 adalah KPK-nya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0052",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 64^(1/2) + 64^(1/3) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "12",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "16",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "20",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "53 1/3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "64^(1/2) = √64 = 8 dan 64^(1/3) = ∛64 = 4, jadi 8 + 4 = 12. Mengalikan 64 dengan 1/2 dan 1/3 menghasilkan pengecoh 32 + 21 1/3 = 53 1/3.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0053",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari −2 1/2 × (−1 1/5) − 3 3/4 ÷ (−1 1/4) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "−3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "6",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "−5/2 × (−6/5) = 3 dan 15/4 ÷ (−5/4) = 15/4 × (−4/5) = −3. Jadi 3 − (−3) = 3 + 3 = 6. Lupa bahwa mengurangkan bilangan negatif berarti menambah menghasilkan pengecoh 0.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0054",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Nilai 120% dari 75% dari 2.400 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1.800",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "2.160",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "2.280",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2.880",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "4.680",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "120% × 75% = 1,2 × 0,75 = 0,9, jadi 0,9 × 2.400 = 2.160. Menganggap naik 20% lalu turun 25% sama dengan turun 5% menghasilkan pengecoh 2.280; menjumlahkan persennya (195%) menghasilkan 4.680.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0055",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Jika 30% dari x sama dengan 45% dari 120, nilai x adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "54",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "80",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "162",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "180",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "270",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "45% × 120 = 54, sehingga 0,3x = 54 dan x = 54 ÷ 0,3 = 180. Berhenti di 54 berarti lupa langkah terakhir; menyusun perbandingan terbalik (30/45 × 120) menghasilkan pengecoh 80.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0056",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari √(9^2 + 12^2) − √(17^2 − 15^2) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "7",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "13",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "19",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "23",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "√(81 + 144) = √225 = 15 dan √(289 − 225) = √64 = 8, jadi 15 − 8 = 7. Akar dari jumlah tidak boleh dipecah: menganggap √(9^2 + 12^2) = 9 + 12 dan √(17^2 − 15^2) = 17 − 15 menghasilkan pengecoh 19.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0057",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 32^(3/5) − 81^(3/4) + 8^(2/3) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−15",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "−11",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "−7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "15",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "39",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Akar dulu, baru dipangkatkan: 32^(3/5) = 2^3 = 8, 81^(3/4) = 3^3 = 27, dan 8^(2/3) = 2^2 = 4. Jadi 8 − 27 + 4 = −15. Menganggap 8^(2/3) = 8 menghasilkan pengecoh −11.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0058",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 2^10 × 5^8 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "40.000.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "100.000.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "200.000.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "400.000.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "4.000.000.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangkan 2 dengan 5 agar menjadi 10: 2^10 × 5^8 = 2^2 × (2 × 5)^8 = 4 × 10^8 = 400.000.000. Lupa sisa 2^2 menghasilkan pengecoh 100.000.000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0059",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari (5^12 − 5^10) ÷ (5^11 + 5^10) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "24",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "25",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Keluarkan 5^10: pembilang = 5^10 × (25 − 1) = 24 × 5^10, penyebut = 5^10 × (5 + 1) = 6 × 5^10. Hasilnya 24 ÷ 6 = 4. Mengurangkan pangkatnya begitu saja (5^2 ÷ 5^1) menghasilkan pengecoh 5.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0060",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Lampu A berkedip setiap 12 detik, lampu B setiap 20 detik, dan lampu C setiap 45 detik. Jika ketiganya baru saja berkedip bersamaan, mereka akan berkedip bersamaan lagi setelah ... detik.",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "180",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "360",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "540",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "900",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "10.800",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Waktu berkedip bersama adalah KPK(12, 20, 45). 12 = 2^2 × 3, 20 = 2^2 × 5, 45 = 3^2 × 5, sehingga KPK = 2^2 × 3^2 × 5 = 180. Mengalikan ketiga bilangan menghasilkan pengecoh 10.800.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0061",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Sebanyak 90 apel, 150 jeruk, dan 210 salak dimasukkan ke dalam kantong sehingga isi setiap kantong sama (jumlah apel, jeruk, dan salaknya sama) tanpa sisa. Banyak kantong paling banyak adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "15",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "30",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Banyak kantong terbesar = FPB(90, 150, 210). Faktor sekutunya 2 × 3 × 5 = 30, sehingga tiap kantong berisi 3 apel, 5 jeruk, dan 7 salak. Angka 3.150 adalah KPK, bukan FPB.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0062",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Nilai yang paling dekat dengan 49,8 × 20,3 ÷ 9,95 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "50",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "100",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bulatkan tiap bilangan: 50 × 20 ÷ 10 = 100. Nilai sebenarnya sekitar 101,6. Salah menghitung banyak nol menghasilkan pengecoh 10.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0063",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari (−1)^2027 + (−1)^2026 − 1^2025 + 0^2024 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "(−1) berpangkat ganjil = −1, berpangkat genap = 1; 1 berpangkat berapa pun = 1; 0 berpangkat positif = 0. Jadi −1 + 1 − 1 + 0 = −1. Menganggap 0^2024 = 1 menghasilkan pengecoh 0.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0064",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 1,25 × 3,6 + 2,75 × 3,6 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "14,4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "15,4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "28,8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "144",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "1.440",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Keluarkan faktor bersama 3,6: (1,25 + 2,75) × 3,6 = 4 × 3,6 = 14,4. Salah menempatkan koma menghasilkan pengecoh 144 atau 1.440.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0065",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 103 × 97 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "9.909",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "9.991",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "9.999",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "10.009",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "10.091",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "103 × 97 = (100 + 3)(100 − 3) = 100^2 − 3^2 = 10.000 − 9 = 9.991. Menambahkan 9, bukan mengurangkan, menghasilkan pengecoh 10.009.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0066",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 0,125 × 72 + 0,375 × 72 − 37,5% × 48 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "9",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "18",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "27",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "36",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "54",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "0,125 + 0,375 = 0,5, jadi dua suku pertama = 0,5 × 72 = 36. Lalu 37,5% × 48 = 3/8 × 48 = 18. Hasilnya 36 − 18 = 18. Lupa suku ketiga menghasilkan pengecoh 36; menjumlahkannya menghasilkan 54.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0067",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Jika 2^x = 32, nilai 4^(x − 2) + 2^(x + 1) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "64",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "76",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "96",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "128",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "160",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "2^x = 32 = 2^5, jadi x = 5. Maka 4^3 + 2^6 = 64 + 64 = 128. Menghitung 4^3 sebagai 4 × 3 = 12 menghasilkan pengecoh 76.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0068",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari √(2 7/9) + √(1 9/16) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2 1/3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "2 7/12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "2 11/12",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "3 1/4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3 5/12",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ubah pecahan campuran ke pecahan biasa dulu: 2 7/9 = 25/9 sehingga akarnya 5/3, dan 1 9/16 = 25/16 sehingga akarnya 5/4. Jumlahnya 20/12 + 15/12 = 35/12 = 2 11/12.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0069",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 48 ÷ (−6) × (−2) − (−3)^2 × 2 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−38",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "−34",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "−22",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "−14",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "−2",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bagi dan kali dikerjakan dari kiri ke kanan: 48 ÷ (−6) = −8, lalu −8 × (−2) = 16. (−3)^2 × 2 = 9 × 2 = 18. Jadi 16 − 18 = −2. Mengerjakan (−6) × (−2) lebih dulu menghasilkan 4 − 18 = −14.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0070",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 15% × 0,4 ÷ 0,02 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "0,03",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "0,3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "3",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "30",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "15% = 0,15. 0,15 × 0,4 = 0,06, lalu 0,06 ÷ 0,02 = 3. Salah menggeser koma satu tempat menghasilkan pengecoh 0,3 atau 30.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0071",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Jika a = 2/3 dan b = −3/4, nilai a^2 − 2ab + b^2 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1/144",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "145/144",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "17/12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "289/144",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "a^2 − 2ab + b^2 = (a − b)^2 = (2/3 + 3/4)^2 = (17/12)^2 = 289/144. Memakai (a + b)^2 menghasilkan pengecoh 1/144; lupa mengkuadratkan menghasilkan 17/12.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0072",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 1/(1 × 3) + 1/(3 × 5) + 1/(5 × 7) + ... + 1/(19 × 21) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "9/19",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "10/21",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1/2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "11/21",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "20/21",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap suku 1/(n × (n + 2)) = 1/2 × (1/n − 1/(n + 2)). Jumlahnya teleskopik sehingga tersisa 1/2 × (1 − 1/21) = 1/2 × 20/21 = 10/21. Lupa faktor 1/2 menghasilkan pengecoh 20/21.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0073",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari (3^20 + 3^19 + 3^18) ÷ (13 × 3^17) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "9",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "13",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "27",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "39",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Keluarkan 3^18: 3^18 × (9 + 3 + 1) = 13 × 3^18. Dibagi 13 × 3^17 tersisa 3^1 = 3. Lupa membagi dengan 13 menghasilkan pengecoh 39.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0074",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Angka satuan dari 2^2026 + 3^2026 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "9",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Angka satuan 2^n berulang 2, 4, 8, 6 dan 3^n berulang 3, 9, 7, 1 (siklus 4). 2026 dibagi 4 bersisa 2, jadi angka satuan 2^2026 = 4 dan 3^2026 = 9. 4 + 9 = 13, angka satuannya 3. Pengecoh 4 dan 9 hanya angka satuan salah satu suku.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0075",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Nilai dari √(12 + √(12 + √(12 + ...))) yang berulang tak hingga adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "2√3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "√13",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "4",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misalkan nilainya x. Karena polanya berulang, x = √(12 + x), sehingga x^2 = 12 + x atau x^2 − x − 12 = 0, yaitu (x − 4)(x + 3) = 0. Nilai akar tidak negatif, jadi x = 4. Pengecoh 2√3 = √12 hanya mengambil lapisan pertama.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0076",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari 1^2 − 2^2 + 3^2 − 4^2 + ... + 19^2 − 20^2 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−420",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "−210",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "−200",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "−20",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "210",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangkan dengan selisih kuadrat: 1^2 − 2^2 = (1 − 2)(1 + 2) = −3, 3^2 − 4^2 = −7, dan seterusnya; setiap pasangan sama dengan minus jumlah kedua bilangannya. Totalnya −(1 + 2 + ... + 20) = −210. Menghitung jumlah 1 sampai 20 sebagai 420 menghasilkan pengecoh −420.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0077",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Nilai yang paling dekat dengan 3,02^3 − 1,99^4 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "12",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "16",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "20",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "24",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "28",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "3,02^3 sedikit di atas 3^3 = 27 (sekitar 27,5) dan 1,99^4 sedikit di bawah 2^4 = 16 (sekitar 15,7). Selisihnya sekitar 11,9, paling dekat ke 12. Membaca 1,99^4 sebagai 2 × 4 = 8 menghasilkan pengecoh 20.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0078",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari (1 − 1/4)(1 − 1/9)(1 − 1/16) × ... × (1 − 1/100) adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1/10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "9/20",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1/2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "11/20",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "9/10",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "1 − 1/n^2 = (n − 1)(n + 1)/n^2. Untuk n = 2 sampai 10, hasil kalinya menyusut menjadi (1/2) × (11/10) = 11/20. Pengecoh 1/2 muncul jika faktor 11/10 di ujung terlewat.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0079",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Jika x + 1/x = 5, nilai x^2 + 1/x^2 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "21",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "23",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "25",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "27",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "(x + 1/x)^2 = x^2 + 2 + 1/x^2, jadi x^2 + 1/x^2 = 25 − 2 = 23. Lupa suku tengah 2 menghasilkan pengecoh 25; menambahkan 2 menghasilkan 27.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-berhitung-0080",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "berhitung",
+    "stem": "Hasil dari (√7 + √3)^2 + (√7 − √3)^2 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "14",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "20",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "40",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "(√7 + √3)^2 = 10 + 2√21 dan (√7 − √3)^2 = 10 − 2√21. Suku 2√21 saling menghapus, sisa 10 + 10 = 20. Berhenti setelah satu kuadrat menghasilkan pengecoh 10, sedangkan menganggap (√7 + √3)^2 = 7 + 3 dan (√7 − √3)^2 = 7 − 3 menghasilkan 14.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0046",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n11, 18, 25, 32, 39, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "44",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "45",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "46",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "47",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "53",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisih tetap +7, jadi 39 + 7 = 46.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0047",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n200, 185, 170, 155, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "120",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "125",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "130",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "135",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "140",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap suku dikurangi 15, jadi 155 − 15 = 140.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0048",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n5, 15, 45, 135, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "165",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "270",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "315",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "375",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "405",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rasionya tetap ×3, jadi 135 × 3 = 405. Pengecoh 270 berasal dari mengalikan 2.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0049",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n2.000, 400, 80, 16, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3,2",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "6,4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "32",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap suku dibagi 5 (400 ÷ 5 = 80), jadi 16 ÷ 5 = 3,2. Pengecoh 8 muncul jika dibagi 2.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0050",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n4, 50, 8, 45, 12, 40, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "16",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "20",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "24",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "35",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "36",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua deret selang-seling: suku ganjil 4, 8, 12 (+4) dan suku genap 50, 45, 40 (−5). Suku ke-7 termasuk suku ganjil, jadi 12 + 4 = 16. Pengecoh 35 adalah lanjutan deret genap.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0051",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan huruf berikutnya.\nA, F, K, P, U, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "V",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "W",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "X",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Y",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Z",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Posisi hurufnya 1, 6, 11, 16, 21 (maju 5), jadi berikutnya huruf ke-26 = Z.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0052",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n0, 3, 8, 15, 24, 35, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "46",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "47",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "48",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "49",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "50",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suku ke-n = n^2 − 1 (1 − 1, 4 − 1, 9 − 1, ...). Suku ke-7 = 49 − 1 = 48. Selisihnya juga 3, 5, 7, 9, 11, lalu 13.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0053",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan huruf berikutnya.\nY, V, S, P, M, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "F",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "G",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "H",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "I",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "J",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hurufnya mundur 3: Y(25), V(22), S(19), P(16), M(13), lalu huruf ke-10 = J.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0054",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan bilangan yang tepat untuk mengisi titik-titik.\n13, ..., 29, 37, 45",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "19",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "20",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "21",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "22",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "23",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisih tetap 8 (29 → 37 → 45), jadi titik-titik = 13 + 8 = 21 (cek: 21 + 8 = 29).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0055",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n10, 11, 14, 19, 26, 35, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "42",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "43",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "44",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "45",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "46",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisihnya 1, 3, 5, 7, 9 (bilangan ganjil berurutan), berikutnya +11: 35 + 11 = 46.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0056",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\nA1, C3, E5, G7, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "H8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "I9",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "I10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "J9",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "J11",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hurufnya melompat satu (A, C, E, G, I) dan angkanya sama dengan posisi huruf itu (A = 1, C = 3, E = 5). Jadi berikutnya I9.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0057",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1, 8, 27, 64, 125, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "196",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "216",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "225",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "243",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "256",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Deret bilangan kubik 1^3, 2^3, 3^3, 4^3, 5^3, berikutnya 6^3 = 216. Pengecoh 225 = 15^2 dan 256 = 4^4.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0058",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n2, 5, 11, 23, 47, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "71",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "90",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "94",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "95",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "141",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap suku dikali 2 lalu ditambah 1: 47 × 2 + 1 = 95. Lupa menambah 1 menghasilkan pengecoh 94.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0059",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n4, 7, 13, 22, 34, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "46",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "47",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "48",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "49",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "50",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisihnya 3, 6, 9, 12 (kelipatan 3), berikutnya +15: 34 + 15 = 49. Memakai selisih 12 lagi menghasilkan pengecoh 46.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0060",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n81, 54, 36, 24, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "14",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "16",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "18",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "20",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap suku dikali 2/3 (81 × 2/3 = 54, 54 × 2/3 = 36), jadi 24 × 2/3 = 16. Menganggap selisihnya tetap −12 menghasilkan pengecoh 12.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0061",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1/2, 1/6, 1/18, 1/54, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1/72",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1/108",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1/162",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "1/216",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "1/486",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rasionya 1/3: penyebut dikali 3, jadi 1/(54 × 3) = 1/162. Pengecoh 1/108 muncul jika penyebut dikali 2.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0062",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n3/2, 1, 2/3, 4/9, 8/27, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "10/81",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4/27",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "16/81",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "32/81",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "16/27",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rasionya 2/3: 3/2 × 2/3 = 1, 1 × 2/3 = 2/3, dan seterusnya. Suku berikutnya 8/27 × 2/3 = 16/81. Mengalikan pembilangnya saja menghasilkan pengecoh 16/27.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0063",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n3, 100, 6, 95, 12, 90, 24, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "30",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "48",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "80",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "85",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "87",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suku ganjil 3, 6, 12, 24 dikali 2; suku genap 100, 95, 90 dikurangi 5. Suku ke-8 adalah suku genap: 90 − 5 = 85. Pengecoh 48 adalah lanjutan deret ganjil.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0064",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan dua suku berikutnya.\n1, 2, 4, 6, 9, 18, 16, 54, ..., ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "25, 162",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "24, 162",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "25, 108",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "36, 162",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "162, 25",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suku ganjil 1, 4, 9, 16 adalah bilangan kuadrat (berikutnya 25); suku genap 2, 6, 18, 54 dikali 3 (berikutnya 162). Suku ke-9 ganjil dan ke-10 genap, jadi 25, 162.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0065",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan huruf berikutnya.\nB, Y, E, V, H, S, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "J",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "K",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "L",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua deret huruf selang-seling: B, E, H maju 3 dan Y, V, S mundur 3. Huruf ke-7 milik deret pertama: H + 3 = K. Pengecoh P adalah lanjutan deret kedua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0066",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan huruf berikutnya.\nM, N, L, O, K, P, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "I",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "J",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "K",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Langkahnya bolak-balik dan membesar: M +1 = N, −2 = L, +3 = O, −4 = K, +5 = P, lalu −6 = J. Bisa juga dilihat sebagai dua deret: M, L, K mundur 1 dan N, O, P maju 1, sehingga suku ke-7 = J. Pengecoh Q adalah lanjutan deret kedua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0067",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\nB2, E5, H8, K11, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "N14",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "M13",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "N13",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "N15",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "O14",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hurufnya maju 3 (B, E, H, K, N) dan angkanya adalah posisi huruf itu dalam alfabet (B = 2, E = 5, H = 8). Jadi N14.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0068",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\nZ1, X4, V9, T16, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q25",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R24",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R25",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R36",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "S25",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hurufnya mundur 2 (Z, X, V, T, R) dan angkanya bilangan kuadrat 1, 4, 9, 16, berikutnya 25. Jadi R25.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0069",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan dua bilangan yang tepat untuk mengisi titik-titik (urut dari kiri).\n5, 8, ..., 20, 29, ..., 53",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "12, 38",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "12, 40",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "13, 39",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "13, 40",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "14, 41",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisihnya bilangan ganjil berurutan: +3, +5, +7, +9, +11, +13. Jadi 8 + 5 = 13 (cek 13 + 7 = 20) dan 29 + 11 = 40 (cek 40 + 13 = 53).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0070",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan dua bilangan yang tepat untuk mengisi titik-titik (urut dari kiri).\n2, ..., 18, 54, ..., 486",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "6, 108",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "6, 162",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "8, 108",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "9, 162",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "10, 162",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rasio ×3 terlihat dari 18 → 54. Jadi 2 × 3 = 6 dan 54 × 3 = 162; cek 162 × 3 = 486. Pengecoh 10 berasal dari menganggap deret aritmetika +8.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0071",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n0, 8, 24, 48, 80, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "96",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "112",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "118",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "120",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "121",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suku-sukunya kuadrat bilangan ganjil dikurangi 1: 1 − 1, 9 − 1, 25 − 1, 49 − 1, 81 − 1. Berikutnya 11^2 − 1 = 120. Selisihnya 8, 16, 24, 32 juga berlanjut +40. Memakai selisih 32 lagi menghasilkan pengecoh 112.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0072",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1, 4, 27, 16, 125, 36, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "49",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "64",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "216",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "256",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "343",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suku pada posisi ganjil adalah pangkat tiga posisinya (1^3, 3^3, 5^3) dan suku pada posisi genap adalah kuadrat posisinya (2^2, 4^2, 6^2). Suku ke-7 = 7^3 = 343. Pengecoh 49 = 7^2 memakai pola suku genap.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0073",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n720, 360, 120, 30, 6, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1/2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pembaginya naik satu-satu: ÷2, ÷3, ÷4, ÷5, berikutnya ÷6. Jadi 6 ÷ 6 = 1. Pengecoh 3 muncul jika dianggap ÷2.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0074",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1.024, 256, 128, 32, 16, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "12",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pembagian bergantian ÷4 dan ÷2: 1.024 ÷ 4 = 256, ÷2 = 128, ÷4 = 32, ÷2 = 16, lalu ÷4 = 4. Pengecoh 8 muncul jika dianggap selalu ÷2.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0075",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan dua suku berikutnya.\n20, 3, 17, 6, 14, 12, 11, 24, ..., ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5, 48",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "8, 36",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "9, 48",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "48, 8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "8, 48",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suku ganjil 20, 17, 14, 11 dikurangi 3, berikutnya 8; suku genap 3, 6, 12, 24 dikali 2, berikutnya 48. Suku ke-9 lalu ke-10, jadi 8, 48.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0076",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n2, 3, 4 1/2, 6 3/4, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "9",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "9 1/2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "10 1/8",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "10 1/4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "11 1/4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rasionya 3/2: 2 × 3/2 = 3, 3 × 3/2 = 4 1/2, 4 1/2 × 3/2 = 6 3/4. Berikutnya 27/4 × 3/2 = 81/8 = 10 1/8. Menambah selisih terakhir (2 1/4) menghasilkan pengecoh 9.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0077",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n100, 98, 94, 88, 80, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "70",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "71",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "72",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "74",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "76",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pengurangnya 2, 4, 6, 8, berikutnya 10: 80 − 10 = 70. Memakai pengurang 8 lagi menghasilkan pengecoh 72.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0078",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n2, 3, 6, 15, 42, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "84",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "108",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "120",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "123",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "126",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisihnya 1, 3, 9, 27 (dikali 3), berikutnya 81: 42 + 81 = 123. Mengira tiap suku dikali 3 menghasilkan pengecoh 126.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0079",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\nA2, D4, G8, J16, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "L32",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "M24",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "M30",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "M32",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "N32",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hurufnya maju 3 (A, D, G, J, M) dan angkanya dikali 2 (2, 4, 8, 16, 32). Jadi M32. Pengecoh M24 menganggap angkanya bertambah 8.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0080",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan dua bilangan yang tepat untuk mengisi titik-titik (urut dari kiri).\n7, 2, 10, 6, ..., 18, 16, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "12, 54",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "13, 36",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "13, 48",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "14, 54",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "13, 54",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suku ganjil 7, 10, ..., 16 bertambah 3, jadi suku ke-5 = 13. Suku genap 2, 6, 18 dikali 3, jadi suku ke-8 = 54. Pengecoh 36 muncul jika suku genap dianggap dikali 2.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0081",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan huruf berikutnya.\nC, E, D, F, E, G, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "B",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "C",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "D",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "E",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "F",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Polanya maju 2 lalu mundur 1: C +2 = E, −1 = D, +2 = F, −1 = E, +2 = G, lalu −1 = F. Pengecoh E muncul jika dikira mundur 2.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0082",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1, 3, 8, 18, 35, 61, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "87",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "92",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "96",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "98",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "100",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisih tingkat satu: 2, 5, 10, 17, 26; tingkat dua: 3, 5, 7, 9; tingkat tiga tetap 2. Tingkat dua berikutnya 11, tingkat satu 26 + 11 = 37, jadi suku berikutnya 61 + 37 = 98. Memakai selisih 26 lagi menghasilkan pengecoh 87.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0083",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n2, 4, 9, 20, 40, 72, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "104",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "112",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "116",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "117",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "119",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Selisih: 2, 5, 11, 20, 32; selisih kedua: 3, 6, 9, 12; selisih ketiga tetap 3. Selisih kedua berikutnya 15, selisih pertama 32 + 15 = 47, jadi 72 + 47 = 119. Menganggap selisih kedua tetap 12 menghasilkan pengecoh 116.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0084",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n2B, 4D, 8H, 16P, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "32F",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "32E",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "32Z",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "30F",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "64F",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Angkanya dikali 2 dan hurufnya adalah huruf urutan ke-(angka itu): 2 = B, 4 = D, 8 = H, 16 = P. Urutan ke-32 melewati Z sehingga berputar ke awal: 32 − 26 = 6 = F. Jadi 32F; pengecoh 32Z muncul jika berhenti di Z.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0085",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1, 9, 36, 100, 225, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "324",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "361",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "400",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "441",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "484",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Semua suku kuadrat: 1^2, 3^2, 6^2, 10^2, 15^2. Akarnya 1, 3, 6, 10, 15 bertambah 2, 3, 4, 5, berikutnya +6 = 21, jadi 21^2 = 441. Menambah akar dengan 5 lagi menghasilkan pengecoh 400.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0086",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1, 1, 3, 5, 11, 21, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "32",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "41",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "42",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "43",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "44",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap suku = suku sebelumnya + 2 × suku dua langkah sebelumnya: 3 = 1 + 2 × 1, 5 = 3 + 2 × 1, 11 = 5 + 2 × 3, 21 = 11 + 2 × 5. Jadi 21 + 2 × 11 = 43. Pengecoh 32 berasal dari pola Fibonacci biasa (11 + 21).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0087",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n48, −12, 3, −3/4, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "−3/16",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1/16",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "3/16",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "3/8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3/4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rasionya −1/4: 48 × (−1/4) = −12, −12 × (−1/4) = 3, 3 × (−1/4) = −3/4. Berikutnya −3/4 × (−1/4) = 3/16, positif karena negatif kali negatif. Pengecoh −3/16 lupa bahwa tandanya berganti.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0088",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n3, 4, 10, 33, 136, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "545",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "680",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "685",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "690",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "816",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Polanya dikali n lalu ditambah n dengan n naik: 3 × 1 + 1 = 4, 4 × 2 + 2 = 10, 10 × 3 + 3 = 33, 33 × 4 + 4 = 136. Berikutnya 136 × 5 + 5 = 685. Lupa menambah 5 menghasilkan pengecoh 680.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0089",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan dua huruf berikutnya.\nA, Z, D, W, H, S, ..., ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "L, N",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "M, N",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "M, O",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "N, M",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "L, O",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Huruf posisi ganjil A, D, H maju 3 lalu 4, berikutnya maju 5: M. Huruf posisi genap Z, W, S mundur 3 lalu 4, berikutnya mundur 5: N. Jadi M, N.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-deret_angka-0090",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "deret_angka",
+    "stem": "Tentukan suku berikutnya.\n1A, 4C, 9F, 16J, 25O, ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "36U",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "35U",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "36T",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "36V",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "49U",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Angkanya kuadrat 1, 4, 9, 16, 25, berikutnya 36. Hurufnya maju 2, 3, 4, 5 (A, C, F, J, O), berikutnya maju 6: U. Jadi 36U.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

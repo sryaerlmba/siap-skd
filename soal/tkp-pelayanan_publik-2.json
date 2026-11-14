@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0076",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pendaftaran di puskesmas. Pagi itu antrean pendaftaran berisi 20 orang. Seorang bapak datang menggendong anaknya yang sedang kejang dan meminta anaknya segera diperiksa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta bapak itu mengambil nomor antrean seperti pasien lain karena semua pasien yang datang juga sedang sakit.",
+        "score": 1,
+        "rationale": "Mengabaikan kondisi gawat darurat demi keteraturan antrean."
+      },
+      {
+        "key": "B",
+        "text": "Menanyakan identitas dan kartu jaminan kesehatan anak itu terlebih dahulu agar data pendaftarannya lengkap sebelum diperiksa dokter.",
+        "score": 3,
+        "rationale": "Tertib administrasi, tetapi menunda pertolongan pada kondisi darurat."
+      },
+      {
+        "key": "C",
+        "text": "Segera memanggil tenaga kesehatan untuk menangani anak itu, lalu melengkapi pendaftarannya kemudian.",
+        "score": 5,
+        "rationale": "Mendahulukan keselamatan pasien gawat darurat tanpa menghapus kewajiban administrasi."
+      },
+      {
+        "key": "D",
+        "text": "Meminta izin kepada pasien yang mengantre untuk mendahulukan anak itu, lalu mendaftarkannya secepat mungkin.",
+        "score": 4,
+        "rationale": "Niatnya benar, tetapi kondisi darurat tidak perlu menunggu persetujuan antrean."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan bapak itu langsung membawa anaknya ke rumah sakit karena puskesmas sedang penuh.",
+        "score": 2,
+        "rationale": "Melempar pasien darurat yang seharusnya mendapat pertolongan pertama di tempat."
+      }
+    ],
+    "explanation": "Pasien gawat darurat berhak didahulukan sesuai asas perlakuan khusus dan keselamatan. Nilai Berorientasi Pelayanan menuntut petugas bertindak cepat, sementara administrasi tetap dilengkapi setelahnya (Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0077",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf tata usaha di sebuah SMA negeri. Seorang alumni datang karena ijazahnya hangus terbakar bersama rumahnya, padahal ia membutuhkan bukti kelulusan untuk melamar kerja minggu depan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan prosedur surat keterangan pengganti ijazah, mengecek datanya di buku induk, dan memberi perkiraan waktu selesai.",
+        "score": 5,
+        "rationale": "Memberi informasi prosedur yang jelas sekaligus langsung memulai prosesnya."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan alumni itu mengurus surat keterangan kejadian kebakaran dari kelurahan terlebih dahulu, lalu kembali ke sekolah setelah suratnya selesai.",
+        "score": 3,
+        "rationale": "Arahannya relevan, tetapi alumni belum mendapat gambaran utuh prosedur dan waktunya."
+      },
+      {
+        "key": "C",
+        "text": "Menyatakan bahwa sekolah tidak dapat menerbitkan ijazah dua kali sehingga ia sebaiknya meminta keringanan kepada perusahaan.",
+        "score": 1,
+        "rationale": "Memberi informasi keliru dan menutup layanan yang sebenarnya tersedia."
+      },
+      {
+        "key": "D",
+        "text": "Meminta alumni itu menunggu kepala sekolah yang sedang dinas luar karena urusan ijazah merupakan kewenangannya.",
+        "score": 2,
+        "rationale": "Menunda tanpa kepastian padahal prosedur awal dapat dijelaskan staf."
+      },
+      {
+        "key": "E",
+        "text": "Mencatat data dan nomor telepon alumni, lalu berjanji menghubunginya setelah berkonsultasi dengan kepala sekolah.",
+        "score": 4,
+        "rationale": "Ada tindak lanjut, tetapi informasi prosedur belum diberikan saat itu."
+      }
+    ],
+    "explanation": "Aspek pelayanan publik menilai kesigapan memberi informasi yang lengkap dan solusi nyata. Nilai Berorientasi Pelayanan dan asas kepastian waktu menuntut petugas menjelaskan prosedur dan memulai proses tanpa menunda.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0078",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan di kantor pelayanan pajak. Seorang pensiunan ingin melapor SPT tahunan secara daring, tetapi ia lupa kata sandi akunnya dan alamat surel yang terdaftar sudah tidak aktif. Ia tampak cemas karena batas waktu pelaporan tinggal dua hari. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan ia meminta bantuan anak atau cucunya yang lebih paham teknologi untuk memulihkan akunnya di rumah, karena proses daring biasanya lebih cepat daripada mengantre di loket.",
+        "score": 2,
+        "rationale": "Melempar masalah kepada keluarga padahal layanan pemulihan tersedia di kantor."
+      },
+      {
+        "key": "B",
+        "text": "Memberikan nomor pusat panggilan pajak agar ia dapat meminta reset kata sandi dari rumah.",
+        "score": 3,
+        "rationale": "Kanalnya resmi, tetapi warga yang sudah datang tidak langsung dibantu."
+      },
+      {
+        "key": "C",
+        "text": "Menawarkan diri memakai akun Anda sendiri untuk mengisi laporannya agar cepat selesai.",
+        "score": 1,
+        "rationale": "Melanggar prosedur dan kerahasiaan data wajib pajak."
+      },
+      {
+        "key": "D",
+        "text": "Memverifikasi identitasnya, membantu memperbarui alamat surel dan kata sandi di loket, lalu mendampinginya melapor.",
+        "score": 5,
+        "rationale": "Menyelesaikan kendala sesuai prosedur dan memastikan laporan masuk sebelum batas waktu."
+      },
+      {
+        "key": "E",
+        "text": "Menenangkannya bahwa keterlambatan dua hari hanya didenda kecil, lalu menjadwalkan pemulihan akun pada pekan berikutnya ketika loket lebih sepi.",
+        "score": 4,
+        "rationale": "Informatif, tetapi membiarkan warga terlambat padahal masalahnya bisa diselesaikan hari itu."
+      }
+    ],
+    "explanation": "Pelayanan yang baik menyelesaikan kebutuhan warga secara tuntas sesuai prosedur. Nilai Berorientasi Pelayanan dan Akuntabel tampak pada verifikasi identitas sebelum membantu pemulihan akun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0079",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket di kantor imigrasi. Seorang warga negara asing datang untuk memperpanjang izin tinggal, tetapi ternyata izinnya sudah lewat lima hari. Ia mengaku tidak tahu dan memohon agar Anda menganggapnya belum terlambat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengubah tanggal penerimaan berkas agar tercatat sebelum izinnya habis karena keterlambatannya hanya lima hari.",
+        "score": 1,
+        "rationale": "Memalsukan data administrasi demi iba."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan dengan sopan ketentuan keterlambatan beserta kewajiban yang berlaku, lalu membantunya menyelesaikan prosesnya.",
+        "score": 5,
+        "rationale": "Tegas pada aturan, tetap ramah, dan memberi jalan penyelesaian."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa urusan keterlambatan izin tinggal bukan wewenang loket, lalu memintanya mengambil nomor antrean baru di bagian lain tanpa penjelasan lebih lanjut.",
+        "score": 3,
+        "rationale": "Mengarahkan ke unit lain, tetapi tanpa penjelasan yang membantu."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan sanksi keterlambatan sesuai ketentuan, lalu memberinya daftar dokumen yang harus disiapkan untuk kunjungan berikutnya.",
+        "score": 4,
+        "rationale": "Informatif, tetapi belum membantu menuntaskan proses yang dapat dimulai saat itu."
+      },
+      {
+        "key": "E",
+        "text": "Menegur bahwa ketidaktahuan atas aturan bukan alasan, lalu memintanya menunggu keputusan atasan.",
+        "score": 2,
+        "rationale": "Benar secara aturan, tetapi disampaikan dengan nada menghakimi dan tanpa kepastian."
+      }
+    ],
+    "explanation": "Petugas wajib menegakkan aturan secara sama bagi semua orang (asas kepastian hukum) sambil tetap ramah dan membantu. Nilai Akuntabel dan Berorientasi Pelayanan berjalan bersama.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0080",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pendataan di posko pengungsian banjir. Seorang warga meminta paket bantuan untuk keluarganya, tetapi namanya belum tercatat karena ia baru tiba dari rumah kerabat yang juga terendam. Persediaan paket terbatas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memintanya datang lagi besok pagi karena pendataan hari ini sudah ditutup, paket sudah dihitung sesuai data, dan pembagian di luar data dapat memicu protes pengungsi lain.",
+        "score": 2,
+        "rationale": "Menunda bantuan dasar bagi korban dengan alasan administratif."
+      },
+      {
+        "key": "B",
+        "text": "Memberinya dua paket sekaligus karena kasihan, tanpa mencatatnya agar tidak repot.",
+        "score": 1,
+        "rationale": "Tidak adil bagi pengungsi lain dan tidak akuntabel."
+      },
+      {
+        "key": "C",
+        "text": "Memberinya satu paket dari stok cadangan, lalu memintanya kembali besok pagi untuk didata ketika petugas pendataan lebih longgar.",
+        "score": 4,
+        "rationale": "Kebutuhan terpenuhi, tetapi pencatatan yang bisa dilakukan saat itu ditunda."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankannya meminta bantuan kepada posko lain yang persediaannya mungkin masih banyak.",
+        "score": 3,
+        "rationale": "Ada arahan, tetapi korban yang sudah datang dibiarkan mencari sendiri."
+      },
+      {
+        "key": "E",
+        "text": "Mendatanya saat itu, memverifikasi seperlunya, lalu memberikan paket sesuai ketentuan.",
+        "score": 5,
+        "rationale": "Bantuan cepat tersalurkan dan tetap tercatat dengan benar."
+      }
+    ],
+    "explanation": "Dalam situasi bencana, pelayanan harus cepat sekaligus tercatat. Nilai Berorientasi Pelayanan dan Akuntabel menuntut petugas mendata lalu langsung menyalurkan bantuan secara adil.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0081",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas di kantor Disdukcapil yang memakai antrean daring. Seorang petani lansia datang tanpa nomor antrean karena tidak memiliki ponsel pintar. Petugas keamanan memintanya pulang dan mendaftar daring dulu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membenarkan petugas keamanan karena semua warga sudah diwajibkan mendaftar daring.",
+        "score": 1,
+        "rationale": "Menutup akses layanan bagi warga yang tidak mampu memakai teknologi."
+      },
+      {
+        "key": "B",
+        "text": "Meminjamkan ponsel Anda agar ia dapat mendaftar antrean daring sendiri, lalu memintanya pulang dan menunggu jadwal kosong yang tersedia pada hari berikutnya.",
+        "score": 3,
+        "rationale": "Membantu, tetapi tetap membuat lansia pulang tanpa dilayani."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya meminta bantuan warung internet terdekat untuk mendaftarkan antrean daring.",
+        "score": 2,
+        "rationale": "Membebankan biaya dan usaha tambahan kepada warga rentan."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat namanya secara manual dan memintanya menunggu sampai semua pemegang antrean daring selesai dilayani.",
+        "score": 4,
+        "rationale": "Diberi akses, tetapi lansia diperlakukan sebagai urutan terakhir."
+      },
+      {
+        "key": "E",
+        "text": "Mendaftarkannya lewat jalur antrean bagi warga yang tidak dapat mendaftar daring dan menjelaskan perkiraan waktu layanannya.",
+        "score": 5,
+        "rationale": "Menjamin akses layanan bagi lansia dengan informasi yang jelas."
+      }
+    ],
+    "explanation": "Layanan daring tidak boleh menghilangkan hak warga yang tidak memiliki akses teknologi. Asas kesamaan hak dan perlakuan khusus bagi kelompok rentan sejalan dengan nilai Berorientasi Pelayanan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0082",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket kantor kecamatan. Seorang warga penyandang disabilitas wicara datang dan memberi isyarat bahwa ia ingin mengurus sesuatu, tetapi Anda tidak memahami bahasa isyarat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memintanya pulang dan kembali bersama anggota keluarga yang dapat menjelaskan keperluannya.",
+        "score": 2,
+        "rationale": "Menunda layanan dan membebankan pendampingan kepada warga."
+      },
+      {
+        "key": "B",
+        "text": "Menawarkan kertas dan pulpen atau ketikan di ponsel agar ia dapat menuliskan keperluannya, lalu melayaninya.",
+        "score": 5,
+        "rationale": "Mencari cara komunikasi yang sederhana dan langsung melayani."
+      },
+      {
+        "key": "C",
+        "text": "Menebak keperluannya dari dokumen yang ia bawa, misalnya kartu keluarga dan surat pengantar RT, lalu langsung memprosesnya tanpa memastikan lebih lanjut.",
+        "score": 3,
+        "rationale": "Cepat, tetapi berisiko keliru karena keperluan warga belum dipastikan."
+      },
+      {
+        "key": "D",
+        "text": "Melayani warga berikutnya terlebih dahulu sambil menunggu ada rekan yang paham bahasa isyarat.",
+        "score": 1,
+        "rationale": "Mengabaikan warga difabel yang sudah berada di depan loket."
+      },
+      {
+        "key": "E",
+        "text": "Memanggil rekan yang sedikit memahami bahasa isyarat untuk membantu, meskipun warga harus menunggu beberapa menit.",
+        "score": 4,
+        "rationale": "Berupaya memahami warga, tetapi ada cara langsung yang lebih cepat."
+      }
+    ],
+    "explanation": "Asas perlakuan khusus bagi penyandang disabilitas menuntut petugas aktif mencari cara berkomunikasi. Nilai Berorientasi Pelayanan dan Adaptif tampak pada solusi sederhana yang langsung dipakai.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0083",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf pusat informasi di dinas pariwisata. Seorang wisatawan asing yang hanya berbahasa Inggris bertanya cara memperpanjang izin tinggalnya. Hal itu bukan kewenangan dinas Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjawab singkat bahwa dinas Anda tidak mengurus izin tinggal dan melanjutkan pekerjaan.",
+        "score": 1,
+        "rationale": "Tidak memberi arahan apa pun kepada penanya."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan ia bertanya kepada pemandu wisata atau hotel tempatnya menginap.",
+        "score": 3,
+        "rationale": "Ada arahan, tetapi bukan ke sumber resmi."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan prosedur perpanjangan izin tinggal berdasarkan pengalaman kenalan Anda yang pernah mengurusnya, termasuk perkiraan biaya dan lama prosesnya.",
+        "score": 2,
+        "rationale": "Informasinya belum tentu benar karena bukan dari instansi berwenang."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan bahwa itu kewenangan kantor imigrasi, lalu memberi alamat, jam layanan, dan laman resminya.",
+        "score": 5,
+        "rationale": "Tahu batas wewenang dan mengarahkan ke pihak yang tepat dengan informasi lengkap."
+      },
+      {
+        "key": "E",
+        "text": "Menuliskan alamat kantor imigrasi terdekat di selembar kertas dan menyerahkannya kepadanya dengan ramah.",
+        "score": 4,
+        "rationale": "Arahannya tepat, tetapi informasinya belum selengkap mungkin."
+      }
+    ],
+    "explanation": "Petugas yang baik mengetahui batas wewenangnya dan tetap mengarahkan warga ke instansi yang tepat dengan informasi lengkap. Ini mencerminkan nilai Berorientasi Pelayanan dan Harmonis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0084",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda admin akun Instagram resmi dinas kesehatan kabupaten. Seorang warga menulis komentar marah bahwa ambulans puskesmas tidak datang saat ia menelepon semalam. Komentarnya mulai banyak disukai. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta maaf, meminta detail kejadian lewat pesan langsung, lalu menindaklanjutinya ke puskesmas dan menyampaikan hasilnya.",
+        "score": 5,
+        "rationale": "Merespons terbuka, mengumpulkan fakta, dan menindaklanjuti sampai tuntas."
+      },
+      {
+        "key": "B",
+        "text": "Menghapus komentar itu dan memblokir akunnya agar tidak memancing komentar negatif lain.",
+        "score": 1,
+        "rationale": "Membungkam keluhan warga dan merusak kepercayaan publik."
+      },
+      {
+        "key": "C",
+        "text": "Membalas bahwa layanan ambulans sudah memiliki SOP yang jelas dan meminta warga tidak menyebarkan tuduhan tanpa bukti di kolom komentar akun resmi.",
+        "score": 3,
+        "rationale": "Membela instansi tanpa memeriksa keluhan."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan komentar itu karena keluhan ambulans adalah urusan puskesmas, bukan admin media sosial.",
+        "score": 2,
+        "rationale": "Mengabaikan aduan yang masuk ke kanal resmi."
+      },
+      {
+        "key": "E",
+        "text": "Meneruskan tangkapan layar komentar itu ke kepala puskesmas dan menunggu arahan sebelum membalas.",
+        "score": 4,
+        "rationale": "Ada tindak lanjut internal, tetapi warga tidak mendapat respons awal."
+      }
+    ],
+    "explanation": "Media sosial resmi adalah kanal pengaduan. Nilai Berorientasi Pelayanan dan Akuntabel menuntut respons cepat, empati, dan tindak lanjut yang dilaporkan kembali kepada pengadu.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0085",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda koordinator layanan di kantor kecamatan. Hasil survei kepuasan masyarakat triwulan ini menunjukkan nilai terendah pada unsur 'perilaku petugas', terutama soal keramahan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menempelkan hasil survei di ruang petugas agar setiap petugas sadar dan memperbaiki diri masing-masing.",
+        "score": 2,
+        "rationale": "Ada upaya, tetapi tanpa analisis dan perbaikan yang terarah."
+      },
+      {
+        "key": "B",
+        "text": "Menilai hasil itu kurang akurat karena responden yang tidak puas biasanya lebih rajin mengisi survei.",
+        "score": 1,
+        "rationale": "Menolak umpan balik warga tanpa dasar."
+      },
+      {
+        "key": "C",
+        "text": "Membahas hasilnya bersama petugas, menggali keluhan yang paling sering, lalu menyepakati rencana perbaikan dan memantau hasilnya.",
+        "score": 5,
+        "rationale": "Menindaklanjuti survei secara terarah dan terukur."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan pelatihan pelayanan prima bagi petugas loket kepada atasan, lalu menunggu jadwal anggaran tahun depan untuk pelaksanaannya.",
+        "score": 4,
+        "rationale": "Berguna, tetapi perbaikan baru berjalan lama dan belum menyentuh keluhan spesifik."
+      },
+      {
+        "key": "E",
+        "text": "Menegur petugas yang paling sering dikeluhkan di depan rekan-rekannya agar menjadi pelajaran.",
+        "score": 3,
+        "rationale": "Ada tindakan, tetapi caranya mempermalukan dan tidak menyelesaikan akar masalah."
+      }
+    ],
+    "explanation": "Survei kepuasan adalah alat perbaikan, bukan sekadar laporan. Nilai Berorientasi Pelayanan dan Akuntabel menuntut hasil survei ditindaklanjuti dengan rencana yang jelas dan dipantau.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0086",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket perizinan. Maklumat pelayanan di dinding menyatakan izin selesai dalam tiga hari kerja. Seorang pemohon datang pada hari keempat dan izinnya belum selesai karena pejabat penanda tangan sedang sakit. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa pejabatnya sedang sakit sehingga keterlambatan ini di luar kendali loket.",
+        "score": 3,
+        "rationale": "Jujur, tetapi tidak meminta maaf dan tidak memberi kepastian."
+      },
+      {
+        "key": "B",
+        "text": "Meminta maaf, menjelaskan penyebabnya, menanyakan ke atasan mekanisme penanda tangan pengganti, lalu memberi kepastian waktu.",
+        "score": 5,
+        "rationale": "Bertanggung jawab atas janji layanan dan mencari jalan keluar."
+      },
+      {
+        "key": "C",
+        "text": "Meminta pemohon memaklumi karena maklumat itu hanya target dan tidak selalu bisa dipenuhi.",
+        "score": 1,
+        "rationale": "Meremehkan janji layanan yang sudah diumumkan."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat keluhannya di buku pengaduan dan memintanya terus mengecek ke loket setiap hari sampai izinnya selesai ditandatangani pejabat yang bersangkutan.",
+        "score": 2,
+        "rationale": "Membebani warga tanpa kepastian."
+      },
+      {
+        "key": "E",
+        "text": "Meminta maaf dan berjanji menghubunginya begitu pejabat itu kembali bekerja.",
+        "score": 4,
+        "rationale": "Sopan, tetapi pasrah menunggu tanpa mencari solusi yang mungkin ada."
+      }
+    ],
+    "explanation": "Maklumat pelayanan adalah janji kepada publik. Asas ketepatan waktu dan nilai Akuntabel menuntut petugas meminta maaf, menjelaskan, dan mencari jalan agar janji itu dapat dipenuhi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0087",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket legalisasi. SOP mewajibkan pemohon membawa fotokopi dokumen sendiri. Hari ini mesin fotokopi di sekitar kantor rusak dan tempat fotokopi terdekat berjarak lima kilometer. Seorang pemohon yang datang dari jauh hanya membawa dokumen asli. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak berkasnya karena SOP tidak mengatur pengecualian dan petugas tidak boleh menyimpang dari SOP.",
+        "score": 1,
+        "rationale": "Kaku dan tidak mempertimbangkan kondisi nyata yang di luar kendali warga."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankannya pergi ke tempat fotokopi yang jauh itu dan kembali sebelum loket tutup.",
+        "score": 2,
+        "rationale": "Membebani warga padahal ada pilihan lain."
+      },
+      {
+        "key": "C",
+        "text": "Memfotokopi dokumennya di mesin kantor tanpa sepengetahuan atasan karena hanya beberapa lembar dan pemohon sudah datang dari tempat yang jauh.",
+        "score": 3,
+        "rationale": "Membantu, tetapi memakai fasilitas kantor tanpa izin dan tanpa pencatatan."
+      },
+      {
+        "key": "D",
+        "text": "Menerima dokumen aslinya dan berjanji mengembalikan berkas legalisasi lewat pos setelah fotokopi dibuat oleh pihak kantor.",
+        "score": 4,
+        "rationale": "Solutif, tetapi menahan dokumen asli warga tanpa dasar prosedur."
+      },
+      {
+        "key": "E",
+        "text": "Melapor kepada atasan dan mengusulkan fotokopi di kantor untuk sementara, dengan pencatatan, selama kondisi ini berlangsung.",
+        "score": 5,
+        "rationale": "Diskresi diajukan secara terbuka kepada pihak berwenang dan tercatat."
+      }
+    ],
+    "explanation": "SOP dibuat untuk melayani, dan kondisi luar biasa dapat ditangani dengan diskresi yang disetujui pejabat berwenang serta tercatat. Ini mencerminkan nilai Berorientasi Pelayanan, Adaptif, dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0088",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket di kantor kelurahan. Rekan di loket sebelah berkata dengan nada tinggi kepada seorang ibu, 'Ibu ini dari tadi tidak paham-paham juga!' Ibu itu tampak malu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Diam saja karena menegur rekan di depan warga dapat membuat suasana makin canggung.",
+        "score": 2,
+        "rationale": "Membiarkan perlakuan tidak pantas kepada warga."
+      },
+      {
+        "key": "B",
+        "text": "Ikut menimpali bahwa syaratnya memang sudah tertulis jelas agar ibu itu lebih teliti.",
+        "score": 1,
+        "rationale": "Ikut merendahkan warga."
+      },
+      {
+        "key": "C",
+        "text": "Mengambil alih dengan sopan untuk membantu ibu itu, lalu setelahnya berbicara empat mata dengan rekan Anda.",
+        "score": 5,
+        "rationale": "Melindungi warga saat itu dan menyelesaikan masalah perilaku dengan cara yang santun."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan perilaku rekan itu kepada atasan setelah jam kerja agar ditindak tegas, tanpa membantu ibu tersebut terlebih dahulu.",
+        "score": 3,
+        "rationale": "Ada tindak lanjut, tetapi warga yang dirugikan dibiarkan."
+      },
+      {
+        "key": "E",
+        "text": "Menegur rekan itu saat itu juga dengan suara pelan, lalu meminta ibu tersebut menunggu sebentar.",
+        "score": 4,
+        "rationale": "Berniat baik, tetapi teguran di depan warga dan ibu itu belum terbantu."
+      }
+    ],
+    "explanation": "Setiap warga berhak diperlakukan dengan hormat. Nilai Harmonis dan Berorientasi Pelayanan tampak pada sikap membantu warga lebih dulu dan menegur rekan secara pribadi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0089",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas apotek puskesmas. Seorang pasien meminta obat merek tertentu yang biasa ia beli, padahal puskesmas hanya menyediakan obat generik dengan kandungan yang sama. Ia curiga obat generik kurang manjur. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa kandungan dan khasiatnya sama, menjawab kekhawatirannya, dan mempersilakannya bertanya kepada dokter bila ragu.",
+        "score": 5,
+        "rationale": "Memberi informasi benar dengan sabar dan menghormati pilihan pasien."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa puskesmas hanya memiliki obat generik sehingga ia boleh membeli sendiri di apotek luar.",
+        "score": 2,
+        "rationale": "Benar, tetapi tidak menjawab kekhawatiran pasien."
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan obat generik tanpa penjelasan karena pasien tidak berhak memilih merek.",
+        "score": 1,
+        "rationale": "Mengabaikan hak pasien atas informasi."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankannya meminta resep obat bermerek kepada dokter puskesmas agar dapat ditebus sendiri di apotek swasta sesuai dengan keinginannya.",
+        "score": 3,
+        "rationale": "Mengikuti keinginan pasien tanpa meluruskan anggapan yang keliru."
+      },
+      {
+        "key": "E",
+        "text": "Memberikan brosur tentang obat generik dan memintanya membaca terlebih dahulu sebelum memutuskan.",
+        "score": 4,
+        "rationale": "Informatif, tetapi kurang personal untuk menjawab keraguannya."
+      }
+    ],
+    "explanation": "Pasien berhak memperoleh informasi yang benar dan jelas. Nilai Berorientasi Pelayanan tampak pada kesabaran menjelaskan, menjawab kekhawatiran, dan tetap memberi pilihan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0090",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf tata usaha di SD negeri. Seorang wali murid bertanya apakah anaknya wajib membeli seragam dan buku di koperasi sekolah karena ia menemukan harga lebih murah di pasar. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa sebagian besar orang tua membeli di koperasi agar warna dan model seragam anak-anak sama persis dan tidak ada siswa yang merasa berbeda.",
+        "score": 3,
+        "rationale": "Tidak menjawab ketentuan yang ditanyakan dan terkesan menekan."
+      },
+      {
+        "key": "B",
+        "text": "Mengatakan pembelian di koperasi wajib karena sudah menjadi kebijakan sekolah sejak lama.",
+        "score": 1,
+        "rationale": "Memberi informasi yang menekan warga tanpa dasar aturan."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya bertanya langsung kepada kepala sekolah karena staf TU tidak mengurus koperasi.",
+        "score": 2,
+        "rationale": "Melempar pertanyaan yang sebenarnya dapat dijawab."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan bahwa pembelian di koperasi tidak wajib selama sesuai ketentuan seragam, lalu memberi contoh ketentuannya.",
+        "score": 5,
+        "rationale": "Memberi informasi benar dan membantu wali murid mengambil keputusan."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bahwa ia bebas membeli di mana pun, tanpa menjelaskan ketentuan warna dan model yang harus diikuti.",
+        "score": 4,
+        "rationale": "Benar tetapi informasinya belum lengkap."
+      }
+    ],
+    "explanation": "Petugas wajib memberi informasi yang benar, lengkap, dan tidak memaksa warga. Ini sejalan dengan nilai Berorientasi Pelayanan dan asas keterbukaan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0091",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan di kantor pelayanan pajak. Seorang pelaku UMKM menanyakan cara menghitung pajak usahanya dengan kasus yang rumit, dan Anda tidak yakin jawabannya. Antrean di belakangnya cukup panjang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi jawaban yang Anda rasa paling mungkin benar agar antrean tidak terhambat.",
+        "score": 1,
+        "rationale": "Berisiko memberi informasi keliru yang merugikan wajib pajak."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankannya mencari jawaban di internet atau forum pelaku usaha.",
+        "score": 3,
+        "rationale": "Mengarahkan ke sumber yang belum tentu benar."
+      },
+      {
+        "key": "C",
+        "text": "Memintanya datang lagi minggu depan saat petugas senior yang menguasai kasus itu bertugas.",
+        "score": 2,
+        "rationale": "Menunda tanpa mencoba solusi yang ada."
+      },
+      {
+        "key": "D",
+        "text": "Mengakui perlu memastikan, lalu menghubungkannya dengan petugas yang menguasai atau mencatat pertanyaan dan menjanjikan jawaban dengan waktu yang jelas.",
+        "score": 5,
+        "rationale": "Jujur, memastikan informasi benar, dan memberi kepastian."
+      },
+      {
+        "key": "E",
+        "text": "Memberikan buku panduan pajak UMKM dan nomor pusat panggilan resmi agar ia dapat bertanya lebih rinci.",
+        "score": 4,
+        "rationale": "Sumbernya resmi, tetapi kasus rumitnya belum tentu terjawab."
+      }
+    ],
+    "explanation": "Informasi yang salah lebih merugikan daripada informasi yang tertunda sebentar. Nilai Kompeten dan Berorientasi Pelayanan tampak pada kejujuran mengakui batas pengetahuan dan memastikan jawaban yang benar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0092",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas di kantor imigrasi. Seorang pemohon paspor mengaku akan berangkat umrah tiga hari lagi dan meminta paspornya selesai besok. Kantor Anda memiliki layanan percepatan resmi dengan tarif PNBP yang diumumkan. Ia meminta 'dibantu saja' tanpa membayar tarif tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa paspor hanya bisa selesai sesuai jadwal biasa dan umrahnya sebaiknya diundur.",
+        "score": 2,
+        "rationale": "Tidak menginformasikan layanan resmi yang tersedia."
+      },
+      {
+        "key": "B",
+        "text": "Menyelipkan berkasnya ke tumpukan prioritas karena tujuannya ibadah.",
+        "score": 1,
+        "rationale": "Memberi perlakuan istimewa di luar prosedur."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan layanan percepatan resmi beserta tarif dan syaratnya, lalu membantunya bila ia memilih layanan itu.",
+        "score": 5,
+        "rationale": "Memberi informasi lengkap dan solusi yang sah tanpa perlakuan istimewa."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan bahwa permintaan itu tidak bisa dipenuhi tanpa tarif percepatan, lalu menunjuk papan informasi tarif.",
+        "score": 4,
+        "rationale": "Benar, tetapi kurang aktif membantu pemohon memahami pilihannya."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankannya menggunakan jasa biro perjalanan umrah yang biasa membantu mengurus paspor jemaah dengan cepat karena mereka lebih paham jalurnya.",
+        "score": 3,
+        "rationale": "Mengarahkan ke perantara padahal layanan resmi tersedia di kantor."
+      }
+    ],
+    "explanation": "Kesamaan perlakuan menuntut semua pemohon mengikuti jalur resmi. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada penjelasan pilihan layanan resmi secara lengkap.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0093",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas data di posko bencana gempa. Seorang relawan dari komunitas meminta daftar lengkap pengungsi beserta NIK dan alamat untuk diunggah ke media sosial agar donatur percaya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak memberikan data pribadi, lalu menawarkan rekap jumlah pengungsi per kelompok usia dan kebutuhan yang dapat dipublikasikan.",
+        "score": 5,
+        "rationale": "Melindungi data pribadi sambil tetap memenuhi kebutuhan informasi yang sah."
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan alasan sibuk dan memintanya datang lain kali.",
+        "score": 2,
+        "rationale": "Tidak menjelaskan alasan sebenarnya dan tidak memberi alternatif."
+      },
+      {
+        "key": "C",
+        "text": "Memberikan daftar itu karena tujuannya baik dan membantu penggalangan dana.",
+        "score": 1,
+        "rationale": "Membocorkan data pribadi pengungsi."
+      },
+      {
+        "key": "D",
+        "text": "Memberikan daftar nama tanpa NIK dan alamat agar donatur tetap dapat memeriksa.",
+        "score": 3,
+        "rationale": "Lebih aman, tetapi nama pengungsi tetap terbuka tanpa persetujuan."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankannya mengajukan permohonan resmi kepada koordinator posko dan menunggu keputusannya.",
+        "score": 4,
+        "rationale": "Prosedural, tetapi tidak menjelaskan batas data yang boleh dibagikan."
+      }
+    ],
+    "explanation": "Data pribadi korban bencana tetap wajib dilindungi. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada penolakan yang disertai alternatif informasi yang aman.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0094",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas KUA. Calon pengantin datang dengan cemas karena pendaftaran nikah daring mereka gagal tersimpan dan sistem kini tidak dapat diakses, padahal tanggal akad tinggal sepuluh hari lagi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memintanya mencoba mendaftar lagi dari rumah nanti malam saat sistem biasanya lebih lancar, dan kembali ke kantor bila sampai besok tetap gagal.",
+        "score": 3,
+        "rationale": "Ada saran, tetapi masalah belum dipastikan selesai."
+      },
+      {
+        "key": "B",
+        "text": "Menerima berkasnya secara manual di kantor sesuai prosedur gangguan sistem, lalu memastikan datanya diinput setelah sistem pulih.",
+        "score": 5,
+        "rationale": "Memastikan pendaftaran tetap berjalan dan tercatat."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa pendaftaran hanya bisa daring sehingga tanggal akad mungkin harus diundur.",
+        "score": 1,
+        "rationale": "Membebankan kerugian akibat gangguan sistem kepada warga."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat nomor teleponnya dan berjanji mengabari begitu sistem kembali normal.",
+        "score": 4,
+        "rationale": "Ada tindak lanjut, tetapi belum ada kepastian bagi pendaftaran mereka."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankannya mengadukan gangguan itu ke kementerian karena sistemnya dikelola pusat.",
+        "score": 2,
+        "rationale": "Melempar masalah yang sebenarnya dapat dibantu di kantor."
+      }
+    ],
+    "explanation": "Gangguan sistem tidak boleh merugikan warga. Nilai Berorientasi Pelayanan dan Adaptif tampak pada penggunaan prosedur alternatif yang tetap tercatat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0095",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan di kantor Disdukcapil. Seorang warga tunanetra datang sendiri untuk mengurus perubahan data kartu keluarga dan perlu mengisi formulir. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membacakan formulir, menuliskan jawabannya, lalu membacakan ulang isinya sebelum ia menandatangani atau membubuhkan cap jempol.",
+        "score": 5,
+        "rationale": "Membantu secara aktif sekaligus menjamin warga tahu isi dokumennya."
+      },
+      {
+        "key": "B",
+        "text": "Meminta warga lain yang sedang mengantre membantunya mengisi formulir.",
+        "score": 3,
+        "rationale": "Membantu, tetapi menyerahkan data pribadi kepada orang yang tidak berwenang."
+      },
+      {
+        "key": "C",
+        "text": "Memintanya kembali bersama pendamping yang dapat mengisi formulir.",
+        "score": 2,
+        "rationale": "Menunda dan membebani warga difabel."
+      },
+      {
+        "key": "D",
+        "text": "Mengisikan formulir sesuai dokumen yang ia bawa, lalu langsung memprosesnya agar cepat.",
+        "score": 4,
+        "rationale": "Cepat, tetapi warga tidak mengetahui isi formulirnya."
+      },
+      {
+        "key": "E",
+        "text": "Melayani warga lain lebih dulu karena mengisi formulir untuknya akan memakan waktu lama.",
+        "score": 1,
+        "rationale": "Mendiskriminasi warga difabel."
+      }
+    ],
+    "explanation": "Penyandang disabilitas berhak atas perlakuan khusus dan informasi yang setara. Nilai Berorientasi Pelayanan tampak pada bantuan aktif yang tetap menghormati hak warga atas isi dokumennya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0096",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda admin akun X resmi Mal Pelayanan Publik. Seorang warga mengunggah foto loket yang kosong pada pukul 10.00 dengan keterangan 'Petugas ke mana? Kami menunggu satu jam.' Unggahan itu menandai akun resmi Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengecek kondisi loket ke koordinator, membalas dengan permintaan maaf dan penjelasan faktual, serta memastikan loket kembali dilayani.",
+        "score": 5,
+        "rationale": "Merespons cepat berdasarkan fakta dan memperbaiki layanan saat itu juga."
+      },
+      {
+        "key": "B",
+        "text": "Membalas dengan permintaan maaf dan janji akan menyampaikan keluhan ini kepada pimpinan untuk dievaluasi.",
+        "score": 4,
+        "rationale": "Sopan, tetapi belum memastikan kondisi loket diperbaiki saat itu."
+      },
+      {
+        "key": "C",
+        "text": "Membalas bahwa foto tersebut kemungkinan diambil saat petugas sedang beristirahat sesuai jadwal sehingga tidak menggambarkan kondisi layanan sebenarnya.",
+        "score": 1,
+        "rationale": "Membela diri tanpa memeriksa fakta."
+      },
+      {
+        "key": "D",
+        "text": "Menunggu sampai jam layanan selesai untuk menanyakan kepada petugas, lalu baru membalas unggahan itu.",
+        "score": 3,
+        "rationale": "Ada pemeriksaan, tetapi warga yang sedang menunggu tidak terbantu."
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan unggahan itu karena akun resmi tidak wajib menanggapi setiap keluhan.",
+        "score": 2,
+        "rationale": "Mengabaikan kanal pengaduan resmi."
+      }
+    ],
+    "explanation": "Keluhan di media sosial resmi perlu ditanggapi cepat dan berdasarkan fakta. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada perbaikan layanan saat itu juga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0097",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket. Saat membuka kotak saran, Anda menemukan surat tanpa nama yang menyebut Anda sering memotong pembicaraan warga dan terkesan terburu-buru. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuang surat itu karena tanpa nama sehingga tidak dapat dipertanggungjawabkan.",
+        "score": 1,
+        "rationale": "Menolak umpan balik dan menghilangkan aduan."
+      },
+      {
+        "key": "B",
+        "text": "Mencoba mencari tahu siapa penulisnya dari tulisan tangan agar dapat mengklarifikasi.",
+        "score": 2,
+        "rationale": "Fokus pada pengadu, bukan pada perbaikan."
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan surat itu kepada atasan dan menjelaskan bahwa Anda terburu-buru karena antrean selalu panjang.",
+        "score": 3,
+        "rationale": "Terbuka, tetapi cenderung membela diri."
+      },
+      {
+        "key": "D",
+        "text": "Menceritakan isi surat kepada rekan kerja untuk meminta pendapat apakah kritik itu benar.",
+        "score": 4,
+        "rationale": "Ada refleksi, tetapi belum berupa langkah perbaikan."
+      },
+      {
+        "key": "E",
+        "text": "Mencatatnya sebagai aduan sesuai prosedur dan mulai memperbaiki cara Anda mendengarkan warga.",
+        "score": 5,
+        "rationale": "Menerima kritik, menjaga akuntabilitas aduan, dan memperbaiki diri."
+      }
+    ],
+    "explanation": "Kritik warga adalah bahan perbaikan. Nilai Berorientasi Pelayanan dan Akuntabel tampak pada pencatatan aduan dan perubahan perilaku yang nyata.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0098",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf di unit layanan yang baru dibuka. Anda melihat standar pelayanan berupa persyaratan, alur, waktu, dan biaya belum dipajang di ruang tunggu, sehingga banyak warga bertanya hal yang sama. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjawab setiap pertanyaan warga dengan sabar satu per satu sampai pimpinan memutuskan memasang papan informasi.",
+        "score": 3,
+        "rationale": "Membantu warga, tetapi tidak menyelesaikan akar masalah."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan kepada atasan agar standar pelayanan segera dipajang dan ditayangkan di kanal daring, lalu membantu menyiapkannya.",
+        "score": 5,
+        "rationale": "Mendorong keterbukaan informasi secara proaktif."
+      },
+      {
+        "key": "C",
+        "text": "Menulis sendiri ringkasan syarat, alur, dan biaya layanan di kertas karton berdasarkan ingatan Anda, lalu menempelkannya di ruang tunggu tanpa memeriksa dokumen resmi.",
+        "score": 2,
+        "rationale": "Inisiatif ada, tetapi isinya berisiko tidak akurat."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena memasang papan informasi bukan bagian dari tugas Anda.",
+        "score": 1,
+        "rationale": "Abai terhadap kewajiban keterbukaan informasi layanan."
+      },
+      {
+        "key": "E",
+        "text": "Mencetak salinan standar pelayanan resmi dan membagikannya kepada warga yang bertanya.",
+        "score": 4,
+        "rationale": "Informasinya benar, tetapi belum terbuka bagi semua warga."
+      }
+    ],
+    "explanation": "UU Pelayanan Publik mewajibkan standar pelayanan dipublikasikan. Asas keterbukaan dan nilai Berorientasi Pelayanan tampak pada usulan proaktif yang disertai bantuan nyata.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0099",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda ditugasi menyiapkan forum konsultasi publik untuk menyusun standar pelayanan baru. Seorang kepala seksi menyarankan agar yang diundang hanya ketua RW dan tokoh yang 'tidak banyak protes' supaya rapat cepat selesai. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti saran itu karena forum yang tenang akan memudahkan standar pelayanan disahkan.",
+        "score": 1,
+        "rationale": "Mengabaikan suara pengguna layanan yang sebenarnya."
+      },
+      {
+        "key": "B",
+        "text": "Mengundang semua pihak tanpa memberi tahu kepala seksi agar tidak terjadi perdebatan.",
+        "score": 2,
+        "rationale": "Tujuannya baik, tetapi tidak terbuka kepada rekan kerja."
+      },
+      {
+        "key": "C",
+        "text": "Mengundang tokoh yang disarankan, lalu menambahkan satu atau dua warga lain secara acak agar tetap ada variasi.",
+        "score": 3,
+        "rationale": "Kompromi, tetapi keterwakilan pengguna layanan masih lemah."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan kepada kepala seksi pentingnya keterwakilan pengguna layanan, lalu mengusulkan daftar undangan yang mencakup kelompok rentan dan pengguna aktif.",
+        "score": 5,
+        "rationale": "Menjaga partisipasi masyarakat secara terbuka dan beralasan."
+      },
+      {
+        "key": "E",
+        "text": "Meminta keputusan kepada atasan langsung tentang siapa saja yang harus diundang.",
+        "score": 4,
+        "rationale": "Prosedural, tetapi belum menyampaikan pertimbangan partisipasi."
+      }
+    ],
+    "explanation": "Penyusunan standar pelayanan wajib melibatkan masyarakat (asas partisipatif). Nilai Berorientasi Pelayanan dan Kolaboratif tampak pada upaya menghadirkan pengguna layanan yang beragam.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0100",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket. Rekan di sebelah Anda sering memainkan ponsel sambil melayani warga sehingga warga harus mengulang keperluannya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyindirnya di depan warga agar ia malu dan berhenti memainkan ponsel.",
+        "score": 2,
+        "rationale": "Mempermalukan rekan dan menciptakan suasana tidak nyaman."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkannya karena itu tanggung jawab rekan Anda sendiri.",
+        "score": 1,
+        "rationale": "Abai terhadap kualitas layanan unit."
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkannya secara pribadi bahwa warga merasa tidak diperhatikan, dan mengajaknya menyimpan ponsel selama melayani.",
+        "score": 5,
+        "rationale": "Teguran santun yang fokus pada kualitas layanan."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan kepada koordinator aturan bersama tentang penggunaan ponsel di loket.",
+        "score": 4,
+        "rationale": "Solusi sistemik, tetapi tidak langsung menyampaikan kepada rekan."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkannya kepada atasan agar diberi pembinaan, tanpa membicarakannya terlebih dahulu dengan rekan tersebut karena khawatir hubungan kerja menjadi canggung.",
+        "score": 3,
+        "rationale": "Ada tindakan, tetapi melewatkan komunikasi langsung."
+      }
+    ],
+    "explanation": "Kualitas layanan adalah tanggung jawab bersama. Nilai Harmonis dan Berorientasi Pelayanan tampak pada teguran langsung yang santun dan berfokus pada warga.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0101",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pendaftaran di puskesmas. Seorang pasien peserta JKN meminta surat rujukan langsung ke rumah sakit swasta besar di kota karena tetangganya pernah sembuh di sana, padahal sistem rujukan mengarahkan ke rumah sakit lain yang sesuai kebutuhan medisnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuatkan rujukan ke rumah sakit pilihannya agar pasien puas dan tidak mengeluh.",
+        "score": 1,
+        "rationale": "Melanggar sistem rujukan demi menyenangkan pasien."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa sistem rujukan sudah otomatis sehingga petugas tidak dapat mengubahnya, lalu memanggil pasien berikutnya.",
+        "score": 3,
+        "rationale": "Benar sebagian, tetapi pasien tidak diberi pemahaman."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya berobat sebagai pasien umum di rumah sakit pilihannya jika tetap ingin ke sana.",
+        "score": 2,
+        "rationale": "Memberi jalan pintas yang membebani biaya pasien tanpa penjelasan sistem rujukan."
+      },
+      {
+        "key": "D",
+        "text": "Memintanya berkonsultasi dengan dokter tentang pilihan rumah sakit itu.",
+        "score": 4,
+        "rationale": "Mengarahkan ke pihak yang tepat, tetapi belum menjelaskan aturan yang ditanyakan."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan alasan sistem rujukan berjenjang dan kemampuan rumah sakit tujuan, lalu menjawab kekhawatirannya.",
+        "score": 5,
+        "rationale": "Memberi informasi benar dengan empati tanpa melanggar aturan."
+      }
+    ],
+    "explanation": "Petugas tetap mengikuti aturan rujukan sambil membantu pasien memahami alasannya. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada penjelasan yang sabar dan empatik.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0102",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas informasi di kantor imigrasi. Seorang warga mengeluh sudah tiga minggu tidak mendapat kuota antrean paspor di aplikasi daring karena kuota selalu habis dalam hitungan menit. Ia curiga kuota dijual ke calo. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankannya terus mencoba setiap hari tepat pukul pembukaan kuota karena hanya itu caranya.",
+        "score": 3,
+        "rationale": "Informasi benar sebagian, tetapi tidak menanggapi kecurigaannya dan tidak menyebut alternatif."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan jadwal pembukaan kuota dan layanan alternatif yang tersedia, lalu mencatat dugaan calo itu sebagai aduan resmi untuk ditindaklanjuti.",
+        "score": 5,
+        "rationale": "Memberi solusi dan menindaklanjuti dugaan penyimpangan."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa tuduhan itu tidak berdasar dan memintanya tidak menyebarkan isu.",
+        "score": 1,
+        "rationale": "Defensif dan menutup aduan."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankannya mencari agen perjalanan yang biasa mendapat kuota antrean.",
+        "score": 2,
+        "rationale": "Mendorong warga memakai perantara."
+      },
+      {
+        "key": "E",
+        "text": "Mencatat keluhannya dan berjanji meneruskannya kepada pengelola aplikasi di pusat.",
+        "score": 4,
+        "rationale": "Ada tindak lanjut, tetapi kebutuhan paspornya belum dibantu."
+      }
+    ],
+    "explanation": "Keluhan tentang akses layanan harus dijawab dengan solusi dan dugaan penyimpangan dicatat sebagai aduan. Nilai Berorientasi Pelayanan dan Akuntabel tampak pada kedua langkah itu.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0103",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas Disdukcapil yang membuka layanan darurat di lokasi banjir. Seorang warga datang tanpa satu pun dokumen karena semuanya hanyut, dan ia membutuhkan KTP-el untuk mencairkan bantuan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memintanya mengurus surat keterangan kehilangan dari kepolisian terlebih dahulu sebelum dilayani.",
+        "score": 2,
+        "rationale": "Memberi syarat yang memberatkan korban bencana."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankannya menunggu air surut dan mengurus di kantor Disdukcapil seperti biasa.",
+        "score": 1,
+        "rationale": "Menolak layanan darurat yang justru dibuka untuk korban."
+      },
+      {
+        "key": "C",
+        "text": "Mencari datanya dengan NIK atau nama di basis data kependudukan, memverifikasi identitas, lalu menerbitkan ulang dokumennya.",
+        "score": 5,
+        "rationale": "Memakai data yang ada untuk melayani korban dengan cepat dan aman."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat nama dan alamatnya, lalu berjanji mengirimkan KTP-el pengganti setelah tim kembali ke kantor.",
+        "score": 4,
+        "rationale": "Ada kepastian layanan, tetapi warga harus menunggu padahal bisa dilayani di lokasi."
+      },
+      {
+        "key": "E",
+        "text": "Menerbitkan surat keterangan sementara bahwa ia penduduk setempat berdasarkan pengakuan lisannya dan kesaksian tetangga yang ikut mengungsi bersamanya.",
+        "score": 3,
+        "rationale": "Cepat, tetapi tanpa verifikasi data yang tersedia."
+      }
+    ],
+    "explanation": "Layanan saat bencana menuntut kecepatan tanpa mengabaikan verifikasi. Nilai Adaptif dan Berorientasi Pelayanan tampak pada pemanfaatan basis data untuk melayani korban.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0104",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda pengelola layanan informasi daring dinas perizinan. Anda mendapati chatbot resmi memberi jawaban persyaratan izin yang sudah tidak berlaku, dan beberapa warga sudah datang membawa berkas yang salah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat masalah itu untuk dibahas dalam rapat evaluasi bulanan.",
+        "score": 2,
+        "rationale": "Menunda perbaikan sehingga warga terus dirugikan."
+      },
+      {
+        "key": "B",
+        "text": "Meminta petugas loket menjelaskan kepada setiap warga yang datang bahwa jawaban chatbot kadang keliru, sehingga warga sebaiknya selalu bertanya langsung ke loket.",
+        "score": 3,
+        "rationale": "Menangani dampak, tetapi sumber informasi salah tetap berjalan."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkannya karena chatbot dikelola penyedia aplikasi, bukan oleh Anda.",
+        "score": 1,
+        "rationale": "Abai terhadap informasi salah dari kanal resmi."
+      },
+      {
+        "key": "D",
+        "text": "Segera memperbarui atau menonaktifkan jawaban itu, mengumumkan ralat di kanal resmi, dan memberi tahu petugas loket.",
+        "score": 5,
+        "rationale": "Menghentikan sumber kesalahan dan memulihkan informasi yang benar."
+      },
+      {
+        "key": "E",
+        "text": "Melapor kepada penyedia aplikasi dan meminta perbaikan dalam waktu secepatnya.",
+        "score": 4,
+        "rationale": "Langkah tepat, tetapi warga belum diberi ralat sambil menunggu."
+      }
+    ],
+    "explanation": "Informasi resmi yang salah harus segera diperbaiki dan diralat. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada tindakan cepat dan menyeluruh.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0105",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pencatatan sipil. Seorang warga negara asing yang menikah dengan WNI ingin mencatatkan perkawinannya. Ia hanya sedikit berbahasa Indonesia, dan sebagian dokumennya berbahasa asing tanpa terjemahan resmi. Pasangannya sedang di luar kota. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan dengan bahasa sederhana atau bahasa Inggris dokumen yang memerlukan terjemahan resmi, memberi daftar tertulis, dan menerima dokumen yang sudah sesuai.",
+        "score": 5,
+        "rationale": "Komunikatif, jelas, dan tetap menjaga persyaratan."
+      },
+      {
+        "key": "B",
+        "text": "Menolak berkasnya dan memintanya datang kembali bersama pasangannya yang WNI.",
+        "score": 2,
+        "rationale": "Menunda tanpa menjelaskan apa yang harus dilengkapi."
+      },
+      {
+        "key": "C",
+        "text": "Menerima dokumen tanpa terjemahan karena Anda bisa menebak isinya dari formatnya.",
+        "score": 1,
+        "rationale": "Melanggar persyaratan dan berisiko salah catat."
+      },
+      {
+        "key": "D",
+        "text": "Memberinya brosur persyaratan dalam bahasa Indonesia dan memintanya membaca dengan bantuan aplikasi penerjemah.",
+        "score": 3,
+        "rationale": "Informasi diberikan, tetapi tidak disesuaikan dengan kebutuhannya."
+      },
+      {
+        "key": "E",
+        "text": "Menghubungi pasangannya lewat telepon untuk menjelaskan kekurangan dokumen.",
+        "score": 4,
+        "rationale": "Membantu komunikasi, tetapi pemohon yang hadir tidak dilayani langsung."
+      }
+    ],
+    "explanation": "Warga asing berhak atas layanan yang jelas tanpa diskriminasi. Nilai Berorientasi Pelayanan dan Adaptif tampak pada penyesuaian cara berkomunikasi tanpa melonggarkan persyaratan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0106",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan di dinas ketenagakerjaan. Seorang pencari kerja yang baru membuat kartu pencari kerja meminta Anda memasukkannya ke perusahaan mitra 'lewat jalur dalam' dan berjanji memberi imbalan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima tawarannya karena membantu orang mendapat pekerjaan adalah perbuatan baik.",
+        "score": 1,
+        "rationale": "Menerima imbalan dan menyalahgunakan wewenang."
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan nada tinggi dan mengancam melaporkannya kepada polisi.",
+        "score": 2,
+        "rationale": "Menolak dengan cara yang tidak ramah."
+      },
+      {
+        "key": "C",
+        "text": "Menolak dengan sopan dan menyampaikan bahwa semua pencari kerja diperlakukan sama.",
+        "score": 4,
+        "rationale": "Tegas dan santun, tetapi belum memberi bantuan yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankannya menghubungi langsung bagian personalia perusahaan mitra karena Anda tidak mengenal siapa pun di sana dan tidak dapat menjanjikan apa-apa.",
+        "score": 3,
+        "rationale": "Menolak secara tidak langsung tanpa menegaskan prinsip."
+      },
+      {
+        "key": "E",
+        "text": "Menolak dengan sopan, menjelaskan bahwa penempatan dilakukan secara terbuka, lalu menunjukkan lowongan dan pelatihan resmi yang cocok.",
+        "score": 5,
+        "rationale": "Tegas menjaga integritas sambil tetap memberi layanan yang bermanfaat."
+      }
+    ],
+    "explanation": "Pelayanan adil tanpa 'orang dalam' adalah prinsip utama. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada penolakan imbalan disertai bantuan resmi yang nyata.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0107",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan di perpustakaan daerah. Seorang pelajar datang dengan gugup karena buku pinjamannya hilang dan ia takut tidak sanggup membayar denda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa ia harus membayar denda penuh hari ini sebelum boleh meminjam lagi.",
+        "score": 2,
+        "rationale": "Tegas, tetapi tanpa menjelaskan pilihan penyelesaian yang ada."
+      },
+      {
+        "key": "B",
+        "text": "Menghapus catatan pinjamannya agar ia tidak perlu membayar apa pun.",
+        "score": 1,
+        "rationale": "Memanipulasi data dan merugikan aset perpustakaan."
+      },
+      {
+        "key": "C",
+        "text": "Memintanya mencari bukunya lagi selama seminggu sebelum membahas penggantian.",
+        "score": 3,
+        "rationale": "Memberi waktu, tetapi belum menjelaskan ketentuan yang berlaku."
+      },
+      {
+        "key": "D",
+        "text": "Menenangkannya, menjelaskan ketentuan penggantian, termasuk pilihan mengganti dengan buku yang sama, dan membantunya memilih yang paling ringan.",
+        "score": 5,
+        "rationale": "Empatik dan memberi informasi lengkap sesuai aturan."
+      },
+      {
+        "key": "E",
+        "text": "Menenangkannya dan menyerahkan lembar ketentuan penggantian buku untuk dibaca di rumah.",
+        "score": 4,
+        "rationale": "Ramah, tetapi kurang membantu memahami pilihannya."
+      }
+    ],
+    "explanation": "Pelayanan yang baik menenangkan, menjelaskan aturan secara lengkap, dan membantu warga memilih penyelesaian. Ini mencerminkan nilai Berorientasi Pelayanan dan Akuntabel.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0108",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pendaftaran di puskesmas yang baru Anda tempati. Seorang nenek hanya dapat berbahasa daerah setempat yang belum Anda kuasai, dan ia datang sendirian. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memintanya pulang dan kembali bersama anggota keluarga yang dapat berbahasa Indonesia.",
+        "score": 2,
+        "rationale": "Menunda layanan bagi lansia."
+      },
+      {
+        "key": "B",
+        "text": "Mencoba berkomunikasi dengan gerakan tangan dan beberapa kata daerah yang Anda ketahui, lalu menebak keluhannya dari raut wajah dan bagian tubuh yang ia tunjuk.",
+        "score": 3,
+        "rationale": "Berusaha, tetapi berisiko salah memahami keluhan kesehatan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta bantuan rekan atau kader yang menguasai bahasa daerah itu, lalu melayaninya dengan sabar.",
+        "score": 5,
+        "rationale": "Mencari penerjemah yang tepat agar layanan akurat."
+      },
+      {
+        "key": "D",
+        "text": "Melayani pasien lain dulu sampai ada yang bisa menerjemahkan dengan sendirinya.",
+        "score": 1,
+        "rationale": "Mengabaikan pasien lansia."
+      },
+      {
+        "key": "E",
+        "text": "Langsung mengantarnya ke ruang dokter agar dokter yang mencoba memahami keluhannya.",
+        "score": 4,
+        "rationale": "Cepat, tetapi masalah bahasa hanya dipindahkan kepada dokter."
+      }
+    ],
+    "explanation": "Hambatan bahasa tidak boleh menghalangi layanan. Nilai Berorientasi Pelayanan dan Adaptif tampak pada usaha mencari penerjemah agar layanan tepat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0109",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas kasir di RSUD. Keluarga pasien umum memprotes tagihan karena menurutnya ada tindakan yang tidak pernah dilakukan. Ia berbicara keras di depan antrean. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta keluarga itu membayar dulu karena tagihan sudah dikeluarkan sistem dan tidak dapat diubah.",
+        "score": 1,
+        "rationale": "Mengabaikan keberatan yang mungkin benar."
+      },
+      {
+        "key": "B",
+        "text": "Mengajaknya ke tempat yang lebih tenang, memeriksa rincian tagihan bersama dengan bagian terkait, lalu mengoreksi bila memang keliru.",
+        "score": 5,
+        "rationale": "Tenang, memeriksa fakta, dan siap mengoreksi kesalahan."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan bahwa kasir hanya mencetak tagihan dari sistem sehingga keberatan atas rincian tindakan harus disampaikan langsung ke bagian pengaduan rumah sakit.",
+        "score": 3,
+        "rationale": "Mengarahkan, tetapi tidak membantu memeriksa."
+      },
+      {
+        "key": "D",
+        "text": "Menegurnya agar tidak berbicara keras karena mengganggu pasien lain.",
+        "score": 2,
+        "rationale": "Fokus pada sikap warga, bukan pada keluhannya."
+      },
+      {
+        "key": "E",
+        "text": "Mencatat keberatannya dan menjanjikan pemeriksaan tagihan dalam tiga hari kerja.",
+        "score": 4,
+        "rationale": "Ada tindak lanjut, tetapi pemeriksaan sebenarnya dapat dilakukan saat itu."
+      }
+    ],
+    "explanation": "Keluhan tagihan harus diperiksa berdasarkan fakta dengan sikap tenang. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada kesediaan memeriksa dan mengoreksi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0110",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas PTSP di pengadilan negeri. Seorang pihak berperkara bertanya bagaimana cara menulis gugatan dan kemudian meminta saran Anda agar ia menang melawan tetangganya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberinya saran strategi agar menang karena ia tampak sebagai pihak yang lemah.",
+        "score": 1,
+        "rationale": "Melampaui wewenang dan tidak netral."
+      },
+      {
+        "key": "B",
+        "text": "Menolak menjawab semua pertanyaannya, termasuk soal format gugatan, karena petugas pengadilan harus menjaga netralitas terhadap semua pihak yang sedang berperkara.",
+        "score": 2,
+        "rationale": "Netral, tetapi menolak informasi prosedural yang memang menjadi hak warga."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya menyewa pengacara karena urusan gugatan terlalu rumit untuk dijelaskan.",
+        "score": 3,
+        "rationale": "Ada arahan, tetapi melewatkan informasi yang dapat diberikan."
+      },
+      {
+        "key": "D",
+        "text": "Memberikan contoh format gugatan dan meminta ia menyusunnya sendiri tanpa penjelasan lain.",
+        "score": 4,
+        "rationale": "Membantu sebagian, tetapi informasi bantuan hukum tidak disampaikan."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan prosedur dan format gugatan, menyampaikan bahwa Anda tidak dapat memberi saran isi perkara, lalu menginformasikan layanan bantuan hukum.",
+        "score": 5,
+        "rationale": "Memberi informasi prosedur, menjaga netralitas, dan mengarahkan ke bantuan yang tepat."
+      }
+    ],
+    "explanation": "Petugas harus memahami batas wewenang: menjelaskan prosedur tetapi tidak memihak dalam perkara. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada informasi yang lengkap dan netral.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0111",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas di kantor imigrasi. Seorang ibu yang menggendong bayi dan membawa balita yang rewel mengantre di urutan ke-30. Kantor Anda memiliki loket prioritas bagi ibu dengan anak kecil. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghampirinya, menjelaskan adanya loket prioritas, dan mengantarnya ke sana.",
+        "score": 5,
+        "rationale": "Proaktif memberikan hak layanan prioritas."
+      },
+      {
+        "key": "B",
+        "text": "Menunggu ibu itu bertanya sendiri tentang loket prioritas.",
+        "score": 3,
+        "rationale": "Pasif sehingga hak warga mungkin tidak terpakai."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkannya karena semua pemohon harus mengantre sesuai nomor.",
+        "score": 1,
+        "rationale": "Mengabaikan ketentuan layanan prioritas."
+      },
+      {
+        "key": "D",
+        "text": "Menegur ibu itu dengan halus agar menenangkan anak-anaknya supaya pemohon lain di ruang tunggu tidak terganggu oleh tangisan mereka.",
+        "score": 2,
+        "rationale": "Tidak empatik dan tidak menawarkan solusi."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan kepada satpam agar memberi tahu ibu itu tentang loket prioritas.",
+        "score": 4,
+        "rationale": "Hak warga terpenuhi, tetapi tidak dilakukan langsung."
+      }
+    ],
+    "explanation": "Asas perlakuan khusus bagi kelompok rentan, termasuk ibu dengan anak kecil, harus dijalankan secara proaktif. Ini mencerminkan nilai Berorientasi Pelayanan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0112",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda tenaga kesehatan di posko kesehatan pengungsian. Seorang warga dengan keluhan batuk ringan meminta didahulukan karena ia kerabat kepala desa, sementara di antrean ada lansia dengan sesak napas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendahulukannya agar hubungan dengan kepala desa tetap baik.",
+        "score": 1,
+        "rationale": "Memberi perlakuan istimewa karena kedekatan."
+      },
+      {
+        "key": "B",
+        "text": "Melayaninya secara singkat di sela antrean karena keluhannya ringan, cepat ditangani, dan tidak akan membuat lansia itu menunggu terlalu lama.",
+        "score": 3,
+        "rationale": "Tampak efisien, tetapi tetap memberi keistimewaan."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan dengan sopan bahwa antrean diatur berdasarkan kondisi medis, lalu mendahulukan lansia yang sesak napas.",
+        "score": 5,
+        "rationale": "Adil dan mendahulukan yang paling membutuhkan."
+      },
+      {
+        "key": "D",
+        "text": "Menolaknya dengan menyebut bahwa kepala desa tidak berhak mengatur posko.",
+        "score": 2,
+        "rationale": "Prinsipnya benar, tetapi caranya menyinggung."
+      },
+      {
+        "key": "E",
+        "text": "Memintanya kembali ke antrean tanpa penjelasan lebih lanjut.",
+        "score": 4,
+        "rationale": "Adil, tetapi tidak komunikatif."
+      }
+    ],
+    "explanation": "Pelayanan saat bencana harus adil dan berdasarkan kebutuhan, bukan kedekatan. Asas kesamaan hak dan nilai Akuntabel tampak pada triase yang dijelaskan dengan sopan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0113",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda pengelola aplikasi pengaduan pemerintah kota. Seorang warga protes karena aduannya tentang lampu jalan mati berstatus 'selesai', padahal lampu masih padam. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa status itu diisi oleh dinas teknis sehingga Anda tidak dapat mengubahnya.",
+        "score": 2,
+        "rationale": "Melempar tanggung jawab tanpa tindak lanjut."
+      },
+      {
+        "key": "B",
+        "text": "Memintanya membuat aduan baru karena aduan lama sudah ditutup sistem.",
+        "score": 1,
+        "rationale": "Membebani warga dan menutupi kesalahan status."
+      },
+      {
+        "key": "C",
+        "text": "Meminta maaf dan menyampaikan bahwa lampu itu kemungkinan sudah diperbaiki petugas tetapi kemudian rusak lagi karena cuaca, sehingga perlu dilaporkan ulang.",
+        "score": 3,
+        "rationale": "Sopan, tetapi berspekulasi tanpa memeriksa."
+      },
+      {
+        "key": "D",
+        "text": "Meminta maaf, membuka kembali aduannya, mengonfirmasi ke dinas teknis, dan memberi kabar perkembangan kepada warga.",
+        "score": 5,
+        "rationale": "Mengoreksi status, menindaklanjuti, dan menjaga komunikasi."
+      },
+      {
+        "key": "E",
+        "text": "Menghubungi dinas teknis untuk menanyakan kebenarannya dan menunggu jawaban sebelum membalas warga.",
+        "score": 4,
+        "rationale": "Memeriksa fakta, tetapi warga dibiarkan tanpa tanggapan."
+      }
+    ],
+    "explanation": "Aduan baru selesai jika masalah warga benar-benar terselesaikan. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada pembukaan kembali aduan dan komunikasi yang terjaga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0114",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda pengelola informasi di kantor kecamatan. Di ulasan peta daring kantor Anda, seseorang memberi bintang satu dan menulis 'petugasnya malas dan tidak tahu aturan' tanpa penjelasan kejadian. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta rekan-rekan kantor yang pernah dilayani dengan baik memberi ulasan bintang lima agar nilai rata-rata kantor kembali naik dan citra layanan terjaga.",
+        "score": 2,
+        "rationale": "Memanipulasi penilaian publik."
+      },
+      {
+        "key": "B",
+        "text": "Membalas dengan sopan, meminta maaf atas pengalaman buruknya, dan mengundangnya menyampaikan detail lewat kanal pengaduan resmi.",
+        "score": 5,
+        "rationale": "Menanggapi secara profesional dan membuka jalan penyelesaian."
+      },
+      {
+        "key": "C",
+        "text": "Membalas bahwa tuduhan itu tidak benar karena semua petugas sudah bekerja sesuai SOP.",
+        "score": 1,
+        "rationale": "Defensif tanpa mengetahui kejadiannya."
+      },
+      {
+        "key": "D",
+        "text": "Mengabaikannya karena ulasan tanpa penjelasan tidak dapat ditindaklanjuti.",
+        "score": 3,
+        "rationale": "Melewatkan kesempatan memperbaiki layanan."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan ulasan itu kepada atasan dan mengusulkan rapat untuk membahas perilaku petugas.",
+        "score": 4,
+        "rationale": "Ada tindak lanjut internal, tetapi pengulas tidak ditanggapi."
+      }
+    ],
+    "explanation": "Keluhan publik, sekalipun kurang jelas, perlu ditanggapi secara profesional. Nilai Berorientasi Pelayanan dan Harmonis tampak pada balasan yang santun dan mengarahkan ke kanal pengaduan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0115",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf dinas pendidikan. Orang tua seorang siswa yang baru pindah dari luar negeri bingung karena sekolah tujuan meminta surat penyetaraan, dan ia tidak tahu harus mengurus ke mana. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankannya mendaftarkan anak di sekolah swasta yang tidak meminta surat penyetaraan.",
+        "score": 1,
+        "rationale": "Menghindari masalah dan tidak memberi solusi."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa hal itu urusan sekolah tujuan dan memintanya bertanya kepada mereka.",
+        "score": 2,
+        "rationale": "Melempar pertanyaan yang dapat dijawab dinas."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya mencari informasi di laman resmi kementerian karena seluruh prosedur penyetaraan, termasuk formulir dan syaratnya, sudah dimuat di sana.",
+        "score": 3,
+        "rationale": "Sumber benar, tetapi tidak membantu secara langsung."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan secara umum bahwa penyetaraan diurus ke instansi berwenang, lalu memintanya kembali bila menemui kendala.",
+        "score": 4,
+        "rationale": "Arahnya benar, tetapi informasinya kurang rinci."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan langkah dan dokumen penyetaraan, instansi yang menerbitkannya, serta membantu menyiapkan permohonannya.",
+        "score": 5,
+        "rationale": "Memberi informasi lengkap dan bantuan konkret."
+      }
+    ],
+    "explanation": "Pelayanan publik menuntut informasi yang lengkap dan dapat langsung dijalankan. Nilai Berorientasi Pelayanan dan Kompeten tampak pada penjelasan rinci dan bantuan nyata.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0116",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda operator layanan darurat 112. Seorang penelepon panik melaporkan rumah tetangganya terbakar, tetapi ia tidak tahu alamat lengkapnya karena baru pindah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memintanya mencari alamat lengkap terlebih dahulu dan menelepon kembali.",
+        "score": 2,
+        "rationale": "Menunda penanganan darurat."
+      },
+      {
+        "key": "B",
+        "text": "Menyatakan bahwa tanpa alamat petugas tidak dapat diberangkatkan.",
+        "score": 1,
+        "rationale": "Menyerah dan mengabaikan keadaan darurat."
+      },
+      {
+        "key": "C",
+        "text": "Menenangkannya sambil menggali patokan lokasi seperti nama jalan atau bangunan terdekat, lalu meneruskan informasi ke pemadam kebakaran.",
+        "score": 5,
+        "rationale": "Tenang, aktif mencari informasi, dan segera meneruskan laporan."
+      },
+      {
+        "key": "D",
+        "text": "Meneruskan laporan ke pemadam kebakaran dengan informasi seadanya agar mereka mencari sendiri.",
+        "score": 3,
+        "rationale": "Cepat, tetapi informasi lokasi kurang memadai."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankannya menyerahkan telepon kepada tetangga lain yang mungkin tahu alamatnya.",
+        "score": 4,
+        "rationale": "Mencari solusi, tetapi belum menggali informasi yang sudah dimiliki penelepon."
+      }
+    ],
+    "explanation": "Layanan darurat menuntut ketenangan dan kecepatan. Nilai Berorientasi Pelayanan dan Kompeten tampak pada kemampuan menggali informasi lokasi sambil menenangkan pelapor.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0117",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas piket di dinas sosial. Pukul 15.45, lima belas menit sebelum kantor tutup, seorang warga melapor bahwa ada anak berusia sekitar tujuh tahun yang sejak siang sendirian di terminal dan tidak tahu rumahnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Segera berkoordinasi dengan petugas penjangkauan dan kepolisian untuk mengamankan anak itu, serta mencatat laporannya meskipun melewati jam kerja.",
+        "score": 5,
+        "rationale": "Menangani kasus kelompok rentan secara cepat dan terkoordinasi."
+      },
+      {
+        "key": "B",
+        "text": "Mencatat laporan dan menjadwalkan penanganan besok pagi karena petugas penjangkauan sudah pulang.",
+        "score": 2,
+        "rationale": "Membiarkan anak dalam bahaya semalaman."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan pelapor membawa anak itu ke rumahnya sementara waktu.",
+        "score": 1,
+        "rationale": "Melempar tanggung jawab kepada warga tanpa prosedur perlindungan."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan pelapor melapor ke polisi karena kasus anak hilang adalah urusan kepolisian.",
+        "score": 3,
+        "rationale": "Arahnya ada, tetapi dinas sosial juga berwenang dan dapat langsung bertindak."
+      },
+      {
+        "key": "E",
+        "text": "Menelepon atasan untuk meminta izin lembur sebelum memutuskan langkah apa pun.",
+        "score": 4,
+        "rationale": "Bertanggung jawab, tetapi keadaan darurat perlu langkah segera."
+      }
+    ],
+    "explanation": "Perlindungan kelompok rentan tidak mengenal jam kantor. Nilai Berorientasi Pelayanan dan Kolaboratif tampak pada koordinasi cepat dengan pihak terkait.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0118",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas di kantor pertanahan. Seorang warga menanyakan berkas balik namanya yang sudah dua bulan melewati standar waktu. Setelah Anda telusuri, berkas fisiknya ternyata tidak ditemukan di unit mana pun. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa berkasnya masih diproses agar warga tidak kecewa, sambil diam-diam mencarinya.",
+        "score": 1,
+        "rationale": "Tidak jujur kepada warga."
+      },
+      {
+        "key": "B",
+        "text": "Memintanya mengajukan berkas baru dari awal karena berkas lama tidak diketahui keberadaannya.",
+        "score": 2,
+        "rationale": "Membebankan kesalahan instansi kepada warga."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa berkasnya hilang dan menyarankannya mengadu ke Ombudsman.",
+        "score": 3,
+        "rationale": "Jujur, tetapi melepas tanggung jawab instansi."
+      },
+      {
+        "key": "D",
+        "text": "Mengakui dengan jujur, meminta maaf, melapor kepada atasan untuk penelusuran, dan mengupayakan pemulihan berkas dari arsip digital tanpa membebani warga.",
+        "score": 5,
+        "rationale": "Jujur, bertanggung jawab, dan mencari pemulihan."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan kepada atasan dan meminta warga menunggu kabar tanpa batas waktu yang jelas.",
+        "score": 4,
+        "rationale": "Bertanggung jawab secara internal, tetapi warga tanpa kepastian."
+      }
+    ],
+    "explanation": "Kesalahan internal harus diakui dan ditanggung instansi, bukan warga. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada kejujuran dan upaya pemulihan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0119",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket. Kemarin Anda memberi tahu seorang warga bahwa syaratnya cukup fotokopi KTP. Hari ini ia datang lagi dan ditolak rekan Anda karena ternyata kartu keluarga juga wajib. Ia sudah dua kali menempuh perjalanan jauh. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa warga seharusnya juga membaca persyaratan di laman resmi.",
+        "score": 1,
+        "rationale": "Menyalahkan warga atas kesalahan petugas."
+      },
+      {
+        "key": "B",
+        "text": "Diam saja karena yang menolak berkasnya adalah rekan Anda.",
+        "score": 2,
+        "rationale": "Menghindar dari tanggung jawab."
+      },
+      {
+        "key": "C",
+        "text": "Meminta maaf atas informasi yang keliru kemarin dan memintanya kembali besok dengan membawa kartu keluarga agar berkasnya dapat langsung diproses.",
+        "score": 3,
+        "rationale": "Mengakui, tetapi kerugian warga belum dikurangi."
+      },
+      {
+        "key": "D",
+        "text": "Meminta maaf, lalu meminta atasan memberi pengecualian sehingga kartu keluarga bisa diserahkan kapan pun.",
+        "score": 4,
+        "rationale": "Berusaha membantu, tetapi meminta pengecualian syarat tanpa dasar."
+      },
+      {
+        "key": "E",
+        "text": "Mengakui kesalahan, meminta maaf, lalu mencari cara sah agar ia tidak perlu datang lagi, misalnya mengecek data kartu keluarganya di sistem.",
+        "score": 5,
+        "rationale": "Bertanggung jawab dan mencari solusi sah agar warga tidak rugi lagi."
+      }
+    ],
+    "explanation": "Petugas yang keliru memberi informasi wajib mengakui dan memperbaikinya. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada solusi yang sah dan meringankan warga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0120",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf bagian pelayanan. Unit Anda baru menetapkan maklumat pelayanan yang baru. Atasan meminta maklumat itu cukup dicetak besar dan dipasang, tanpa perlu disosialisasikan kepada petugas karena 'semua pasti membacanya'. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memasangnya sesuai perintah dan membiarkan petugas membacanya sendiri.",
+        "score": 2,
+        "rationale": "Patuh, tetapi berisiko janji layanan tidak dijalankan petugas."
+      },
+      {
+        "key": "B",
+        "text": "Memasangnya sesuai perintah, lalu mengusulkan pengarahan singkat kepada petugas agar isi maklumat dipahami dan dijalankan.",
+        "score": 5,
+        "rationale": "Menjalankan perintah sekaligus memastikan janji layanan dapat ditepati."
+      },
+      {
+        "key": "C",
+        "text": "Menolak memasangnya sampai atasan setuju mengadakan sosialisasi.",
+        "score": 1,
+        "rationale": "Membangkang dan menghambat keterbukaan informasi."
+      },
+      {
+        "key": "D",
+        "text": "Mengirim foto maklumat ke grup percakapan petugas tanpa memberi tahu atasan, dengan harapan setiap petugas membacanya di sela waktu melayani warga.",
+        "score": 3,
+        "rationale": "Inisiatif baik, tetapi tanpa memastikan petugas memahaminya."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan isi maklumat secara lisan kepada rekan di loket Anda saja.",
+        "score": 4,
+        "rationale": "Bermanfaat, tetapi cakupannya terbatas."
+      }
+    ],
+    "explanation": "Maklumat adalah janji layanan yang hanya bermakna jika dijalankan petugas. Nilai Akuntabel dan Kolaboratif tampak pada usulan sosialisasi yang disampaikan dengan santun.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0121",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf administrasi di puskesmas tanpa rawat inap. Pukul 16.30, setelah jam layanan selesai, seorang pengendara motor diantar warga dengan luka robek di lengan yang terus berdarah. Hanya Anda dan seorang perawat yang masih di kantor. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa layanan sudah tutup dan menyarankan langsung ke rumah sakit.",
+        "score": 1,
+        "rationale": "Menolak pertolongan pertama pada keadaan darurat."
+      },
+      {
+        "key": "B",
+        "text": "Menghubungi kepala puskesmas untuk meminta izin sebelum memberi pertolongan.",
+        "score": 2,
+        "rationale": "Menunda pertolongan pada keadaan darurat."
+      },
+      {
+        "key": "C",
+        "text": "Segera memanggil perawat untuk memberi pertolongan pertama, lalu membantu mengatur rujukan bila diperlukan.",
+        "score": 5,
+        "rationale": "Mendahulukan keselamatan dengan sumber daya yang ada."
+      },
+      {
+        "key": "D",
+        "text": "Membantu membersihkan dan membalut lukanya sendiri dengan kotak P3K karena perawat sedang bersiap pulang dan Anda pernah mengikuti pelatihan dasar.",
+        "score": 3,
+        "rationale": "Peduli, tetapi melakukan tindakan di luar kompetensi."
+      },
+      {
+        "key": "E",
+        "text": "Memanggil ambulans untuk membawanya ke rumah sakit tanpa pertolongan pertama.",
+        "score": 4,
+        "rationale": "Ada tindakan, tetapi pertolongan pertama yang bisa diberikan dilewatkan."
+      }
+    ],
+    "explanation": "Keselamatan warga didahulukan dalam keadaan darurat, sesuai kompetensi. Nilai Berorientasi Pelayanan dan Kompeten tampak pada keputusan cepat yang tepat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0122",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pelayanan di kantor kecamatan. Setelah seorang warga desa pergi, rekan Anda menirukan logat warga itu sambil tertawa di depan petugas lain. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kepada rekan secara pribadi bahwa candaan itu merendahkan warga dan tidak pantas dilakukan.",
+        "score": 5,
+        "rationale": "Teguran santun yang menjaga martabat warga."
+      },
+      {
+        "key": "B",
+        "text": "Ikut tersenyum agar suasana kantor tetap akrab.",
+        "score": 2,
+        "rationale": "Membiarkan perilaku yang merendahkan warga."
+      },
+      {
+        "key": "C",
+        "text": "Ikut menirukan karena warga itu sudah tidak ada di ruangan.",
+        "score": 1,
+        "rationale": "Turut merendahkan warga."
+      },
+      {
+        "key": "D",
+        "text": "Mengalihkan pembicaraan ke topik lain agar candaan itu berhenti.",
+        "score": 4,
+        "rationale": "Menghentikan candaan, tetapi tanpa menyampaikan bahwa itu keliru."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkannya kepada atasan agar diberi sanksi.",
+        "score": 3,
+        "rationale": "Ada tindakan, tetapi melewatkan teguran langsung yang lebih proporsional."
+      }
+    ],
+    "explanation": "Setiap warga berhak dihormati, termasuk saat tidak hadir. Nilai Harmonis dan Berorientasi Pelayanan tampak pada teguran pribadi yang santun.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0123",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket di kantor kelurahan. Rekan Anda menolak melayani seorang warga yang datang memakai sandal jepit dan kaus, dengan alasan pakaiannya tidak sopan. Kantor tidak memiliki aturan tertulis tentang pakaian pengunjung. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendukung rekan Anda karena warga semestinya berpakaian rapi di kantor pemerintah.",
+        "score": 1,
+        "rationale": "Mendukung penolakan tanpa dasar aturan."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan warga itu pulang sebentar untuk berganti pakaian yang lebih rapi agar tidak terjadi perdebatan dan ia dapat dilayani tanpa masalah.",
+        "score": 2,
+        "rationale": "Membebani warga dengan syarat yang tidak ada."
+      },
+      {
+        "key": "C",
+        "text": "Meminta koordinator memutuskan apakah warga itu boleh dilayani.",
+        "score": 4,
+        "rationale": "Mencari kepastian, tetapi menunda layanan yang jelas boleh diberikan."
+      },
+      {
+        "key": "D",
+        "text": "Diam-diam melayaninya di loket Anda tanpa membicarakannya dengan rekan.",
+        "score": 3,
+        "rationale": "Warga terlayani, tetapi masalah sikap rekan tidak diluruskan."
+      },
+      {
+        "key": "E",
+        "text": "Melayani warga itu, lalu setelahnya menyampaikan kepada rekan bahwa tidak ada aturan yang membolehkan menolak layanan karena pakaian.",
+        "score": 5,
+        "rationale": "Melayani tanpa diskriminasi dan meluruskan rekan secara santun."
+      }
+    ],
+    "explanation": "Layanan tidak boleh dibatasi syarat yang tidak tertulis dalam standar pelayanan. Asas kesamaan hak dan nilai Berorientasi Pelayanan menuntut setiap warga dilayani.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0124",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda ditugasi meningkatkan jumlah responden survei kepuasan daring di unit layanan Anda karena partisipasi warga sangat rendah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mewajibkan warga mengisi survei sebelum dokumennya diserahkan.",
+        "score": 2,
+        "rationale": "Memaksa warga dan berpotensi menghasilkan data bias."
+      },
+      {
+        "key": "B",
+        "text": "Mengisi survei dengan identitas rekan kerja agar target responden tercapai.",
+        "score": 1,
+        "rationale": "Memalsukan data survei."
+      },
+      {
+        "key": "C",
+        "text": "Menempel kode QR survei di dinding ruang tunggu dan membiarkan warga mengisinya sendiri.",
+        "score": 3,
+        "rationale": "Membantu akses, tetapi kurang efektif meningkatkan partisipasi."
+      },
+      {
+        "key": "D",
+        "text": "Mengajak warga secara sopan mengisi survei setelah dilayani, menyediakan perangkat bagi yang tidak berponsel, dan menjamin jawabannya anonim.",
+        "score": 5,
+        "rationale": "Meningkatkan partisipasi secara sukarela, inklusif, dan jujur."
+      },
+      {
+        "key": "E",
+        "text": "Mengirim tautan survei lewat pesan singkat kepada warga yang sudah dilayani bulan lalu.",
+        "score": 4,
+        "rationale": "Kanalnya baik, tetapi tidak menjangkau warga tanpa ponsel."
+      }
+    ],
+    "explanation": "Survei kepuasan harus menangkap pendapat warga yang sebenarnya. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada cara mengajak yang sukarela dan inklusif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0125",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Menjelang batas akhir pelaporan survei kepuasan, jumlah responden unit Anda masih jauh dari target. Atasan meminta Anda dan rekan-rekan mengisi sendiri sisa kuesioner 'dengan nilai wajar saja, jangan terlalu tinggi'. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti perintah karena nilainya tidak dibuat terlalu tinggi sehingga tetap terlihat wajar.",
+        "score": 1,
+        "rationale": "Ikut memalsukan data survei."
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan santun karena itu memalsukan pendapat warga, lalu menawarkan cara sah menambah responden dan melaporkan jumlah apa adanya.",
+        "score": 5,
+        "rationale": "Menjaga kejujuran data sambil memberi solusi."
+      },
+      {
+        "key": "C",
+        "text": "Mengisi beberapa kuesioner saja agar tidak dianggap membangkang, tetapi tidak sebanyak yang diminta.",
+        "score": 2,
+        "rationale": "Tetap ikut memalsukan data meski lebih sedikit."
+      },
+      {
+        "key": "D",
+        "text": "Diam-diam tidak mengisi dan berharap atasan tidak memeriksa siapa yang tidak ikut.",
+        "score": 3,
+        "rationale": "Tidak ikut curang, tetapi menghindari komunikasi terbuka."
+      },
+      {
+        "key": "E",
+        "text": "Menolak dengan santun tanpa menawarkan jalan keluar untuk kekurangan responden.",
+        "score": 4,
+        "rationale": "Berintegritas, tetapi tidak membantu menyelesaikan masalah."
+      }
+    ],
+    "explanation": "Data survei kepuasan adalah dasar perbaikan layanan dan harus jujur. Nilai Akuntabel tampak pada penolakan santun yang disertai jalan keluar yang sah.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0126",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Tim Ombudsman meminta data seluruh pengaduan unit layanan Anda selama setahun terakhir. Atasan meminta Anda hanya menyerahkan pengaduan yang sudah selesai ditangani agar kinerja unit tidak terlihat buruk. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kepada atasan secara santun bahwa data harus diserahkan lengkap, lalu menyiapkan catatan tindak lanjut untuk aduan yang belum selesai.",
+        "score": 5,
+        "rationale": "Menjaga kejujuran data sambil membantu unit menjelaskan kondisinya."
+      },
+      {
+        "key": "B",
+        "text": "Menyerahkan hanya pengaduan yang sudah selesai sesuai perintah atasan.",
+        "score": 1,
+        "rationale": "Menyembunyikan data dari lembaga pengawas."
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan data lengkap secara diam-diam langsung kepada tim Ombudsman tanpa memberi tahu atasan karena khawatir atasan akan menghalangi penyerahan tersebut.",
+        "score": 3,
+        "rationale": "Datanya jujur, tetapi melangkahi atasan tanpa komunikasi."
+      },
+      {
+        "key": "D",
+        "text": "Menunda penyerahan data dengan alasan arsip pengaduan masih dirapikan sampai sebagian aduan terbuka selesai ditangani.",
+        "score": 2,
+        "rationale": "Mengulur waktu untuk memperbaiki citra."
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan data lengkap sesuai permintaan Ombudsman dan memberi tahu atasan setelahnya.",
+        "score": 4,
+        "rationale": "Jujur, tetapi kurang membangun pemahaman dengan atasan."
+      }
+    ],
+    "explanation": "Pengawasan pelayanan publik menuntut data yang jujur dan lengkap. Nilai Akuntabel tampak pada sikap menolak manipulasi data secara santun dan disertai langkah perbaikan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0127",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas piket di pos pemadam kebakaran. Seorang warga menelepon meminta bantuan karena ada sarang tawon besar di atap rumahnya dan anaknya sempat tersengat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankannya menghubungi jasa pembasmi hama swasta karena pemadam kebakaran fokus menangani kebakaran dan tim harus selalu siaga untuk panggilan darurat.",
+        "score": 2,
+        "rationale": "Menolak layanan penyelamatan yang termasuk tugas pemadam kebakaran."
+      },
+      {
+        "key": "B",
+        "text": "Menertawakan permintaannya dan meminta ia mengusir tawon itu sendiri dengan asap.",
+        "score": 1,
+        "rationale": "Meremehkan warga dan membahayakan keselamatan."
+      },
+      {
+        "key": "C",
+        "text": "Mencatat lokasi dan kondisinya, menyarankan anak segera diperiksa, lalu memberangkatkan tim penyelamatan sesuai prosedur.",
+        "score": 5,
+        "rationale": "Menangani laporan secara cepat dan memperhatikan keselamatan korban."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat laporannya dan menjanjikan tim akan datang besok karena hari ini sedang banyak kegiatan.",
+        "score": 3,
+        "rationale": "Ada tindak lanjut, tetapi risiko sengatan dibiarkan."
+      },
+      {
+        "key": "E",
+        "text": "Memberangkatkan tim ke lokasi segera tanpa menanyakan kondisi anak yang tersengat.",
+        "score": 4,
+        "rationale": "Responsif, tetapi kurang memperhatikan keselamatan korban."
+      }
+    ],
+    "explanation": "Pelayanan penyelamatan mencakup kejadian nonkebakaran yang membahayakan warga. Nilai Berorientasi Pelayanan tampak pada respons cepat yang memperhatikan keselamatan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0128",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan vaksinasi internasional di kantor kesehatan pelabuhan. Stok vaksin meningitis habis hari ini, sementara seorang calon jemaah yang berangkat lusa membutuhkan sertifikat vaksin. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerbitkan sertifikat vaksin tanpa penyuntikan karena stok kosong bukan kesalahan calon jemaah.",
+        "score": 1,
+        "rationale": "Memalsukan dokumen kesehatan."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa stok habis dan memintanya terus memantau pengumuman di media sosial kantor sampai stok berikutnya datang, entah minggu ini atau minggu depan.",
+        "score": 3,
+        "rationale": "Informasi diberikan, tetapi tanpa solusi bagi keberangkatannya."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya menunda keberangkatan karena vaksin belum tersedia.",
+        "score": 2,
+        "rationale": "Membebankan kerugian kepada warga tanpa mencari pilihan lain."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat namanya dalam daftar tunggu dan berjanji menghubunginya begitu stok datang.",
+        "score": 4,
+        "rationale": "Ada kepastian tindak lanjut, tetapi belum mempertimbangkan waktu keberangkatan."
+      },
+      {
+        "key": "E",
+        "text": "Mengecek ketersediaan stok di layanan vaksinasi resmi lain terdekat, lalu memberinya rujukan dan informasi yang jelas.",
+        "score": 5,
+        "rationale": "Mencari solusi konkret yang sah sesuai kebutuhan mendesak warga."
+      }
+    ],
+    "explanation": "Kekosongan sumber daya tidak berarti layanan berhenti. Nilai Berorientasi Pelayanan dan Kolaboratif tampak pada upaya mencari rujukan resmi yang sesuai waktu warga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0129",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan kunjungan di lembaga pemasyarakatan. Seorang ibu lanjut usia datang dari kabupaten lain untuk menjenguk anaknya, tetapi hari itu bukan jadwal kunjungan. Ia memohon diberi waktu sebentar saja. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengizinkannya masuk sebentar tanpa pencatatan karena ia sudah tua dan datang dari jauh.",
+        "score": 1,
+        "rationale": "Melanggar aturan keamanan demi iba."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan aturan jadwal dengan sopan, menanyakan ke atasan apakah ada layanan alternatif seperti panggilan video, dan memberinya informasi jadwal berikutnya.",
+        "score": 5,
+        "rationale": "Tegas pada aturan, empatik, dan mencari alternatif yang sah."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa jadwal kunjungan sudah diumumkan di laman resmi dan papan informasi, sehingga keluarga seharusnya memeriksa terlebih dahulu sebelum menempuh perjalanan jauh.",
+        "score": 3,
+        "rationale": "Benar soal aturan, tetapi menyalahkan dan tidak membantu."
+      },
+      {
+        "key": "D",
+        "text": "Menolak dengan sopan dan menuliskan jadwal kunjungan berikutnya untuknya.",
+        "score": 4,
+        "rationale": "Santun dan informatif, tetapi belum mencari alternatif."
+      },
+      {
+        "key": "E",
+        "text": "Memintanya menitipkan pesan dan makanan kepada Anda untuk diserahkan kepada anaknya tanpa pemeriksaan.",
+        "score": 2,
+        "rationale": "Membantu, tetapi melanggar prosedur pemeriksaan barang."
+      }
+    ],
+    "explanation": "Aturan keamanan tetap ditegakkan, tetapi petugas dapat mencari alternatif yang sah. Nilai Berorientasi Pelayanan dan Akuntabel tampak pada penjelasan sopan dan solusi resmi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0130",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas gerai Disdukcapil di Mal Pelayanan Publik. Seorang warga yang sudah Anda layani meminta Anda sekalian membawakan berkasnya ke gerai instansi lain karena antrean di sana panjang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membawakan berkasnya ke gerai itu dan meminta petugas di sana memprosesnya lebih dulu karena warga itu sudah lama menunggu di gedung yang sama sejak pagi.",
+        "score": 2,
+        "rationale": "Memberi perlakuan istimewa yang tidak adil bagi antrean gerai lain."
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan ketus karena itu bukan pekerjaan Anda.",
+        "score": 1,
+        "rationale": "Benar soal kewenangan, tetapi tidak ramah."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya menitipkan berkas kepada satpam agar diantarkan.",
+        "score": 3,
+        "rationale": "Mengalihkan kepada pihak yang tidak berwenang."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan dengan ramah bahwa setiap gerai memiliki antrean sendiri, lalu memberi tahu cara mengambil nomor dan perkiraan waktunya.",
+        "score": 5,
+        "rationale": "Adil, ramah, dan memberi informasi yang membantu."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bahwa setiap gerai melayani antreannya sendiri.",
+        "score": 4,
+        "rationale": "Benar, tetapi kurang informatif."
+      }
+    ],
+    "explanation": "Setiap warga berhak atas perlakuan yang sama di semua gerai. Nilai Berorientasi Pelayanan dan asas kesamaan hak tampak pada penolakan ramah yang disertai informasi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0131",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas wawancara paspor. Seorang pemohon muda dari desa mengaku akan berwisata, tetapi jawabannya tidak konsisten dan ia membawa surat penawaran kerja dari agen tidak resmi. Ia memohon agar paspornya disetujui. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyetujui permohonannya karena memiliki paspor adalah hak setiap warga negara.",
+        "score": 1,
+        "rationale": "Mengabaikan indikasi pekerja migran nonprosedural."
+      },
+      {
+        "key": "B",
+        "text": "Menolak permohonannya dengan nada keras dan menyebutnya berbohong di depan pemohon lain yang sedang menunggu giliran.",
+        "score": 2,
+        "rationale": "Mempermalukan pemohon."
+      },
+      {
+        "key": "C",
+        "text": "Menunda permohonan tanpa penjelasan sampai pemohon dapat membuktikan tujuan wisatanya.",
+        "score": 3,
+        "rationale": "Hati-hati, tetapi tidak transparan."
+      },
+      {
+        "key": "D",
+        "text": "Menggali keterangannya dengan tenang, menjelaskan risiko jalur tidak resmi, lalu memproses sesuai ketentuan dan mengarahkannya ke layanan penempatan resmi.",
+        "score": 5,
+        "rationale": "Melindungi warga dari risiko sambil tetap menghormati haknya."
+      },
+      {
+        "key": "E",
+        "text": "Menunda permohonan sesuai ketentuan dan menjelaskan alasannya secara singkat.",
+        "score": 4,
+        "rationale": "Prosedural dan terbuka, tetapi belum membantu pemohon menemukan jalur yang aman."
+      }
+    ],
+    "explanation": "Pelayanan juga berarti melindungi warga dari bahaya. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada wawancara yang tenang, penjelasan risiko, dan arahan ke jalur resmi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0132",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas dapur umum di posko pengungsian. Seorang pengungsi penderita diabetes mengeluh bahwa makanan yang dibagikan selalu nasi putih dan mi instan sehingga gula darahnya naik. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat kebutuhannya, berkoordinasi dengan petugas kesehatan posko, dan mengupayakan menu khusus bagi pengungsi berpenyakit kronis.",
+        "score": 5,
+        "rationale": "Memperhatikan kebutuhan khusus dan mencari solusi yang berlaku untuk semua yang membutuhkan."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa dalam keadaan darurat semua pengungsi harus menerima menu yang sama, dan keluhan seperti itu bisa membuat pengungsi lain ikut meminta menu khusus.",
+        "score": 2,
+        "rationale": "Mengabaikan kebutuhan kesehatan kelompok rentan."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya mengurangi porsi nasi dan mi agar gula darahnya terkendali.",
+        "score": 3,
+        "rationale": "Ada saran, tetapi kebutuhannya tidak dipenuhi."
+      },
+      {
+        "key": "D",
+        "text": "Memberinya uang pribadi agar ia membeli makanan sendiri di luar posko.",
+        "score": 1,
+        "rationale": "Niat baik, tetapi tidak menyelesaikan masalah dan tidak berkelanjutan."
+      },
+      {
+        "key": "E",
+        "text": "Menyisihkan lauk sayur untuknya setiap kali makanan dibagikan.",
+        "score": 4,
+        "rationale": "Membantu, tetapi hanya untuk satu orang dan tanpa koordinasi."
+      }
+    ],
+    "explanation": "Kelompok rentan di pengungsian, termasuk penderita penyakit kronis, berhak atas perlakuan khusus. Nilai Berorientasi Pelayanan dan Kolaboratif tampak pada koordinasi untuk menu khusus.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0133",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf yang bertugas di posko bencana tanah longsor. Seorang wartawan mendesak Anda menyebutkan jumlah korban meninggal. Anda mendengar angka sementara dari rekan, tetapi posko memiliki juru bicara resmi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyebutkan angka yang Anda dengar agar wartawan tidak menulis berita yang lebih simpang siur.",
+        "score": 1,
+        "rationale": "Menyampaikan informasi yang belum terverifikasi dan di luar wewenang."
+      },
+      {
+        "key": "B",
+        "text": "Menolak berbicara dan meminta wartawan meninggalkan area posko karena sedang sibuk menangani pengungsi dan tidak ada waktu melayani pertanyaan media.",
+        "score": 3,
+        "rationale": "Tidak menyebar informasi, tetapi tidak membantu wartawan mendapat sumber resmi."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan dengan sopan bahwa data resmi disampaikan juru bicara, lalu memberi tahu jadwal konferensi pers atau kontaknya.",
+        "score": 5,
+        "rationale": "Tahu batas wewenang dan mengarahkan ke sumber resmi."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan angka itu dengan permintaan agar tidak menyebut nama Anda sebagai sumber.",
+        "score": 2,
+        "rationale": "Tetap menyebar informasi belum resmi."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan bahwa Anda tidak berwenang memberi keterangan.",
+        "score": 4,
+        "rationale": "Benar, tetapi tidak mengarahkan ke sumber resmi."
+      }
+    ],
+    "explanation": "Informasi korban bencana harus akurat dan disampaikan pihak berwenang. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada pengarahan ke juru bicara resmi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0134",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan di kantor Disdukcapil. Seorang warga datang 40 menit setelah jadwal antrean daringnya karena bus yang ia tumpangi mogok. Aturan menyatakan nomor yang terlewat hangus. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melayaninya saat itu juga di depan antrean karena alasannya masuk akal.",
+        "score": 1,
+        "rationale": "Mengabaikan aturan dan merugikan warga yang sedang antre."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa nomornya sudah hangus dan ia harus mendaftar ulang di aplikasi untuk jadwal yang masih kosong, yang biasanya baru tersedia minggu depan.",
+        "score": 2,
+        "rationale": "Sesuai aturan, tetapi tidak mencari pilihan lain yang ada."
+      },
+      {
+        "key": "C",
+        "text": "Memintanya menunggu sampai semua antrean selesai, lalu Anda akan melayaninya tanpa mencatat bahwa nomornya terlewat.",
+        "score": 3,
+        "rationale": "Berusaha membantu, tetapi tidak tercatat dan tidak transparan."
+      },
+      {
+        "key": "D",
+        "text": "Meminta pertimbangan koordinator apakah warga itu dapat dilayani hari ini.",
+        "score": 4,
+        "rationale": "Mencari keputusan berwenang, tetapi belum memeriksa pilihan yang tersedia."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan aturan hangusnya nomor, lalu memeriksa apakah ada kuota antrean langsung hari itu dan mendaftarkannya bila tersedia.",
+        "score": 5,
+        "rationale": "Taat aturan sekaligus memanfaatkan pilihan sah yang ada."
+      }
+    ],
+    "explanation": "Petugas menjalankan aturan secara konsisten sambil mencari pilihan sah yang tersedia. Nilai Berorientasi Pelayanan dan Akuntabel berjalan bersama.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0135",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas legalisir di kantor dinas. Kantor baru mewajibkan pengajuan legalisir lewat aplikasi. Seorang pensiunan yang ponselnya tidak dapat memasang aplikasi meminta dilayani langsung. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankannya membeli ponsel yang lebih baru atau meminta keluarganya mengajukan melalui aplikasi karena kebijakan baru sudah berlaku untuk semua pemohon.",
+        "score": 2,
+        "rationale": "Membebani warga dan menutup akses layanan."
+      },
+      {
+        "key": "B",
+        "text": "Membantunya mengajukan melalui perangkat kantor atau jalur pendampingan yang tersedia, lalu menjelaskan alurnya sampai ia paham.",
+        "score": 5,
+        "rationale": "Menjamin akses layanan tanpa meninggalkan sistem resmi."
+      },
+      {
+        "key": "C",
+        "text": "Menolaknya karena semua pengajuan kini wajib lewat aplikasi.",
+        "score": 1,
+        "rationale": "Menutup layanan bagi warga yang tidak mampu memakai teknologi."
+      },
+      {
+        "key": "D",
+        "text": "Menerima berkas fisiknya tanpa mencatat di aplikasi agar cepat selesai.",
+        "score": 3,
+        "rationale": "Membantu, tetapi menyimpang dari sistem pencatatan."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan kepada atasan agar disediakan jalur manual bagi lansia, lalu memintanya kembali setelah ada keputusan.",
+        "score": 4,
+        "rationale": "Solusi sistemik, tetapi warga yang hadir belum terlayani."
+      }
+    ],
+    "explanation": "Digitalisasi layanan tidak boleh mengurangi akses kelompok rentan. Asas kesamaan hak dan nilai Berorientasi Pelayanan tampak pada pendampingan yang tetap memakai sistem resmi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0136",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda pengelola layanan WhatsApp resmi Disdukcapil. Seorang warga tunarungu-wicara meminta layanan panggilan video dengan bahasa isyarat untuk menanyakan prosedur akta kematian ayahnya. Kantor belum memiliki juru bahasa isyarat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa layanan panggilan video belum tersedia dan memintanya datang langsung ke kantor bersama pendamping yang dapat menerjemahkan bahasa isyarat.",
+        "score": 2,
+        "rationale": "Membebankan pendampingan kepada warga."
+      },
+      {
+        "key": "B",
+        "text": "Mengabaikan permintaan itu karena di luar kemampuan kantor.",
+        "score": 1,
+        "rationale": "Mengabaikan warga difabel."
+      },
+      {
+        "key": "C",
+        "text": "Menawarkan layanan lewat pesan tertulis secara rinci saat itu, lalu mengusulkan kepada atasan kerja sama dengan juru bahasa isyarat.",
+        "score": 5,
+        "rationale": "Melayani dengan cara yang dapat dilakukan sekarang dan memperbaiki layanan ke depan."
+      },
+      {
+        "key": "D",
+        "text": "Mengirimkan tautan berkas persyaratan akta kematian dan menyarankannya membaca sendiri.",
+        "score": 3,
+        "rationale": "Informasi ada, tetapi tidak memastikan pemahaman."
+      },
+      {
+        "key": "E",
+        "text": "Melayani pertanyaannya lewat pesan tertulis secara rinci.",
+        "score": 4,
+        "rationale": "Tepat untuk saat ini, tetapi kebutuhan akses jangka panjang tidak ditindaklanjuti."
+      }
+    ],
+    "explanation": "Akomodasi yang layak bagi penyandang disabilitas adalah hak. Nilai Berorientasi Pelayanan dan Adaptif tampak pada layanan yang langsung diberikan sekaligus usulan perbaikan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0137",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pendaftaran di puskesmas. Seorang pasien perempuan meminta diperiksa oleh tenaga kesehatan perempuan karena keyakinannya, sementara dokter yang bertugas di poli umum laki-laki. Ada bidan perempuan di poli KIA. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa pasien tidak boleh memilih petugas dan harus diperiksa dokter yang ada.",
+        "score": 1,
+        "rationale": "Mengabaikan kebutuhan pasien tanpa mencari pilihan."
+      },
+      {
+        "key": "B",
+        "text": "Memintanya datang lagi pada hari dokter perempuan bertugas tanpa memeriksa apakah ada tenaga kesehatan perempuan lain yang tersedia hari ini.",
+        "score": 2,
+        "rationale": "Menunda tanpa mencari pilihan yang ada."
+      },
+      {
+        "key": "C",
+        "text": "Langsung mengirimnya ke poli KIA tanpa berkoordinasi dengan petugas di sana.",
+        "score": 3,
+        "rationale": "Ada solusi, tetapi tanpa koordinasi."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada dokter laki-laki agar pemeriksaan didampingi perawat perempuan.",
+        "score": 4,
+        "rationale": "Akomodatif, tetapi belum menanyakan pilihan pasien."
+      },
+      {
+        "key": "E",
+        "text": "Menanyakan keluhannya, lalu berkoordinasi agar ia diperiksa tenaga kesehatan perempuan yang tersedia atau didampingi perawat perempuan sesuai pilihannya.",
+        "score": 5,
+        "rationale": "Menghormati keyakinan pasien dengan solusi yang terkoordinasi."
+      }
+    ],
+    "explanation": "Pelayanan yang baik menghormati keyakinan pengguna layanan sejauh sumber daya memungkinkan. Nilai Berorientasi Pelayanan dan Harmonis tampak pada solusi yang dikoordinasikan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0138",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda koordinator pendataan lapangan di dinas sosial. Seorang warga menelepon dan mengatakan petugas pendata yang datang ke rumahnya meminta 'uang bensin' agar namanya dimasukkan sebagai calon penerima bantuan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat aduannya, menjelaskan bahwa pendataan tidak dipungut biaya, lalu melaporkan kepada atasan untuk ditindaklanjuti sesuai prosedur.",
+        "score": 5,
+        "rationale": "Menegaskan hak warga dan memproses aduan secara resmi."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa pendataan memang gratis dan menyarankannya tidak memberi uang lagi kepada petugas mana pun yang datang ke rumahnya.",
+        "score": 3,
+        "rationale": "Informasi benar, tetapi aduan tidak ditindaklanjuti."
+      },
+      {
+        "key": "C",
+        "text": "Langsung menelepon petugas itu dan memarahinya tanpa memverifikasi aduan.",
+        "score": 2,
+        "rationale": "Tindakan tergesa-gesa tanpa klarifikasi."
+      },
+      {
+        "key": "D",
+        "text": "Meminta warga tidak memperbesar masalah karena uang bensin itu jumlahnya kecil.",
+        "score": 1,
+        "rationale": "Menormalisasi pungutan liar."
+      },
+      {
+        "key": "E",
+        "text": "Meminta warga membuat laporan tertulis ke kanal pengaduan resmi.",
+        "score": 4,
+        "rationale": "Prosedural, tetapi membebani warga yang sudah melapor."
+      }
+    ],
+    "explanation": "Pungutan liar merusak keadilan layanan. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada penegasan layanan gratis dan tindak lanjut aduan secara resmi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0139",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda admin media sosial resmi Disdukcapil. Di kolom komentar, sebuah akun menulis bahwa membuat akta kelahiran harus membayar Rp100.000, dan beberapa warga mulai percaya. Pembuatan akta kelahiran tidak dipungut biaya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghapus komentar itu dan memblokir akunnya tanpa memberi penjelasan.",
+        "score": 1,
+        "rationale": "Tidak meluruskan informasi bagi warga lain."
+      },
+      {
+        "key": "B",
+        "text": "Membalas dengan meminta akun itu tidak menyebarkan hoaks dan mengingatkan bahwa penyebar berita bohong dapat dikenai sanksi hukum sesuai undang-undang yang berlaku.",
+        "score": 3,
+        "rationale": "Meluruskan, tetapi bernada mengancam."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkannya karena komentar warga bukan tanggung jawab admin.",
+        "score": 2,
+        "rationale": "Membiarkan informasi keliru menyebar."
+      },
+      {
+        "key": "D",
+        "text": "Membalas dengan sopan bahwa layanan itu gratis, menyertakan tautan standar pelayanan, dan mengajak warga melapor bila diminta bayaran.",
+        "score": 5,
+        "rationale": "Meluruskan informasi dengan jelas dan membuka kanal pengaduan."
+      },
+      {
+        "key": "E",
+        "text": "Membuat unggahan baru yang menegaskan bahwa akta kelahiran gratis.",
+        "score": 4,
+        "rationale": "Meluruskan secara luas, tetapi komentar yang salah tidak ditanggapi."
+      }
+    ],
+    "explanation": "Informasi yang keliru tentang biaya layanan harus segera diluruskan. Nilai Berorientasi Pelayanan dan asas keterbukaan tampak pada klarifikasi yang sopan dan disertai rujukan resmi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0140",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas di sentra pelayanan kepolisian. Seorang wisatawan asing yang hanya sedikit berbahasa Inggris melapor dompet dan paspornya dicopet. Kemampuan bahasa Inggris Anda terbatas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memintanya kembali bersama pemandu atau staf hotel yang dapat menerjemahkan karena laporan harus dibuat dalam bahasa Indonesia yang benar dan lengkap.",
+        "score": 2,
+        "rationale": "Menunda layanan dan membebani pelapor."
+      },
+      {
+        "key": "B",
+        "text": "Memakai aplikasi penerjemah atau meminta bantuan rekan yang mahir berbahasa asing, membuat laporannya, lalu menjelaskan langkah ke kantor perwakilan negaranya.",
+        "score": 5,
+        "rationale": "Mencari cara berkomunikasi dan memberi solusi lengkap."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya langsung ke kedutaan karena urusan warga asing bukan wewenang Anda.",
+        "score": 1,
+        "rationale": "Menolak laporan yang menjadi wewenang kepolisian."
+      },
+      {
+        "key": "D",
+        "text": "Membuat laporan singkat berdasarkan pemahaman Anda tanpa memastikan detail kejadian.",
+        "score": 3,
+        "rationale": "Melayani, tetapi berisiko laporannya tidak akurat."
+      },
+      {
+        "key": "E",
+        "text": "Meminta bantuan rekan yang mahir berbahasa asing untuk membuat laporannya.",
+        "score": 4,
+        "rationale": "Tepat, tetapi belum memberi arahan langkah berikutnya."
+      }
+    ],
+    "explanation": "Warga asing berhak dilayani tanpa diskriminasi. Nilai Berorientasi Pelayanan dan Adaptif tampak pada upaya mengatasi hambatan bahasa dan memberi arahan lanjutan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0141",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf kantor kelurahan yang ruangannya terendam banjir. Atasan berencana menutup layanan selama seminggu sampai kantor bersih. Padahal banyak warga membutuhkan surat keterangan untuk mengklaim bantuan korban banjir yang batas waktunya lima hari lagi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendukung penutupan karena kondisi kantor tidak memungkinkan dan warga pasti memahaminya.",
+        "score": 1,
+        "rationale": "Mengabaikan kebutuhan mendesak warga."
+      },
+      {
+        "key": "B",
+        "text": "Menerbitkan surat keterangan dari rumah Anda tanpa sepengetahuan atasan agar warga tidak kehilangan haknya atas bantuan banjir.",
+        "score": 2,
+        "rationale": "Membantu, tetapi tanpa kewenangan dan pencatatan."
+      },
+      {
+        "key": "C",
+        "text": "Mengumumkan bahwa layanan tutup seminggu dan menyarankan warga meminta perpanjangan batas klaim kepada dinas sosial.",
+        "score": 3,
+        "rationale": "Ada saran, tetapi tidak menjamin hak warga."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada atasan bahwa batas klaim bantuan tinggal lima hari.",
+        "score": 4,
+        "rationale": "Memberi masukan penting, tetapi tanpa usulan solusi."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan kepada atasan layanan sementara khusus surat keterangan di balai warga atau posko, lalu membantu menyiapkan perangkatnya.",
+        "score": 5,
+        "rationale": "Menawarkan solusi konkret yang tetap dalam kewenangan atasan."
+      }
+    ],
+    "explanation": "Pelayanan publik harus tetap berjalan dalam kondisi darurat dengan menyesuaikan cara. Nilai Adaptif dan Berorientasi Pelayanan tampak pada usulan layanan sementara yang sah.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0142",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf dinas pendidikan. Orang tua seorang anak penyandang disabilitas mengadu bahwa SD negeri di dekat rumahnya menolak anaknya dengan alasan tidak ada guru pendamping. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankannya mendaftarkan anak ke sekolah luar biasa karena fasilitasnya lebih lengkap dan guru di sana sudah terlatih menangani anak berkebutuhan khusus.",
+        "score": 3,
+        "rationale": "Memberi alternatif, tetapi mengabaikan hak anak atas pendidikan inklusif."
+      },
+      {
+        "key": "B",
+        "text": "Mencatat aduannya, menjelaskan hak anak atas pendidikan inklusif, lalu berkoordinasi dengan sekolah dan bidang terkait untuk mencari solusi penerimaan.",
+        "score": 5,
+        "rationale": "Menegakkan hak anak dan menindaklanjuti dengan koordinasi."
+      },
+      {
+        "key": "C",
+        "text": "Membenarkan keputusan sekolah karena sekolah paling tahu kemampuannya.",
+        "score": 1,
+        "rationale": "Mengabaikan hak anak tanpa pemeriksaan."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan orang tua mencari sekolah lain yang mau menerima.",
+        "score": 2,
+        "rationale": "Melempar masalah kepada orang tua."
+      },
+      {
+        "key": "E",
+        "text": "Menelepon kepala sekolah dan memintanya menerima anak itu.",
+        "score": 4,
+        "rationale": "Bertindak cepat, tetapi tanpa pencatatan dan solusi soal guru pendamping."
+      }
+    ],
+    "explanation": "Anak penyandang disabilitas berhak atas pendidikan tanpa diskriminasi. Nilai Berorientasi Pelayanan dan Kolaboratif tampak pada penegakan hak dan koordinasi solusi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0143",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket di badan pendapatan daerah. Seorang warga keberatan karena tagihan pajak bumi dan bangunan rumahnya naik hampir dua kali lipat dibanding tahun lalu. Ia menuduh petugas asal menaikkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa kenaikan itu keputusan pemerintah dan warga wajib membayar.",
+        "score": 1,
+        "rationale": "Menutup pertanyaan tanpa penjelasan."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankannya membayar dulu agar tidak kena denda, lalu memikirkan keberatan belakangan.",
+        "score": 2,
+        "rationale": "Mengabaikan hak keberatan warga."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan panjang lebar bahwa kenaikan pajak terjadi di seluruh kota karena penyesuaian nilai tanah, sehingga keberatan perorangan biasanya tidak akan dikabulkan.",
+        "score": 3,
+        "rationale": "Ada penjelasan, tetapi mematahkan hak keberatan."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan dasar perhitungannya dengan tenang dan menginformasikan prosedur pengajuan keberatan bila ia tetap merasa tidak sesuai.",
+        "score": 5,
+        "rationale": "Transparan dan memberi jalur keberatan resmi."
+      },
+      {
+        "key": "E",
+        "text": "Memberikan formulir keberatan dan memintanya mengisi di rumah.",
+        "score": 4,
+        "rationale": "Memberi jalur resmi, tetapi tanpa penjelasan dasar perhitungan."
+      }
+    ],
+    "explanation": "Warga berhak mengetahui dasar tagihan dan mengajukan keberatan. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada penjelasan transparan dan informasi prosedur keberatan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0144",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas di ruang tunggu poli umum puskesmas. Dokter terlambat datang karena urusan mendadak, dan para pasien sudah menunggu dua jam tanpa informasi. Seorang pasien mulai mengeluh keras. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta maaf, mengumumkan penyebab keterlambatan dan perkiraan waktu dokter tiba, serta mendahulukan pasien yang kondisinya memburuk.",
+        "score": 5,
+        "rationale": "Memberi informasi, kepastian, dan perhatian pada pasien yang membutuhkan."
+      },
+      {
+        "key": "B",
+        "text": "Meminta pasien itu bersabar karena semua orang juga sedang menunggu dokter yang sama.",
+        "score": 2,
+        "rationale": "Tidak memberi informasi apa pun."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan secara pribadi kepada pasien yang mengeluh bahwa dokter terlambat, sementara pasien lain dibiarkan menunggu tanpa informasi karena mereka tidak bertanya.",
+        "score": 3,
+        "rationale": "Hanya menenangkan yang mengeluh, tidak semua pasien."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan pasien yang tidak sabar untuk pulang dan berobat ke tempat lain.",
+        "score": 1,
+        "rationale": "Mengusir pasien."
+      },
+      {
+        "key": "E",
+        "text": "Menelepon dokter untuk menanyakan perkiraan waktu kedatangannya.",
+        "score": 4,
+        "rationale": "Mencari kepastian, tetapi belum menyampaikannya kepada pasien."
+      }
+    ],
+    "explanation": "Kepastian informasi adalah bagian dari layanan. Nilai Berorientasi Pelayanan tampak pada permintaan maaf, keterbukaan informasi, dan perhatian pada pasien yang kondisinya memburuk.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0145",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pusat panggilan layanan perizinan daring. Sejak pembaruan aplikasi, banyak pemohon mengeluh selalu keluar sendiri dari akun saat mengunggah berkas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan setiap penelepon mencoba lagi di jam lain karena gangguan biasanya hilang sendiri.",
+        "score": 2,
+        "rationale": "Tidak menyelesaikan atau melaporkan masalah."
+      },
+      {
+        "key": "B",
+        "text": "Membantu setiap penelepon satu per satu dengan meminta mereka menghapus data aplikasi, memasang ulang, dan mencoba kembali sampai berhasil.",
+        "score": 3,
+        "rationale": "Membantu, tetapi masalah sistemnya tidak dilaporkan."
+      },
+      {
+        "key": "C",
+        "text": "Mencatat pola keluhannya, melapor ke tim pengembang, dan memberi pemohon cara sementara atau jalur pengunggahan alternatif.",
+        "score": 5,
+        "rationale": "Menangani dampak sekaligus mendorong perbaikan sumber masalah."
+      },
+      {
+        "key": "D",
+        "text": "Menjawab bahwa aplikasi berfungsi baik dan masalahnya ada pada ponsel pemohon.",
+        "score": 1,
+        "rationale": "Menyalahkan warga tanpa pemeriksaan."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan gangguan itu ke tim pengembang.",
+        "score": 4,
+        "rationale": "Langkah tepat, tetapi pemohon tidak diberi jalan keluar sementara."
+      }
+    ],
+    "explanation": "Keluhan yang berulang menandakan masalah sistem yang harus dilaporkan. Nilai Berorientasi Pelayanan dan Adaptif tampak pada solusi sementara dan dorongan perbaikan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0146",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas loket baru. Rekan senior yang banyak membimbing Anda membentak seorang lansia yang salah mengambil nomor antrean. Lansia itu lalu meminta nama lengkap rekan Anda untuk diadukan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa Anda tidak tahu nama lengkapnya dan menyarankan lansia itu melupakan kejadian tadi karena rekan Anda sedang lelah melayani antrean yang sangat panjang.",
+        "score": 2,
+        "rationale": "Melindungi rekan dengan menghalangi hak warga mengadu."
+      },
+      {
+        "key": "B",
+        "text": "Meminta maaf kepada lansia itu, membantunya mendapat nomor yang benar, menunjukkan kanal pengaduan resmi, lalu berbicara dengan rekan Anda secara pribadi.",
+        "score": 5,
+        "rationale": "Melayani warga, menghormati hak mengadu, dan menyelesaikan masalah dengan rekan secara santun."
+      },
+      {
+        "key": "C",
+        "text": "Membela rekan Anda di depan lansia itu karena kesalahan berawal dari salah mengambil nomor.",
+        "score": 1,
+        "rationale": "Membenarkan perlakuan kasar kepada warga."
+      },
+      {
+        "key": "D",
+        "text": "Memberikan nama rekan Anda, tetapi tidak membantu urusan lansia itu.",
+        "score": 3,
+        "rationale": "Menghormati hak mengadu, tetapi warga tidak terlayani."
+      },
+      {
+        "key": "E",
+        "text": "Membantu lansia itu mendapat nomor antrean yang benar dan menunjukkan kanal pengaduan resmi.",
+        "score": 4,
+        "rationale": "Melayani dengan baik, tetapi tidak meluruskan perilaku rekan."
+      }
+    ],
+    "explanation": "Hak warga untuk mengadu harus dihormati, termasuk terhadap rekan dekat. Nilai Akuntabel, Harmonis, dan Berorientasi Pelayanan tampak pada sikap melayani warga sekaligus menegur rekan secara pribadi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0147",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas layanan di kantor imigrasi. Seorang lansia salah memilih jenis layanan di aplikasi dan sudah membayar biaya PNBP untuk paspor jenis lain. Ia khawatir uangnya hilang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa kesalahan memilih layanan adalah tanggung jawab pemohon sehingga uangnya hangus.",
+        "score": 1,
+        "rationale": "Memberi informasi yang menutup hak warga tanpa memeriksa ketentuan."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankannya menghubungi bank tempat ia membayar karena pengembalian dana diurus bank dan kantor imigrasi tidak memiliki kewenangan atas uang yang sudah masuk.",
+        "score": 3,
+        "rationale": "Mengarahkan ke pihak yang belum tentu tepat."
+      },
+      {
+        "key": "C",
+        "text": "Mengubah jenis layanannya di sistem secara diam-diam meski tidak sesuai prosedur.",
+        "score": 2,
+        "rationale": "Membantu, tetapi melanggar prosedur."
+      },
+      {
+        "key": "D",
+        "text": "Menenangkannya, memeriksa ketentuan pengembalian atau penyesuaian PNBP, lalu membantunya mengajukan sesuai prosedur.",
+        "score": 5,
+        "rationale": "Empatik, memeriksa aturan, dan membantu jalur resmi."
+      },
+      {
+        "key": "E",
+        "text": "Mencatat masalahnya dan meneruskannya ke bagian keuangan untuk diperiksa.",
+        "score": 4,
+        "rationale": "Ada tindak lanjut, tetapi pemohon belum mendapat kejelasan."
+      }
+    ],
+    "explanation": "Kesalahan teknis warga perlu dibantu sesuai prosedur. Nilai Berorientasi Pelayanan dan Akuntabel tampak pada pemeriksaan ketentuan dan pendampingan pengajuan resmi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0148",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda staf bagian pengaduan. Anda menemukan surat pengaduan warga tentang pelayanan unit Anda terselip di bawah tumpukan berkas di meja Anda sendiri, dan surat itu sudah 14 hari belum ditanggapi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuang surat itu karena sudah lewat lama dan warga mungkin sudah melupakannya.",
+        "score": 1,
+        "rationale": "Menghilangkan aduan warga."
+      },
+      {
+        "key": "B",
+        "text": "Memproses surat itu seolah-olah baru diterima hari ini dengan mengganti tanggal penerimaannya agar tidak tercatat terlambat dalam laporan bulanan bagian pengaduan.",
+        "score": 2,
+        "rationale": "Memanipulasi data penerimaan."
+      },
+      {
+        "key": "C",
+        "text": "Segera memproses aduan itu, menghubungi warga untuk meminta maaf atas keterlambatan, dan melaporkan kelalaian ini kepada atasan.",
+        "score": 5,
+        "rationale": "Bertanggung jawab atas kelalaian dan memulihkan layanan."
+      },
+      {
+        "key": "D",
+        "text": "Memproses aduan itu tanpa memberi tahu siapa pun tentang keterlambatannya.",
+        "score": 3,
+        "rationale": "Aduan ditangani, tetapi tidak jujur soal kelalaian."
+      },
+      {
+        "key": "E",
+        "text": "Segera memproses aduan dan meminta maaf kepada warga.",
+        "score": 4,
+        "rationale": "Bertanggung jawab kepada warga, tetapi tidak terbuka kepada atasan."
+      }
+    ],
+    "explanation": "Kelalaian harus diakui dan diperbaiki secara terbuka. Nilai Akuntabel dan Berorientasi Pelayanan tampak pada penanganan segera, permintaan maaf, dan laporan kepada atasan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0149",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Anda petugas pusat panggilan dinas kependudukan. Seorang lansia menelepon dan meminta dipandu langkah demi langkah mengisi formulir daring. Beberapa panggilan lain sedang menunggu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankannya meminta anak atau cucu mengisikan karena memandu lewat telepon terlalu lama.",
+        "score": 1,
+        "rationale": "Menolak membantu warga yang membutuhkan."
+      },
+      {
+        "key": "B",
+        "text": "Membacakan seluruh langkah dengan cepat sekaligus agar panggilan lain segera terlayani, lalu menutup telepon tanpa memastikan ia sudah berhasil mengisi formulir.",
+        "score": 2,
+        "rationale": "Efisien, tetapi lansia kemungkinan tidak terbantu."
+      },
+      {
+        "key": "C",
+        "text": "Menjadwalkan panggilan balik di waktu yang lebih longgar untuk memandunya.",
+        "score": 4,
+        "rationale": "Ada solusi, tetapi menunda bantuan."
+      },
+      {
+        "key": "D",
+        "text": "Memintanya datang ke kantor agar dibantu langsung di loket.",
+        "score": 3,
+        "rationale": "Ada jalan, tetapi membebani lansia dengan perjalanan."
+      },
+      {
+        "key": "E",
+        "text": "Memandunya dengan sabar sampai selesai, dan bila antrean panggilan terlalu panjang meminta rekan membantu panggilan lain.",
+        "score": 5,
+        "rationale": "Menuntaskan bantuan bagi lansia sambil mengelola antrean."
+      }
+    ],
+    "explanation": "Lansia termasuk kelompok yang membutuhkan perlakuan khusus. Nilai Berorientasi Pelayanan dan Kolaboratif tampak pada kesabaran memandu dan meminta bantuan rekan untuk antrean.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-pelayanan_publik-pelayanan_publik-0150",
+    "subtest": "TKP",
+    "group": "pelayanan_publik",
+    "tag": "pelayanan_publik",
+    "stem": "Standar pelayanan unit Anda menyebut waktu penyelesaian surat rekomendasi lima hari kerja. Karena beban kerja sedang ringan, Anda bisa menyelesaikan sebuah berkas dalam satu hari. Rekan senior menyarankan agar Anda menahannya sampai hari kelima supaya warga tidak terbiasa menuntut cepat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyelesaikan berkas itu secepatnya, lalu mengusulkan kepada atasan agar standar waktu ditinjau bila memang dapat dipersingkat.",
+        "score": 5,
+        "rationale": "Mengutamakan kepentingan warga dan mendorong perbaikan standar."
+      },
+      {
+        "key": "B",
+        "text": "Menahan berkas sampai hari kelima sesuai saran rekan karena masih dalam batas standar pelayanan yang ditetapkan, sehingga tidak ada aturan yang dilanggar.",
+        "score": 2,
+        "rationale": "Patuh standar secara formal, tetapi sengaja menunda layanan."
+      },
+      {
+        "key": "C",
+        "text": "Menawarkan kepada warga bahwa berkasnya bisa selesai besok bila ia memberi uang terima kasih.",
+        "score": 1,
+        "rationale": "Memperdagangkan kecepatan layanan."
+      },
+      {
+        "key": "D",
+        "text": "Menyelesaikan berkas itu, tetapi baru memberi tahu warga pada hari kelima agar tidak berbeda dengan rekan.",
+        "score": 3,
+        "rationale": "Pekerjaan selesai, tetapi warga tetap dirugikan oleh penundaan."
+      },
+      {
+        "key": "E",
+        "text": "Menyelesaikan berkas itu secepatnya dan memberi tahu warga untuk mengambilnya.",
+        "score": 4,
+        "rationale": "Melayani dengan baik, tetapi tidak mendorong perbaikan standar."
+      }
+    ],
+    "explanation": "Standar waktu adalah batas maksimal, bukan target menunda. Nilai Berorientasi Pelayanan dan asas ketepatan waktu tampak pada penyelesaian cepat dan usulan perbaikan standar.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

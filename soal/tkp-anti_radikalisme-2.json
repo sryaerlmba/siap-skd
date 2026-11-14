@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0076",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Di platform video pendek beredar potongan pidato seorang kepala daerah yang dipenggal sehingga ia terdengar menghina suku tertentu. Video itu sudah ditonton jutaan kali dan seorang rekan meminta Anda ikut membagikannya agar semua orang tahu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membagikannya ke grup keluarga karena sudah viral dan banyak yang percaya",
+        "score": 1,
+        "rationale": "Menyebarkan konten manipulatif sehingga memperluas potensi konflik antarsuku."
+      },
+      {
+        "key": "B",
+        "text": "Tidak membagikannya dan menasihati rekan dengan sopan bahwa konten yang menyinggung suku rawan memicu pertikaian sehingga lebih baik ditahan sampai ada penjelasan resmi dari pemerintah daerah",
+        "score": 4,
+        "rationale": "Mencegah penyebaran dan menasihati rekan, tetapi belum aktif memeriksa sumber asli atau melaporkan konten yang dimanipulasi."
+      },
+      {
+        "key": "C",
+        "text": "Menulis komentar di video itu bahwa kepala daerah tersebut harus segera meminta maaf",
+        "score": 2,
+        "rationale": "Ikut menguatkan narasi dari potongan video yang belum diverifikasi."
+      },
+      {
+        "key": "D",
+        "text": "Mencari rekaman pidato utuh di kanal resmi, menunjukkannya kepada rekan, lalu melaporkan potongan video itu ke platform",
+        "score": 5,
+        "rationale": "Klarifikasi ke sumber asli, pelurusan kepada rekan, dan pelaporan konten menyesatkan dilakukan sekaligus."
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikan permintaan rekan dan menggulir ke video lain",
+        "score": 3,
+        "rationale": "Tidak ikut menyebarkan, tetapi pasif terhadap konten yang memecah belah."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Harmonis dalam BerAKHLAK. Konten yang menyangkut SARA diverifikasi ke sumber resmi, diluruskan dengan santun, dan dilaporkan lewat kanal yang tersedia, bukan ikut disebarkan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0077",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda sebagai pranata humas di sebuah dinas. Sedang tren di platform video pendek sebuah filter wajah yang menambahkan simbol mirip lambang organisasi terlarang. Rekan satu tim mengusulkan akun dinas ikut memakai filter itu karena tayangannya pasti melonjak. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta tim memakai filter itu di akun pribadi saja, bukan akun dinas",
+        "score": 3,
+        "rationale": "Melindungi akun instansi, tetapi tetap membiarkan rekan ASN menormalkan simbol terlarang."
+      },
+      {
+        "key": "B",
+        "text": "Menyetujui karena filter itu hanya hiburan dan sedang ramai dipakai",
+        "score": 1,
+        "rationale": "Mengabaikan makna simbol terlarang dan mempertaruhkan citra instansi."
+      },
+      {
+        "key": "C",
+        "text": "Menolak usulan itu dan meminta tim menunggu arahan atasan sebelum mengikuti tren apa pun",
+        "score": 4,
+        "rationale": "Sikapnya benar, tetapi kurang memberi penjelasan dan jalan keluar bagi tim."
+      },
+      {
+        "key": "D",
+        "text": "Menolak usulan itu sambil menjelaskan kemiripan simbolnya, lalu menawarkan ide konten tren lain yang aman bagi akun dinas",
+        "score": 5,
+        "rationale": "Menolak dengan alasan jelas dan tetap solutif terhadap kebutuhan tim akan konten yang menarik."
+      },
+      {
+        "key": "E",
+        "text": "Menyetujui dengan syarat simbolnya diburamkan sedikit supaya tidak terlalu kentara, karena tren itu sedang ramai dan kesempatan menaikkan jangkauan akun dinas jarang datang",
+        "score": 2,
+        "rationale": "Kompromi yang tetap memakai simbol bermasalah demi angka tayangan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Akun instansi tidak boleh ikut menormalkan simbol organisasi terlarang demi angka tayangan; alternatif konten yang sah tetap dicari.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0078",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang rutin bermain gim daring bersama sebuah klan. Ketua klan mulai membagikan poster ajakan latihan fisik dan menembak di sebuah lahan terpencil, dengan narasi bahwa aparat negara adalah musuh yang harus dilawan. Beberapa anggota remaja langsung menyatakan ikut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Keluar dari klan dan memblokir akun ketua klan",
+        "score": 4,
+        "rationale": "Menjauh dari bahaya, tetapi ajakan yang menyasar remaja dibiarkan tanpa laporan."
+      },
+      {
+        "key": "B",
+        "text": "Menyimpan tangkapan layar ajakan itu, menolaknya di kanal klan, lalu melaporkannya ke kepolisian dan ke pengelola gim",
+        "score": 5,
+        "rationale": "Menolak terbuka, menjaga bukti, dan melapor ke pihak berwenang sehingga anggota remaja terlindungi."
+      },
+      {
+        "key": "C",
+        "text": "Mengirim pesan pribadi kepada anggota remaja agar tidak ikut, tanpa melaporkan ajakan itu ke mana pun karena khawatir dianggap pengadu oleh anggota klan yang lain",
+        "score": 3,
+        "rationale": "Ada upaya melindungi remaja, tetapi ajakan kekerasan tidak dilaporkan ke pihak berwenang."
+      },
+      {
+        "key": "D",
+        "text": "Tetap aktif di klan dan tidak menanggapi karena urusan di luar gim bukan tanggung jawab Anda",
+        "score": 1,
+        "rationale": "Membiarkan ajakan kekerasan berkembang di lingkungan yang Anda ikuti."
+      },
+      {
+        "key": "E",
+        "text": "Menantang ketua klan berdebat di kanal suara agar anggota lain tahu ia keliru",
+        "score": 2,
+        "rationale": "Konfrontasi tanpa pelaporan bisa memancing konflik dan tidak menghentikan rencana latihan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Ajakan pelatihan bersenjata yang memusuhi aparat adalah tanda radikalisme yang mengarah pada kekerasan; ditolak tegas, bukti disimpan, dan dilaporkan ke aparat berwenang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0079",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda sebagai staf dinas kepemudaan yang menyeleksi peserta festival musik anak muda. Salah satu band pendaftar memiliki lagu yang liriknya mengajak mengusir pendatang dari kota Anda. Lagu itu populer di kalangan remaja setempat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meloloskan band itu karena lirik lagu adalah kebebasan berekspresi",
+        "score": 1,
+        "rationale": "Membiarkan ujaran permusuhan antarkelompok tampil di panggung yang difasilitasi negara."
+      },
+      {
+        "key": "B",
+        "text": "Meloloskan band itu karena popularitasnya bisa menarik penonton, sambil berharap mereka tidak membawakan lagu tersebut di panggung",
+        "score": 3,
+        "rationale": "Mengandalkan harapan dan membuka peluang ajakan permusuhan diperdengarkan di acara pemerintah."
+      },
+      {
+        "key": "C",
+        "text": "Menggugurkan band itu diam-diam dengan alasan administrasi yang dibuat-buat",
+        "score": 2,
+        "rationale": "Hasilnya mencegah, tetapi tidak jujur dan tidak akuntabel."
+      },
+      {
+        "key": "D",
+        "text": "Membahasnya di rapat panitia dan menyampaikan kepada band bahwa lagu berisi ajakan mengusir kelompok lain tidak bisa dibawakan",
+        "score": 5,
+        "rationale": "Keputusan diambil bersama sesuai ketentuan dan alasannya disampaikan terbuka kepada peserta."
+      },
+      {
+        "key": "E",
+        "text": "Meloloskan band itu dengan catatan tidak membawakan lagu tersebut, tanpa membahasnya dengan panitia",
+        "score": 4,
+        "rationale": "Substansinya tepat, tetapi diputuskan sendiri tanpa forum panitia."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Loyal. Panggung yang difasilitasi pemerintah tidak boleh memuat ajakan permusuhan antarkelompok; seleksi dilakukan sesuai ketentuan dengan komunikasi yang jelas kepada peserta.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0080",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pengurus kegiatan kajian rohani rutin di kantor. Sejak pengisi materi diganti, kajian mulai menyampaikan bahwa bekerja untuk pemerintah adalah perbuatan tercela dan peserta dianjurkan menolak tugas yang berkaitan dengan upacara kenegaraan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menegur pengisi materi seusai kajian dan memintanya tidak mengulangi isi tersebut",
+        "score": 4,
+        "rationale": "Langsung dan tegas, tetapi tanpa melibatkan pengurus maupun pimpinan sehingga pengawasan lemah."
+      },
+      {
+        "key": "B",
+        "text": "Membahasnya bersama pengurus lain, melaporkan isi materi kepada pimpinan, dan mengusulkan pengisi yang sejalan dengan nilai kebangsaan",
+        "score": 5,
+        "rationale": "Arah kegiatan dikembalikan melalui musyawarah dan jalur resmi tanpa menghentikan kegiatan rohaninya."
+      },
+      {
+        "key": "C",
+        "text": "Berhenti menghadiri kajian itu tetapi tetap tercatat sebagai pengurus",
+        "score": 3,
+        "rationale": "Menghindar tanpa memperbaiki kegiatan yang Anda ikut tanggung jawabi."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan materi itu karena setiap pengisi berhak menyampaikan tafsirnya sendiri",
+        "score": 1,
+        "rationale": "Membiarkan ajaran yang merongrong loyalitas ASN disebarkan di lingkungan kantor."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu sampai ada peserta yang mengeluh sebelum mengambil tindakan apa pun, karena menurut Anda kajian adalah ruang ibadah yang tidak pantas dicampuri urusan kantor",
+        "score": 2,
+        "rationale": "Menunda tindakan atas materi yang jelas menolak tugas kenegaraan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Kegiatan rohani di instansi harus sejalan dengan Pancasila dan sumpah ASN; pengurus mengembalikan arah kegiatan lewat jalur resmi tanpa mematikan kegiatan ibadahnya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0081",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda anggota grup kegiatan rohani di kantor. Koordinator grup mulai menyusun daftar pegawai yang dianggap lurus dan tidak lurus, lalu meminta anggota hanya membeli dagangan dari sesama anggota grup dan menjauhi pedagang lain di kantin. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti anjuran itu agar tidak dianggap tidak lurus oleh koordinator, sambil tetap berlaku sopan kepada pedagang lain di kantin dan rekan-rekan yang tidak ikut grup",
+        "score": 1,
+        "rationale": "Ikut menjalankan boikot eksklusif karena takut dicap, meski dibungkus sikap sopan."
+      },
+      {
+        "key": "B",
+        "text": "Tetap membeli di mana saja tanpa memberi tanggapan di grup",
+        "score": 3,
+        "rationale": "Tidak ikut diskriminasi, tetapi diam terhadap praktik yang memecah belah."
+      },
+      {
+        "key": "C",
+        "text": "Keluar dari grup diam-diam supaya tidak terseret masalah",
+        "score": 2,
+        "rationale": "Menghindar dan meninggalkan rekan lain menghadapi tekanan kelompok."
+      },
+      {
+        "key": "D",
+        "text": "Menolak ikut dan menyampaikan keberatan Anda di grup dengan bahasa santun",
+        "score": 4,
+        "rationale": "Sikap jelas dan terbuka, tetapi belum dibawa ke pihak yang bisa menghentikan praktik itu."
+      },
+      {
+        "key": "E",
+        "text": "Menolak ikut, menyampaikan kepada koordinator bahwa pengelompokan itu memecah pegawai, lalu melaporkannya kepada atasan",
+        "score": 5,
+        "rationale": "Menolak, meluruskan, dan membawa ke jalur resmi sebelum perpecahan meluas."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis. Pengelompokan pegawai menjadi lurus dan tidak lurus serta boikot eksklusif adalah tanda intoleransi; ditolak dan dibahas lewat jalur yang tepat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0082",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Rekan kantor membagikan kode QR donasi untuk korban perang di luar negeri. Penerimanya rekening pribadi, lembaganya tidak bisa ditemukan di daftar resmi, dan tautan di posternya mengarah ke kanal yang memuji pelaku penyerangan bersenjata. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak berdonasi, memberi tahu rekan alasan kecurigaan Anda, lalu melaporkannya kepada pihak berwenang dan menyarankan lembaga kemanusiaan resmi",
+        "score": 5,
+        "rationale": "Menolak, meluruskan, melapor, dan tetap memberi saluran kebaikan yang sah."
+      },
+      {
+        "key": "B",
+        "text": "Berdonasi dalam jumlah kecil karena tujuannya kemanusiaan, lalu meminta rekan memastikan dananya benar sampai ke korban",
+        "score": 2,
+        "rationale": "Niat baik tetapi tetap mengalirkan dana ke saluran yang tidak jelas."
+      },
+      {
+        "key": "C",
+        "text": "Tidak berdonasi dan tidak menanggapi pesan rekan",
+        "score": 3,
+        "rationale": "Aman bagi diri sendiri, tetapi pasif terhadap penggalangan dana yang mencurigakan."
+      },
+      {
+        "key": "D",
+        "text": "Berdonasi dan meneruskan kode QR itu ke grup lain karena membantu korban perang adalah kebaikan",
+        "score": 1,
+        "rationale": "Memperluas penggalangan dana yang berpotensi membiayai kekerasan."
+      },
+      {
+        "key": "E",
+        "text": "Tidak berdonasi dan menyarankan rekan menyalurkan bantuan melalui lembaga kemanusiaan resmi",
+        "score": 4,
+        "rationale": "Meluruskan dengan solusi, tetapi indikasi pendanaan kekerasan tidak dilaporkan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Kepedulian kemanusiaan disalurkan lewat lembaga resmi; penggalangan dana yang tidak jelas dan terkait kanal pemuja kekerasan berpotensi menjadi pendanaan terorisme dan perlu dilaporkan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0083",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda bendahara kegiatan sosial kantor. Sebuah yayasan menawarkan diri menyalurkan donasi pegawai untuk korban bencana. Mereka meminta dana diserahkan tunai tanpa kuitansi resmi dengan alasan menjaga keikhlasan, dan dalam presentasinya menyebut pemerintah sengaja menelantarkan korban sehingga rakyat harus mengurus diri sendiri. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan keputusan sepenuhnya kepada ketua panitia tanpa menyampaikan catatan Anda",
+        "score": 3,
+        "rationale": "Menghindari tanggung jawab sebagai bendahara yang mengetahui kejanggalan."
+      },
+      {
+        "key": "B",
+        "text": "Membagi dana menjadi dua, separuh ke yayasan itu dan separuh ke lembaga resmi",
+        "score": 2,
+        "rationale": "Kompromi yang tetap mengalirkan dana pegawai ke saluran tanpa pertanggungjawaban."
+      },
+      {
+        "key": "C",
+        "text": "Meminta yayasan itu membuat kuitansi dan laporan penyaluran sebagai syarat kerja sama, lalu menunggu jawaban mereka",
+        "score": 4,
+        "rationale": "Menegakkan akuntabilitas, tetapi mengabaikan narasi ketidakpercayaan terhadap negara yang mereka bawa."
+      },
+      {
+        "key": "D",
+        "text": "Menerima tawaran itu karena yayasan tersebut tampak bersemangat dan cepat bergerak ke lokasi bencana",
+        "score": 1,
+        "rationale": "Mengutamakan kesan cepat dan mengabaikan akuntabilitas serta narasi yang merongrong negara."
+      },
+      {
+        "key": "E",
+        "text": "Menolak tawaran itu, menyampaikan pertimbangannya kepada panitia, dan menyalurkan donasi lewat lembaga resmi dengan bukti penerimaan",
+        "score": 5,
+        "rationale": "Tertib administrasi, terbuka kepada panitia, dan memilih saluran yang bisa dipertanggungjawabkan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Akuntabel dan Loyal. Dana pegawai wajib disalurkan secara tertib dan tercatat; mitra yang menolak pertanggungjawaban dan membangun narasi ketidakpercayaan terhadap negara tidak layak dipilih.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0084",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda guru wali kelas di SMA negeri. Dalam tugas menulis esai, seorang siswa memuji pelaku pengeboman di sebuah kota sebagai pahlawan yang berani melawan ketidakadilan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membacakan esai itu di depan kelas sebagai contoh pemikiran yang salah",
+        "score": 2,
+        "rationale": "Mempermalukan siswa dan berisiko menyebarkan isi esai kepada siswa lain."
+      },
+      {
+        "key": "B",
+        "text": "Mengajak siswa berdialog untuk memahami sumber pandangannya, meluruskan dengan data tentang korban, dan berkoordinasi dengan guru BK serta orang tuanya",
+        "score": 5,
+        "rationale": "Pembinaan yang menyentuh akar masalah dan melibatkan pihak yang tepat."
+      },
+      {
+        "key": "C",
+        "text": "Memberi nilai biasa karena setiap siswa bebas berpendapat dalam tulisannya",
+        "score": 1,
+        "rationale": "Membiarkan pembenaran kekerasan tanpa pelurusan."
+      },
+      {
+        "key": "D",
+        "text": "Memberi catatan tertulis di esainya bahwa kekerasan tidak bisa dibenarkan dan memintanya merevisi tulisan",
+        "score": 4,
+        "rationale": "Meluruskan isi, tetapi tidak menggali sumber pandangan siswa maupun melibatkan pihak lain."
+      },
+      {
+        "key": "E",
+        "text": "Memberi nilai rendah karena isinya tidak sesuai tema tanpa memberi penjelasan",
+        "score": 3,
+        "rationale": "Ada respons, tetapi tidak mendidik dan bisa membuat siswa makin tertutup."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kompeten dalam membina. Pandangan yang membenarkan kekerasan diluruskan lewat dialog yang mendidik, disertai koordinasi dengan pihak sekolah dan orang tua.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0085",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda dosen pembimbing akademik. Seorang mahasiswa bimbingan Anda tidak hadir kuliah selama sebulan. Orang tuanya menelepon dan bercerita bahwa anaknya tinggal di asrama sebuah kelompok yang melarangnya berhubungan dengan keluarga dan menyebut orang tuanya musuh karena bekerja sebagai aparat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendatangi asrama kelompok itu sendirian untuk menjemput mahasiswa",
+        "score": 2,
+        "rationale": "Niat baik tetapi gegabah dan bisa membahayakan diri serta memperkeruh keadaan."
+      },
+      {
+        "key": "B",
+        "text": "Mengirim surat peringatan akademik karena ketidakhadiran sudah melewati batas yang ditetapkan dalam peraturan kampus",
+        "score": 3,
+        "rationale": "Prosedural, tetapi mengabaikan masalah paparan yang dialami mahasiswa."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan orang tua melapor ke polisi sambil mencatat ketidakhadiran mahasiswa sesuai aturan akademik",
+        "score": 4,
+        "rationale": "Arahnya benar, tetapi peran dosen sebagai pembimbing tidak dijalankan."
+      },
+      {
+        "key": "D",
+        "text": "Menghubungi mahasiswa itu dengan pendekatan personal dan berkoordinasi dengan pimpinan fakultas serta layanan konseling kampus untuk langkah lanjutan bersama keluarga",
+        "score": 5,
+        "rationale": "Menjaga hubungan dengan mahasiswa sekaligus menggerakkan pihak kampus yang berwenang."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan bahwa urusan pribadi mahasiswa di luar kampus bukan wewenang dosen",
+        "score": 1,
+        "rationale": "Mengabaikan mahasiswa bimbingan yang sedang dalam bahaya."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Kolaboratif dan Loyal. Pemutusan hubungan keluarga dan permusuhan terhadap aparat adalah tanda paparan paham radikal; dosen berkoordinasi dengan kampus dan pihak berwenang sambil tetap membuka pintu bagi mahasiswa.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0086",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pengelola pasar milik pemerintah daerah. Seorang mantan narapidana terorisme yang telah bebas dan mengikuti program deradikalisasi mengajukan sewa kios sesuai prosedur. Beberapa pedagang mengancam mogok jika permohonannya dikabulkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan ia mencari kios di pasar swasta agar pedagang di pasar Anda tidak resah dan ancaman mogok tidak terjadi menjelang bulan ramai belanja",
+        "score": 2,
+        "rationale": "Mengalihkan masalah dan secara halus menolak warga yang berhak dilayani."
+      },
+      {
+        "key": "B",
+        "text": "Menolak permohonannya karena ancaman mogok pedagang lebih merugikan pasar",
+        "score": 1,
+        "rationale": "Diskriminatif dan menghambat proses kembalinya mantan narapidana ke masyarakat."
+      },
+      {
+        "key": "C",
+        "text": "Memproses permohonannya sesuai prosedur, lalu mengajak perwakilan pedagang berdialog bersama pendamping program deradikalisasi",
+        "score": 5,
+        "rationale": "Layanan adil diberikan dan kekhawatiran pedagang dijawab lewat pihak yang kompeten."
+      },
+      {
+        "key": "D",
+        "text": "Menunda permohonannya sampai situasi pasar lebih tenang",
+        "score": 3,
+        "rationale": "Menghindari konflik, tetapi menunda hak warga tanpa dasar aturan."
+      },
+      {
+        "key": "E",
+        "text": "Memproses permohonannya sesuai prosedur dan menyampaikan kepada pedagang bahwa aturan berlaku sama bagi semua orang",
+        "score": 4,
+        "rationale": "Adil, tetapi kekhawatiran pedagang belum dikelola."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Berorientasi Pelayanan dan Harmonis. Mantan narapidana yang telah menjalani hukuman berhak atas layanan yang sama; penerimaan sosial dibangun lewat dialog dan koordinasi dengan pendamping program.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0087",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda kepala sekolah di SMP negeri. Lembaga yang menangani penanggulangan terorisme menawarkan sesi kesaksian seorang mantan narapidana terorisme tentang bahaya paham kekerasan. Sebagian guru keberatan karena khawatir siswa justru terpengaruh, dan sebagian orang tua mempertanyakan rencana itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengganti sesi itu dengan seminar dari aparat karena lebih aman dari protes",
+        "score": 3,
+        "rationale": "Pencegahan tetap ada, tetapi menghindari pendekatan yang bermanfaat hanya demi menghindari protes."
+      },
+      {
+        "key": "B",
+        "text": "Menolak tawaran itu karena keberatan sebagian guru dan orang tua lebih penting untuk dijaga",
+        "score": 2,
+        "rationale": "Menyerah pada kekhawatiran tanpa menimbang manfaat pencegahan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima tawaran itu dan menyiapkan guru pendamping untuk mendiskusikan kesaksiannya bersama siswa setelah sesi selesai",
+        "score": 4,
+        "rationale": "Mendukung pencegahan dengan pendampingan, tetapi keberatan guru dan orang tua tidak diajak bicara."
+      },
+      {
+        "key": "D",
+        "text": "Menerima tawaran itu tanpa memberi tahu guru dan orang tua agar tidak muncul polemik yang memperlambat acara",
+        "score": 1,
+        "rationale": "Menutup informasi dari warga sekolah dan merusak kepercayaan."
+      },
+      {
+        "key": "E",
+        "text": "Membahas rencana itu bersama guru dan komite sekolah, meminta lembaga menjelaskan materi dan pendampingannya, lalu memutuskan bersama",
+        "score": 5,
+        "rationale": "Keputusan melibatkan pihak terkait dan didasarkan pada informasi yang jelas."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Kompeten dan Kolaboratif. Kesaksian mantan pelaku yang telah berubah adalah sarana pencegahan yang sah; keputusan diambil dengan menimbang kekhawatiran warga sekolah dan memastikan materi terkendali.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0088",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda guru kelas di SD negeri. Anda mengetahui seorang siswa diejek teman-temannya sebagai anak teroris karena ayahnya pernah dihukum dalam kasus terorisme. Siswa itu mulai enggan datang ke sekolah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memindahkan tempat duduk siswa itu ke dekat meja guru agar lebih terlindungi selama pelajaran",
+        "score": 3,
+        "rationale": "Melindungi secara fisik, tetapi justru bisa menandai siswa sebagai berbeda."
+      },
+      {
+        "key": "B",
+        "text": "Menghentikan ejekan, menanamkan kepada kelas bahwa anak tidak menanggung kesalahan orang tua, dan berkoordinasi dengan guru BK serta wali siswa",
+        "score": 5,
+        "rationale": "Melindungi korban, mendidik kelas, dan melibatkan pihak terkait."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkannya karena ejekan seperti itu biasa di antara anak-anak",
+        "score": 1,
+        "rationale": "Membiarkan perundungan yang mengucilkan anak."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan orang tuanya memindahkan anak ke sekolah lain",
+        "score": 2,
+        "rationale": "Memindahkan masalah dan membiarkan prasangka di kelas."
+      },
+      {
+        "key": "E",
+        "text": "Menegur siswa yang mengejek dan meminta mereka meminta maaf",
+        "score": 4,
+        "rationale": "Menghentikan perundungan, tetapi akar prasangka di kelas belum disentuh."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Berorientasi Pelayanan. Anak tidak menanggung kesalahan orang tuanya; perundungan dihentikan dan anak dilindungi agar tidak terasing, karena keterasingan justru membuka jalan paparan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0089",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pendamping sosial yang ditugaskan mendampingi seorang mantan narapidana terorisme yang sudah setahun kembali ke masyarakat. Belakangan ia kembali mengunggah ulang tulisan lama yang membenarkan kekerasan dan mulai jarang hadir di kegiatan pendampingan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membagikan tangkapan layar unggahannya ke grup warga agar warga waspada",
+        "score": 1,
+        "rationale": "Main hakim sosial yang bisa memicu persekusi dan merusak proses deradikalisasi."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan perubahan perilakunya kepada koordinator program dan menunggu arahan",
+        "score": 4,
+        "rationale": "Jalur resmi dipakai, tetapi peran pendamping untuk tetap mendekati tidak dijalankan."
+      },
+      {
+        "key": "C",
+        "text": "Menghentikan pendampingan karena ia sudah tidak kooperatif",
+        "score": 2,
+        "rationale": "Memutus hubungan saat ia paling membutuhkan pendampingan."
+      },
+      {
+        "key": "D",
+        "text": "Mengirim pesan mengingatkan bahwa unggahan itu bisa membuatnya kembali berurusan dengan hukum, lalu memberinya waktu untuk berpikir sendiri sebelum menghubunginya lagi bulan depan",
+        "score": 3,
+        "rationale": "Ada peringatan, tetapi tanda bahaya tidak dilaporkan dan pendampingan dikendurkan."
+      },
+      {
+        "key": "E",
+        "text": "Mendatanginya untuk berdialog, mencatat perubahan perilakunya, dan segera melaporkannya kepada koordinator program dan aparat yang terlibat",
+        "score": 5,
+        "rationale": "Pendampingan tetap berjalan dan tanda bahaya diteruskan ke pihak berwenang."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kompeten. Tanda kembalinya paham kekerasan disikapi dengan pendampingan yang lebih intens sekaligus koordinasi dengan pihak berwenang dalam program deradikalisasi, tanpa memutus hubungan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0090",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN di sebuah dinas. Rekan-rekan yang berasal dari satu daerah membuat grup percakapan khusus dan mengajak Anda bergabung. Di grup itu mereka membahas cara merebut jabatan strategis dari pegawai daerah lain yang mereka sebut pendatang yang tidak tahu diri. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bergabung dan ikut menyusun strategi agar putra daerah lebih banyak menduduki jabatan",
+        "score": 1,
+        "rationale": "Mendukung fanatisme kedaerahan dan pelanggaran sistem merit."
+      },
+      {
+        "key": "B",
+        "text": "Menolak bergabung, mengingatkan bahwa jabatan diisi berdasarkan merit dan semua pegawai setara, lalu melaporkannya kepada atasan bila rencana itu berlanjut",
+        "score": 5,
+        "rationale": "Menolak, meluruskan, dan siap memakai jalur resmi."
+      },
+      {
+        "key": "C",
+        "text": "Menolak bergabung tanpa memberi alasan",
+        "score": 3,
+        "rationale": "Tidak ikut, tetapi tidak meluruskan pandangan yang memecah belah."
+      },
+      {
+        "key": "D",
+        "text": "Bergabung untuk memantau lalu menegur pembicaraan itu di dalam grup",
+        "score": 4,
+        "rationale": "Menegur dari dalam, tetapi bergabung bisa dianggap menyetujui dan berisiko terseret."
+      },
+      {
+        "key": "E",
+        "text": "Bergabung tetapi tidak aktif, karena menolak ajakan sesama perantau dari kampung halaman bisa merusak hubungan baik yang sudah lama terjalin",
+        "score": 2,
+        "rationale": "Membiarkan diri berada dalam kelompok yang memusuhi pegawai lain."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Akuntabel. Fanatisme kedaerahan yang memusuhi kelompok lain dan menggerogoti sistem merit ditolak; ASN mengingatkan dan melaporkan bila mengarah pada tindakan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0091",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang juga anggota kelompok suporter sepak bola. Setelah bentrokan dengan suporter dari kota lain, grup suporter Anda merencanakan serangan balasan ke kota itu dan menyebarkan julukan merendahkan bagi warga kota tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak rencana itu dan mengajak pengurus suporter menenangkan anggota",
+        "score": 4,
+        "rationale": "Upaya meredam dari dalam, tetapi rencana kekerasan tidak dilaporkan ke aparat."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ikut menyerang tetapi tetap memakai julukan merendahkan itu dalam percakapan grup, karena menurut Anda ejekan semacam itu sudah menjadi bagian dari budaya suporter sejak lama",
+        "score": 2,
+        "rationale": "Ikut menormalkan kebencian berbasis asal daerah."
+      },
+      {
+        "key": "C",
+        "text": "Menolak rencana itu di grup, mengajak anggota menyerahkan penanganan bentrokan kepada aparat, dan melaporkan rencana serangan kepada kepolisian",
+        "score": 5,
+        "rationale": "Mencegah kekerasan dari dalam dan memakai jalur berwenang."
+      },
+      {
+        "key": "D",
+        "text": "Keluar dari grup suporter agar tidak ikut terseret",
+        "score": 3,
+        "rationale": "Menghindar tanpa mencegah kekerasan yang sedang direncanakan."
+      },
+      {
+        "key": "E",
+        "text": "Ikut merencanakan serangan balasan sebagai bentuk solidaritas kepada sesama suporter",
+        "score": 1,
+        "rationale": "Terlibat dalam rencana kekerasan kelompok."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis. Kebencian berbasis asal daerah dan rencana kekerasan kelompok tidak dibenarkan; ASN menolak, mengajak menahan diri, dan melapor bila rencana kekerasan berlanjut.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0092",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda statistisi di kantor statistik daerah. Sebuah video pendek viral menyatakan bahwa pendatang dari suku tertentu menjadi penyebab utama kejahatan di kota Anda, lengkap dengan grafik yang angkanya tidak sesuai data resmi. Warganet mulai menuntut pendatang diusir. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkannya karena meluruskan isu di media sosial bukan tugas pokok Anda",
+        "score": 2,
+        "rationale": "Pasif padahal Anda memiliki data yang bisa meredam kebencian."
+      },
+      {
+        "key": "B",
+        "text": "Menulis komentar di video itu bahwa datanya salah, memakai akun pribadi dan menyebut jabatan Anda di kantor statistik sebagai jaminan kebenaran",
+        "score": 3,
+        "rationale": "Niat meluruskan, tetapi atas nama pribadi dengan membawa jabatan tanpa izin instansi."
+      },
+      {
+        "key": "C",
+        "text": "Membuat video tandingan yang menyebut pembuat video berasal dari kelompok yang suka memfitnah",
+        "score": 1,
+        "rationale": "Membalas kebencian dengan kebencian dan memperluas konflik."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkannya kepada atasan dan mengusulkan instansi menerbitkan klarifikasi resmi berisi data yang benar melalui kanal instansi",
+        "score": 5,
+        "rationale": "Memakai kompetensi dan kanal resmi untuk meluruskan disinformasi pemicu kebencian."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan video itu ke platform sebagai disinformasi",
+        "score": 4,
+        "rationale": "Membatasi sebaran, tetapi data yang benar tidak sampai ke publik."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Kompeten dan Harmonis. Disinformasi yang memicu kebencian antarsuku diluruskan dengan data resmi melalui kanal instansi, bukan perdebatan pribadi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0093",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf di kantor dinas di sebuah kabupaten. Menjelang tanggal yang diperingati oleh sebuah kelompok separatis, seorang rekan mengganti foto profil media sosialnya dengan bendera kelompok itu dan menulis bahwa daerahnya sudah saatnya lepas dari Indonesia. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyebarkan tangkapan layar unggahan itu di grup kantor dengan keterangan pengkhianat",
+        "score": 2,
+        "rationale": "Mempermalukan di depan umum dan memicu konflik, bukan jalur yang tepat."
+      },
+      {
+        "key": "B",
+        "text": "Menyembunyikan unggahan rekan itu dari beranda agar tidak melihatnya lagi",
+        "score": 3,
+        "rationale": "Menghindar tanpa sikap terhadap ajakan separatis."
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkan rekan secara pribadi tentang sumpah ASN dan konsekuensinya, lalu melaporkan unggahan itu kepada atasan",
+        "score": 5,
+        "rationale": "Pendekatan personal dan jalur resmi dijalankan bersamaan."
+      },
+      {
+        "key": "D",
+        "text": "Mengingatkan rekan secara pribadi dan memintanya menghapus unggahan itu",
+        "score": 4,
+        "rationale": "Persuasif, tetapi pelanggaran sumpah ASN tidak dilaporkan."
+      },
+      {
+        "key": "E",
+        "text": "Memberi tanda suka karena memahami kekecewaan rekan terhadap pembangunan di daerahnya",
+        "score": 1,
+        "rationale": "Mendukung ajakan memisahkan diri dari NKRI."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. ASN terikat sumpah setia kepada NKRI; dukungan terbuka pada separatisme diingatkan secara pribadi dan dilaporkan kepada atasan sesuai aturan disiplin.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0094",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda panitia festival budaya yang diselenggarakan dinas pariwisata. Saat parade, sekelompok peserta tiba-tiba membentangkan bendera kelompok separatis dan meneriakkan seruan kemerdekaan daerah. Penonton mulai terpancing dan merekam. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan parade berlanjut karena acara budaya sebaiknya tidak dicampuri urusan politik",
+        "score": 1,
+        "rationale": "Membiarkan aksi separatis di acara pemerintah."
+      },
+      {
+        "key": "B",
+        "text": "Merebut bendera itu bersama beberapa penonton",
+        "score": 2,
+        "rationale": "Main hakim sendiri yang berisiko memicu bentrokan."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan kejadian itu kepada ketua panitia sambil terus mengawasi barisan peserta tersebut",
+        "score": 4,
+        "rationale": "Melapor, tetapi lambat menghentikan aksi yang sedang berlangsung."
+      },
+      {
+        "key": "D",
+        "text": "Menghentikan sementara barisan itu dan segera berkoordinasi dengan petugas keamanan acara untuk menangani mereka sesuai prosedur",
+        "score": 5,
+        "rationale": "Tindakan cepat lewat pihak berwenang tanpa main hakim sendiri."
+      },
+      {
+        "key": "E",
+        "text": "Meminta pembawa acara memutar musik lebih keras agar seruan itu tidak terdengar penonton yang berada di sekitar panggung utama",
+        "score": 3,
+        "rationale": "Menutupi kejadian tanpa menanganinya."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Aksi separatis di acara pemerintah ditangani lewat koordinasi dengan pengamanan resmi, bukan dibiarkan atau diatasi dengan kekerasan oleh panitia.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0095",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf humas pemerintah kabupaten. Seorang warga mengunggah video pendek kritik pedas tentang jalan rusak yang tak kunjung diperbaiki, lengkap dengan sindiran kepada bupati. Atasan Anda menyebut warga itu anti-pemerintah dan meminta Anda menyiapkan laporan polisi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyiapkan laporan polisi sesuai perintah atasan",
+        "score": 1,
+        "rationale": "Mempidanakan kritik sah dan mengaburkan makna radikalisme."
+      },
+      {
+        "key": "B",
+        "text": "Meminta pembuat video menghapus unggahannya dengan imbalan janji perbaikan jalan",
+        "score": 2,
+        "rationale": "Membungkam kritik dengan tawar-menawar."
+      },
+      {
+        "key": "C",
+        "text": "Menyiapkan laporan polisi tetapi menyarankan atasan menunggu beberapa hari sebelum mengirimnya, supaya ada waktu melihat apakah video itu terus menyebar atau mereda dengan sendirinya",
+        "score": 3,
+        "rationale": "Menunda, tetapi tetap memperlakukan kritik sah sebagai ancaman."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada atasan bahwa kritik itu sah, lalu mengusulkan instansi menjawab dengan informasi jadwal perbaikan dari dinas terkait",
+        "score": 5,
+        "rationale": "Membedakan kritik dari radikalisme dan mengubahnya menjadi layanan."
+      },
+      {
+        "key": "E",
+        "text": "Menyiapkan tanggapan resmi berisi permohonan maaf atas keterlambatan perbaikan jalan",
+        "score": 4,
+        "rationale": "Responsif terhadap kritik, tetapi permintaan atasan yang keliru tidak diluruskan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Berorientasi Pelayanan dan Loyal kepada konstitusi. Kritik warga atas layanan publik adalah hak yang dijamin dan berbeda dengan radikalisme; respons yang tepat adalah menindaklanjuti substansi keluhan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0096",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda petugas pelayanan di dinas kependudukan. Seorang warga datang mengembalikan KTP elektroniknya sambil menyatakan bahwa negara ini tidak sah. Ia meminta dicatat sebagai warga sebuah negara bentukan kelompoknya dan membagikan selebaran ajakan serupa kepada pengunjung lain. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa permintaannya tidak bisa dilayani karena tidak ada dasar hukumnya, lalu mempersilakannya pulang dan kembali kapan saja bila ia ingin mengurus dokumen kependudukan sesuai ketentuan yang berlaku",
+        "score": 4,
+        "rationale": "Pelayanan jelas dan sopan, tetapi penyebaran selebaran kepada pengunjung lain dibiarkan dan tidak dilaporkan."
+      },
+      {
+        "key": "B",
+        "text": "Merampas semua selebarannya dan memarahinya di depan pengunjung",
+        "score": 1,
+        "rationale": "Reaktif dan mempermalukan warga di ruang layanan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta satpam mengeluarkannya tanpa penjelasan",
+        "score": 2,
+        "rationale": "Menghentikan gangguan, tetapi tanpa pelayanan dan penjelasan."
+      },
+      {
+        "key": "D",
+        "text": "Menerima KTP yang dikembalikan dan mencatat permintaannya untuk dipelajari",
+        "score": 3,
+        "rationale": "Terkesan melayani, tetapi memberi harapan atas permintaan yang tidak berdasar."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan dengan tenang bahwa pencatatan hanya mengikuti ketentuan negara, meminta ia berhenti membagikan selebaran, lalu melaporkannya kepada atasan",
+        "score": 5,
+        "rationale": "Pelayanan tetap santun, ajakan dihentikan, dan kejadian dilaporkan lewat jalur resmi."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Berorientasi Pelayanan. Petugas tetap melayani dengan tenang, menjelaskan ketentuan, menghentikan penyebaran ajakan di ruang layanan, dan melaporkan kejadian kepada atasan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0097",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda kepala seksi di sebuah dinas. Dalam dua bulan terakhir seorang staf Anda tidak pernah mengikuti apel dan upacara hari Senin. Saat ditanya, ia menjawab bahwa menghormat bendera adalah perbuatan yang dilarang menurut keyakinannya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajaknya berdiskusi tentang makna upacara dan kewajiban ASN, mencatat pembinaan itu, dan melapor kepada atasan bila ia tetap menolak",
+        "score": 5,
+        "rationale": "Pembinaan dialogis dijalankan dan aturan disiplin tetap ditegakkan."
+      },
+      {
+        "key": "B",
+        "text": "Mengatur jadwal agar ia bertugas jaga kantor setiap ada upacara supaya ketidakhadirannya tidak terlihat oleh pegawai lain dan tidak menimbulkan pertanyaan",
+        "score": 3,
+        "rationale": "Menutupi masalah dan membiarkan penolakan simbol negara."
+      },
+      {
+        "key": "C",
+        "text": "Membicarakan sikapnya kepada rekan-rekan lain agar mereka ikut menasihatinya",
+        "score": 2,
+        "rationale": "Menyebarkan masalah pribadi pegawai tanpa jalur pembinaan yang tepat."
+      },
+      {
+        "key": "D",
+        "text": "Memberinya teguran tertulis sesuai aturan disiplin pegawai",
+        "score": 4,
+        "rationale": "Tegas dan sesuai aturan, tetapi tanpa upaya memahami dan meluruskan pandangannya."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena keyakinan adalah urusan pribadi masing-masing pegawai",
+        "score": 1,
+        "rationale": "Membiarkan ASN melalaikan kewajiban terhadap simbol negara."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Penolakan terhadap simbol negara pada ASN ditangani dengan pembinaan yang menjelaskan kewajiban dan maknanya, serta dilaporkan sesuai aturan disiplin bila tidak berubah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0098",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda sedang mengikuti rapat koordinasi antarinstansi. Saat lagu Indonesia Raya diputar di pembukaan, peserta di sebelah Anda tetap duduk sambil memainkan ponselnya dan tidak berdiri hingga lagu selesai. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memotret dan mengunggahnya ke media sosial dengan keterangan pegawai tidak tahu sopan santun terhadap negara",
+        "score": 2,
+        "rationale": "Mempermalukan di ruang publik tanpa klarifikasi."
+      },
+      {
+        "key": "B",
+        "text": "Berdiri dengan khidmat dan memberi isyarat agar ia ikut berdiri",
+        "score": 4,
+        "rationale": "Ada upaya mengingatkan, tetapi tidak menjelaskan dan bisa disalahpahami."
+      },
+      {
+        "key": "C",
+        "text": "Berdiri dengan khidmat tanpa memedulikannya karena ia peserta dari instansi lain",
+        "score": 3,
+        "rationale": "Menjaga sikap sendiri, tetapi pasif terhadap pelanggaran di depan mata."
+      },
+      {
+        "key": "D",
+        "text": "Ikut duduk karena rapat sudah terlambat dimulai dan Anda sedang membaca bahan",
+        "score": 1,
+        "rationale": "Ikut tidak menghormati lagu kebangsaan."
+      },
+      {
+        "key": "E",
+        "text": "Berdiri dengan khidmat, lalu seusai lagu mengajaknya bicara dengan santun tentang kewajiban menghormati lagu kebangsaan",
+        "score": 5,
+        "rationale": "Memberi teladan dan menegur dengan cara yang tidak mempermalukan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Menghormati lagu kebangsaan adalah kewajiban; teguran disampaikan secara santun dan pribadi tanpa mempermalukan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0099",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda ketua panitia peringatan hari jadi kantor. Seorang anggota panitia mengusulkan agar Indonesia Raya tidak dinyanyikan pada pembukaan dan diganti lagu mars kelompok pengajiannya karena menurutnya lebih bermakna bagi pegawai. Beberapa anggota lain diam saja. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyanyikan keduanya agar semua pihak senang",
+        "score": 2,
+        "rationale": "Kompromi yang memasukkan lagu kelompok ke acara resmi lintas pegawai."
+      },
+      {
+        "key": "B",
+        "text": "Menolak usulan itu dan mempersilakan lagu kelompok tersebut ditampilkan di luar rangkaian acara resmi kantor, misalnya di pertemuan internal kelompok pengajian itu sendiri pada hari lain",
+        "score": 4,
+        "rationale": "Lagu kebangsaan terjaga, tetapi mengalihkan tanpa menjelaskan mengapa acara kantor harus inklusif."
+      },
+      {
+        "key": "C",
+        "text": "Melakukan pemungutan suara di antara panitia untuk memutuskan lagu pembuka",
+        "score": 3,
+        "rationale": "Ketentuan yang wajib diperlakukan seperti pilihan yang bisa ditawar."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan dalam rapat bahwa Indonesia Raya tetap dinyanyikan sesuai ketentuan acara resmi, sambil menghargai niat pengusul",
+        "score": 5,
+        "rationale": "Tegas pada ketentuan dan tetap menjaga hubungan baik dalam panitia."
+      },
+      {
+        "key": "E",
+        "text": "Menyetujui usulan itu karena anggota lain tidak keberatan",
+        "score": 1,
+        "rationale": "Mengganti lagu kebangsaan dalam acara resmi instansi."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Harmonis. Lagu kebangsaan wajib dalam acara resmi instansi dan tidak diganti lagu kelompok; penolakan disampaikan dengan dasar yang jelas tanpa merendahkan pengusul.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0100",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda kepala subbagian umum. Seorang pegawai menurunkan foto Presiden dan Wakil Presiden serta lambang Garuda Pancasila dari dinding ruangannya. Ia beralasan pemerintah saat ini tidak sah sehingga tidak layak dipajang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memindahkan pegawai itu ke ruangan lain yang tidak memiliki pajangan lambang negara",
+        "score": 2,
+        "rationale": "Menghindari konflik dengan cara keliru dan membiarkan pandangan itu."
+      },
+      {
+        "key": "B",
+        "text": "Memasang kembali foto dan lambang, mengajaknya berdialog tentang pandangannya, lalu melaporkan kejadian itu kepada pimpinan untuk pembinaan",
+        "score": 5,
+        "rationale": "Ketertiban dipulihkan, pandangan diajak dialog, dan pimpinan dilibatkan."
+      },
+      {
+        "key": "C",
+        "text": "Memasang kembali foto dan lambang itu, lalu menegaskan kepada pegawai tersebut bahwa pemasangan lambang negara di ruang kantor adalah ketentuan yang wajib dipatuhi oleh setiap pegawai tanpa kecuali",
+        "score": 4,
+        "rationale": "Ketentuan ditegakkan, tetapi pandangan bahwa pemerintah tidak sah tidak digali maupun dilaporkan."
+      },
+      {
+        "key": "D",
+        "text": "Memasang kembali foto dan lambang itu tanpa membahasnya dengan pegawai tersebut",
+        "score": 3,
+        "rationale": "Ketertiban fisik pulih, tetapi masalah ideologisnya diabaikan."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena memajang foto pejabat hanya formalitas",
+        "score": 1,
+        "rationale": "Menganggap remeh penolakan terhadap pemerintahan yang sah."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Sikap menyebut pemerintah tidak sah dan menurunkan lambang negara di kantor merupakan tanda radikalisme yang perlu dibina dan dilaporkan sesuai ketentuan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0101",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda admin akun media sosial dinas kependudukan. Unggahan tentang layanan pencantuman kolom kepercayaan pada KTP dibanjiri komentar yang menghina penghayat kepercayaan, bahkan beberapa mengajak mendatangi rumah mereka. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menonaktifkan kolom komentar unggahan itu",
+        "score": 3,
+        "rationale": "Meredam, tetapi ajakan kekerasan tidak ditindaklanjuti dan warga kehilangan ruang bertanya."
+      },
+      {
+        "key": "B",
+        "text": "Menghapus unggahan layanan itu agar polemik berhenti dan akun dinas tidak terus diserang oleh warganet yang marah, lalu menunggu suasana lebih tenang untuk mengunggah informasi lain",
+        "score": 2,
+        "rationale": "Menyerah pada tekanan dan mengorbankan hak warga atas informasi layanan."
+      },
+      {
+        "key": "C",
+        "text": "Membalas para komentator dengan menyebut mereka tidak berpendidikan",
+        "score": 1,
+        "rationale": "Membalas kebencian dari akun resmi instansi."
+      },
+      {
+        "key": "D",
+        "text": "Menyembunyikan komentar kebencian sesuai pedoman, menyimpan bukti ajakan kekerasan dan melaporkannya kepada atasan, lalu menyematkan penjelasan dasar hukum layanan",
+        "score": 5,
+        "rationale": "Kanal dibersihkan, ancaman ditindaklanjuti, dan informasi layanan diperkuat."
+      },
+      {
+        "key": "E",
+        "text": "Menyembunyikan komentar kebencian sesuai pedoman pengelolaan media sosial instansi",
+        "score": 4,
+        "rationale": "Kanal bersih, tetapi ajakan mendatangi rumah warga tidak dilaporkan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Loyal. Ujaran kebencian dan ajakan kekerasan di akun instansi ditangani sesuai pedoman pengelolaan media sosial, termasuk dilaporkan; informasi layanan tetap disampaikan secara netral.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0102",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda bekerja di bagian humas bersama seorang rekan admin. Rekan Anda membalas komentar kebencian bernada kesukuan di akun resmi instansi dengan sindiran kasar terhadap suku si pengirim komentar. Balasan itu mulai ramai ditanggapi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menasihati rekan Anda agar menghapus balasan itu sendiri ketika sempat",
+        "score": 3,
+        "rationale": "Ada teguran, tetapi lambat dan membiarkan balasan terus menyebar."
+      },
+      {
+        "key": "B",
+        "text": "Segera menghapus balasan itu bersama rekan, melaporkannya kepada atasan, dan menyiapkan pernyataan resmi bila diperlukan",
+        "score": 5,
+        "rationale": "Kerusakan dibatasi cepat dan ditangani secara akuntabel."
+      },
+      {
+        "key": "C",
+        "text": "Menghapus balasan itu dan menasihati rekan Anda secara pribadi agar tidak mengulanginya",
+        "score": 4,
+        "rationale": "Kerusakan dibatasi, tetapi atasan tidak diberi tahu soal kejadian yang sudah ramai."
+      },
+      {
+        "key": "D",
+        "text": "Menyukai balasan rekan Anda karena dianggap berhasil membungkam pengirim komentar kebencian yang sejak awal menyerang instansi dan sudah lama meresahkan para admin",
+        "score": 1,
+        "rationale": "Mendukung ujaran kebencian kesukuan dari akun instansi."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena si pengirim komentar memang memulai lebih dulu",
+        "score": 2,
+        "rationale": "Membenarkan ujaran kebencian dari akun resmi."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Akuntabel. Akun instansi tidak boleh membalas kebencian dengan kebencian; kesalahan diperbaiki cepat lewat mekanisme resmi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0103",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pengelola media sosial pemerintah kota. Unggahan tentang program relokasi pedagang menuai banyak kritik keras, sebagian disertai ujaran kebencian terhadap kelompok etnis pedagang. Seorang pejabat meminta Anda menghapus semua komentar negatif agar unggahan terlihat bersih. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyembunyikan ujaran kebencian saja tanpa menjelaskan apa pun kepada pejabat",
+        "score": 4,
+        "rationale": "Tindakannya tepat, tetapi tidak transparan kepada pemberi perintah."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan kepada pejabat perbedaan kritik dan ujaran kebencian, menyembunyikan ujaran kebencian saja, lalu menyiapkan jawaban atas kritik",
+        "score": 5,
+        "rationale": "Memilah sesuai pedoman dan tetap membuka ruang kritik."
+      },
+      {
+        "key": "C",
+        "text": "Menghapus semua komentar negatif sesuai permintaan, lalu mengunggah ulang informasi program dengan kalimat yang lebih jelas agar kritik serupa tidak muncul lagi di unggahan berikutnya",
+        "score": 3,
+        "rationale": "Patuh, tetapi membungkam kritik sah yang seharusnya dijawab."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan semua komentar termasuk ujaran kebencian karena itu kebebasan berpendapat",
+        "score": 1,
+        "rationale": "Membiarkan kebencian etnis tumbuh di kanal resmi."
+      },
+      {
+        "key": "E",
+        "text": "Menonaktifkan kolom komentar di semua unggahan pemerintah kota",
+        "score": 2,
+        "rationale": "Menutup ruang partisipasi publik secara menyeluruh."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Akuntabel dan Harmonis. Kritik terhadap kebijakan adalah masukan yang harus dibiarkan dan dijawab, sedangkan ujaran kebencian etnis ditangani sesuai pedoman; keduanya tidak boleh disamakan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0104",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda operator siaran langsung rapat dengar pendapat publik di akun instansi. Saat seorang narasumber dari daerah timur Indonesia berbicara, kolom komentar dipenuhi ejekan rasis tentang warna kulit dan asal daerahnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mematikan kolom komentar untuk seluruh sisa siaran, sehingga warga yang ingin bertanya atau memberi masukan secara sopan juga kehilangan kesempatan menyampaikannya",
+        "score": 3,
+        "rationale": "Menghentikan ejekan, tetapi mengorbankan partisipasi publik."
+      },
+      {
+        "key": "B",
+        "text": "Mengaktifkan moderasi komentar, menyembunyikan ejekan rasis, menyematkan imbauan etika berkomentar, dan melaporkannya kepada atasan",
+        "score": 5,
+        "rationale": "Moderasi cepat dan sesuai pedoman tanpa mengganggu forum."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkan komentar itu karena fokus Anda pada kualitas gambar dan suara",
+        "score": 1,
+        "rationale": "Membiarkan rasisme berlangsung di kanal resmi."
+      },
+      {
+        "key": "D",
+        "text": "Menyembunyikan komentar rasis satu per satu selama siaran berlangsung",
+        "score": 4,
+        "rationale": "Menangani, tetapi tanpa imbauan dan laporan sehingga pola itu berulang."
+      },
+      {
+        "key": "E",
+        "text": "Menghentikan siaran langsung lebih awal",
+        "score": 2,
+        "rationale": "Menghukum forum publik akibat ulah sebagian penonton."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis. Rasisme di kanal resmi ditangani segera dengan fitur moderasi sesuai pedoman, tanpa menghentikan jalannya forum publik.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0105",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Teman lama Anda mencalonkan diri sebagai anggota legislatif dan meminta Anda menjadi admin akun media sosial kampanyenya secara diam-diam memakai nama samaran, dengan alasan tidak akan ada yang tahu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima selama tidak memakai perangkat kantor",
+        "score": 2,
+        "rationale": "Melanggar netralitas dengan dalih teknis."
+      },
+      {
+        "key": "B",
+        "text": "Menerima karena memakai nama samaran sehingga tidak melanggar aturan",
+        "score": 1,
+        "rationale": "Melanggar netralitas ASN."
+      },
+      {
+        "key": "C",
+        "text": "Menolak dengan sopan dan menjelaskan bahwa ASN wajib netral dalam kampanye dalam bentuk apa pun, termasuk secara anonim",
+        "score": 5,
+        "rationale": "Tegas pada netralitas dan tetap menjaga hubungan pertemanan."
+      },
+      {
+        "key": "D",
+        "text": "Menolak dengan alasan sedang sibuk pekerjaan kantor",
+        "score": 3,
+        "rationale": "Tidak terlibat, tetapi tidak menyampaikan alasan netralitas."
+      },
+      {
+        "key": "E",
+        "text": "Menolak menjadi admin, tetapi menawarkan diri memberi masukan desain konten kampanye secara lisan saja karena hal itu tidak tercatat di mana pun dan tidak memakai akun Anda",
+        "score": 4,
+        "rationale": "Menolak sebagian, tetapi tetap terlibat dalam kampanye."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. ASN wajib netral dalam pemilu; keterlibatan dalam kampanye tetap pelanggaran walaupun dilakukan anonim.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0106",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf di sebuah badan. Menjelang pemilu, atasan Anda menyebarkan formulir daring berjudul pendataan aspirasi pegawai yang meminta setiap staf mengisi calon yang akan dipilih beserta alasannya. Pengisian ditandai wajib. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengisi formulir dan mengajak rekan memilih calon yang disukai atasan",
+        "score": 1,
+        "rationale": "Ikut menekan pegawai lain dalam urusan politik."
+      },
+      {
+        "key": "B",
+        "text": "Tidak mengisi kolom pilihan, menyampaikan kepada atasan dengan santun bahwa pilihan politik bersifat rahasia, dan berkonsultasi ke unit kepatuhan bila tetap diwajibkan",
+        "score": 5,
+        "rationale": "Menjaga asas rahasia dan netralitas dengan cara santun dan berjenjang."
+      },
+      {
+        "key": "C",
+        "text": "Mengisi formulir dengan jawaban asal agar terhindar dari masalah dengan atasan, sambil berharap data itu tidak akan dipakai untuk apa pun selain arsip internal",
+        "score": 3,
+        "rationale": "Menghindar tanpa menolak praktik yang melanggar netralitas."
+      },
+      {
+        "key": "D",
+        "text": "Tidak mengisi kolom pilihan dan menulis keterangan bahwa pilihan politik bersifat rahasia",
+        "score": 4,
+        "rationale": "Menjaga netralitas, tetapi tidak meluruskan praktik yang menekan staf lain."
+      },
+      {
+        "key": "E",
+        "text": "Mengisi formulir itu dengan jujur karena diminta atasan",
+        "score": 2,
+        "rationale": "Membuka pilihan politik dan ikut melegitimasi pendataan yang melanggar."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Pilihan politik bersifat rahasia dan pendataan semacam itu melanggar netralitas; ASN menolak dengan santun dan memakai jalur pengaduan bila diperlukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0107",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda petugas loket di kantor kecamatan. Seorang calon bupati yang sedang berkunjung meminta berfoto bersama Anda di depan loket sambil berpose dengan jari membentuk nomor urutnya. Tim suksesnya sudah siap merekam. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pergi ke belakang dan meminta rekan menggantikan Anda di loket",
+        "score": 2,
+        "rationale": "Menghindar dan meninggalkan pelayanan."
+      },
+      {
+        "key": "B",
+        "text": "Menolak berfoto sama sekali dan meminta tim suksesnya tidak merekam di area layanan karena kegiatan kampanye mengganggu warga yang sedang mengurus dokumen di loket",
+        "score": 4,
+        "rationale": "Netral dan menjaga ketertiban, tetapi penyampaiannya kurang luwes."
+      },
+      {
+        "key": "C",
+        "text": "Menyapa dengan ramah, menolak pose nomor urut secara sopan, dan melanjutkan pelayanan kepada warga yang mengantre",
+        "score": 5,
+        "rationale": "Netral tanpa bersikap ketus dan pelayanan tidak terganggu."
+      },
+      {
+        "key": "D",
+        "text": "Berfoto dengan pose nomor urut karena hanya sebentar dan menghormati tamu",
+        "score": 1,
+        "rationale": "Menunjukkan keberpihakan secara terbuka sebagai ASN."
+      },
+      {
+        "key": "E",
+        "text": "Berfoto bersama tanpa pose apa pun agar tidak menyinggung",
+        "score": 3,
+        "rationale": "Mengurangi risiko, tetapi foto bersama calon tetap bisa dipakai sebagai materi kampanye."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Berorientasi Pelayanan. ASN tetap melayani semua warga dengan ramah, tetapi menolak pose atau atribut yang menunjukkan keberpihakan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0108",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang menjadi anggota grup percakapan warga RT. Menjelang pilkada, beredar pesan berantai yang berbunyi pilih calon nomor tertentu atau kampung kita akan dikuasai pendatang. Beberapa warga meminta pendapat Anda karena Anda dianggap paham pemerintahan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengingatkan warga agar tidak meneruskan pesan berantai yang belum jelas sumbernya, karena pesan seperti itu bisa memecah warga dan bahkan bisa dilaporkan sebagai pelanggaran kampanye",
+        "score": 4,
+        "rationale": "Mencegah sebaran, tetapi narasi permusuhan terhadap pendatang belum diluruskan."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan warga memilih calon lain yang tidak memakai isu pendatang",
+        "score": 2,
+        "rationale": "Niat meredam, tetapi melanggar netralitas ASN."
+      },
+      {
+        "key": "C",
+        "text": "Menanggapi bahwa semua warga setara tanpa memandang asal, mengajak memilih berdasarkan program, dan tidak menyebut calon mana pun",
+        "score": 5,
+        "rationale": "Meluruskan kebencian kelompok sambil tetap netral."
+      },
+      {
+        "key": "D",
+        "text": "Menjawab bahwa Anda tidak boleh berkomentar soal pilkada karena berstatus ASN",
+        "score": 3,
+        "rationale": "Netral, tetapi melewatkan kesempatan meredam ujaran yang memecah warga."
+      },
+      {
+        "key": "E",
+        "text": "Membenarkan pesan itu karena pendatang memang semakin banyak",
+        "score": 1,
+        "rationale": "Menguatkan politik identitas yang memusuhi kelompok lain."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Loyal. ASN netral terhadap calon, tetapi tetap meluruskan politik identitas yang memusuhi kelompok lain dengan bahasa yang menyejukkan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0109",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Setelah hasil pemilu diumumkan, seorang rekan yang calonnya kalah mengajak Anda bergabung dengan gerakan yang menolak mengakui hasil pemilu, membentuk pemerintahan tandingan, dan menyerukan warga tidak menaati aparat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bergabung karena merasa pemilu tidak adil",
+        "score": 1,
+        "rationale": "Ikut gerakan inkonstitusional yang merongrong pemerintahan yang sah."
+      },
+      {
+        "key": "B",
+        "text": "Menolak dan menjelaskan bahwa ada jalur hukum untuk menggugat hasil pemilu",
+        "score": 4,
+        "rationale": "Meluruskan, tetapi ajakan yang menyasar ASN tidak dilaporkan."
+      },
+      {
+        "key": "C",
+        "text": "Tidak bergabung tetapi ikut menandatangani petisi penolakan hasil pemilu",
+        "score": 2,
+        "rationale": "Ikut melegitimasi gerakan yang menolak hasil konstitusional."
+      },
+      {
+        "key": "D",
+        "text": "Menolak dengan alasan ASN tidak boleh ikut urusan politik, tanpa menanggapi isi ajakan tentang pemerintahan tandingan dan seruan agar warga tidak menaati aparat",
+        "score": 3,
+        "rationale": "Menolak, tetapi tidak menyentuh sifat inkonstitusional ajakan itu."
+      },
+      {
+        "key": "E",
+        "text": "Menolak, menjelaskan bahwa keberatan atas hasil pemilu ada jalurnya melalui lembaga peradilan yang berwenang, dan melaporkan ajakan itu kepada atasan",
+        "score": 5,
+        "rationale": "Meluruskan dengan menunjukkan jalur sah dan melaporkan ajakan inkonstitusional."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Sengketa hasil pemilu disalurkan lewat mekanisme konstitusional; ajakan membentuk pemerintahan tandingan dan tidak menaati aparat adalah tindakan inkonstitusional.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0110",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang menjadi anggota panitia pemungutan suara di kelurahan. Beredar video pendek yang menuduh warga dari etnis tertentu melakukan kecurangan massal di TPS wilayah Anda. Anda mengetahui bahwa pemungutan suara di TPS itu berjalan sesuai prosedur dan disaksikan semua pihak. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan video itu ke platform sebagai disinformasi",
+        "score": 4,
+        "rationale": "Membatasi sebaran, tetapi klarifikasi berbasis data tidak sampai ke publik."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan video itu kepada ketua panitia dan penyelenggara di atasnya dengan dokumen pemungutan suara sebagai bahan klarifikasi resmi",
+        "score": 5,
+        "rationale": "Meluruskan dengan data lewat penyelenggara yang berwenang."
+      },
+      {
+        "key": "C",
+        "text": "Membuat video balasan yang menuding kelompok pengunggah sebagai provokator dari etnis lain",
+        "score": 1,
+        "rationale": "Membalas tuduhan dengan tuduhan berbasis kelompok."
+      },
+      {
+        "key": "D",
+        "text": "Menulis komentar di video itu bahwa Anda panitia di TPS tersebut dan menjamin tidak ada kecurangan, lalu mengajak warganet berhenti menuduh etnis tertentu tanpa bukti",
+        "score": 3,
+        "rationale": "Niat meluruskan, tetapi atas nama pribadi dan bisa memancing serangan balik."
+      },
+      {
+        "key": "E",
+        "text": "Diam karena video itu akan tenggelam dengan sendirinya",
+        "score": 2,
+        "rationale": "Membiarkan tuduhan berbasis etnis menyebar."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Akuntabel. Tuduhan yang menyasar etnis diluruskan dengan fakta lewat jalur penyelenggara resmi, sehingga tidak berkembang menjadi konflik antarkelompok.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0111",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang sedang menonton siaran langsung seorang kreator populer. Di tengah siaran, ia mengajak penontonnya berkumpul malam itu untuk menyerbu dan membakar sebuah kantor pemerintah, dan menyebutkan titik kumpulnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Berhenti menonton dan berhenti mengikuti akun kreator itu",
+        "score": 3,
+        "rationale": "Menjauh tanpa mencegah ancaman kekerasan."
+      },
+      {
+        "key": "B",
+        "text": "Meneruskan informasi titik kumpul itu ke teman-teman agar mereka bisa menonton kejadiannya",
+        "score": 1,
+        "rationale": "Ikut menyebarkan ajakan kekerasan."
+      },
+      {
+        "key": "C",
+        "text": "Menulis komentar di siaran itu bahwa ajakannya melanggar hukum",
+        "score": 2,
+        "rationale": "Menegur, tetapi tidak efektif mencegah dan tanpa pelaporan."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan siaran itu ke platform agar dihentikan, kemudian berharap tim platform bertindak cepat sebelum malam tiba dan menyampaikan informasinya kepada pihak yang berwenang",
+        "score": 4,
+        "rationale": "Ada pelaporan, tetapi tidak langsung ke aparat yang bisa mencegah kekerasan."
+      },
+      {
+        "key": "E",
+        "text": "Merekam bukti siaran, lalu segera melaporkannya ke kepolisian dan ke platform",
+        "score": 5,
+        "rationale": "Bukti terjaga dan ajakan kekerasan segera sampai ke pihak berwenang."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Ajakan kekerasan yang spesifik dan segera wajib dilaporkan ke aparat berwenang dan platform, dengan bukti yang tersimpan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0112",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Saat meminjam ponsel adik Anda yang duduk di bangku SMA, Anda melihat beranda aplikasi video pendeknya dipenuhi konten yang membenarkan kekerasan terhadap kelompok yang berbeda pandangan. Adik Anda juga menyimpan beberapa video itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajak adik berbincang santai tentang isi video itu, meluruskan dengan contoh dampaknya, membantu mengatur ulang berandanya, dan melibatkan orang tua",
+        "score": 5,
+        "rationale": "Dialog, literasi digital, dan dukungan keluarga berjalan bersama."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan akun-akun pengunggah video itu ke platform tanpa membicarakannya dengan adik Anda karena khawatir ia tersinggung dan menjauh dari Anda",
+        "score": 3,
+        "rationale": "Membatasi sumber konten, tetapi pandangan adik tidak disentuh."
+      },
+      {
+        "key": "C",
+        "text": "Memberi tahu orang tua agar mereka yang menasihati adik",
+        "score": 4,
+        "rationale": "Melibatkan pihak yang tepat, tetapi Anda tidak ikut berdialog."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena remaja memang suka menonton konten yang keras",
+        "score": 1,
+        "rationale": "Membiarkan paparan paham kekerasan pada anggota keluarga."
+      },
+      {
+        "key": "E",
+        "text": "Menghapus semua video simpanannya tanpa memberi tahu",
+        "score": 2,
+        "rationale": "Menghilangkan jejak tanpa dialog dan bisa merusak kepercayaan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Harmonis. Paparan dini ditangani dengan dialog yang hangat, literasi digital, dan pelibatan orang tua, bukan dengan menghakimi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0113",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pengelola konten akun media sosial dinas kebudayaan. Video edukasi tentang sejarah sebuah pemberontakan bersenjata di masa lalu diprotes sebagian warganet sebagai propaganda. Atasan Anda ingin menghapusnya agar aman. Video itu disusun dari sumber resmi dan diakhiri pesan persatuan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengusulkan agar video dipertahankan dengan menutup kolom komentarnya",
+        "score": 4,
+        "rationale": "Konten edukasi bertahan, tetapi kesalahpahaman tidak dijelaskan."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan kepada atasan agar video dipertahankan dengan tambahan keterangan sumber dan konteks, lalu menjawab protes dengan penjelasan",
+        "score": 5,
+        "rationale": "Mempertahankan edukasi yang sah sambil memperjelas tujuan."
+      },
+      {
+        "key": "C",
+        "text": "Membalas protes warganet dengan menyebut mereka tidak paham sejarah",
+        "score": 2,
+        "rationale": "Merendahkan warga dan memperkeruh suasana."
+      },
+      {
+        "key": "D",
+        "text": "Menghapus video dan menghentikan seluruh konten bertema sejarah konflik",
+        "score": 1,
+        "rationale": "Menghilangkan edukasi pencegahan karena takut kritik."
+      },
+      {
+        "key": "E",
+        "text": "Menghapus video sesuai permintaan atasan, lalu menyimpan arsipnya untuk dipakai di kegiatan tatap muka seperti pameran sejarah yang biasanya tidak memicu protes di media sosial",
+        "score": 3,
+        "rationale": "Patuh, tetapi menyerah pada salah paham dan mengurangi edukasi publik."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Kompeten dan Loyal. Edukasi sejarah tentang bahaya pemberontakan justru memperkuat wawasan kebangsaan; respons yang tepat adalah memperjelas konteks, bukan menghapus konten yang sah.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0114",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf dinas pemuda dan olahraga yang menjadi panitia turnamen e-sport pelajar. Saat verifikasi, Anda melihat salah satu tim memakai logo yang sangat mirip dengan lambang organisasi terlarang. Pelatih tim berkata itu hanya desain keren yang dibuat siswa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta tim mengganti logo sebelum bertanding sambil menjelaskan kemiripannya dengan lambang terlarang, dan mencatatnya dalam laporan panitia",
+        "score": 5,
+        "rationale": "Tegas, edukatif, tetap memberi kesempatan bertanding, dan terdokumentasi."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan logo itu karena hanya desain buatan siswa",
+        "score": 1,
+        "rationale": "Membiarkan simbol terlarang tampil di kegiatan pemerintah."
+      },
+      {
+        "key": "C",
+        "text": "Meminta tim mengganti logo sebelum bertanding tanpa banyak penjelasan",
+        "score": 4,
+        "rationale": "Tegas, tetapi kesempatan mengedukasi siswa terlewat."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan logo dipakai di babak penyisihan yang tidak disiarkan, lalu meminta tim menggantinya hanya jika berhasil masuk babak final yang akan disiarkan langsung di kanal dinas",
+        "score": 3,
+        "rationale": "Hanya peduli citra, bukan pada makna simbol itu sendiri."
+      },
+      {
+        "key": "E",
+        "text": "Mendiskualifikasi tim itu tanpa memberi kesempatan mengganti logo",
+        "score": 2,
+        "rationale": "Menghukum siswa tanpa pembinaan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kompeten. Simbol organisasi terlarang tidak boleh tampil di kegiatan pemerintah; tim tetap diberi kesempatan mengganti logo disertai edukasi tentang makna simbol itu.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0115",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pustakawan di perpustakaan daerah yang menyediakan pojok gim edukasi untuk remaja. Sekelompok remaja menuliskan nama tim di papan skor dengan kata-kata yang menghina suku teman mainnya. Teman main mereka terlihat tersinggung. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melarang kelompok remaja itu datang ke perpustakaan untuk selamanya",
+        "score": 2,
+        "rationale": "Menghukum keras tanpa pembinaan."
+      },
+      {
+        "key": "B",
+        "text": "Menutup pojok gim untuk hari itu",
+        "score": 3,
+        "rationale": "Menghentikan ejekan, tetapi menghukum semua pengunjung tanpa edukasi."
+      },
+      {
+        "key": "C",
+        "text": "Menghapus nama tim itu, mengajak kelompok remaja berbicara tentang dampak ejekan kesukuan, dan meminta mereka berbaikan dengan temannya",
+        "score": 5,
+        "rationale": "Menghentikan, mendidik, dan memulihkan hubungan."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena menurut Anda itu sekadar candaan anak muda yang biasa terjadi di arena gim dan tidak perlu dibesar-besarkan oleh petugas perpustakaan",
+        "score": 1,
+        "rationale": "Menormalkan ejekan kesukuan."
+      },
+      {
+        "key": "E",
+        "text": "Menghapus nama tim itu dan menegur kelompok remaja agar tidak mengulanginya",
+        "score": 4,
+        "rationale": "Menghentikan ejekan, tetapi belum memulihkan hubungan dengan teman yang tersinggung."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis. Ejekan kesukuan pada anak muda dihentikan dan dijadikan momen edukasi agar tidak tumbuh menjadi kebencian.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0116",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf dinas yang memantau penggunaan dana hibah untuk komunitas seni mural anak muda. Saat meninjau hasil karya, Anda mendapati salah satu mural memuat tulisan yang mengajak daerah Anda memisahkan diri dari Indonesia. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkannya karena mural adalah ekspresi seni yang bebas",
+        "score": 1,
+        "rationale": "Membiarkan dana negara membiayai ajakan separatis."
+      },
+      {
+        "key": "B",
+        "text": "Menimpa mural itu dengan cat sendiri saat sedang sepi",
+        "score": 2,
+        "rationale": "Bertindak sendiri tanpa prosedur dan tanpa dialog."
+      },
+      {
+        "key": "C",
+        "text": "Mencatat mural itu dalam laporan tanpa membicarakannya dengan komunitas",
+        "score": 3,
+        "rationale": "Akuntabel, tetapi komunitas tidak diajak memahami masalahnya."
+      },
+      {
+        "key": "D",
+        "text": "Meminta komunitas menutup bagian tulisan itu dengan cat sebelum laporan pemantauan Anda diserahkan, sehingga laporan hibah tetap bersih dan komunitas tidak kehilangan dukungan dana untuk tahun berikutnya",
+        "score": 4,
+        "rationale": "Masalah fisik selesai, tetapi temuan disembunyikan dari laporan."
+      },
+      {
+        "key": "E",
+        "text": "Mendokumentasikan mural itu, melaporkannya kepada atasan sebagai temuan pemantauan hibah, dan mengajak pengurus komunitas membahas perbaikan karya",
+        "score": 5,
+        "rationale": "Temuan ditindaklanjuti sesuai ketentuan dan komunitas tetap diajak bicara."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Dana hibah pemerintah tidak boleh membiayai ajakan separatis; temuan didokumentasikan dan ditindaklanjuti sesuai ketentuan hibah, dengan dialog kepada komunitas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0117",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN dan orang tua dari anggota klub pecinta alam remaja. Anak Anda bercerita bahwa pembina baru klub mengganti kegiatan mendaki dengan latihan bertahan hidup yang disebut persiapan melawan aparat, dan anggota diminta tidak menceritakannya kepada orang tua. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan anak tetap ikut karena latihan bertahan hidup bermanfaat untuk fisiknya",
+        "score": 1,
+        "rationale": "Mengabaikan tanda radikalisasi yang menyasar anak."
+      },
+      {
+        "key": "B",
+        "text": "Melarang anak mengikuti klub itu tanpa memberi tahu pihak lain",
+        "score": 3,
+        "rationale": "Melindungi anak sendiri, tetapi anggota lain tetap terpapar."
+      },
+      {
+        "key": "C",
+        "text": "Berterima kasih kepada anak karena bercerita, mengumpulkan informasi, lalu berkoordinasi dengan orang tua lain dan pengelola klub serta melapor ke pihak berwenang",
+        "score": 5,
+        "rationale": "Melindungi anak, menjaga kepercayaan, dan menggerakkan pihak yang berwenang."
+      },
+      {
+        "key": "D",
+        "text": "Mendatangi pembina itu dan memarahinya di depan anggota klub",
+        "score": 2,
+        "rationale": "Konfrontasi yang bisa membahayakan anak dan tidak menghentikan kegiatan."
+      },
+      {
+        "key": "E",
+        "text": "Melarang anak mengikuti klub itu dan menceritakan hal itu kepada orang tua anggota lain",
+        "score": 4,
+        "rationale": "Melindungi anak sendiri dan memberi tahu orang tua lain, tetapi tidak melapor."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kolaboratif. Kegiatan tertutup yang menyiapkan remaja melawan aparat adalah tanda radikalisasi; orang tua mengumpulkan informasi, berkoordinasi dengan pihak pengelola klub, dan melapor ke pihak berwenang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0118",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda admin kanal video resmi kantor yang mengunggah rekaman kajian rutin pegawai. Saat menyunting rekaman terbaru, Anda menemukan bagian tanya jawab ketika seorang peserta menyerukan agar pegawai yang berbeda keyakinan dijauhi dan tidak diberi jabatan. Penceramahnya tidak menanggapi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengunggah rekaman utuh karena itu dokumentasi apa adanya",
+        "score": 1,
+        "rationale": "Menyebarkan seruan diskriminatif lewat kanal resmi."
+      },
+      {
+        "key": "B",
+        "text": "Memotong bagian tanya jawab itu dari rekaman sebelum diunggah, lalu menyimpan rekaman aslinya di arsip dengan catatan bahwa ada bagian yang perlu ditinjau ulang bila suatu saat diperlukan",
+        "score": 4,
+        "rationale": "Mencegah sebaran, tetapi seruan diskriminatif tidak ditindaklanjuti."
+      },
+      {
+        "key": "C",
+        "text": "Menahan unggahan, melaporkan bagian rekaman itu kepada atasan, dan mengusulkan pembinaan serta pedoman materi kajian",
+        "score": 5,
+        "rationale": "Mencegah sebaran dan mendorong perbaikan lewat jalur resmi."
+      },
+      {
+        "key": "D",
+        "text": "Mengunggah rekaman utuh dan menambahkan keterangan bahwa isi kajian di luar tanggung jawab kantor",
+        "score": 2,
+        "rationale": "Tetap menyebarkan seruan diskriminatif lewat kanal resmi."
+      },
+      {
+        "key": "E",
+        "text": "Menunda unggahan rekaman itu tanpa memberi alasan kepada siapa pun",
+        "score": 3,
+        "rationale": "Mencegah sebaran, tetapi tidak menyelesaikan masalah."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Akuntabel. Kanal resmi tidak boleh menyebarkan seruan diskriminatif; temuan dilaporkan agar pembinaan dilakukan, bukan sekadar dipotong diam-diam.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0119",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda anggota kelompok doa pegawai di kantor. Pengurus baru menetapkan iuran wajib bulanan tanpa laporan penggunaan dan melarang anggota menghadiri acara kantor yang mengundang pemuka agama lain. Anggota yang melanggar diancam dikeluarkan dan dijauhi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mematuhi semua aturan pengurus agar tetap diterima di kelompok",
+        "score": 1,
+        "rationale": "Ikut menjalankan eksklusivisme dan mengabaikan akuntabilitas iuran."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan keberatan dalam pertemuan kelompok, meminta laporan iuran, dan melaporkan larangan serta ancaman itu kepada pimpinan unit",
+        "score": 5,
+        "rationale": "Menolak eksklusivisme dan menuntut akuntabilitas lewat forum serta jalur resmi."
+      },
+      {
+        "key": "C",
+        "text": "Membayar iuran dan tidak hadir di acara kantor itu sekali saja, sambil menunggu pengurus baru mengendurkan aturannya setelah keadaan kelompok kembali tenang",
+        "score": 2,
+        "rationale": "Tunduk pada tekanan eksklusif dan menunda sikap."
+      },
+      {
+        "key": "D",
+        "text": "Tetap menghadiri acara kantor tanpa menyampaikan apa pun kepada pengurus kelompok doa",
+        "score": 3,
+        "rationale": "Menolak lewat tindakan, tetapi diam terhadap aturan yang menekan anggota lain."
+      },
+      {
+        "key": "E",
+        "text": "Tetap menghadiri acara kantor dan menyampaikan kepada pengurus bahwa larangan itu tidak sejalan dengan kebersamaan pegawai",
+        "score": 4,
+        "rationale": "Menolak dengan teladan dan pernyataan, tetapi ancaman pengucilan dan iuran tanpa laporan tidak dibawa ke pimpinan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Akuntabel. Larangan berbaur dalam acara kantor dan ancaman pengucilan adalah tanda eksklusivisme; ditolak dan disampaikan lewat jalur kantor, sementara iuran tanpa laporan dipertanyakan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0120",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda petugas dinas yang mengelola izin kegiatan di area hari bebas kendaraan bermotor. Sebuah kelompok menggelar meja penggalangan dana tanpa izin, memajang foto korban perang di luar negeri dengan tulisan yang mengajak membenci kelompok tertentu, dan mengedarkan rekening pribadi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanyakan izin secara sopan, menghentikan kegiatan karena tidak berizin, dan melaporkan materi kebencian serta rekening itu kepada atasan dan aparat",
+        "score": 5,
+        "rationale": "Penertiban prosedural dan pelaporan atas indikasi bahaya."
+      },
+      {
+        "key": "B",
+        "text": "Meminta mereka menurunkan tulisan bernada kebencian, lalu membiarkan penggalangan dana tetap berjalan karena tujuannya membantu korban perang yang memang sedang membutuhkan bantuan",
+        "score": 3,
+        "rationale": "Sebagian materi ditertibkan, tetapi penggalangan tanpa izin dibiarkan."
+      },
+      {
+        "key": "C",
+        "text": "Mencatat kejadian itu untuk dilaporkan pada rapat bulanan",
+        "score": 2,
+        "rationale": "Lambat dan membiarkan kegiatan bermasalah berjalan hari itu."
+      },
+      {
+        "key": "D",
+        "text": "Ikut menyumbang karena tujuannya kemanusiaan",
+        "score": 1,
+        "rationale": "Mendukung penggalangan tanpa izin yang disertai narasi kebencian."
+      },
+      {
+        "key": "E",
+        "text": "Menghentikan kegiatan karena tidak berizin dan meminta mereka mengurus izin sesuai prosedur",
+        "score": 4,
+        "rationale": "Tertib prosedur, tetapi materi kebencian dan rekening pribadi tidak dilaporkan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Penggalangan dana tanpa izin dengan narasi kebencian ditertibkan lewat prosedur dan dilaporkan, tanpa main hakim sendiri.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0121",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda guru pembina OSIS di SMA negeri. Beberapa pengurus OSIS mengunggah video pendek yang menirukan aksi penyerangan bersenjata memakai pistol mainan dan atribut serba hitam, lalu menyebutnya sekadar lelucon. Video itu mulai dibagikan siswa sekolah lain. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan video itu tetap beredar karena para pengurus OSIS adalah siswa berprestasi yang tidak mungkin berniat buruk, dan teguran keras hanya akan mematahkan semangat mereka berorganisasi",
+        "score": 2,
+        "rationale": "Membiarkan konten yang meromantisasi teror karena menilai pelakunya."
+      },
+      {
+        "key": "B",
+        "text": "Meminta video dihapus dan menasihati para pengurus agar lebih bijak membuat konten",
+        "score": 4,
+        "rationale": "Menghentikan sebaran, tetapi tanpa dialog mendalam dan tanpa melibatkan sekolah."
+      },
+      {
+        "key": "C",
+        "text": "Meminta video dihapus, mengajak para pengurus berdiskusi tentang dampak konten itu bagi korban teror, dan melaporkannya kepada kepala sekolah",
+        "score": 5,
+        "rationale": "Menghentikan sebaran dan menjadikannya pembelajaran lewat jalur sekolah."
+      },
+      {
+        "key": "D",
+        "text": "Ikut membagikan video itu karena menghibur dan memperlihatkan kreativitas siswa",
+        "score": 1,
+        "rationale": "Ikut menyebarkan konten yang meromantisasi kekerasan."
+      },
+      {
+        "key": "E",
+        "text": "Menegur pengurus di depan kelas tanpa meminta video dihapus",
+        "score": 3,
+        "rationale": "Ada teguran, tetapi video terus beredar."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kompeten dalam membina. Konten yang meromantisasi teror ditangani dengan meminta penghapusan dan dialog yang mendidik, melibatkan sekolah dan orang tua.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0122",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda guru TIK di SMP negeri. Anda mendapati beberapa siswa membeli voucher gim lalu mengirimkan kodenya ke sebuah akun yang beredar di gim. Akun itu mengaku mengumpulkan donasi untuk perjuangan sebuah kelompok bersenjata di luar negeri dan menjanjikan item langka sebagai imbalan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyita ponsel siswa sampai akhir semester",
+        "score": 2,
+        "rationale": "Menghukum tanpa edukasi dan tanpa menangani sumber masalah."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkannya karena uang jajan siswa adalah urusan mereka dan orang tuanya",
+        "score": 1,
+        "rationale": "Membiarkan anak membiayai kelompok bersenjata."
+      },
+      {
+        "key": "C",
+        "text": "Melarang siswa mengirim voucher lagi, menjelaskan bahwa uang itu bisa dipakai untuk kekerasan, lalu membahas kasus ini di kelas sebagai bahan pelajaran literasi digital agar siswa lain tidak tertipu modus serupa",
+        "score": 4,
+        "rationale": "Mendidik siswa dengan baik, tetapi akun penggalang dana tidak dilaporkan."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan akun itu ke pengelola gim tanpa membicarakannya dengan siswa",
+        "score": 3,
+        "rationale": "Membatasi akun, tetapi siswa tidak memahami bahayanya."
+      },
+      {
+        "key": "E",
+        "text": "Menghentikan pengiriman, menjelaskan bahayanya kepada siswa, menyimpan bukti, dan melaporkannya kepada kepala sekolah, orang tua, serta pihak berwenang",
+        "score": 5,
+        "rationale": "Melindungi siswa, mengedukasi, dan menempuh jalur pelaporan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kompeten. Penggalangan dana untuk kelompok bersenjata lewat gim adalah modus yang menyasar anak; siswa dilindungi dan diedukasi, sedangkan akun dilaporkan ke pihak berwenang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0123",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf di sebuah dinas. Seorang rekan mengedarkan formulir potongan gaji bulanan untuk menjadi donatur tetap sebuah yayasan. Anda membaca berita resmi bahwa yayasan dengan nama yang sama pernah dibekukan pemerintah karena terkait pendanaan terorisme. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak ikut tanpa menjelaskan alasannya kepada rekan",
+        "score": 3,
+        "rationale": "Menjaga diri, tetapi pegawai lain dibiarkan ikut."
+      },
+      {
+        "key": "B",
+        "text": "Ikut menjadi donatur dengan nominal kecil karena formulir itu diedarkan oleh rekan yang dikenal jujur, yayasannya mengaku sudah berganti pengurus, dan menolak bisa merusak hubungan kerja di unit Anda",
+        "score": 1,
+        "rationale": "Mengalirkan dana ke lembaga yang terindikasi pendanaan terorisme."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ikut tetapi menyarankan rekan memastikan dulu apakah yayasan ini sama dengan yang dibekukan",
+        "score": 2,
+        "rationale": "Ragu dan membiarkan risiko tetap berjalan."
+      },
+      {
+        "key": "D",
+        "text": "Tidak ikut, menunjukkan berita resmi itu kepada rekan, dan melaporkan peredaran formulir itu kepada atasan",
+        "score": 5,
+        "rationale": "Menolak, meluruskan dengan sumber resmi, dan melapor."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ikut dan menunjukkan berita resmi itu kepada rekan",
+        "score": 4,
+        "rationale": "Meluruskan dengan data, tetapi peredaran formulir di kantor tidak dilaporkan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Informasi resmi tentang pembekuan yayasan menjadi dasar untuk menolak, meluruskan, dan melaporkan agar dana pegawai tidak mengalir ke jaringan kekerasan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0124",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda guru di SD negeri. Saat upacara, seorang siswa kelas lima tidak mau menghormat bendera. Setelah ditanya, ia menangis dan berkata orang tuanya melarang karena hormat bendera dianggap perbuatan yang salah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghukum siswa berdiri di depan barisan pada upacara berikutnya",
+        "score": 2,
+        "rationale": "Menghukum anak atas larangan orang tuanya dan bisa membuatnya trauma."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkannya karena itu keputusan orang tua",
+        "score": 1,
+        "rationale": "Membiarkan penolakan simbol negara tertanam pada anak."
+      },
+      {
+        "key": "C",
+        "text": "Menenangkan siswa dan menjelaskan makna hormat bendera dengan bahasa anak-anak, lalu mencatat kejadian itu di buku harian kelas untuk dipantau apakah sikapnya berubah pada upacara-upacara berikutnya",
+        "score": 4,
+        "rationale": "Membina anak, tetapi pandangan orang tua sebagai sumber masalah tidak disentuh."
+      },
+      {
+        "key": "D",
+        "text": "Menenangkan siswa, menjelaskan makna hormat bendera sesuai usianya, lalu bersama kepala sekolah mengundang orang tuanya berdialog",
+        "score": 5,
+        "rationale": "Melindungi anak dan menyelesaikan akar masalah bersama orang tua."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan kejadian itu kepada kepala sekolah dan menyerahkan penanganannya",
+        "score": 3,
+        "rationale": "Memakai jalur sekolah, tetapi anak tidak didampingi."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Harmonis. Anak tidak dihukum atas larangan orang tua; sekolah menanamkan makna simbol negara dengan lembut dan berdialog dengan orang tua melalui jalur sekolah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0125",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda dosen pembina sebuah organisasi mahasiswa. Organisasi itu mengajukan izin seminar dengan pembicara yang dalam video-videonya menyerukan agar sistem demokrasi dihancurkan dengan kekuatan senjata. Panitia beralasan kampus adalah ruang kebebasan akademik. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak menyetujui pembicara itu, menjelaskan batas kebebasan akademik kepada panitia, dan menawarkan pembicara lain yang mengkaji topik serupa secara ilmiah",
+        "score": 5,
+        "rationale": "Tegas, edukatif, dan tetap membuka ruang diskusi."
+      },
+      {
+        "key": "B",
+        "text": "Menyetujui dengan syarat ada pembicara pembanding dari kampus",
+        "score": 3,
+        "rationale": "Memberi panggung kepada penyeru kekerasan walau dengan penyeimbang."
+      },
+      {
+        "key": "C",
+        "text": "Tidak menyetujui pembicara itu dan meminta panitia mengganti tema seminar",
+        "score": 4,
+        "rationale": "Tegas, tetapi kurang menjelaskan dan menutup topik yang sebenarnya bisa dikaji."
+      },
+      {
+        "key": "D",
+        "text": "Menyetujui seminar itu dengan syarat diadakan secara tertutup dan hanya untuk anggota organisasi, sehingga tidak mengundang perhatian media dan pihak luar kampus yang mungkin akan salah paham",
+        "score": 2,
+        "rationale": "Menyembunyikan masalah dan tetap memberi panggung."
+      },
+      {
+        "key": "E",
+        "text": "Menyetujui karena kampus menjamin kebebasan akademik",
+        "score": 1,
+        "rationale": "Memberi panggung bagi seruan kekerasan atas nama kebebasan akademik."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kompeten. Kebebasan akademik tidak mencakup panggung bagi seruan kekerasan untuk mengganti sistem negara; dosen menolak dengan alasan jelas dan menawarkan alternatif diskusi yang sah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0126",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda dosen pembimbing lapangan KKN. Warga desa melapor bahwa beberapa mahasiswa Anda menyebut upacara adat desa sebagai perbuatan menyimpang dan mendesak warga menghentikannya. Suasana desa mulai tegang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menelepon mahasiswa dan meminta mereka berhenti mengomentari adat warga",
+        "score": 4,
+        "rationale": "Menghentikan masalah, tetapi tanpa pembinaan dan pemulihan hubungan dengan warga."
+      },
+      {
+        "key": "B",
+        "text": "Segera ke desa, meminta maaf kepada tokoh adat, membina mahasiswa tentang sikap menghormati keberagaman, dan memastikan program KKN berjalan tanpa paksaan",
+        "score": 5,
+        "rationale": "Memulihkan hubungan dengan warga dan membina mahasiswa."
+      },
+      {
+        "key": "C",
+        "text": "Membela mahasiswa di hadapan warga karena menurut Anda mereka hanya menyampaikan pendapat dengan niat baik, dan warga desa juga perlu belajar menerima pandangan baru dari orang luar yang lebih berpendidikan",
+        "score": 1,
+        "rationale": "Membenarkan sikap intoleran dan merendahkan warga."
+      },
+      {
+        "key": "D",
+        "text": "Menarik semua mahasiswa dari desa itu",
+        "score": 2,
+        "rationale": "Menghentikan konflik tetapi merugikan program dan tidak membina."
+      },
+      {
+        "key": "E",
+        "text": "Mengirim pesan kepada kepala desa bahwa mahasiswa tidak bermaksud buruk",
+        "score": 3,
+        "rationale": "Membela mahasiswa tanpa menyelesaikan masalah."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis. Menganggap tradisi kelompok lain menyimpang dan memaksakan pandangan adalah intoleransi; dosen menghentikan, membina mahasiswa, dan memulihkan hubungan dengan warga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0127",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pembimbing kemasyarakatan di balai pemasyarakatan yang mendampingi seorang klien anak berusia 16 tahun. Saat kunjungan rumah, Anda melihat ponselnya berisi video yang memuja pelaku teror dan ia bercerita sering berdiskusi dengan orang tak dikenal di aplikasi pesan terenkripsi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak menanggapi karena isi ponsel klien adalah privasinya",
+        "score": 1,
+        "rationale": "Membiarkan anak dampingan terpapar paham kekerasan."
+      },
+      {
+        "key": "B",
+        "text": "Menyita ponselnya dan membawanya ke kantor",
+        "score": 2,
+        "rationale": "Bertindak di luar prosedur dan bisa merusak kepercayaan klien."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan temuan itu kepada atasan, lalu meminta orang tua mengawasi penggunaan ponsel anaknya secara ketat dan mencatat siapa saja yang menghubunginya, sambil menunggu arahan lebih lanjut dari kantor",
+        "score": 4,
+        "rationale": "Jalur resmi dan keluarga dilibatkan, tetapi dialog dengan klien sendiri terlewat."
+      },
+      {
+        "key": "D",
+        "text": "Menasihati klien agar menghapus video itu dan berhenti berdiskusi dengan orang asing",
+        "score": 3,
+        "rationale": "Ada pembinaan, tetapi tidak dilaporkan dan keluarga tidak dilibatkan."
+      },
+      {
+        "key": "E",
+        "text": "Berdialog dengan klien tanpa menghakimi, melibatkan orang tuanya, dan melaporkan temuan itu kepada atasan untuk dikoordinasikan dengan pihak berwenang",
+        "score": 5,
+        "rationale": "Pendampingan, keluarga, dan jalur resmi berjalan bersamaan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Kompeten dan Kolaboratif. Paparan pada anak ditangani dengan pendampingan, pelibatan keluarga, dan koordinasi dengan pihak berwenang sesuai prosedur perlindungan anak.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0128",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda anggota panitia acara tahunan kantor. Beberapa anggota panitia menggunjingkan seorang rekan karena ayahnya pernah dihukum dalam kasus terorisme, dan mengusulkan agar rekan itu dikeluarkan dari kepanitiaan. Rekan tersebut selama ini bekerja baik. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak usulan itu dan menyampaikan bahwa rekan dinilai dari kinerjanya sendiri, bukan dari masa lalu keluarganya",
+        "score": 5,
+        "rationale": "Menghentikan stigma dengan alasan yang adil."
+      },
+      {
+        "key": "B",
+        "text": "Diam dalam rapat, lalu menyampaikan kepada ketua panitia secara pribadi bahwa rekan itu sejauh ini bekerja dengan baik dan tidak ada alasan kerja yang cukup untuk mengeluarkannya dari tim",
+        "score": 4,
+        "rationale": "Membela secara tidak langsung, tetapi gunjingan dalam rapat dibiarkan."
+      },
+      {
+        "key": "C",
+        "text": "Mendukung usulan itu demi menjaga nama baik acara",
+        "score": 1,
+        "rationale": "Ikut mendiskriminasi berdasarkan latar belakang keluarga."
+      },
+      {
+        "key": "D",
+        "text": "Tidak ikut menggunjing dan menyerahkan keputusan kepada ketua panitia",
+        "score": 3,
+        "rationale": "Tidak ikut, tetapi membiarkan stigma berjalan."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan rekan itu mengundurkan diri sendiri agar tidak menjadi bahan pembicaraan",
+        "score": 2,
+        "rationale": "Menyerah pada stigma dan mengorbankan rekan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Profesional. Seseorang dinilai dari kinerja dan perilakunya sendiri, bukan dari kesalahan keluarganya; stigma dihentikan secara santun.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0129",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda panitia pelatihan kewirausahaan di dinas koperasi. Seorang mantan narapidana terorisme yang sudah bebas dan direkomendasikan oleh program deradikalisasi mendaftar sebagai peserta. Beberapa anggota panitia ingin menolaknya karena khawatir peserta lain tidak nyaman. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima pendaftarannya seperti peserta lain dan meminta panitia memperlakukannya sama, tanpa perlu memberi tahu peserta lain tentang latar belakangnya agar ia tidak mendapat stigma selama mengikuti pelatihan",
+        "score": 4,
+        "rationale": "Adil dan menjaga privasi, tetapi kekhawatiran panitia belum dikelola bersama pendamping."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan agar ia diberi pelatihan terpisah dari peserta lain",
+        "score": 2,
+        "rationale": "Memisahkan secara diskriminatif dan menghambat penerimaan sosial."
+      },
+      {
+        "key": "C",
+        "text": "Menyetujui penolakan demi kenyamanan peserta lain",
+        "score": 1,
+        "rationale": "Diskriminatif dan menutup jalan reintegrasi."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan ia ikut pelatihan gelombang berikutnya saat suasana lebih tenang",
+        "score": 3,
+        "rationale": "Menunda hak tanpa dasar aturan."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan bahwa ia berhak ikut karena memenuhi syarat, lalu mengusulkan koordinasi dengan pendamping programnya agar pelaksanaan berjalan nyaman",
+        "score": 5,
+        "rationale": "Layanan setara dan kekhawatiran dikelola bersama pihak kompeten."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Berorientasi Pelayanan dan Harmonis. Kemandirian ekonomi adalah bagian penting reintegrasi; pendaftar yang memenuhi syarat dilayani setara dengan koordinasi bersama pendamping program.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0130",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda operator di SD negeri. Sebuah keluarga yang baru dipulangkan pemerintah dari wilayah konflik di luar negeri mendaftarkan anaknya. Keluarga itu telah mengikuti program pembinaan resmi. Beberapa orang tua murid mendatangi sekolah dan menuntut pendaftaran anak itu ditolak. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan keluarga itu mendaftar di sekolah yang lebih jauh agar tidak terjadi keributan",
+        "score": 2,
+        "rationale": "Menolak secara halus dan mengalihkan masalah."
+      },
+      {
+        "key": "B",
+        "text": "Menahan berkas pendaftaran sambil menunggu keputusan kepala sekolah dan dinas pendidikan, karena tekanan dari orang tua murid cukup besar dan Anda tidak ingin disalahkan bila terjadi keributan di sekolah",
+        "score": 3,
+        "rationale": "Menunda hak anak karena tekanan."
+      },
+      {
+        "key": "C",
+        "text": "Memproses pendaftaran sesuai ketentuan, melaporkan keberatan orang tua kepada kepala sekolah, dan mengusulkan pertemuan penjelasan bersama pendamping program pembinaan",
+        "score": 5,
+        "rationale": "Hak anak terlayani dan kekhawatiran dijawab lewat pihak yang berwenang."
+      },
+      {
+        "key": "D",
+        "text": "Memproses pendaftaran sesuai ketentuan dan menjelaskan kepada orang tua yang protes bahwa setiap anak berhak bersekolah",
+        "score": 4,
+        "rationale": "Hak anak terlayani, tetapi kekhawatiran tidak diteruskan kepada pihak yang bisa memberi penjelasan menyeluruh."
+      },
+      {
+        "key": "E",
+        "text": "Menolak pendaftaran karena sebagian besar orang tua keberatan",
+        "score": 1,
+        "rationale": "Diskriminatif terhadap anak dan menghambat reintegrasi keluarga."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Berorientasi Pelayanan dan Harmonis. Hak anak atas pendidikan tetap dilayani; kekhawatiran orang tua lain dijawab lewat kepala sekolah dan pihak yang mendampingi keluarga.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0131",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Rekan satu ruangan yang berasal dari daerah yang lama dilanda konflik bercerita bahwa ia kecewa karena daerahnya merasa dianaktirikan, dan ia mulai bersimpati pada gagasan gerakan yang ingin memisahkan daerahnya. Ia belum pernah terlibat kegiatan apa pun. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendengarkan tanpa menanggapi isi ceritanya agar ia merasa dihargai",
+        "score": 3,
+        "rationale": "Empati, tetapi simpati pada separatisme tidak diluruskan."
+      },
+      {
+        "key": "B",
+        "text": "Menghindari rekan itu agar tidak ikut dicurigai",
+        "score": 2,
+        "rationale": "Menjauh dan membiarkannya makin terasing."
+      },
+      {
+        "key": "C",
+        "text": "Mendengarkan dengan empati, mengingatkan sumpah setia ASN, dan mengajaknya menyalurkan aspirasi pembangunan daerah lewat saluran resmi",
+        "score": 5,
+        "rationale": "Merangkul, meluruskan, dan memberi jalan aspirasi yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Langsung melaporkannya kepada atasan dan aparat sebagai pendukung separatis, lalu menceritakan isi curhatnya kepada rekan lain agar semua pegawai di ruangan berhati-hati terhadapnya sejak sekarang",
+        "score": 1,
+        "rationale": "Menghakimi tanpa dialog dan menyebarkan cerita pribadi sehingga memperparah keterasingan."
+      },
+      {
+        "key": "E",
+        "text": "Mendengarkan dan mengingatkan bahwa sebagai ASN ia terikat sumpah setia kepada NKRI",
+        "score": 4,
+        "rationale": "Meluruskan, tetapi kekecewaannya tidak diarahkan ke saluran yang sah."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Harmonis. Kekecewaan yang belum menjadi tindakan ditanggapi dengan empati dan pelurusan, serta diarahkan ke saluran aspirasi yang sah; kewaspadaan tetap dijaga bila mengarah pada tindakan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0132",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN di pemerintah daerah. Anda menerima undangan surel untuk seminar daring tentang referendum kemerdekaan daerah Anda. Penyelenggaranya kelompok yang berbasis di luar negeri, dan undangan itu ternyata dikirim ke banyak alamat surel dinas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak menghadiri seminar itu dan meneruskan undangannya kepada atasan serta unit pengelola surel dinas sebagai laporan",
+        "score": 5,
+        "rationale": "Menolak dan memastikan instansi mengetahui ajakan yang menyasar pegawai."
+      },
+      {
+        "key": "B",
+        "text": "Hadir dengan kamera mati untuk mengetahui isi seminar",
+        "score": 2,
+        "rationale": "Rasa ingin tahu yang membuka peluang terpapar dan menambah jumlah peserta."
+      },
+      {
+        "key": "C",
+        "text": "Tidak menghadiri seminar itu, menghapus surelnya, dan mengingatkan rekan-rekan satu bidang lewat grup kantor agar tidak membuka tautan dari kelompok itu karena isinya mengajak memisahkan daerah dari Indonesia",
+        "score": 4,
+        "rationale": "Menolak dan mengingatkan rekan, tetapi instansi tidak menerima laporan resmi."
+      },
+      {
+        "key": "D",
+        "text": "Tidak menghadiri seminar itu dan menghapus surelnya",
+        "score": 3,
+        "rationale": "Menolak, tetapi pasif terhadap ajakan yang menyasar banyak pegawai."
+      },
+      {
+        "key": "E",
+        "text": "Meneruskan undangan itu ke grup alumni karena topiknya menarik untuk didiskusikan",
+        "score": 1,
+        "rationale": "Ikut menyebarkan ajakan separatis."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Ajakan separatis yang menyasar ASN ditolak dan dilaporkan agar instansi bisa mengambil langkah pencegahan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0133",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda guru pembina pentas seni di SMA negeri. Saat gladi resik, sebuah kelompok siswa membawakan lagu yang ternyata merupakan lagu perjuangan sebuah kelompok separatis. Mereka mengaku hanya menyukai iramanya dari video pendek. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan asal dan makna lagu itu kepada siswa, meminta mereka menggantinya, dan membantu memilih lagu lain",
+        "score": 5,
+        "rationale": "Edukatif dan tetap memberi kesempatan tampil."
+      },
+      {
+        "key": "B",
+        "text": "Mengizinkan mereka tampil asalkan liriknya dihilangkan dan hanya iramanya yang dimainkan",
+        "score": 3,
+        "rationale": "Kompromi yang tetap menampilkan lagu kelompok separatis."
+      },
+      {
+        "key": "C",
+        "text": "Meminta mereka mengganti lagu itu dengan lagu daerah lain tanpa menjelaskan alasannya secara rinci, karena waktu gladi resik terbatas dan masih banyak kelompok lain yang menunggu giliran",
+        "score": 4,
+        "rationale": "Mencegah, tetapi siswa tidak memahami persoalannya."
+      },
+      {
+        "key": "D",
+        "text": "Mencoret kelompok itu dari daftar penampil",
+        "score": 2,
+        "rationale": "Menghukum tanpa pembinaan."
+      },
+      {
+        "key": "E",
+        "text": "Mengizinkan karena siswa tidak bermaksud mendukung kelompok tersebut",
+        "score": 1,
+        "rationale": "Membiarkan lagu separatis tampil di acara sekolah."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Kompeten dalam membina. Siswa yang tidak tahu diberi penjelasan dan kesempatan mengganti lagu, bukan dihukum.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0134",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf bagian umum di kantor bupati. Sekelompok warga berunjuk rasa damai dengan pemberitahuan resmi untuk menolak kenaikan retribusi. Atasan Anda meminta Anda merekam wajah para peserta dari jendela kantor untuk dijadikan daftar warga yang tidak boleh dilayani dengan cepat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Merekam dan menyusun daftar nama sesuai perintah atasan",
+        "score": 1,
+        "rationale": "Ikut mendiskriminasi warga yang menggunakan hak konstitusionalnya."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan kepada atasan dengan santun bahwa unjuk rasa itu sah dan pembedaan layanan melanggar aturan, lalu mengusulkan agar perwakilan warga diterima",
+        "score": 5,
+        "rationale": "Menolak perintah keliru dan mengubah situasi menjadi penyerapan aspirasi."
+      },
+      {
+        "key": "C",
+        "text": "Merekam sesuai perintah tetapi tidak menyerahkan rekamannya",
+        "score": 3,
+        "rationale": "Mengulur tanpa sikap tegas terhadap perintah yang keliru."
+      },
+      {
+        "key": "D",
+        "text": "Menolak merekam dengan alasan pekerjaan lain sedang mendesak, lalu diam-diam memberi tahu perwakilan warga bahwa atasan sedang menyiapkan daftar warga yang akan dipersulit layanannya agar mereka bisa berjaga-jaga",
+        "score": 4,
+        "rationale": "Tidak ikut melanggar, tetapi tidak jujur kepada atasan dan memperkeruh hubungan."
+      },
+      {
+        "key": "E",
+        "text": "Merekam dan menyerahkannya, tetapi tidak ikut menyusun daftar namanya",
+        "score": 2,
+        "rationale": "Tetap berperan dalam tindakan diskriminatif."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Berorientasi Pelayanan dan Akuntabel. Unjuk rasa damai adalah hak konstitusional, bukan radikalisme; ASN menolak perintah diskriminatif dengan santun dan tetap mendorong aspirasi ditanggapi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0135",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda petugas penerima aspirasi di kantor DPRD. Unjuk rasa tentang upah buruh berjalan damai, tetapi Anda melihat sekelompok kecil di antara massa membentangkan spanduk ajakan mengganti dasar negara. Koordinator aksi tampak tidak mengenal kelompok itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengumumkan melalui pengeras suara bahwa seluruh aksi itu ditunggangi kelompok anti-Pancasila sehingga tuntutan mereka tidak perlu ditanggapi oleh dewan, dan meminta peserta segera membubarkan diri sebelum aparat bertindak",
+        "score": 1,
+        "rationale": "Menyamaratakan, memprovokasi, dan mengabaikan aspirasi yang sah."
+      },
+      {
+        "key": "B",
+        "text": "Menolak menerima perwakilan aksi sampai spanduk itu diturunkan",
+        "score": 2,
+        "rationale": "Menyamaratakan semua peserta dan menghambat aspirasi yang sah."
+      },
+      {
+        "key": "C",
+        "text": "Menerima aspirasi dan mengabaikan spanduk itu karena bukan bagian dari tuntutan",
+        "score": 3,
+        "rationale": "Melayani, tetapi membiarkan ajakan mengganti dasar negara."
+      },
+      {
+        "key": "D",
+        "text": "Tetap menerima perwakilan aksi, menyampaikan temuan spanduk itu kepada koordinator, dan melaporkannya kepada petugas pengamanan",
+        "score": 5,
+        "rationale": "Membedakan aspirasi sah dari penyusupan dan memakai jalur berwenang."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan spanduk itu kepada petugas pengamanan dan meneruskan penerimaan aspirasi seperti biasa",
+        "score": 4,
+        "rationale": "Tepat memilah, tetapi koordinator tidak diajak mengamankan aksinya."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Berorientasi Pelayanan. Aspirasi yang sah tetap diterima, sedangkan penyusupan ajakan mengganti dasar negara dilaporkan kepada pengamanan tanpa menyamaratakan seluruh peserta.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0136",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda staf di kantor dinas lingkungan hidup. Sebuah komunitas anak muda rutin menggelar diskusi terbuka yang mengkritik keras izin tambang di daerah Anda dan mengajak warga mengajukan keberatan resmi. Seorang rekan menyebut mereka kelompok radikal anti-pembangunan dan ingin melaporkannya ke aparat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghadiri diskusi mereka diam-diam untuk mencatat nama-nama peserta yang paling vokal, sehingga dinas punya data lengkap apabila suatu saat diskusi itu berkembang menjadi aksi yang mengganggu ketertiban",
+        "score": 2,
+        "rationale": "Memata-matai warga yang menggunakan hak berpendapat secara sah."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan rekan tidak melapor karena komunitas itu tidak melanggar hukum",
+        "score": 4,
+        "rationale": "Mencegah pelabelan keliru, tetapi tidak membuka ruang dialog dengan komunitas."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan rekan mengumpulkan bukti lebih banyak dulu sebelum melapor",
+        "score": 3,
+        "rationale": "Tetap memperlakukan kritik sah sebagai calon ancaman."
+      },
+      {
+        "key": "D",
+        "text": "Mendukung rekan melapor karena kritik keras dapat menghambat investasi",
+        "score": 1,
+        "rationale": "Mengkriminalisasi kritik dan menyalahgunakan label radikal."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan kepada rekan bahwa kritik lewat jalur resmi bukan radikalisme, dan mengusulkan dinas mengundang komunitas itu ke forum konsultasi",
+        "score": 5,
+        "rationale": "Membedakan kritik dari radikalisme dan membuka dialog."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal kepada konstitusi dan Berorientasi Pelayanan. Kritik dan keberatan lewat jalur resmi adalah partisipasi yang sah; melabeli kritik sebagai radikalisme justru mengaburkan ancaman yang sebenarnya.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0137",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pegawai senior di sebuah dinas. Dalam rapat, seorang pegawai honorer menyampaikan kritik tajam bahwa pembagian tugas di unit tidak adil. Setelah rapat, atasan menyebut pegawai itu berpikiran radikal dan meminta Anda mengawasinya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kepada atasan dengan santun bahwa kritik itu soal manajemen kerja, bukan radikalisme, dan mengusulkan pembagian tugas dibahas ulang",
+        "score": 5,
+        "rationale": "Meluruskan label keliru dan mengubah kritik menjadi perbaikan."
+      },
+      {
+        "key": "B",
+        "text": "Menasihati pegawai honorer itu agar tidak lagi mengkritik supaya aman",
+        "score": 2,
+        "rationale": "Membungkam kritik yang sah."
+      },
+      {
+        "key": "C",
+        "text": "Tidak menjalankan permintaan mengawasi, tetapi juga tidak membahasnya dengan atasan karena khawatir atasan tersinggung, lalu mengajak pegawai honorer itu menyampaikan kritiknya dengan bahasa yang lebih halus di rapat berikutnya",
+        "score": 4,
+        "rationale": "Melindungi rekan, tetapi pelabelan keliru dari atasan tidak diluruskan."
+      },
+      {
+        "key": "D",
+        "text": "Mengawasi dan melaporkan setiap gerak-gerik pegawai itu kepada atasan",
+        "score": 1,
+        "rationale": "Ikut menyalahgunakan label radikal untuk menekan kritik."
+      },
+      {
+        "key": "E",
+        "text": "Menjalankan pengawasan secara longgar sambil menunggu atasan melupakannya",
+        "score": 3,
+        "rationale": "Mengulur tanpa meluruskan dan tetap memperlakukan kritik sebagai ancaman."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Akuntabel. Kritik internal tentang manajemen kerja bukan radikalisme; pegawai senior meluruskan pelabelan yang keliru dan mendorong substansi kritik ditindaklanjuti.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0138",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda ketua tim di sebuah biro. Seorang pegawai baru meminta dipindahkan ke tim lain karena tidak mau bekerja satu tim dengan rekan yang berbeda keyakinan. Pekerjaan tim sedang padat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengabulkan permintaannya dan memindahkannya ke tim lain karena memaksakan kerja sama dengan orang yang tidak nyaman hanya akan menurunkan kinerja tim, apalagi saat pekerjaan sedang padat seperti sekarang",
+        "score": 1,
+        "rationale": "Menuruti permintaan diskriminatif demi kelancaran sesaat."
+      },
+      {
+        "key": "B",
+        "text": "Mengatur pembagian tugas agar ia tidak perlu berinteraksi dengan rekan tersebut",
+        "score": 2,
+        "rationale": "Mengakomodasi intoleransi secara diam-diam."
+      },
+      {
+        "key": "C",
+        "text": "Menolak permintaan itu dan memintanya bekerja profesional",
+        "score": 4,
+        "rationale": "Tidak menuruti diskriminasi, tetapi tanpa dialog tentang pandangannya."
+      },
+      {
+        "key": "D",
+        "text": "Meneruskan permintaan itu kepada atasan agar diputuskan di tingkat biro",
+        "score": 3,
+        "rationale": "Menghindari keputusan dan membiarkan sikap intoleran tanpa pembinaan."
+      },
+      {
+        "key": "E",
+        "text": "Mengajaknya berdialog bahwa kerja sama lintas keyakinan adalah bagian dari tugas ASN, dan tetap menempatkannya di tim",
+        "score": 5,
+        "rationale": "Membina dan tidak menuruti permintaan yang diskriminatif."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis. Penolakan bekerja sama karena perbedaan keyakinan adalah sikap intoleran; ketua tim membina dengan dialog dan tidak memenuhi permintaan diskriminatif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0139",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda instruktur pelatihan dasar CPNS yang tinggal di asrama bersama peserta. Anda menemukan seorang peserta membagikan video pendek di grup asrama yang mengejek Pancasila dan lambang negara sebagai lelucon usang, dan beberapa peserta tertawa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta video itu dihapus dan mengingatkan seluruh peserta di grup asrama bahwa calon ASN wajib menghormati Pancasila dan lambang negara, termasuk dalam candaan sehari-hari di antara sesama peserta",
+        "score": 4,
+        "rationale": "Menghentikan dan mengingatkan, tetapi peserta tersebut tidak dibina secara langsung maupun dicatat."
+      },
+      {
+        "key": "B",
+        "text": "Menegur peserta itu secara pribadi tanpa meminta video dihapus",
+        "score": 3,
+        "rationale": "Ada teguran, tetapi konten tetap beredar."
+      },
+      {
+        "key": "C",
+        "text": "Mempermalukan peserta itu di depan kelas keesokan harinya",
+        "score": 2,
+        "rationale": "Menegur dengan cara yang mempermalukan."
+      },
+      {
+        "key": "D",
+        "text": "Meminta video itu dihapus, berdialog dengan peserta tentang sikap ASN terhadap dasar negara, dan mencatatnya dalam laporan pembinaan",
+        "score": 5,
+        "rationale": "Menghentikan, membina, dan mendokumentasikan sesuai mekanisme."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena itu grup santai di luar jam pelatihan",
+        "score": 1,
+        "rationale": "Membiarkan calon ASN merendahkan dasar negara."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Calon ASN yang merendahkan dasar dan lambang negara dibina secara langsung dan dilaporkan sesuai mekanisme penilaian pelatihan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0140",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang tinggal di rumah kos. Penghuni kamar sebelah sering menerima paket berbau menyengat, terdengar merakit sesuatu pada malam hari, menutup jendela dengan kertas, dan menerima tamu yang berganti-ganti. Ia menolak bertegur sapa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat hal-hal yang Anda amati secara objektif dan menyampaikannya kepada pemilik kos serta ketua RT untuk diteruskan ke aparat",
+        "score": 5,
+        "rationale": "Melapor berdasarkan fakta lewat jalur lingkungan yang berwenang."
+      },
+      {
+        "key": "B",
+        "text": "Menceritakan kecurigaan Anda di grup warga dan menyebutnya teroris",
+        "score": 1,
+        "rationale": "Menyebar prasangka tanpa bukti."
+      },
+      {
+        "key": "C",
+        "text": "Pindah kos agar tidak terlibat urusan orang lain",
+        "score": 3,
+        "rationale": "Menghindar tanpa melaporkan potensi bahaya."
+      },
+      {
+        "key": "D",
+        "text": "Mengintip ke kamarnya saat ia pergi untuk memastikan apa yang sebenarnya ia rakit, lalu memotret isinya sebagai bukti sebelum memutuskan perlu melapor ke siapa",
+        "score": 2,
+        "rationale": "Main hakim sendiri dan melanggar privasi."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan kecurigaan Anda kepada pemilik kos saja",
+        "score": 4,
+        "rationale": "Ada pelaporan, tetapi belum tentu sampai ke pihak berwenang."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. Kecurigaan disampaikan secara objektif kepada pihak berwenang tanpa main hakim sendiri dan tanpa menyebar prasangka.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0141",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang mengikuti kelompok kajian warga di kompleks perumahan. Akhir-akhir ini seorang anggota rutin membagikan video pendek yang memuji serangan kekerasan terhadap aparat di daerah lain sebagai tindakan berani. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan di grup bahwa kekerasan tidak bisa dibenarkan, lalu melaporkan penyebaran video itu kepada pengurus dan aparat setempat",
+        "score": 5,
+        "rationale": "Menolak, meluruskan, dan memakai jalur berwenang."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan di grup bahwa kekerasan tidak bisa dibenarkan",
+        "score": 4,
+        "rationale": "Meluruskan, tetapi penyebaran berulang tidak dilaporkan."
+      },
+      {
+        "key": "C",
+        "text": "Keluar dari kelompok kajian itu",
+        "score": 2,
+        "rationale": "Menghindar tanpa sikap."
+      },
+      {
+        "key": "D",
+        "text": "Tidak menanggapi karena setiap anggota bebas membagikan video, dan menegur di grup hanya akan membuat suasana kajian yang selama ini rukun menjadi tegang dan memecah anggota",
+        "score": 1,
+        "rationale": "Membiarkan pujian terhadap kekerasan dengan dalih menjaga kerukunan."
+      },
+      {
+        "key": "E",
+        "text": "Menghubungi anggota itu secara pribadi dan memintanya berhenti",
+        "score": 3,
+        "rationale": "Persuasif, tetapi tidak melibatkan pengurus maupun aparat."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Pujian terhadap kekerasan ditolak dan diluruskan, lalu dilaporkan kepada pengurus dan aparat bila terus berulang.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0142",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda pembimbing mahasiswa magang di sebuah dinas. Seorang mahasiswa magang membagikan selebaran digital di grup peserta magang yang mengajak tidak mengakui UUD 1945 dan menyebutnya buatan manusia yang tidak wajib ditaati. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memulangkan mahasiswa itu ke kampus hari itu juga",
+        "score": 2,
+        "rationale": "Menghukum tanpa pembinaan dan tanpa prosedur."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkannya karena mahasiswa magang bukan pegawai instansi",
+        "score": 1,
+        "rationale": "Membiarkan ajakan menolak konstitusi di lingkungan instansi."
+      },
+      {
+        "key": "C",
+        "text": "Meminta selebaran itu dihapus, berdialog dengan mahasiswa tersebut, dan melaporkannya kepada atasan serta dosen pembimbing dari kampusnya",
+        "score": 5,
+        "rationale": "Menghentikan, membina, dan melibatkan pihak yang bertanggung jawab."
+      },
+      {
+        "key": "D",
+        "text": "Meminta selebaran itu dihapus dan berdialog dengan mahasiswa tersebut",
+        "score": 4,
+        "rationale": "Membina langsung, tetapi kampus dan atasan tidak dilibatkan."
+      },
+      {
+        "key": "E",
+        "text": "Meminta selebaran itu dihapus dan mengingatkan semua peserta magang di grup agar hanya membagikan informasi yang berkaitan dengan tugas magang, tanpa membahas isi selebaran tersebut lebih jauh",
+        "score": 3,
+        "rationale": "Menghentikan, tetapi ajakan menolak konstitusi tidak diluruskan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Ajakan menolak konstitusi di lingkungan instansi dihentikan, diluruskan, dan dilaporkan kepada kampus serta atasan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0143",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda panitia lomba inovasi digital yang diselenggarakan dinas kominfo. Sebuah tim peserta menampilkan bot media sosial yang mampu menyebarkan ribuan komentar bernada kebencian antarsuku secara otomatis. Mereka berdalih karya itu hanya eksperimen untuk menguji algoritma platform. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi nilai tinggi karena teknologinya canggih",
+        "score": 1,
+        "rationale": "Mengapresiasi alat penyebar kebencian."
+      },
+      {
+        "key": "B",
+        "text": "Mendiskualifikasi tim itu di depan semua peserta tanpa membahasnya dengan juri",
+        "score": 2,
+        "rationale": "Tegas tetapi sepihak dan tanpa prosedur."
+      },
+      {
+        "key": "C",
+        "text": "Memberi nilai rendah tanpa menjelaskan alasannya kepada tim",
+        "score": 3,
+        "rationale": "Ada respons, tetapi tanpa edukasi dan tidak transparan."
+      },
+      {
+        "key": "D",
+        "text": "Meminta tim menghentikan demonstrasi bot itu, menghapus semua akun uji coba yang sudah sempat mengunggah komentar, dan mengganti contoh kontennya dengan topik netral sebelum penilaian dilanjutkan oleh juri pada sesi berikutnya",
+        "score": 4,
+        "rationale": "Mengurangi bahaya, tetapi keputusan diambil sendiri dan karya tetap dinilai."
+      },
+      {
+        "key": "E",
+        "text": "Membawa temuan itu ke dewan juri untuk diputuskan sesuai ketentuan lomba, dan menjelaskan kepada tim mengapa karya itu berbahaya",
+        "score": 5,
+        "rationale": "Keputusan bersama sesuai aturan dan disertai edukasi."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Kompeten dan Harmonis. Inovasi tidak boleh menjadi alat produksi kebencian; karya dihentikan, peserta diedukasi, dan keputusan diambil bersama dewan juri sesuai ketentuan lomba.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0144",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN yang mengelola akun video pendek pribadi berisi edukasi sejarah. Sejumlah pengikut meminta Anda membuat video duet dengan konten yang menyindir kelompok etnis tertentu karena konten seperti itu sedang ramai dan pasti menaikkan jumlah pengikut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengabaikan permintaan itu tanpa tanggapan apa pun",
+        "score": 3,
+        "rationale": "Tidak ikut, tetapi tidak memberi sikap kepada pengikut."
+      },
+      {
+        "key": "B",
+        "text": "Membuat video duet itu demi menaikkan jumlah pengikut",
+        "score": 1,
+        "rationale": "Memproduksi konten yang memecah belah demi popularitas."
+      },
+      {
+        "key": "C",
+        "text": "Menolak permintaan itu dan membuat konten sejarah tentang kerja sama antaretnis sebagai jawaban",
+        "score": 5,
+        "rationale": "Menolak dan memakai pengaruh untuk menyebarkan nilai persatuan."
+      },
+      {
+        "key": "D",
+        "text": "Membuat video duet dengan sindiran halus yang tidak menyebut nama etnis secara langsung, sehingga tetap ikut tren tanpa terlihat menyerang, lalu menghapusnya bila ada yang keberatan",
+        "score": 2,
+        "rationale": "Tetap memproduksi konten yang menyudutkan dengan cara terselubung."
+      },
+      {
+        "key": "E",
+        "text": "Menolak permintaan itu dengan membalas komentar pengikut secara sopan",
+        "score": 4,
+        "rationale": "Menolak dengan jelas, tetapi tidak memanfaatkan kesempatan memberi konten tandingan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Loyal. ASN tidak memproduksi konten yang menyudutkan kelompok etnis demi popularitas, dan bisa memakai pengaruhnya untuk konten yang menyatukan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0145",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Keponakan Anda yang masih SMP ingin ikut tantangan video pendek yang sedang viral, yaitu membakar foto pejabat dan bendera Merah Putih sambil berjoget. Ia bilang semua temannya sudah ikut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkannya ikut karena tantangan semacam itu hanya tren sesaat di kalangan anak sekolah yang sebentar lagi akan dilupakan, dan melarang justru membuatnya merasa ketinggalan dari teman-temannya",
+        "score": 1,
+        "rationale": "Membiarkan remaja merendahkan simbol negara."
+      },
+      {
+        "key": "B",
+        "text": "Melarangnya dan menjelaskan makna bendera Merah Putih",
+        "score": 4,
+        "rationale": "Mencegah dan mendidik, tetapi orang tuanya tidak dilibatkan."
+      },
+      {
+        "key": "C",
+        "text": "Melarangnya dengan menjelaskan makna bendera dan konsekuensi hukumnya, lalu memberi tahu orang tuanya",
+        "score": 5,
+        "rationale": "Mencegah, mendidik, dan melibatkan keluarga."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan ia hanya membakar foto pejabat saja tanpa bendera",
+        "score": 2,
+        "rationale": "Kompromi yang tetap mendorong konten merendahkan."
+      },
+      {
+        "key": "E",
+        "text": "Melarangnya tanpa penjelasan karena itu tindakan berbahaya",
+        "score": 3,
+        "rationale": "Mencegah, tetapi remaja tidak memahami alasannya."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Remaja dicegah dari tren yang merendahkan simbol negara melalui penjelasan yang ramah, dengan melibatkan orang tuanya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0146",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda seorang ASN. Di grup alumni kampus beredar ajakan donasi untuk keluarga seorang pelaku teror yang tewas dalam penyerangan. Ajakan itu menyebut pelaku sebagai pahlawan dan anak-anaknya sebagai penerus perjuangan. Beberapa alumni berdonasi karena kasihan pada anak-anaknya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan di grup bahwa anak-anak itu layak dibantu lewat lembaga resmi, menolak narasi pemujaan pelaku, dan melaporkan ajakan itu kepada pihak berwenang",
+        "score": 5,
+        "rationale": "Memisahkan kepedulian kemanusiaan dari pemujaan kekerasan dan melapor."
+      },
+      {
+        "key": "B",
+        "text": "Tidak berdonasi dan tidak menanggapi ajakan itu",
+        "score": 3,
+        "rationale": "Pasif terhadap narasi pemujaan pelaku teror."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan di grup bahwa narasi pahlawan itu keliru dan kekerasan tidak bisa dibenarkan, lalu mengusulkan agar alumni yang ingin membantu anak-anak itu menyalurkan bantuannya lewat dinas sosial atau lembaga resmi di daerah mereka",
+        "score": 4,
+        "rationale": "Meluruskan dan memberi saluran yang sah, tetapi ajakan pemujaan tidak dilaporkan."
+      },
+      {
+        "key": "D",
+        "text": "Berdonasi tetapi menulis di grup bahwa Anda tidak setuju dengan sebutan pahlawan",
+        "score": 2,
+        "rationale": "Menolak narasinya, tetapi tetap mendanai saluran yang memuja kekerasan."
+      },
+      {
+        "key": "E",
+        "text": "Berdonasi karena anak-anak itu tidak bersalah",
+        "score": 1,
+        "rationale": "Mengalirkan dana lewat saluran yang memuja kekerasan dan menyiapkan penerus."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Harmonis. Kepedulian kepada anak-anak pelaku dibenarkan, tetapi lewat lembaga resmi dan tanpa narasi yang memuja kekerasan atau menyiapkan anak sebagai penerus.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0147",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda penyuluh di sebuah desa. Sekelompok pemuda setempat membentuk laskar yang berpatroli malam dan memeriksa KTP setiap pendatang. Pendatang dari suku tertentu disuruh meninggalkan desa sebelum pukul sembilan malam. Kepala dusun tampak membiarkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kepada kepala desa bahwa tindakan itu melanggar hukum, dan melaporkannya kepada atasan serta aparat keamanan setempat",
+        "score": 5,
+        "rationale": "Memakai jalur pemerintahan dan keamanan untuk menghentikan persekusi."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ikut campur karena kegiatan itu disetujui sebagian warga dan dianggap menjaga keamanan kampung, sementara tugas Anda sebagai penyuluh adalah urusan pertanian, bukan ketertiban desa",
+        "score": 2,
+        "rationale": "Membiarkan persekusi berbasis suku."
+      },
+      {
+        "key": "C",
+        "text": "Mendukung patroli itu asalkan tidak memakai kekerasan",
+        "score": 1,
+        "rationale": "Melegitimasi pemeriksaan dan pengusiran berbasis suku."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada kepala desa bahwa tindakan itu melanggar hukum",
+        "score": 4,
+        "rationale": "Memakai jalur pemerintahan desa, tetapi aparat keamanan belum dilibatkan."
+      },
+      {
+        "key": "E",
+        "text": "Mengingatkan para pemuda itu secara langsung agar berhenti",
+        "score": 3,
+        "rationale": "Niat baik, tetapi berisiko dan belum melibatkan pihak berwenang."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Loyal. Pemeriksaan identitas dan pengusiran berbasis suku oleh kelompok warga adalah persekusi; ditangani lewat aparat desa dan keamanan tanpa konfrontasi langsung.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0148",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda fasilitator dari Bappeda dalam musyawarah perencanaan pembangunan kecamatan. Seorang tokoh masyarakat menuntut agar anggaran hanya dialokasikan untuk kampung penduduk asli, lalu mengancam akan mengerahkan massa untuk mengusir pendatang bila tuntutannya tidak dipenuhi. Sebagian peserta bertepuk tangan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menenangkan forum, menegaskan bahwa perencanaan didasarkan pada kebutuhan seluruh warga, mencatat ancaman itu dalam notulen, dan melaporkannya kepada pimpinan",
+        "score": 5,
+        "rationale": "Menjaga forum, berpegang pada keadilan, dan menindaklanjuti ancaman."
+      },
+      {
+        "key": "B",
+        "text": "Menjanjikan anggaran lebih untuk kampung penduduk asli agar forum tidak ricuh",
+        "score": 2,
+        "rationale": "Tunduk pada ancaman dan mengorbankan keadilan."
+      },
+      {
+        "key": "C",
+        "text": "Menyetujui usulan itu karena tokoh masyarakat tersebut didukung banyak peserta dan menurut Anda penduduk asli memang lebih berhak menikmati hasil pembangunan di tanah leluhurnya sendiri",
+        "score": 1,
+        "rationale": "Membenarkan diskriminasi kedaerahan dan ancaman pengusiran."
+      },
+      {
+        "key": "D",
+        "text": "Menenangkan forum dan menegaskan bahwa anggaran dialokasikan berdasarkan kebutuhan seluruh warga",
+        "score": 4,
+        "rationale": "Adil dan menjaga forum, tetapi ancaman pengusiran tidak ditindaklanjuti."
+      },
+      {
+        "key": "E",
+        "text": "Menskors musyawarah sampai suasana tenang",
+        "score": 3,
+        "rationale": "Meredam sementara tanpa menegaskan prinsip keadilan."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Harmonis dan Akuntabel. Perencanaan pembangunan berlaku adil bagi semua warga; ancaman pengusiran dicatat dan dilaporkan, sementara forum dijaga tetap kondusif.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0149",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda guru ASN di SD negeri. Seorang orang tua murid yang mencalonkan diri sebagai anggota legislatif menitipkan setumpuk kalender bergambar dirinya beserta nomor urutnya, dan meminta Anda membagikannya kepada siswa untuk dibawa pulang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membagikannya hanya kepada siswa yang orang tuanya mendukung calon itu",
+        "score": 2,
+        "rationale": "Tetap terlibat dalam kampanye lewat siswa."
+      },
+      {
+        "key": "B",
+        "text": "Menerima kalender itu agar tidak menyinggung perasaan orang tua murid, lalu menyimpannya di gudang sekolah tanpa dibagikan, dan menyampaikan kepada orang tua itu bahwa kalendernya belum sempat diedarkan karena kesibukan sekolah",
+        "score": 4,
+        "rationale": "Tidak membagikan, tetapi tidak jujur dan tidak menyampaikan aturan netralitas."
+      },
+      {
+        "key": "C",
+        "text": "Membagikannya kepada semua siswa karena itu hanya kalender",
+        "score": 1,
+        "rationale": "Melanggar netralitas dan memakai siswa sebagai sarana kampanye."
+      },
+      {
+        "key": "D",
+        "text": "Menolak dengan santun, mengembalikan kalender itu, dan menjelaskan bahwa guru ASN dan sekolah wajib netral",
+        "score": 5,
+        "rationale": "Netral, santun, dan memberi alasan yang jelas."
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan kalender itu kepada kepala sekolah untuk diputuskan",
+        "score": 3,
+        "rationale": "Menghindari keputusan yang seharusnya jelas."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal dan Akuntabel. ASN dan sekolah wajib netral; bahan kampanye tidak boleh diedarkan lewat siswa, dan penolakan disampaikan dengan santun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-anti_radikalisme-anti_radikalisme-0150",
+    "subtest": "TKP",
+    "group": "anti_radikalisme",
+    "tag": "anti_radikalisme",
+    "stem": "Anda admin akun media sosial sebuah kementerian. Di kolom komentar beberapa unggahan, sebuah akun anonim berulang kali menempelkan tautan ajakan bergabung ke grup tertutup yang menyebut Pancasila sebagai ideologi gagal dan menjanjikan bimbingan khusus bagi pegawai negeri. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghapus komentar setiap kali muncul tanpa memblokir akunnya",
+        "score": 3,
+        "rationale": "Menangani gejala, tetapi pelaku bebas mengulang."
+      },
+      {
+        "key": "B",
+        "text": "Membalas komentar itu dengan argumen panjang tentang keunggulan Pancasila",
+        "score": 2,
+        "rationale": "Debat terbuka justru menaikkan sebaran tautan perekrutan."
+      },
+      {
+        "key": "C",
+        "text": "Menghapus komentar dan memblokir akun itu",
+        "score": 4,
+        "rationale": "Kanal bersih, tetapi upaya perekrutan yang menyasar pegawai tidak dilaporkan."
+      },
+      {
+        "key": "D",
+        "text": "Menyimpan bukti, menghapus komentar sesuai pedoman, memblokir akun itu, serta melaporkannya kepada atasan dan platform",
+        "score": 5,
+        "rationale": "Kanal dibersihkan dan upaya perekrutan ditindaklanjuti."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan komentar itu karena menghapus komentar warganet di akun kementerian bisa dituduh membungkam kebebasan berpendapat, dan tautan seperti itu biasanya tidak akan diklik oleh pengikut akun resmi",
+        "score": 1,
+        "rationale": "Membiarkan kanal resmi menjadi sarana perekrutan paham anti-Pancasila."
+      }
+    ],
+    "explanation": "Nilai yang dinilai: Loyal. Perekrutan paham anti-Pancasila di kanal resmi dihapus sesuai pedoman, buktinya disimpan, dan dilaporkan kepada atasan serta platform.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

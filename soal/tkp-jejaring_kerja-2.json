@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0076",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Kementerian meminta pemerintah daerah mengirim data capaian program melalui aplikasi pelaporan nasional. Format isian di aplikasi itu berbeda dengan format data yang selama ini dipakai dinas Anda, sehingga sebagian kolom tidak bisa diisi langsung. Tenggat pengiriman tinggal sepuluh hari. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim data dalam format lama melalui surel kepada kementerian dengan penjelasan bahwa format aplikasi nasional belum sesuai dengan sistem pencatatan di daerah sehingga lebih baik kementerian yang menyesuaikan",
+        "score": 2,
+        "rationale": "Memindahkan beban penyesuaian kepada pihak lain dan tidak mengikuti mekanisme pelaporan yang ditetapkan."
+      },
+      {
+        "key": "B",
+        "text": "Menghubungi pengelola aplikasi di kementerian untuk menanyakan padanan kolom yang tidak cocok, lalu menyampaikan catatan perbedaan format sebagai masukan",
+        "score": 5,
+        "rationale": "Menyelesaikan masalah langsung ke sumbernya sekaligus memberi masukan yang berguna bagi kedua pihak."
+      },
+      {
+        "key": "C",
+        "text": "Menunggu apakah daerah lain mengalami kendala serupa dan mengikuti cara mereka mengisi aplikasi tersebut",
+        "score": 3,
+        "rationale": "Belajar dari daerah lain itu wajar, tetapi menunggu membuat waktu terbuang dan tafsiran belum tentu benar."
+      },
+      {
+        "key": "D",
+        "text": "Menyesuaikan sendiri data dinas ke format aplikasi sebaik mungkin dan memberi keterangan pada kolom yang tidak bisa diisi",
+        "score": 4,
+        "rationale": "Bertanggung jawab menyelesaikan tugas, tetapi tidak memastikan tafsiran kolom kepada pihak yang berwenang."
+      },
+      {
+        "key": "E",
+        "text": "Mengosongkan kolom yang tidak cocok dan mengirim seadanya karena kesalahan format bukan tanggung jawab dinas",
+        "score": 1,
+        "rationale": "Abai terhadap kualitas data bersama dan tidak mau berkoordinasi."
+      }
+    ],
+    "explanation": "Jejaring kerja pemerintah pusat dan daerah menuntut komunikasi langsung dengan pengelola sistem. Menanyakan padanan kolom sambil menyampaikan masukan perbaikan mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0077",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dinas Anda bekerja sama dengan sebuah BUMN dalam program perbaikan sanitasi di desa. BUMN tersebut menyalurkan dana tanggung jawab sosialnya, sedangkan dinas menyiapkan teknis dan pendampingan. Menjelang peresmian, pihak BUMN meminta agar papan nama proyek hanya memuat logo perusahaan, padahal kesepakatan awal menyebut kedua lembaga. Apa yang Anda lakukan sebagai penghubung?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak permintaan itu secara tegas melalui surat resmi dan menyatakan bahwa dinas akan memasang papan nama sendiri apabila BUMN tetap tidak mau mencantumkan logo pemerintah daerah sesuai perjanjian kerja sama",
+        "score": 2,
+        "rationale": "Benar soal isi kesepakatan, tetapi cara yang kaku berpotensi merusak hubungan kemitraan."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan saja karena urusan papan nama bukan bagian dari tugas teknis Anda",
+        "score": 1,
+        "rationale": "Lepas tangan dari peran penghubung yang menjadi tanggung jawab Anda."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan permintaan tersebut kepada atasan dan meminta arahan sebelum menjawab pihak BUMN",
+        "score": 4,
+        "rationale": "Langkah yang aman dan tertib, tetapi belum menunjukkan upaya membuka dialog sendiri sebagai penghubung."
+      },
+      {
+        "key": "D",
+        "text": "Membicarakan kembali dengan pihak BUMN dengan merujuk pada kesepakatan awal, sambil menawarkan bentuk pengakuan yang tetap menonjolkan kontribusi mereka",
+        "score": 5,
+        "rationale": "Menjaga kesepakatan tertulis melalui dialog tanpa merusak hubungan dengan mitra."
+      },
+      {
+        "key": "E",
+        "text": "Menyetujui permintaan BUMN karena dana berasal dari mereka, lalu menambahkan nama dinas pada spanduk acara peresmian saja",
+        "score": 3,
+        "rationale": "Menjaga hubungan, tetapi mengabaikan kesepakatan awal yang mengikat kedua pihak."
+      }
+    ],
+    "explanation": "Membina kerja sama antarlembaga berarti menjaga kesepakatan sambil menghormati kepentingan mitra. Dialog yang merujuk pada perjanjian dan mencari bentuk penghargaan yang adil mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0078",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Tim Anda mulai menyusun laporan bersama menggunakan dokumen daring yang bisa disunting beramai-ramai. Seorang rekan senior yang dua tahun lagi pensiun terlihat kesulitan dan masih menulis bagiannya di kertas untuk diketik ulang orang lain. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuat panduan singkat bergambar cara memakai dokumen daring dan membagikannya kepada seluruh tim",
+        "score": 4,
+        "rationale": "Bermanfaat bagi semua anggota, tetapi kurang personal bagi rekan yang paling membutuhkan pendampingan."
+      },
+      {
+        "key": "B",
+        "text": "Mendampinginya beberapa kali sampai ia bisa menyunting sendiri",
+        "score": 5,
+        "rationale": "Membantu rekan belajar secara langsung dengan sikap menghargai."
+      },
+      {
+        "key": "C",
+        "text": "Mengetik ulang tulisannya setiap kali ia menyerahkan kertas agar laporan tetap selesai tepat waktu",
+        "score": 3,
+        "rationale": "Menolong, tetapi tidak membantu rekan berkembang dan menambah beban kerja."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan kepada ketua tim agar bagian rekan senior itu dialihkan kepada anggota yang lebih muda dan lebih menguasai teknologi supaya penyusunan laporan bersama tidak terhambat lagi",
+        "score": 2,
+        "rationale": "Tampak efisien, tetapi menyingkirkan kontribusi rekan dan tidak membangun kemampuannya."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena ia sebentar lagi pensiun dan tidak perlu menguasai aplikasi baru",
+        "score": 1,
+        "rationale": "Meremehkan rekan dan mengabaikan kesempatan bekerja sama dengan baik."
+      }
+    ],
+    "explanation": "Jejaring kerja lintas generasi dibangun dengan saling membantu belajar. Menawarkan pendampingan dengan cara yang menghargai rekan senior mencerminkan nilai Kompeten (membantu orang lain belajar) dan Harmonis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0079",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda koordinator tim yang anggotanya berasal dari berbagai generasi. Anggota yang lebih muda lebih suka berkoordinasi lewat grup pesan, sedangkan anggota senior merasa informasi penting sering terlewat dan lebih nyaman dibahas langsung. Akibatnya beberapa keputusan tidak diketahui semua anggota. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim rangkuman keputusan secara pribadi kepada anggota senior setiap kali ada pembahasan penting di grup",
+        "score": 4,
+        "rationale": "Menjembatani kesenjangan informasi, tetapi bergantung pada Anda dan tidak menjadi kesepakatan tim."
+      },
+      {
+        "key": "B",
+        "text": "Mengajak tim menyepakati aturan komunikasi: keputusan penting dibahas dalam pertemuan singkat lalu dirangkum tertulis di grup",
+        "score": 5,
+        "rationale": "Memadukan kebutuhan semua generasi dalam kesepakatan yang dipatuhi bersama."
+      },
+      {
+        "key": "C",
+        "text": "Meminta anggota senior lebih rajin membaca grup karena cara itu paling cepat dan sudah dipakai sebagian besar anggota",
+        "score": 3,
+        "rationale": "Mengutamakan kebiasaan mayoritas dan kurang mempertimbangkan kebutuhan anggota lain."
+      },
+      {
+        "key": "D",
+        "text": "Mengembalikan semua koordinasi ke rapat tatap muka mingguan dan meminta grup pesan hanya dipakai untuk pengumuman agar tidak ada lagi anggota tim yang merasa tertinggal informasi",
+        "score": 2,
+        "rationale": "Menyelesaikan keluhan satu pihak, tetapi mengorbankan kecepatan koordinasi yang dibutuhkan tim."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan setiap anggota memakai cara yang mereka sukai karena perbedaan generasi memang sulit disatukan",
+        "score": 1,
+        "rationale": "Menyerah pada masalah dan membiarkan informasi tim terpecah."
+      }
+    ],
+    "explanation": "Koordinator yang baik menyepakati cara komunikasi yang bisa dijangkau semua anggota. Memadukan kebutuhan kedua kelompok mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0080",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang rekan satu tim bekerja dari kantor cabang di kota lain dan berkoordinasi dengan Anda hanya secara daring. Beberapa kali pesan Anda tentang bagian laporan yang harus ia kirim baru dibalas dua hari kemudian. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim pesan berisi daftar kebutuhan dan tenggat yang jelas agar ia bisa mengatur waktunya",
+        "score": 4,
+        "rationale": "Memperjelas kebutuhan, tetapi belum memahami penyebab lambatnya respons."
+      },
+      {
+        "key": "B",
+        "text": "Meminta atasan menegur rekan tersebut karena keterlambatan responsnya mengganggu penyusunan laporan tim dan dapat menyebabkan tenggat yang ditetapkan pimpinan terlewati",
+        "score": 2,
+        "rationale": "Langsung mengeskalasi tanpa terlebih dahulu berbicara dengan rekan yang bersangkutan."
+      },
+      {
+        "key": "C",
+        "text": "Mengirim pesan berulang setiap beberapa jam sampai ia membalas",
+        "score": 3,
+        "rationale": "Gigih, tetapi bisa terasa menekan dan tidak menyelesaikan akar masalah."
+      },
+      {
+        "key": "D",
+        "text": "Meneleponnya untuk menanyakan kendalanya dan menyepakati waktu rutin untuk saling memberi kabar perkembangan",
+        "score": 5,
+        "rationale": "Membangun komunikasi langsung dan menyepakati cara kerja jarak jauh yang jelas."
+      },
+      {
+        "key": "E",
+        "text": "Mengerjakan sendiri bagian rekan itu tanpa memberitahunya agar tidak perlu menunggu lagi",
+        "score": 1,
+        "rationale": "Mengambil alih tanpa komunikasi sehingga hubungan dan pembagian kerja menjadi kacau."
+      }
+    ],
+    "explanation": "Hubungan kerja jarak jauh memerlukan kesepakatan cara berkomunikasi. Menghubungi langsung untuk memahami kendala lalu menyepakati jadwal mencerminkan nilai Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0081",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda memandu rapat daring yang diikuti perwakilan sepuluh puskesmas. Hampir semua peserta mematikan kamera dan mikrofon, dan ketika Anda meminta tanggapan, tidak ada yang bersuara. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mempersilakan peserta menulis tanggapan di kolom obrolan jika sulit berbicara",
+        "score": 4,
+        "rationale": "Memberi alternatif partisipasi, tetapi belum mengajak peserta yang diam secara aktif."
+      },
+      {
+        "key": "B",
+        "text": "Meminta semua peserta menyalakan kamera sepanjang rapat dan mengingatkan bahwa kehadiran mereka akan dicatat berdasarkan keaktifan berbicara agar rapat berikutnya lebih tertib",
+        "score": 2,
+        "rationale": "Menekan peserta sehingga suasana rapat justru menjadi kaku."
+      },
+      {
+        "key": "C",
+        "text": "Mengakhiri rapat lebih cepat karena peserta tidak menanggapi",
+        "score": 1,
+        "rationale": "Meninggalkan tujuan rapat tanpa upaya menggali masukan."
+      },
+      {
+        "key": "D",
+        "text": "Menyapa peserta satu per satu dengan pertanyaan yang spesifik sesuai kondisi puskesmas masing-masing",
+        "score": 5,
+        "rationale": "Membuka ruang bagi setiap peserta untuk berkontribusi secara langsung."
+      },
+      {
+        "key": "E",
+        "text": "Melanjutkan paparan dan menganggap peserta sudah setuju karena tidak ada yang keberatan",
+        "score": 3,
+        "rationale": "Rapat tetap berjalan, tetapi diam belum tentu berarti setuju."
+      }
+    ],
+    "explanation": "Rapat daring yang hidup membutuhkan pemandu yang membuka ruang partisipasi. Menyapa peserta satu per satu dengan pertanyaan yang relevan mencerminkan nilai Kolaboratif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0082",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda menjadwalkan rapat koordinasi daring dengan instansi mitra di Papua dan Sumatra. Jadwal yang Anda usulkan pukul 08.00 WIB ternyata sudah pukul 10.00 WIT, bertepatan dengan jam layanan tersibuk mitra di Papua, sementara pukul 14.00 WIB sudah sore bagi mereka. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap pukul 08.00 WIB dan menyediakan rekaman rapat bagi mitra yang tidak bisa mengikuti sampai selesai",
+        "score": 3,
+        "rationale": "Memberi jalan keluar, tetapi mitra kehilangan kesempatan menyampaikan pendapat secara langsung."
+      },
+      {
+        "key": "B",
+        "text": "Tetap memakai jadwal yang sudah diusulkan karena undangan rapat berasal dari instansi Anda, lalu meminta mitra di Papua mengatur ulang petugas layanannya agar perwakilan mereka tetap dapat hadir",
+        "score": 2,
+        "rationale": "Mengutamakan kepentingan sendiri dan membebani mitra."
+      },
+      {
+        "key": "C",
+        "text": "Tidak mengundang mitra dari Papua dan mengirim hasil rapat saja agar jadwal tidak perlu diubah",
+        "score": 1,
+        "rationale": "Menyingkirkan mitra dari proses koordinasi."
+      },
+      {
+        "key": "D",
+        "text": "Memindahkan rapat ke pukul 11.00 WIB yang menurut perkiraan Anda cukup aman bagi kedua daerah",
+        "score": 4,
+        "rationale": "Mempertimbangkan perbedaan waktu, tetapi tanpa memastikan langsung kepada mitra."
+      },
+      {
+        "key": "E",
+        "text": "Menawarkan beberapa pilihan waktu dan memilih yang cocok bagi semua mitra",
+        "score": 5,
+        "rationale": "Menghormati kondisi setiap mitra dan memutuskan waktu secara bersama."
+      }
+    ],
+    "explanation": "Jejaring lintas daerah menuntut kepekaan pada kondisi mitra. Menawarkan beberapa pilihan waktu dan menyepakatinya bersama mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0083",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda menjadi mentor bagi seorang pegawai baru. Dalam dua minggu terakhir, ia mendatangi meja Anda belasan kali sehari untuk menanyakan hal kecil yang sebenarnya ada di panduan kerja, sehingga pekerjaan Anda sering tertunda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta ia mencatat pertanyaannya lalu menjawabnya sekaligus di akhir hari kerja",
+        "score": 4,
+        "rationale": "Mengatur waktu dengan baik, tetapi belum mengajarinya mencari jawaban sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Tetap menjawab setiap pertanyaannya dan menyelesaikan pekerjaan Anda dengan lembur",
+        "score": 3,
+        "rationale": "Sabar, tetapi tidak membuat mentee mandiri dan mengorbankan pekerjaan sendiri."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan agar ia lebih banyak bertanya kepada rekan lain di ruangan, karena Anda sedang memegang beberapa pekerjaan dengan tenggat yang berdekatan dan tidak bisa terus-menerus diganggu",
+        "score": 2,
+        "rationale": "Melempar peran mentor kepada orang lain."
+      },
+      {
+        "key": "D",
+        "text": "Menyepakati waktu tanya jawab rutin dengan mentee dan menunjukkan cara mencari jawaban di panduan kerja",
+        "score": 5,
+        "rationale": "Membangun kemandirian mentee tanpa memutus pendampingan."
+      },
+      {
+        "key": "E",
+        "text": "Menjawab singkat dengan nada kesal agar ia sungkan bertanya lagi",
+        "score": 1,
+        "rationale": "Merusak hubungan dan mematikan semangat belajar mentee."
+      }
+    ],
+    "explanation": "Mentor membantu mentee belajar mandiri sambil menjaga hubungan baik. Menyepakati waktu konsultasi dan mengajarinya mencari jawaban mencerminkan nilai Kompeten dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0084",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Atasan menunjuk seorang pegawai senior sebagai mentor Anda selama tahun pertama bekerja. Mentor Anda sangat sibuk dan sudah tiga kali membatalkan jadwal pertemuan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menganggap pembimbingan tidak penting dan berhenti menghubunginya",
+        "score": 1,
+        "rationale": "Pasif dan menutup peluang membangun hubungan dengan senior."
+      },
+      {
+        "key": "B",
+        "text": "Belajar sendiri dari dokumen dan menunggu sampai mentor tidak terlalu sibuk",
+        "score": 3,
+        "rationale": "Mandiri, tetapi melepas kesempatan pembimbingan yang sudah disediakan."
+      },
+      {
+        "key": "C",
+        "text": "Menyiapkan daftar pertanyaan tertulis dan menitipkannya agar mentor bisa menjawab saat sempat",
+        "score": 4,
+        "rationale": "Memudahkan mentor, tetapi interaksi langsungnya tetap minim."
+      },
+      {
+        "key": "D",
+        "text": "Meminta atasan mengganti mentor Anda dengan pegawai lain yang memiliki lebih banyak waktu luang karena pembatalan berulang membuat proses orientasi Anda tertinggal dibanding pegawai baru lainnya",
+        "score": 2,
+        "rationale": "Langsung menyerah pada hubungan pembimbingan tanpa upaya menyesuaikan."
+      },
+      {
+        "key": "E",
+        "text": "Menanyakan waktu dan cara yang paling memungkinkan baginya, misalnya diskusi singkat lewat pesan atau sebelum jam kerja",
+        "score": 5,
+        "rationale": "Proaktif menyesuaikan diri tanpa menghentikan hubungan pembimbingan."
+      }
+    ],
+    "explanation": "Membina hubungan dengan mentor memerlukan inisiatif dari mentee. Menyesuaikan diri dengan kesibukan mentor sambil tetap aktif belajar mencerminkan nilai Kolaboratif dan Kompeten.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0085",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda membimbing seorang pegawai baru dalam mengelola arsip. Ia mengusulkan cara penamaan berkas yang menurutnya lebih mudah dicari dan berbeda dari cara yang Anda ajarkan. Setelah Anda pikirkan, usulannya memang lebih baik. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai cara penamaan usulannya untuk berkas yang Anda kelola berdua sambil memuji gagasannya",
+        "score": 4,
+        "rationale": "Terbuka pada ide baru, tetapi manfaatnya belum dibagikan kepada tim."
+      },
+      {
+        "key": "B",
+        "text": "Mengakui usulannya dan mengajaknya membawa usulan itu ke tim",
+        "score": 5,
+        "rationale": "Menghargai kontribusi mentee dan memberinya kesempatan berperan bagi tim."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan usulan penamaan berkas itu kepada atasan sebagai bahan perbaikan tata kelola arsip unit, karena sebagai pembimbing Anda yang bertanggung jawab atas semua hasil kerja pegawai baru tersebut",
+        "score": 2,
+        "rationale": "Perbaikan tersampaikan, tetapi kontribusi mentee tidak diakui."
+      },
+      {
+        "key": "D",
+        "text": "Memintanya tetap memakai cara lama sampai masa bimbingan selesai agar tidak membingungkan",
+        "score": 3,
+        "rationale": "Menjaga keteraturan, tetapi menahan perbaikan yang jelas bermanfaat."
+      },
+      {
+        "key": "E",
+        "text": "Menolak usulannya karena pegawai baru sebaiknya mengikuti cara yang sudah berlaku",
+        "score": 1,
+        "rationale": "Menutup diri terhadap gagasan dan meremehkan mentee."
+      }
+    ],
+    "explanation": "Hubungan mentor dan mentee berjalan dua arah. Mengakui gagasan mentee dan membawanya ke tim mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0086",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dalam forum tingkat provinsi, seorang rekan satu tim memaparkan hasil analisis data yang sebagian besar Anda kerjakan. Ia tidak menyebut nama Anda maupun tim, dan peserta memujinya sebagai temuan pribadi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Diam saja karena yang penting hasil analisisnya bermanfaat bagi daerah",
+        "score": 3,
+        "rationale": "Berjiwa besar, tetapi membiarkan kebiasaan yang tidak adil terus terjadi."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan kepada ketua tim agar setiap paparan hasil kerja tim mencantumkan nama penyusunnya",
+        "score": 4,
+        "rationale": "Memperbaiki aturan secara umum, tetapi tidak berbicara langsung dengan rekan yang bersangkutan."
+      },
+      {
+        "key": "C",
+        "text": "Membicarakannya empat mata setelah forum dan menyepakati bahwa paparan berikutnya menyebut kontribusi tim",
+        "score": 5,
+        "rationale": "Menyelesaikan masalah langsung dengan rekan dan menjaga hubungan sekaligus kejelasan kontribusi."
+      },
+      {
+        "key": "D",
+        "text": "Mengangkat tangan pada sesi tanya jawab dan menjelaskan kepada peserta forum bahwa analisis tersebut sebenarnya hasil kerja tim, terutama bagian pengolahan data yang Anda kerjakan sendiri selama berminggu-minggu",
+        "score": 2,
+        "rationale": "Meluruskan fakta, tetapi mempermalukan rekan di depan umum dan merusak citra tim."
+      },
+      {
+        "key": "E",
+        "text": "Menceritakan kejadian itu kepada rekan-rekan lain agar mereka tahu sifat aslinya",
+        "score": 1,
+        "rationale": "Menyebarkan keburukan rekan dan merusak hubungan kerja."
+      }
+    ],
+    "explanation": "Konflik kredit diselesaikan lewat dialog langsung, bukan konfrontasi di depan umum. Membicarakannya empat mata dan menyepakati cara penyebutan kontribusi mencerminkan nilai Harmonis dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0087",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Inovasi layanan yang dikembangkan tim Anda berlima akan diikutkan dalam lomba inovasi daerah. Formulir pendaftaran hanya menyediakan satu kolom nama pengusul, dan atasan meminta Anda mengisinya dengan nama Anda sebagai ketua tim. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanyakan kepada panitia lomba apakah pengusul boleh atas nama tim",
+        "score": 4,
+        "rationale": "Berupaya adil, tetapi belum memastikan nama anggota tercantum jika jawabannya tidak."
+      },
+      {
+        "key": "B",
+        "text": "Mengisi nama Anda sebagai pengusul dan mencantumkan nama semua anggota tim di bagian uraian atau lampiran",
+        "score": 5,
+        "rationale": "Memenuhi format formulir sambil tetap mengakui kontribusi seluruh anggota."
+      },
+      {
+        "key": "C",
+        "text": "Mengisi nama Anda saja tanpa memberitahu anggota tim lain",
+        "score": 1,
+        "rationale": "Mengambil kredit pribadi atas kerja bersama."
+      },
+      {
+        "key": "D",
+        "text": "Mengisi nama Anda saja sesuai arahan atasan dan memberitahu anggota tim bahwa itu hanya formalitas",
+        "score": 3,
+        "rationale": "Terbuka kepada tim, tetapi kontribusi anggota tidak tercatat secara resmi."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan kepada atasan agar nama anggota tim yang paling senior yang dicantumkan sebagai pengusul, karena menurut Anda ia lebih pantas mewakili tim di hadapan dewan juri dan pimpinan daerah",
+        "score": 2,
+        "rationale": "Tampak rendah hati, tetapi tetap hanya satu orang yang diakui."
+      }
+    ],
+    "explanation": "Menghargai kontribusi orang lain adalah inti jejaring kerja. Memastikan seluruh anggota tercantum mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0088",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dua rekan di unit Anda sama-sama mengaku sebagai pencetus ide jadwal layanan keliling yang kini dipuji pimpinan. Keduanya meminta Anda bersaksi karena Anda hadir ketika ide itu pertama kali dibahas, padahal menurut ingatan Anda ide itu muncul dari diskusi bertiga. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan apa adanya kepada keduanya bahwa ide itu lahir dari diskusi bersama, lalu mengajak mereka berhenti memperebutkannya",
+        "score": 5,
+        "rationale": "Jujur dan menempatkan diri sebagai penengah yang menjaga hubungan."
+      },
+      {
+        "key": "B",
+        "text": "Mengatakan kepada atasan bahwa ide itu sebenarnya berasal dari Anda",
+        "score": 1,
+        "rationale": "Mengklaim kontribusi dan memperkeruh perselisihan."
+      },
+      {
+        "key": "C",
+        "text": "Mendukung rekan yang menurut Anda paling banyak berbicara saat diskusi itu berlangsung, karena dialah yang pertama kali menyusun gagasan menjadi usulan tertulis yang kemudian dibaca pimpinan",
+        "score": 2,
+        "rationale": "Memihak berdasarkan penilaian sepihak dan mengabaikan kontribusi bersama."
+      },
+      {
+        "key": "D",
+        "text": "Menolak bersaksi karena tidak ingin terlibat dalam perselisihan mereka",
+        "score": 3,
+        "rationale": "Netral, tetapi membiarkan perselisihan berlarut padahal Anda tahu faktanya."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan agar keduanya menyampaikan kepada atasan bahwa ide itu hasil kerja bersama",
+        "score": 4,
+        "rationale": "Mengarah pada penyelesaian yang adil, tetapi Anda tidak menyampaikan kesaksian sendiri."
+      }
+    ],
+    "explanation": "Penengah yang baik menyampaikan fakta secara jujur dan mengajak pihak yang berselisih berdialog. Menegaskan bahwa ide lahir bersama mencerminkan nilai Harmonis dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0089",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang rekan cuti melahirkan selama tiga bulan, dan atasan meminta Anda mengambil alih pengelolaan administrasi hibahnya. Ternyata berkasnya tidak tertata dan sebagian catatan hanya ia yang memahami. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meneleponnya setiap kali menemukan catatan yang tidak dimengerti karena hanya dia yang tahu persis riwayat setiap berkas hibah dan Anda tidak ingin membuat kesalahan dalam pekerjaan yang bukan milik Anda sendiri",
+        "score": 2,
+        "rationale": "Cermat, tetapi mengganggu hak cuti rekan secara berlebihan."
+      },
+      {
+        "key": "B",
+        "text": "Mengerjakan bagian yang jelas saja dan menunda bagian lain sampai ia kembali bekerja",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi sebagian pekerjaan tertunda tiga bulan."
+      },
+      {
+        "key": "C",
+        "text": "Mengirim pertanyaan penting sekali secara ringkas kepadanya, lalu merapikan berkas dan membuat catatan untuk serah terima kembali",
+        "score": 5,
+        "rationale": "Menyelesaikan tugas dengan koordinasi seperlunya tanpa mengganggu cutinya terus-menerus."
+      },
+      {
+        "key": "D",
+        "text": "Mempelajari berkas sendiri sebisanya dan menanyakan kepada atasan bagian yang tidak jelas",
+        "score": 4,
+        "rationale": "Mandiri dan tertib, tetapi informasi dari pemegang tugas sebelumnya tidak dimanfaatkan."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan kepada rekan-rekan bahwa berkasnya berantakan dan menyulitkan Anda",
+        "score": 1,
+        "rationale": "Mengeluh di belakang dan merendahkan rekan."
+      }
+    ],
+    "explanation": "Mengambil alih tugas rekan yang cuti membutuhkan koordinasi yang tetap menghormati waktu cutinya. Bertanya secukupnya dan merapikan berkas mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0090",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang rekan mendadak dirawat di rumah sakit. Laporan yang ia pegang harus dikirim ke kementerian dua hari lagi, tetapi berkasnya tersimpan di folder kerja yang tidak bisa Anda buka. Atasan meminta Anda melanjutkannya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunggu rekan itu pulih karena laporannya sudah hampir selesai dan Anda khawatir akan merusak susunan yang telah ia buat dengan rapi apabila Anda mengerjakan ulang tanpa sepengetahuannya",
+        "score": 2,
+        "rationale": "Berhati-hati, tetapi tenggat kementerian terancam terlewat."
+      },
+      {
+        "key": "B",
+        "text": "Meminta keluarga rekan menanyakan kata sandinya saat ia sudah bisa diajak berbicara",
+        "score": 3,
+        "rationale": "Ingin cepat, tetapi membebani orang sakit dan tidak sesuai tata kelola akses."
+      },
+      {
+        "key": "C",
+        "text": "Menyusun ulang laporan dari data yang tersedia di unit sambil menunggu akses folder dibuka",
+        "score": 4,
+        "rationale": "Sigap, tetapi berisiko menghasilkan laporan berbeda dari yang sudah disiapkan rekan."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada atasan bahwa laporan itu bukan tanggung jawab Anda",
+        "score": 1,
+        "rationale": "Menolak membantu tim dalam keadaan darurat."
+      },
+      {
+        "key": "E",
+        "text": "Meminta akses folder melalui pengelola sistem dengan persetujuan atasan, lalu memberitahu kementerian bila ada kemungkinan keterlambatan",
+        "score": 5,
+        "rationale": "Memakai jalur resmi dan menjaga komunikasi dengan pihak penerima."
+      }
+    ],
+    "explanation": "Melanjutkan tugas rekan yang berhalangan harus melalui jalur yang sah. Meminta akses melalui pengelola sistem dan berkoordinasi dengan pihak penerima laporan mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0091",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Selama dua bulan Anda menggantikan tugas seorang rekan yang mengikuti pendidikan dan pelatihan. Ia akan kembali bertugas minggu depan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap mengerjakan tugas itu sampai semua pekerjaan yang Anda mulai benar-benar selesai agar ia tidak perlu menyesuaikan diri dengan proses yang sudah berjalan selama dua bulan terakhir",
+        "score": 2,
+        "rationale": "Berniat baik, tetapi menunda pengembalian tanggung jawab kepada pemiliknya."
+      },
+      {
+        "key": "B",
+        "text": "Mengirim catatan perkembangan pekerjaan melalui surel pada hari ia kembali",
+        "score": 4,
+        "rationale": "Informasi tersampaikan, tetapi tanpa penjelasan langsung untuk hal yang mungkin membingungkan."
+      },
+      {
+        "key": "C",
+        "text": "Menyiapkan catatan perkembangan dan pekerjaan yang belum selesai, lalu menjelaskannya langsung saat ia kembali",
+        "score": 5,
+        "rationale": "Serah terima jelas dan disertai komunikasi langsung."
+      },
+      {
+        "key": "D",
+        "text": "Menyerahkan semua berkas apa adanya dan mempersilakan ia bertanya bila ada yang kurang jelas",
+        "score": 3,
+        "rationale": "Siap membantu, tetapi tidak proaktif merangkum perkembangan."
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan berkas tanpa penjelasan karena tugas penggantian sudah selesai",
+        "score": 1,
+        "rationale": "Tidak peduli pada kelancaran kerja rekan."
+      }
+    ],
+    "explanation": "Serah terima yang rapi menjaga kesinambungan kerja dan kepercayaan antarrekan. Menyiapkan catatan dan menjelaskannya langsung mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0092",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Rapat rutin mingguan di bidang Anda selalu dimulai tanpa agenda tertulis dan sering berlangsung lebih dari dua jam tanpa keputusan yang jelas. Banyak rekan mengeluh di belakang, tetapi tidak ada yang mengusulkan perbaikan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyiapkan sendiri catatan poin yang ingin Anda bahas agar bagian Anda dalam rapat tetap ringkas",
+        "score": 4,
+        "rationale": "Memperbaiki kontribusi pribadi, tetapi tidak memperbaiki rapat secara keseluruhan."
+      },
+      {
+        "key": "B",
+        "text": "Mencari alasan untuk tidak menghadiri rapat",
+        "score": 1,
+        "rationale": "Menghindar dari forum koordinasi tim."
+      },
+      {
+        "key": "C",
+        "text": "Mengirim pesan kepada seluruh peserta di grup bidang yang menjelaskan bahwa rapat selama ini membuang waktu, disertai daftar hal yang menurut Anda harus diubah oleh pemimpin rapat mulai minggu depan",
+        "score": 2,
+        "rationale": "Usulannya ada, tetapi cara menyampaikannya mempermalukan pemimpin rapat."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan kepada pemimpin rapat agar agenda dan waktu dikirim sehari sebelumnya, dan menawarkan diri membantu menyiapkannya",
+        "score": 5,
+        "rationale": "Memberi solusi konkret sekaligus mau ikut mengerjakannya."
+      },
+      {
+        "key": "E",
+        "text": "Ikut mengeluh bersama rekan-rekan agar keluhan itu sampai juga ke pemimpin rapat",
+        "score": 3,
+        "rationale": "Berharap ada perubahan, tetapi melalui jalur yang tidak langsung."
+      }
+    ],
+    "explanation": "Rapat yang efektif adalah sarana jejaring kerja tim. Mengusulkan perbaikan secara santun kepada pemimpin rapat dan menawarkan bantuan mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0093",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dalam rapat persiapan kegiatan, pembahasan berulang kali melebar ke urusan lain yang tidak ada di agenda. Anda hanya peserta, dan waktu rapat tinggal setengah jam padahal tiga keputusan penting belum dibahas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut membahas topik yang melebar karena topik itu juga menyangkut pekerjaan Anda dan jarang ada kesempatan membicarakannya bersama pejabat dari bidang lain secara langsung",
+        "score": 2,
+        "rationale": "Memanfaatkan kesempatan untuk kepentingan sendiri dan memperparah rapat yang melebar."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan kepada pemimpin rapat lewat pesan singkat bahwa waktu hampir habis",
+        "score": 4,
+        "rationale": "Halus dan membantu, tetapi tergantung apakah pesan itu dibaca saat rapat."
+      },
+      {
+        "key": "C",
+        "text": "Dengan sopan mengingatkan bahwa masih ada tiga keputusan penting dan mengusulkan topik lain dibahas di kesempatan berikutnya",
+        "score": 5,
+        "rationale": "Menjaga fokus rapat dengan cara santun tanpa mengambil alih kepemimpinan."
+      },
+      {
+        "key": "D",
+        "text": "Keluar lebih dulu dari rapat karena merasa rapat tidak bermanfaat",
+        "score": 1,
+        "rationale": "Meninggalkan tanggung jawab sebagai peserta."
+      },
+      {
+        "key": "E",
+        "text": "Diam saja dan berharap pemimpin rapat menyadari sendiri waktunya hampir habis",
+        "score": 3,
+        "rationale": "Sopan, tetapi pasif ketika rapat jelas tidak efektif."
+      }
+    ],
+    "explanation": "Peserta rapat juga bertanggung jawab atas efektivitasnya. Mengingatkan agenda secara santun mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0094",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Sudah tiga kali rapat koordinasi antarbidang menghasilkan keputusan yang sama tentang penyatuan basis data, tetapi tidak pernah dijalankan karena tiap bidang menunggu bidang lain bergerak lebih dulu. Anda perwakilan bidang Anda pada rapat berikutnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan dalam rapat bahwa kegagalan tiga kali berturut-turut terjadi karena bidang-bidang tertentu tidak serius, sambil menyebut contoh keterlambatan masing-masing bidang yang Anda catat sejak rapat pertama",
+        "score": 2,
+        "rationale": "Mengungkap masalah, tetapi menyalahkan pihak lain di forum dan memicu sikap defensif."
+      },
+      {
+        "key": "B",
+        "text": "Menunggu bidang lain mengambil inisiatif karena basis data bukan hanya urusan bidang Anda",
+        "score": 3,
+        "rationale": "Wajar, tetapi justru melanjutkan pola saling menunggu."
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan agar setiap keputusan diberi penanggung jawab dan tenggat, sambil menyatakan bidang Anda siap memulai lebih dulu",
+        "score": 5,
+        "rationale": "Mengubah keputusan menjadi tindakan dan memberi contoh."
+      },
+      {
+        "key": "D",
+        "text": "Tidak hadir dan mengirim staf lain karena rapat itu dianggap tidak menghasilkan apa-apa",
+        "score": 1,
+        "rationale": "Melepas tanggung jawab dan melemahkan koordinasi."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan agar hasil rapat dilaporkan kepada pimpinan supaya ada pemantauan pelaksanaannya",
+        "score": 4,
+        "rationale": "Mendorong akuntabilitas, tetapi belum menjawab siapa mengerjakan apa."
+      }
+    ],
+    "explanation": "Keputusan rapat baru berarti jika ada pembagian tugas yang jelas. Mengusulkan penanggung jawab, tenggat, dan memulai dari bidang sendiri mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0095",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Setiap minggu Anda menerima lebih dari sepuluh undangan rapat dari berbagai bidang dan instansi. Sebagian rapat tidak berkaitan langsung dengan tugas Anda, dan pekerjaan utama Anda mulai tertinggal. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghadiri semua rapat dan menyelesaikan pekerjaan utama dengan lembur setiap hari",
+        "score": 3,
+        "rationale": "Loyal pada koordinasi, tetapi tidak berkelanjutan dan pekerjaan utama tetap berisiko."
+      },
+      {
+        "key": "B",
+        "text": "Memilah undangan bersama atasan, menghadiri yang relevan, dan meminta notula untuk rapat yang diwakilkan",
+        "score": 5,
+        "rationale": "Menjaga keseimbangan antara koordinasi dan tugas utama melalui kesepakatan dengan atasan."
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan undangan rapat dari bidang dan instansi lain agar bisa fokus pada pekerjaan sendiri tanpa memberi kabar kepada pengundang",
+        "score": 1,
+        "rationale": "Memutus hubungan koordinasi dan tidak menghargai pengundang."
+      },
+      {
+        "key": "D",
+        "text": "Hanya menghadiri rapat yang dipimpin pejabat",
+        "score": 2,
+        "rationale": "Memilih berdasarkan jabatan pengundang, bukan relevansi substansi."
+      },
+      {
+        "key": "E",
+        "text": "Menghadiri semua rapat tetapi membawa pekerjaan untuk dikerjakan saat pembahasan tidak menyangkut Anda",
+        "score": 4,
+        "rationale": "Tetap hadir, tetapi tidak sepenuhnya menyimak sehingga kontribusinya berkurang."
+      }
+    ],
+    "explanation": "Jejaring kerja yang sehat tetap memperhatikan prioritas. Memilah undangan bersama atasan dan tetap mengikuti hasil rapat yang relevan mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0096",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang wartawan media lokal menghubungi Anda untuk meminta konfirmasi data jumlah penerima program beasiswa daerah tahun ini. Data tersebut sudah dipublikasikan resmi di laman dinas, tetapi Anda bukan juru bicara dinas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan angka perkiraan dari ingatan Anda supaya wartawan tidak perlu menunggu",
+        "score": 1,
+        "rationale": "Berisiko menyebarkan informasi keliru kepada publik."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan panjang lebar latar belakang program dan kendalanya menurut pendapat pribadi Anda",
+        "score": 2,
+        "rationale": "Terbuka, tetapi menyampaikan pandangan pribadi atas nama dinas di luar kewenangan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta wartawan itu menghubungi bagian humas dinas",
+        "score": 4,
+        "rationale": "Sesuai kewenangan, tetapi kurang membantu padahal datanya sudah terbuka untuk umum."
+      },
+      {
+        "key": "D",
+        "text": "Menolak memberi keterangan apa pun karena bukan wewenang Anda",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi menutup hubungan baik dengan media untuk informasi yang sebenarnya publik."
+      },
+      {
+        "key": "E",
+        "text": "Menunjukkan tautan data resmi tersebut dan menghubungkannya dengan pejabat humas bila ia butuh keterangan lebih lanjut",
+        "score": 5,
+        "rationale": "Membantu media dengan informasi resmi sambil menghormati kewenangan juru bicara."
+      }
+    ],
+    "explanation": "Hubungan dengan media dibina dengan memberi informasi yang benar melalui jalur yang tepat. Menunjukkan sumber resmi dan menghubungkan dengan pejabat berwenang mencerminkan nilai Berorientasi Pelayanan dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0097",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Sebuah media daring memuat berita bahwa anggaran program pelatihan kerja dinas Anda tidak terserap, padahal yang terjadi adalah penjadwalan ulang ke triwulan berikutnya sesuai persetujuan. Berita itu mulai ramai dibagikan. Anda pengelola program tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan kepada atasan bahwa berita itu keliru dan menunggu arahan berikutnya",
+        "score": 4,
+        "rationale": "Tertib, tetapi belum menyiapkan bahan yang dibutuhkan untuk klarifikasi."
+      },
+      {
+        "key": "B",
+        "text": "Menelepon wartawan penulis berita itu secara pribadi dan meminta beritanya segera diturunkan",
+        "score": 3,
+        "rationale": "Ingin cepat meluruskan, tetapi melalui jalur pribadi dan terkesan menekan media."
+      },
+      {
+        "key": "C",
+        "text": "Menulis bantahan di akun media sosial pribadi Anda disertai komentar bahwa media tersebut tidak profesional dan sengaja menyudutkan pemerintah daerah",
+        "score": 1,
+        "rationale": "Menyerang media secara terbuka dan berbicara atas nama instansi tanpa kewenangan."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena berita akan dilupakan orang dalam beberapa hari",
+        "score": 2,
+        "rationale": "Pasif sehingga informasi keliru tetap beredar di masyarakat."
+      },
+      {
+        "key": "E",
+        "text": "Menyiapkan data dan dokumen penjadwalan ulang untuk humas, lalu mendorong penyampaian klarifikasi atau hak jawab kepada media tersebut",
+        "score": 5,
+        "rationale": "Meluruskan informasi lewat jalur resmi dan tetap menjaga hubungan dengan media."
+      }
+    ],
+    "explanation": "Menjaga jejaring dengan media berarti meluruskan informasi melalui mekanisme resmi tanpa permusuhan. Menyiapkan data bagi humas dan mendorong hak jawab mencerminkan nilai Kolaboratif dan Loyal (menjaga nama baik instansi).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0098",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang dosen dari perguruan tinggi negeri di daerah Anda menawarkan kerja sama kajian tentang efektivitas layanan perpustakaan keliling yang dikelola unit Anda. Atasan meminta Anda menindaklanjuti. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa unit Anda bersedia jika kajian tidak menyita waktu pegawai",
+        "score": 2,
+        "rationale": "Menerima setengah hati sehingga kerja sama tidak berkembang."
+      },
+      {
+        "key": "B",
+        "text": "Menemui dosen itu untuk menyepakati tujuan, data, dan peran",
+        "score": 5,
+        "rationale": "Membuka kerja sama dengan kesepahaman yang jelas sejak awal."
+      },
+      {
+        "key": "C",
+        "text": "Menolak secara halus karena khawatir hasil kajian akan menunjukkan kekurangan unit Anda",
+        "score": 1,
+        "rationale": "Menutup diri dari evaluasi dan peluang perbaikan."
+      },
+      {
+        "key": "D",
+        "text": "Mengirim semua data layanan yang ada kepada dosen tersebut agar kajian bisa segera dimulai",
+        "score": 4,
+        "rationale": "Responsif, tetapi tanpa kesepakatan ruang lingkup dan tata kelola data."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu surat permohonan resmi dari kampus sebelum membicarakan apa pun dengan dosen tersebut",
+        "score": 3,
+        "rationale": "Tertib administrasi, tetapi memperlambat kerja sama yang sudah didukung atasan."
+      }
+    ],
+    "explanation": "Jejaring dengan akademisi memberi nilai tambah bagi layanan publik. Menemui dosen untuk menyusun ruang lingkup dan pembagian peran mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0099",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang dosen mengundang Anda menjadi pembicara tamu di kelasnya untuk berbagi pengalaman mengelola program bantuan pangan di daerah. Jadwalnya di luar jam kerja dan atasan mengizinkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan dosen mengundang pejabat yang lebih senior",
+        "score": 3,
+        "rationale": "Rendah hati, tetapi melewatkan kesempatan berbagi yang sudah diizinkan."
+      },
+      {
+        "key": "B",
+        "text": "Menerima undangan dan memakai bahan paparan resmi dinas yang sudah ada",
+        "score": 4,
+        "rationale": "Bersedia berbagi, tetapi kurang menyesuaikan materi dengan kebutuhan mahasiswa."
+      },
+      {
+        "key": "C",
+        "text": "Menerima undangan dan menceritakan secara terbuka semua kasus penerima bantuan bermasalah yang pernah Anda tangani, termasuk nama desa dan nama warganya, supaya ceritanya lebih hidup",
+        "score": 2,
+        "rationale": "Bersedia berbagi, tetapi membuka data pribadi warga."
+      },
+      {
+        "key": "D",
+        "text": "Menerima undangan dan menyiapkan materi pengalaman lapangan dengan memilah data yang boleh disampaikan ke publik",
+        "score": 5,
+        "rationale": "Berbagi pengetahuan sambil menjaga kerahasiaan data."
+      },
+      {
+        "key": "E",
+        "text": "Menolak karena kegiatan di luar jam kerja tidak memberi tambahan penghasilan",
+        "score": 1,
+        "rationale": "Mengutamakan imbalan pribadi di atas kesempatan berbagi."
+      }
+    ],
+    "explanation": "Berbagi pengetahuan dengan dunia akademik memperluas jejaring dan membantu orang lain belajar. Menerima dan menyiapkan materi sesuai informasi yang boleh dibagikan mencerminkan nilai Kompeten dan Kolaboratif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0100",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dinas Anda akan merenovasi taman kota. Perwakilan komunitas penyandang disabilitas meminta dilibatkan dalam perencanaan karena taman sebelumnya sulit diakses kursi roda. Desain sudah hampir final. Apa yang Anda lakukan sebagai anggota tim perencana?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meyakinkan mereka bahwa konsultan perencana sudah memperhitungkan semua standar aksesibilitas sehingga pelibatan tambahan tidak diperlukan lagi pada tahap ini",
+        "score": 2,
+        "rationale": "Menenangkan, tetapi menolak partisipasi dengan alasan yang belum dipastikan."
+      },
+      {
+        "key": "B",
+        "text": "Meminta komunitas itu mengirim masukan tertulis untuk dipertimbangkan tim",
+        "score": 4,
+        "rationale": "Menerima masukan, tetapi tanpa dialog untuk memahami kebutuhan secara langsung."
+      },
+      {
+        "key": "C",
+        "text": "Tidak menanggapi permintaan itu karena perencanaan adalah wewenang dinas",
+        "score": 1,
+        "rationale": "Menutup diri terhadap kelompok pengguna yang paling terdampak."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan bahwa desain sudah hampir final dan masukan mereka akan dipakai untuk renovasi taman berikutnya",
+        "score": 3,
+        "rationale": "Sopan, tetapi menunda keterlibatan yang relevan untuk proyek saat ini."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan agar tim mengundang komunitas itu meninjau desain dan memasukkan masukan mereka sebelum desain ditetapkan",
+        "score": 5,
+        "rationale": "Membuka partisipasi pada saat masukan masih bisa dipakai."
+      }
+    ],
+    "explanation": "Jejaring dengan komunitas pengguna memperkuat kualitas kebijakan. Mengundang mereka meninjau desain sebelum final mencerminkan nilai Kolaboratif dan asas partisipatif dalam pelayanan publik.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0101",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Sebuah komunitas pegiat data terbuka mengunggah ulasan di media sosial bahwa banyak tabel di portal data dinas Anda tidak diperbarui dan formatnya sulit diolah. Ulasan itu cukup tajam tetapi disertai contoh yang benar. Anda pengelola portal tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan unggahan itu ke platform sebagai konten yang merugikan instansi",
+        "score": 1,
+        "rationale": "Membungkam kritik yang benar dan merusak hubungan dengan publik."
+      },
+      {
+        "key": "B",
+        "text": "Menunggu arahan atasan sebelum melakukan apa pun karena ulasan itu sudah dilihat banyak orang",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi menunda perbaikan yang sebenarnya dalam wewenang Anda."
+      },
+      {
+        "key": "C",
+        "text": "Menghubungi komunitas itu untuk berterima kasih, menyampaikan rencana perbaikan, dan mengajak mereka memberi masukan teknis",
+        "score": 5,
+        "rationale": "Mengubah kritik menjadi kerja sama yang memperbaiki layanan."
+      },
+      {
+        "key": "D",
+        "text": "Memperbaiki tabel yang mereka sebutkan secepatnya",
+        "score": 4,
+        "rationale": "Menindaklanjuti kritik secara nyata, tetapi tidak membangun hubungan dengan komunitas tersebut."
+      },
+      {
+        "key": "E",
+        "text": "Menanggapi di kolom komentar bahwa pembaruan data bergantung pada kiriman bidang lain sehingga keterlambatan bukan sepenuhnya kesalahan pengelola portal",
+        "score": 2,
+        "rationale": "Menjelaskan kendala, tetapi terkesan membela diri dan melempar kesalahan."
+      }
+    ],
+    "explanation": "Kritik dari komunitas adalah peluang membangun jejaring yang memperbaiki layanan. Mengakui, berterima kasih, dan mengajak komunitas berdiskusi mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0102",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dalam diskusi tim, seorang rekan selalu berbicara paling lama dan memotong pendapat orang lain. Anggota yang lebih muda mulai enggan menyampaikan ide. Anda bukan ketua tim, tetapi cukup dekat dengan rekan tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memaklumi karena rekan itu memang paling berpengalaman dan pendapatnya sering benar",
+        "score": 2,
+        "rationale": "Menghormati pengalaman, tetapi membiarkan anggota lain kehilangan kesempatan berkontribusi."
+      },
+      {
+        "key": "B",
+        "text": "Mengajak anggota yang lebih muda membicarakan sikap rekan itu di luar rapat agar mereka tidak merasa sendirian",
+        "score": 1,
+        "rationale": "Membentuk kubu dan menggunjingkan rekan."
+      },
+      {
+        "key": "C",
+        "text": "Berbicara empat mata dengannya secara bersahabat",
+        "score": 5,
+        "rationale": "Menyampaikan masalah langsung kepada orangnya tanpa mempermalukan."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan kepada ketua tim agar setiap anggota mendapat giliran berbicara dalam diskusi",
+        "score": 4,
+        "rationale": "Memperbaiki proses diskusi, tetapi tidak menyentuh perilaku rekan secara langsung."
+      },
+      {
+        "key": "E",
+        "text": "Setiap kali rekan itu memotong, Anda menyela dan mempersilakan anggota yang dipotong melanjutkan",
+        "score": 3,
+        "rationale": "Membela anggota lain, tetapi berpotensi menimbulkan ketegangan di forum."
+      }
+    ],
+    "explanation": "Menjaga tim tetap terbuka bagi semua anggota bagian dari jejaring kerja. Berbicara empat mata kepada rekan yang dominan dengan cara bersahabat mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0103",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang rekan yang paling sering turun ke lapangan hampir tidak pernah berbicara dalam rapat perencanaan, padahal pengetahuannya tentang kondisi desa sangat dibutuhkan. Anda memimpin rapat berikutnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkannya karena setiap orang punya gaya bekerja masing-masing",
+        "score": 2,
+        "rationale": "Menghormati perbedaan, tetapi melewatkan pengetahuan penting bagi tim."
+      },
+      {
+        "key": "B",
+        "text": "Menanyakan langsung pendapatnya saat rapat tentang kondisi lapangan",
+        "score": 4,
+        "rationale": "Memberi kesempatan, tetapi bisa membuatnya canggung jika tanpa persiapan."
+      },
+      {
+        "key": "C",
+        "text": "Memintanya sebelum rapat untuk menyiapkan gambaran singkat kondisi lapangan dan memberinya waktu khusus untuk menyampaikannya",
+        "score": 5,
+        "rationale": "Membuka ruang kontribusi dengan cara yang membuat rekan pendiam siap dan nyaman."
+      },
+      {
+        "key": "D",
+        "text": "Menanyakan informasi lapangan kepadanya secara pribadi lalu Anda sendiri yang menyampaikannya dalam rapat",
+        "score": 3,
+        "rationale": "Informasi tersampaikan, tetapi rekan tidak mendapat pengakuan atas kontribusinya."
+      },
+      {
+        "key": "E",
+        "text": "Menegurnya di depan peserta rapat karena dianggap kurang aktif dan tidak berkontribusi bagi tim selama ini",
+        "score": 1,
+        "rationale": "Mempermalukan rekan dan membuatnya semakin menarik diri."
+      }
+    ],
+    "explanation": "Menggali kontribusi anggota yang pasif adalah bagian dari kepemimpinan jejaring. Memberi ruang secara khusus dan menyiapkannya lebih dulu mencerminkan nilai Kolaboratif (memberi kesempatan berbagai pihak berkontribusi).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0104",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Setelah rapat tim, seorang rekan menyampaikan secara pribadi bahwa Anda terlalu banyak berbicara dalam rapat sehingga anggota lain sulit menyampaikan pendapat. Selama ini Anda merasa hanya bersemangat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanyakan kepada anggota lain apakah mereka setuju dengan pendapat rekan tersebut sebelum memutuskan apakah Anda perlu berubah",
+        "score": 2,
+        "rationale": "Mencari pembenaran dan berpotensi membuat rekan pemberi masukan tidak nyaman."
+      },
+      {
+        "key": "B",
+        "text": "Berterima kasih dan berjanji akan lebih berhati-hati tanpa menanyakan lebih lanjut",
+        "score": 4,
+        "rationale": "Menerima masukan, tetapi kurang memahami perilaku mana yang perlu diubah."
+      },
+      {
+        "key": "C",
+        "text": "Berterima kasih, menanyakan contoh kejadiannya, lalu memberi ruang lebih banyak kepada anggota lain pada rapat berikutnya",
+        "score": 5,
+        "rationale": "Terbuka terhadap masukan dan langsung memperbaiki sikap."
+      },
+      {
+        "key": "D",
+        "text": "Menganggap masukan itu sebagai rasa iri dan tidak mengubah apa pun",
+        "score": 1,
+        "rationale": "Menolak umpan balik dan merusak hubungan dengan rekan."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bahwa Anda banyak berbicara karena anggota lain cenderung diam dan rapat perlu tetap berjalan, tetapi Anda akan mencoba menahan diri",
+        "score": 3,
+        "rationale": "Ada niat memperbaiki, tetapi diawali pembelaan diri."
+      }
+    ],
+    "explanation": "Membina hubungan kerja termasuk menerima umpan balik tentang diri sendiri. Berterima kasih, menanyakan contohnya, dan mengubah perilaku mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0105",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang pegawai baru di tim Anda sangat pendiam. Ia tidak pernah bertanya meskipun tampak kebingungan, dan laporan pertamanya ternyata disusun dengan format yang keliru sehingga harus diulang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan dalam rapat tim bahwa pegawai baru sebaiknya lebih aktif bertanya agar kesalahan format seperti laporan minggu ini tidak terulang lagi di kemudian hari",
+        "score": 2,
+        "rationale": "Pesannya benar, tetapi menyindir di depan umum dan membuatnya malu."
+      },
+      {
+        "key": "B",
+        "text": "Mengajaknya berbicara santai, menunjukkan bagian yang perlu diperbaiki, dan menyampaikan bahwa ia boleh bertanya kapan saja",
+        "score": 5,
+        "rationale": "Membantu memperbaiki pekerjaan sekaligus membangun rasa aman untuk bertanya."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkannya belajar dari kesalahan sendiri karena semua pegawai baru juga mengalaminya",
+        "score": 1,
+        "rationale": "Tidak peduli pada rekan yang jelas membutuhkan bantuan."
+      },
+      {
+        "key": "D",
+        "text": "Memperbaiki sendiri laporannya agar tidak terlambat dikumpulkan",
+        "score": 3,
+        "rationale": "Menyelamatkan tenggat, tetapi ia tidak belajar dari kesalahannya."
+      },
+      {
+        "key": "E",
+        "text": "Mengirimkan contoh laporan dengan format yang benar kepadanya",
+        "score": 4,
+        "rationale": "Membantu, tetapi tidak menyentuh kebiasaannya yang enggan bertanya."
+      }
+    ],
+    "explanation": "Membina hubungan dengan rekan baru berarti menciptakan rasa aman untuk bertanya. Mendekatinya secara pribadi dan menawarkan bantuan mencerminkan nilai Harmonis dan Kompeten.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0106",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dalam satu bulan, pemerintah provinsi dua kali meminta data yang sama dari dinas kabupaten tempat Anda bekerja, tetapi melalui dua bidang berbeda dan dengan format berbeda. Rekan-rekan mulai menggerutu karena merasa pekerjaannya diulang-ulang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut menggerutu dan menunda permintaan kedua sampai ditagih",
+        "score": 1,
+        "rationale": "Menghambat koordinasi antartingkat pemerintahan."
+      },
+      {
+        "key": "B",
+        "text": "Memenuhi kedua permintaan tanpa berkata apa-apa",
+        "score": 2,
+        "rationale": "Patuh, tetapi masalah duplikasi terus berulang."
+      },
+      {
+        "key": "C",
+        "text": "Menghubungi bidang kedua dan menanyakan apakah mereka bisa mengambil data dari bidang pertama saja",
+        "score": 3,
+        "rationale": "Mencoba efisien, tetapi bisa terkesan menolak permintaan yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Mengirim data yang sama kepada bidang kedua dengan keterangan bahwa data itu sudah pernah dikirim ke bidang lain di provinsi",
+        "score": 4,
+        "rationale": "Efisien dan transparan, tetapi belum menjawab format yang diminta."
+      },
+      {
+        "key": "E",
+        "text": "Memenuhi kedua permintaan dan menyampaikan kepada kedua bidang di provinsi usulan agar permintaan data itu disatukan",
+        "score": 5,
+        "rationale": "Tetap melayani sekaligus mendorong perbaikan koordinasi."
+      }
+    ],
+    "explanation": "Hubungan kerja provinsi dan kabupaten diperbaiki dengan komunikasi yang membangun. Memenuhi permintaan sambil menyampaikan usulan penyatuan permintaan data mencerminkan nilai Kolaboratif dan Berorientasi Pelayanan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0107",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Sebuah kementerian meluncurkan program pendampingan petani di kabupaten Anda. Sasaran dan lokasinya ternyata hampir sama dengan program daerah yang sudah berjalan dan Anda kelola. Pendamping dari kementerian belum pernah berkoordinasi dengan dinas Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghubungi pendamping dari kementerian untuk memetakan sasaran bersama dan menyepakati pembagian lokasi atau peran",
+        "score": 5,
+        "rationale": "Mengambil inisiatif koordinasi untuk mencegah pemborosan dan kebingungan petani."
+      },
+      {
+        "key": "B",
+        "text": "Melanjutkan program daerah seperti biasa karena program kementerian bukan urusan dinas",
+        "score": 2,
+        "rationale": "Mengabaikan potensi pemborosan dan kebingungan sasaran."
+      },
+      {
+        "key": "C",
+        "text": "Menghentikan sementara program daerah di lokasi yang sama agar tidak terjadi duplikasi",
+        "score": 3,
+        "rationale": "Menghindari tumpang tindih, tetapi sepihak dan merugikan petani yang sedang didampingi."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada para petani bahwa program kementerian kurang tepat dan sebaiknya mereka cukup mengikuti program daerah saja agar pendampingannya tidak membingungkan",
+        "score": 1,
+        "rationale": "Bersaing secara tidak sehat dan merusak hubungan pusat dan daerah."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan tumpang tindih itu kepada atasan agar dikoordinasikan secara resmi dengan kementerian",
+        "score": 4,
+        "rationale": "Benar secara jalur, tetapi belum memanfaatkan peluang koordinasi teknis yang ada di tangan Anda."
+      }
+    ],
+    "explanation": "Program pusat dan daerah yang tumpang tindih harus dipadukan agar anggaran efektif. Mengajak pendamping pusat menyelaraskan sasaran dan pembagian peran mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0108",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dinas Anda akan menggelar pameran di gedung pertemuan pekan depan. Anda mendengar akan ada pemeliharaan jaringan listrik oleh perusahaan listrik negara di kawasan itu pada hari yang sama. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyewa genset sebagai cadangan tanpa memastikan jadwal pemeliharaan",
+        "score": 4,
+        "rationale": "Antisipatif, tetapi bisa memboroskan anggaran jika informasinya keliru."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan kabar tersebut kepada ketua panitia dan menunggu keputusannya",
+        "score": 3,
+        "rationale": "Menyampaikan informasi, tetapi tanpa upaya memastikan kebenarannya."
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan kabar itu karena belum tentu benar",
+        "score": 1,
+        "rationale": "Tidak peduli terhadap risiko yang mengganggu kegiatan bersama."
+      },
+      {
+        "key": "D",
+        "text": "Menghubungi kantor perusahaan listrik setempat untuk memastikan jadwalnya dan membahas kemungkinan penyesuaian atau cadangan daya",
+        "score": 5,
+        "rationale": "Proaktif memastikan informasi dan berkoordinasi langsung dengan pihak terkait."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu pengumuman resmi pemadaman sebelum melakukan apa pun",
+        "score": 2,
+        "rationale": "Reaktif sehingga waktu persiapan menyempit."
+      }
+    ],
+    "explanation": "Koordinasi dengan BUMN penyedia layanan mencegah gangguan kegiatan. Menghubungi pihak terkait untuk memastikan jadwal mencerminkan nilai Kolaboratif dan proaktif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0109",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dinas Anda bekerja sama dengan bank milik negara dalam penyaluran kredit usaha bagi pelaku UMKM binaan. Pihak bank meminta dinas mengirim seluruh data UMKM binaan termasuk nomor induk kependudukan dan nomor telepon pemiliknya, padahal belum ada perjanjian berbagi data. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim data lengkap karena bank adalah lembaga milik negara dan tujuannya untuk membantu UMKM",
+        "score": 2,
+        "rationale": "Niat membantu, tetapi melanggar mekanisme berbagi data pribadi."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan data yang tidak bersifat pribadi lebih dulu, lalu mengusulkan perjanjian berbagi data dan persetujuan pelaku UMKM untuk data pribadinya",
+        "score": 5,
+        "rationale": "Kerja sama tetap berjalan tanpa melanggar perlindungan data pribadi."
+      },
+      {
+        "key": "C",
+        "text": "Menolak permintaan data pribadi sampai ada perjanjian, tanpa menawarkan data lain",
+        "score": 4,
+        "rationale": "Patuh aturan, tetapi kurang mencari jalan agar kerja sama tetap bergerak."
+      },
+      {
+        "key": "D",
+        "text": "Meminta pelaku UMKM menyerahkan sendiri data mereka ke bank",
+        "score": 3,
+        "rationale": "Menghindari risiko, tetapi melepas peran dinas sebagai pendamping program."
+      },
+      {
+        "key": "E",
+        "text": "Mengirim data lengkap melalui pesan pribadi kepada pegawai bank yang Anda kenal agar prosesnya cepat dan tidak perlu melewati prosedur surat-menyurat yang biasanya memakan waktu lama",
+        "score": 1,
+        "rationale": "Melanggar tata kelola data dan memakai jalur pribadi untuk urusan dinas."
+      }
+    ],
+    "explanation": "Berbagi data dengan mitra harus sesuai mekanisme yang sah. Menawarkan data yang boleh dibagikan sambil menyiapkan perjanjian dan persetujuan pemilik data mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0110",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Kabupaten Anda dan dua kabupaten tetangga sepakat membangun tempat pengolahan sampah regional. Dalam rapat teknis, pembagian biaya operasional menjadi alot karena tiap daerah merasa menyumbang sampah lebih sedikit. Anda mewakili kabupaten Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bersikeras agar kabupaten Anda membayar paling sedikit dengan menunjukkan data internal daerah Anda sendiri",
+        "score": 2,
+        "rationale": "Membela kepentingan daerah, tetapi memakai data sepihak sehingga perundingan makin alot."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan pembagian biaya sama rata untuk tahun pertama sambil mengumpulkan data volume sampah",
+        "score": 4,
+        "rationale": "Menjaga kemajuan, tetapi belum tentu adil bagi semua pihak."
+      },
+      {
+        "key": "C",
+        "text": "Meminta rapat ditunda sampai masing-masing daerah melapor kepada pimpinannya",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi memperlambat kesepakatan tanpa menawarkan jalan keluar."
+      },
+      {
+        "key": "D",
+        "text": "Mengancam menarik diri dari kerja sama apabila pembagian biaya tidak menguntungkan kabupaten Anda",
+        "score": 1,
+        "rationale": "Merusak kepercayaan antardaerah."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan pembagian biaya berdasarkan data volume sampah yang diukur bersama dan disepakati semua daerah",
+        "score": 5,
+        "rationale": "Menawarkan dasar objektif yang adil dan menjaga kerja sama tetap berjalan."
+      }
+    ],
+    "explanation": "Kerja sama antardaerah memerlukan dasar objektif agar adil bagi semua. Mengusulkan perhitungan berdasarkan data timbulan sampah yang disepakati mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0111",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda staf kecamatan yang ditugasi merekap data pengungsi musiman di beberapa desa. Seorang kepala desa enggan memberikan datanya dan mengatakan bahwa desanya sudah terlalu sering didata tanpa ada hasilnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat desa itu sebagai tidak ada pengungsi supaya rekap cepat selesai",
+        "score": 1,
+        "rationale": "Memalsukan data dan merugikan warga."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan dasar penugasan dan manfaat pendataan bagi bantuan desa",
+        "score": 4,
+        "rationale": "Memberi alasan yang benar, tetapi belum menanggapi kekecewaan kepala desa."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan kepada camat bahwa kepala desa tersebut tidak kooperatif dan meminta camat memberi teguran tertulis agar pendataan di desa itu bisa segera diselesaikan sesuai jadwal kecamatan",
+        "score": 2,
+        "rationale": "Langsung menekan lewat atasan tanpa dialog."
+      },
+      {
+        "key": "D",
+        "text": "Mengumpulkan data dari kader posyandu desa tersebut tanpa melibatkan kepala desa",
+        "score": 3,
+        "rationale": "Data diperoleh, tetapi melangkahi pemerintah desa dan merusak hubungan."
+      },
+      {
+        "key": "E",
+        "text": "Mendengarkan keluhannya, menjelaskan kegunaan data kali ini, dan berjanji menyampaikan hasil rekapnya kembali ke desa",
+        "score": 5,
+        "rationale": "Membangun kepercayaan dengan mendengar dan memberi umpan balik."
+      }
+    ],
+    "explanation": "Membina hubungan dengan pemerintah desa memerlukan dialog yang menghargai keluhan mereka. Menjelaskan manfaat dan berjanji menyampaikan hasil mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0112",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda bergabung dalam grup pesan koordinasi lintas instansi untuk penanganan stunting. Pertanyaan teknis yang Anda kirim ke grup dua hari lalu belum dijawab siapa pun. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim ulang pertanyaan di grup dengan menandai admin grup",
+        "score": 4,
+        "rationale": "Gigih, tetapi masih bergantung pada respons grup yang ramai."
+      },
+      {
+        "key": "B",
+        "text": "Menunggu rapat koordinasi berikutnya untuk menanyakannya secara langsung",
+        "score": 3,
+        "rationale": "Sabar, tetapi jawaban yang dibutuhkan tertunda lama."
+      },
+      {
+        "key": "C",
+        "text": "Menyimpulkan sendiri jawabannya dari pengalaman tahun lalu",
+        "score": 2,
+        "rationale": "Mandiri, tetapi berisiko keliru karena tidak dikonfirmasi."
+      },
+      {
+        "key": "D",
+        "text": "Keluar dari grup karena dianggap tidak bermanfaat",
+        "score": 1,
+        "rationale": "Memutus jalur koordinasi lintas instansi."
+      },
+      {
+        "key": "E",
+        "text": "Mencari tahu siapa penanggung jawab teknisnya dan menghubunginya langsung dengan sopan",
+        "score": 5,
+        "rationale": "Proaktif menembus kebuntuan dengan menghubungi orang yang tepat."
+      }
+    ],
+    "explanation": "Jejaring yang efektif perlu inisiatif menghubungi orang yang tepat. Mencari penanggung jawab teknis dan menghubunginya langsung mencerminkan nilai Kolaboratif dan proaktif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0113",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda membutuhkan data kunjungan wisatawan dari dinas lain untuk menyusun kajian. Seorang kenalan di dinas tersebut menawarkan diri mengirimkan berkas mentahnya langsung lewat pesan pribadi, tanpa perlu surat permintaan resmi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima berkasnya untuk dipakai sementara sambil menyusul surat resmi kemudian",
+        "score": 3,
+        "rationale": "Ada niat tertib, tetapi data sudah dipakai sebelum ada izin resmi."
+      },
+      {
+        "key": "B",
+        "text": "Mengirim surat permintaan resmi tanpa menanggapi tawaran kenalan tersebut",
+        "score": 4,
+        "rationale": "Tertib, tetapi melewatkan kesempatan menjaga hubungan baik dengan kenalan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima dan memakai berkas itu karena sesama instansi pemerintah daerah",
+        "score": 2,
+        "rationale": "Mengabaikan mekanisme berbagi data antarinstansi."
+      },
+      {
+        "key": "D",
+        "text": "Berterima kasih, lalu meminta petunjuknya tentang prosedur permintaan resmi agar data bisa dipakai dan dirujuk dengan sah",
+        "score": 5,
+        "rationale": "Memanfaatkan relasi untuk memperlancar jalur resmi, bukan melewatinya."
+      },
+      {
+        "key": "E",
+        "text": "Menerima berkas itu dan meminta kenalan Anda tidak memberitahu atasannya",
+        "score": 1,
+        "rationale": "Menyembunyikan pertukaran data dan menempatkan kenalan dalam posisi berisiko."
+      }
+    ],
+    "explanation": "Jejaring pribadi sebaiknya mempermudah koordinasi, bukan mengganti mekanisme resmi berbagi data. Berterima kasih sambil tetap memakai jalur resmi mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0114",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dalam rapat tim, seorang pegawai muda menyebut cara kerja rekan-rekan senior sudah kuno dan lambat di depan semua peserta. Para senior tampak tersinggung, dan suasana rapat menjadi tegang. Anda memimpin rapat tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan mereka berdebat sampai tuntas karena perbedaan pendapat itu wajar",
+        "score": 1,
+        "rationale": "Lepas tangan saat rapat menjadi tidak kondusif."
+      },
+      {
+        "key": "B",
+        "text": "Menengahi dengan menegaskan pentingnya saling menghargai, lalu memintanya menyampaikan usulan perbaikan yang konkret",
+        "score": 5,
+        "rationale": "Meredakan ketegangan dan mengubah kritik menjadi gagasan yang bisa dibahas."
+      },
+      {
+        "key": "C",
+        "text": "Membela para senior dengan menjelaskan bahwa cara kerja yang sekarang sudah teruji bertahun-tahun",
+        "score": 3,
+        "rationale": "Menjaga perasaan senior, tetapi menutup kemungkinan gagasan baru."
+      },
+      {
+        "key": "D",
+        "text": "Menegur pegawai muda itu di depan peserta karena tidak sopan",
+        "score": 2,
+        "rationale": "Ketegasan terhadap sikapnya ada, tetapi mempermalukannya di depan umum."
+      },
+      {
+        "key": "E",
+        "text": "Melanjutkan agenda dan berbicara empat mata dengan pegawai muda itu seusai rapat",
+        "score": 4,
+        "rationale": "Menegur dengan cara tepat, tetapi ketegangan di rapat dibiarkan tanpa ditengahi."
+      }
+    ],
+    "explanation": "Pemimpin rapat menjaga suasana saling menghargai antargenerasi. Menenangkan suasana lalu mengarahkan pada usulan konkret mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0115",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Kantor menerapkan aplikasi pencatatan kegiatan yang baru. Seorang rekan senior menolak mempelajarinya dan meminta Anda yang lebih muda memasukkan semua datanya, sehingga beban kerja Anda bertambah setiap hari. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Terus memasukkan datanya karena menghormati senior lebih penting daripada beban tambahan",
+        "score": 3,
+        "rationale": "Menjaga hubungan, tetapi tidak berkelanjutan dan rekan tidak berkembang."
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan halus karena setiap pegawai bertanggung jawab atas datanya sendiri",
+        "score": 2,
+        "rationale": "Benar soal tanggung jawab, tetapi tidak menawarkan bantuan belajar."
+      },
+      {
+        "key": "C",
+        "text": "Mengadukan rekan itu kepada atasan bahwa ia malas dan tidak mau belajar",
+        "score": 1,
+        "rationale": "Merendahkan rekan tanpa upaya membantu."
+      },
+      {
+        "key": "D",
+        "text": "Membantu memasukkan datanya untuk minggu pertama sambil menyarankan ia mengikuti pelatihan aplikasi dari kantor",
+        "score": 4,
+        "rationale": "Membantu sementara dan menunjukkan jalan belajar, tetapi tidak mendampinginya langsung."
+      },
+      {
+        "key": "E",
+        "text": "Menawarkan diri mengajarinya secara bertahap sambil menyepakati batas waktu sampai ia bisa memasukkan datanya sendiri",
+        "score": 5,
+        "rationale": "Membantu rekan belajar dan menjaga pembagian kerja yang adil."
+      }
+    ],
+    "explanation": "Jejaring kerja lintas generasi dibangun dengan saling membantu, bukan saling membebani. Menawarkan pendampingan bertahap sampai rekan mandiri mencerminkan nilai Kompeten dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0116",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda ditunjuk sebagai pembimbing bagi pegawai baru. Ia ternyata lebih cepat memahami pekerjaan dengan langsung praktik daripada membaca panduan yang Anda siapkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyesuaikan cara membimbing dengan memberi tugas praktik yang didampingi, lalu membahas panduannya setelah praktik",
+        "score": 5,
+        "rationale": "Menyesuaikan diri dengan gaya belajar orang yang dibimbing."
+      },
+      {
+        "key": "B",
+        "text": "Memintanya tetap membaca panduan karena praktik tanpa dasar bisa menimbulkan kesalahan",
+        "score": 3,
+        "rationale": "Peduli pada ketepatan, tetapi kurang menyesuaikan dengan cara belajarnya."
+      },
+      {
+        "key": "C",
+        "text": "Menganggapnya tidak serius karena enggan membaca panduan yang sudah disiapkan",
+        "score": 1,
+        "rationale": "Menghakimi tanpa memahami gaya belajarnya."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya belajar dari rekan lain yang lebih sering praktik di lapangan",
+        "score": 2,
+        "rationale": "Melepas peran pembimbing kepada orang lain."
+      },
+      {
+        "key": "E",
+        "text": "Memberinya kebebasan praktik sendiri dan memeriksa hasilnya di akhir minggu",
+        "score": 4,
+        "rationale": "Menghargai gaya belajarnya, tetapi pendampingan menjadi longgar."
+      }
+    ],
+    "explanation": "Mentor yang baik menyesuaikan cara membimbing dengan kebutuhan orang yang dibimbing. Memberinya tugas praktik yang didampingi mencerminkan nilai Kompeten dan Adaptif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0117",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda diajak bergabung dalam forum daring komunitas praktik yang berisi pegawai pengelola keuangan dari berbagai daerah di provinsi Anda. Anggotanya saling berbagi pengalaman dan solusi masalah teknis. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bergabung dan ikut aktif berbagi pengalaman serta bertanya, dengan tetap menjaga informasi yang tidak boleh dibagikan",
+        "score": 5,
+        "rationale": "Memanfaatkan jejaring untuk saling belajar secara bertanggung jawab."
+      },
+      {
+        "key": "B",
+        "text": "Bergabung hanya jika atasan mewajibkan",
+        "score": 3,
+        "rationale": "Pasif terhadap peluang pengembangan diri dan jejaring."
+      },
+      {
+        "key": "C",
+        "text": "Bergabung dan membaca diskusi untuk menambah wawasan tanpa ikut berbagi",
+        "score": 4,
+        "rationale": "Mau belajar, tetapi tidak memberi kontribusi bagi jejaring."
+      },
+      {
+        "key": "D",
+        "text": "Bergabung dan mengunggah berbagai dokumen kerja unit Anda agar anggota lain bisa langsung memakainya",
+        "score": 2,
+        "rationale": "Berbagi, tetapi tanpa memilah dokumen yang boleh disebarkan."
+      },
+      {
+        "key": "E",
+        "text": "Menolak karena khawatir kekurangan unit Anda diketahui daerah lain",
+        "score": 1,
+        "rationale": "Menutup diri dari kesempatan belajar dan berbagi."
+      }
+    ],
+    "explanation": "Komunitas praktik adalah sarana jejaring untuk saling belajar. Bergabung aktif dengan berbagi dan bertanya sesuai batas informasi yang boleh dibagikan mencerminkan nilai Kolaboratif dan Kompeten.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0118",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda melihat seorang rekan meneruskan berkas rancangan kebijakan yang masih dibahas tim ke grup pesan alumni kampusnya untuk meminta pendapat. Rancangan itu belum boleh disebarluaskan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan kepadanya agar lain kali meminta pendapat ahli melalui forum resmi yang diselenggarakan tim, tanpa membahas berkas yang sudah terkirim",
+        "score": 3,
+        "rationale": "Memberi saran yang benar, tetapi tidak menangani berkas yang sudah tersebar."
+      },
+      {
+        "key": "B",
+        "text": "Menegurnya secara pribadi dan membantu menarik berkas itu",
+        "score": 5,
+        "rationale": "Menegur langsung secara santun dan membantu membatasi dampak."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan kejadian itu kepada ketua tim agar ditangani sesuai aturan",
+        "score": 4,
+        "rationale": "Tertib, tetapi melewatkan kesempatan berbicara langsung dengan rekan lebih dulu."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena niatnya baik untuk memperoleh masukan",
+        "score": 2,
+        "rationale": "Mengabaikan risiko tersebarnya dokumen yang belum final."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan kejadian itu di grup tim agar semua anggota tahu kesalahannya",
+        "score": 1,
+        "rationale": "Mempermalukan rekan di depan umum."
+      }
+    ],
+    "explanation": "Berbagi informasi harus sesuai mekanisme dan status dokumennya. Mengingatkan rekan secara pribadi dan membantu menarik berkas mencerminkan nilai Kolaboratif dan Loyal (menjaga rahasia jabatan).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0119",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda memandu rapat daring dengan petugas di beberapa desa terpencil. Suara dua peserta terus terputus karena sinyal lemah sehingga masukan mereka tidak terdengar jelas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengeluarkan mereka dari ruang rapat daring karena suara terputus-putus mengganggu peserta lain",
+        "score": 1,
+        "rationale": "Menyingkirkan peserta yang justru paling sulit dijangkau."
+      },
+      {
+        "key": "B",
+        "text": "Menelepon mereka setelah rapat untuk mendengar masukannya",
+        "score": 4,
+        "rationale": "Tetap menampung masukan, tetapi peserta lain tidak ikut mendengar."
+      },
+      {
+        "key": "C",
+        "text": "Melanjutkan rapat dengan peserta yang suaranya jelas",
+        "score": 2,
+        "rationale": "Rapat berjalan, tetapi sebagian peserta kehilangan kesempatan berkontribusi."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan mereka mencari tempat dengan sinyal lebih baik untuk rapat berikutnya",
+        "score": 3,
+        "rationale": "Membantu ke depan, tetapi masukan saat ini tetap hilang."
+      },
+      {
+        "key": "E",
+        "text": "Meminta mereka menulis masukan di kolom obrolan atau pesan, lalu membacakannya dan mengonfirmasi maksudnya dalam rapat",
+        "score": 5,
+        "rationale": "Memastikan masukan peserta terkendala tetap terdengar dan dipahami."
+      }
+    ],
+    "explanation": "Pemandu rapat memastikan semua pihak bisa berkontribusi meski terkendala sarana. Memberi jalur alternatif dan mengonfirmasi masukan mencerminkan nilai Kolaboratif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0120",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Tim Anda menyusun dokumen bersama secara daring. Anda mendapati bagian yang Anda tulis kemarin telah dihapus dan diganti tulisan seorang rekan tanpa pemberitahuan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menulis di grup tim bahwa ada anggota yang seenaknya menghapus pekerjaan orang lain tanpa izin dan meminta semua anggota lebih menghargai hasil kerja rekannya",
+        "score": 1,
+        "rationale": "Menyindir di depan umum sehingga masalah jadi konflik terbuka."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan saja agar tidak terjadi perselisihan",
+        "score": 2,
+        "rationale": "Menghindari konflik, tetapi kontribusi Anda hilang tanpa penjelasan."
+      },
+      {
+        "key": "C",
+        "text": "Membandingkan kedua versi melalui riwayat dokumen dan memilih yang lebih baik",
+        "score": 4,
+        "rationale": "Objektif terhadap isi, tetapi belum membicarakan cara kerja dengan rekan."
+      },
+      {
+        "key": "D",
+        "text": "Menanyakan alasannya langsung, lalu mengusulkan agar perubahan berikutnya disampaikan lewat fitur komentar atau saran",
+        "score": 5,
+        "rationale": "Menyelesaikan masalah lewat dialog sekaligus menyepakati aturan kerja bersama."
+      },
+      {
+        "key": "E",
+        "text": "Mengembalikan tulisan Anda dari riwayat dokumen tanpa berkata apa-apa",
+        "score": 3,
+        "rationale": "Mempertahankan pekerjaan, tetapi berpotensi saling timpa berulang."
+      }
+    ],
+    "explanation": "Kerja sama dalam dokumen bersama memerlukan komunikasi dan aturan main. Menanyakan alasannya langsung lalu mengusulkan penggunaan fitur komentar mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0121",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Atasan meminta bahan paparan untuk rapat pukul 10.00. Sebagian datanya ada pada rekan yang hari ini bekerja dari rumah, tetapi telepon dan pesannya belum dijawab sejak pagi. Waktu tinggal satu jam. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melapor kepada atasan bahwa sebagian data belum diperoleh dan meminta arahan",
+        "score": 4,
+        "rationale": "Jujur, tetapi belum berusaha mencari sumber lain."
+      },
+      {
+        "key": "B",
+        "text": "Memakai angka dari laporan tahun lalu tanpa keterangan agar bahan terlihat lengkap",
+        "score": 2,
+        "rationale": "Bahan selesai, tetapi isinya berisiko menyesatkan."
+      },
+      {
+        "key": "C",
+        "text": "Mencari data itu di folder bersama atau dari rekan lain, menyelesaikan bahan, dan memberitahu atasan bagian yang belum terkonfirmasi",
+        "score": 5,
+        "rationale": "Tetap menyelesaikan tugas dengan transparan."
+      },
+      {
+        "key": "D",
+        "text": "Terus mencoba menghubungi rekan itu sampai menjelang rapat",
+        "score": 3,
+        "rationale": "Gigih, tetapi waktu habis tanpa alternatif."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan kepada atasan bahwa bahan tidak selesai karena rekan tersebut tidak bisa dihubungi",
+        "score": 1,
+        "rationale": "Melempar kesalahan tanpa berupaya menyelesaikan."
+      }
+    ],
+    "explanation": "Ketika rekan tidak bisa dihubungi, tugas tetap diselesaikan dengan cara yang transparan. Mencari jalur lain, menyelesaikan bahan, dan melapor apa adanya mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0122",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Kementerian mengundang dinas Anda mendadak ke rapat koordinasi besok pagi di Jakarta. Atasan sedang mendampingi kunjungan bupati dan menugaskan Anda hadir, padahal Anda belum menguasai seluruh substansinya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta kementerian menunda rapat sampai atasan bisa hadir",
+        "score": 2,
+        "rationale": "Menghindari tanggung jawab dan tidak realistis untuk rapat lintas daerah."
+      },
+      {
+        "key": "B",
+        "text": "Hadir bersama rekan yang lebih memahami substansi tanpa memberitahu atasan",
+        "score": 3,
+        "rationale": "Menutup kekurangan, tetapi mengubah penugasan tanpa koordinasi."
+      },
+      {
+        "key": "C",
+        "text": "Hadir dan mencatat semua hasil rapat untuk dilaporkan kepada atasan",
+        "score": 4,
+        "rationale": "Bertanggung jawab hadir, tetapi tanpa persiapan substansi."
+      },
+      {
+        "key": "D",
+        "text": "Tidak hadir karena merasa tidak menguasai materi dan tidak memberi kabar kepada pihak penyelenggara",
+        "score": 1,
+        "rationale": "Membuat instansi tidak terwakili dan memutus koordinasi."
+      },
+      {
+        "key": "E",
+        "text": "Mempelajari bahan, menanyakan kepada atasan sikap dinas atas pokok bahasan, lalu hadir dan melaporkan hasilnya",
+        "score": 5,
+        "rationale": "Siap mewakili dengan persiapan dan batas sikap yang jelas."
+      }
+    ],
+    "explanation": "Mewakili instansi dalam forum pusat menuntut persiapan dan koordinasi. Mempelajari bahan, menyepakati sikap dengan atasan, dan melaporkan hasil mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0123",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda anggota tim gabungan pusat dan daerah untuk penyusunan pedoman penanganan banjir. Perwakilan kementerian cenderung mengabaikan masukan dari daerah dengan alasan pedoman harus seragam secara nasional, padahal kondisi daerah Anda sangat berbeda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Berhenti menghadiri rapat karena masukan daerah tidak akan didengar",
+        "score": 1,
+        "rationale": "Meninggalkan forum dan melepas kesempatan memperjuangkan daerah."
+      },
+      {
+        "key": "B",
+        "text": "Menerima keputusan pusat dan berencana menyesuaikan pelaksanaannya sendiri di daerah nanti",
+        "score": 3,
+        "rationale": "Menjaga suasana, tetapi masukan penting tidak diperjuangkan dan berisiko menyimpang."
+      },
+      {
+        "key": "C",
+        "text": "Mengajak perwakilan daerah lain menyampaikan masukan bersama dalam rapat berikutnya",
+        "score": 4,
+        "rationale": "Memperkuat suara daerah, tetapi belum disertai data pendukung."
+      },
+      {
+        "key": "D",
+        "text": "Menyiapkan data kejadian dan kondisi lapangan, lalu mengusulkan agar pedoman memuat ruang penyesuaian bagi kondisi daerah",
+        "score": 5,
+        "rationale": "Menyampaikan kepentingan daerah dengan bukti dan solusi yang tetap menghormati keseragaman."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan keberatan secara keras dalam rapat dan mengancam tidak menandatangani berita acara",
+        "score": 2,
+        "rationale": "Memperjuangkan daerah, tetapi caranya merusak hubungan kerja."
+      }
+    ],
+    "explanation": "Kerja sama pusat dan daerah memerlukan masukan yang berbasis data dan disampaikan dengan cara yang konstruktif. Menyusun bukti lapangan dan mengusulkan ruang penyesuaian lokal mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0124",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Sebuah BUMN konstruksi sedang membangun jalan di wilayah Anda. Warga mendatangi dinas Anda dan mengeluhkan debu proyek yang mengganggu kesehatan anak-anak mereka. Proyek itu bukan kegiatan dinas Anda, tetapi Anda sering berkoordinasi dengan pelaksananya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan kontak pengaduan resmi pelaksana proyek kepada warga",
+        "score": 4,
+        "rationale": "Mengarahkan ke pihak yang tepat, tetapi warga dibiarkan mengurus sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa proyek itu bukan urusan dinas Anda",
+        "score": 2,
+        "rationale": "Benar secara wewenang, tetapi tidak membantu sama sekali."
+      },
+      {
+        "key": "C",
+        "text": "Mencatat keluhan warga, menyampaikannya kepada pelaksana proyek, dan mengabarkan tindak lanjutnya kepada warga",
+        "score": 5,
+        "rationale": "Memanfaatkan jejaring untuk menyelesaikan keluhan sampai warga mendapat kabar."
+      },
+      {
+        "key": "D",
+        "text": "Mendukung warga menghentikan proyek dengan menutup akses jalan",
+        "score": 1,
+        "rationale": "Mendorong tindakan yang memperuncing konflik."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan warga mengajukan pengaduan ke dinas pekerjaan umum karena mereka yang berwenang mengawasi proyek jalan",
+        "score": 3,
+        "rationale": "Mengarahkan ke instansi terkait, tetapi tidak memanfaatkan hubungan yang Anda miliki."
+      }
+    ],
+    "explanation": "Jejaring dengan BUMN pelaksana proyek dapat dipakai untuk menyelesaikan keluhan warga. Menyampaikan keluhan kepada pelaksana dan menghubungkan warga dengan saluran resmi mencerminkan nilai Kolaboratif dan Berorientasi Pelayanan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0125",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Sebuah universitas akan menempatkan mahasiswa kuliah kerja nyata di desa-desa binaan dinas Anda. Koordinator dari kampus menghubungi Anda untuk menyelaraskan program mahasiswa dengan program dinas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim jadwal kegiatan dinas agar mahasiswa tidak membuat kegiatan pada waktu yang sama",
+        "score": 4,
+        "rationale": "Mencegah bentrok jadwal, tetapi belum menyelaraskan isi program."
+      },
+      {
+        "key": "B",
+        "text": "Berbagi data kebutuhan desa agar programnya saling melengkapi",
+        "score": 5,
+        "rationale": "Membangun sinergi dengan informasi yang tepat."
+      },
+      {
+        "key": "C",
+        "text": "Meminta mahasiswa membantu menyelesaikan pekerjaan administrasi dinas selama di desa",
+        "score": 2,
+        "rationale": "Memanfaatkan tenaga mahasiswa untuk hal yang bukan tujuan program."
+      },
+      {
+        "key": "D",
+        "text": "Mempersilakan mahasiswa menyusun programnya sendiri sesuai arahan dosen pembimbing mereka",
+        "score": 3,
+        "rationale": "Menghormati kampus, tetapi melewatkan peluang sinergi."
+      },
+      {
+        "key": "E",
+        "text": "Menolak berkoordinasi karena kegiatan kampus bukan tanggung jawab dinas",
+        "score": 1,
+        "rationale": "Menutup peluang kerja sama yang bermanfaat bagi warga."
+      }
+    ],
+    "explanation": "Kerja sama dengan perguruan tinggi memperkuat program di lapangan. Menyelaraskan rencana dan memberi informasi kebutuhan desa mencerminkan nilai Kolaboratif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0126",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Pengelola akun media sosial komunitas warga yang populer di kota Anda menawarkan kerja sama membuat konten sosialisasi tentang pendaftaran sekolah. Atasan menyetujui dan meminta Anda menindaklanjuti. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyiapkan informasi resmi untuk mereka dan meninjau isi konten bersama sebelum diunggah",
+        "score": 5,
+        "rationale": "Bekerja sama sambil memastikan informasi yang tersebar akurat."
+      },
+      {
+        "key": "B",
+        "text": "Menunda kerja sama sampai ada nota kesepahaman tertulis antara dinas dan komunitas tersebut",
+        "score": 2,
+        "rationale": "Berhati-hati, tetapi berlebihan untuk kerja sama yang sudah disetujui atasan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta mereka cukup membagikan ulang unggahan akun resmi dinas",
+        "score": 3,
+        "rationale": "Aman, tetapi melewatkan kekuatan komunitas menjangkau warga."
+      },
+      {
+        "key": "D",
+        "text": "Mengirim tautan pengumuman resmi dan membebaskan mereka mengolah kontennya",
+        "score": 4,
+        "rationale": "Mendukung, tetapi tanpa memastikan ketepatan isi."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan tawaran itu karena komunitas bukan mitra resmi",
+        "score": 1,
+        "rationale": "Mengabaikan arahan atasan dan peluang menjangkau warga."
+      }
+    ],
+    "explanation": "Jejaring dengan komunitas daring memperluas jangkauan informasi publik. Menyediakan informasi resmi dan meninjau konten bersama mencerminkan nilai Kolaboratif dan Berorientasi Pelayanan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0127",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang peneliti universitas memublikasikan hasil kajian yang menyimpulkan program bantuan alat pertanian yang Anda kelola kurang tepat sasaran. Beberapa temuan Anda anggap benar, tetapi ada data yang menurut Anda sudah usang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghubungi peneliti untuk berdiskusi, mengakui temuan yang benar, dan menawarkan data terbaru untuk pembaruan kajiannya",
+        "score": 5,
+        "rationale": "Menjadikan kritik bahan perbaikan dan membangun kerja sama dengan akademisi."
+      },
+      {
+        "key": "B",
+        "text": "Mengabaikan kajian itu karena peneliti tidak memahami kondisi lapangan",
+        "score": 2,
+        "rationale": "Menutup diri dari masukan."
+      },
+      {
+        "key": "C",
+        "text": "Memakai temuan yang benar untuk memperbaiki program tanpa menghubungi peneliti",
+        "score": 4,
+        "rationale": "Mau berbenah, tetapi data yang usang tetap beredar."
+      },
+      {
+        "key": "D",
+        "text": "Menyusun bantahan tertulis atas data yang usang untuk disampaikan melalui humas",
+        "score": 3,
+        "rationale": "Meluruskan data, tetapi mengabaikan temuan yang benar dan bernada defensif."
+      },
+      {
+        "key": "E",
+        "text": "Meminta pimpinan universitas menegur peneliti tersebut",
+        "score": 1,
+        "rationale": "Menekan kebebasan akademik dan merusak hubungan."
+      }
+    ],
+    "explanation": "Kritik akademik ditanggapi dengan dialog berbasis data. Mengajak peneliti berdiskusi, mengakui temuan yang benar, dan berbagi data terbaru mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0128",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang rekan bercerita bahwa gagasan aplikasi antrean yang pernah ia usulkan kini dijalankan oleh unit lain tanpa menyebut dirinya. Ia meminta Anda ikut menandatangani surat protes kepada kepala unit tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan ia menemui pengelola aplikasi di unit itu untuk klarifikasi, dan menawarkan diri menemaninya",
+        "score": 5,
+        "rationale": "Mendorong dialog langsung sambil memberi dukungan."
+      },
+      {
+        "key": "B",
+        "text": "Menolak terlibat karena urusan itu antara dia dan unit lain",
+        "score": 3,
+        "rationale": "Netral, tetapi tidak membantu rekan menyelesaikan masalah."
+      },
+      {
+        "key": "C",
+        "text": "Menyebarkan cerita itu ke grup kantor supaya unit tersebut malu",
+        "score": 1,
+        "rationale": "Memicu konflik terbuka antarunit."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan ia menyampaikan riwayat usulannya kepada atasan agar dikoordinasikan dengan unit tersebut",
+        "score": 4,
+        "rationale": "Melalui jalur resmi, tetapi belum mencoba klarifikasi langsung."
+      },
+      {
+        "key": "E",
+        "text": "Menandatangani surat itu karena Anda percaya ia memang pencetus gagasan tersebut",
+        "score": 2,
+        "rationale": "Setia kawan, tetapi memperuncing masalah sebelum ada klarifikasi."
+      }
+    ],
+    "explanation": "Konflik kredit lebih baik diselesaikan dengan klarifikasi langsung daripada protes beramai-ramai. Menyarankan dialog dan menemaninya mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0129",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dinas Anda dan sebuah lembaga swadaya masyarakat menjalankan program literasi bersama selama setahun. Dalam laporan tahunannya yang dipublikasikan, lembaga itu menyebut program sebagai inisiatif mereka sendiri tanpa menyebut peran dinas. Atasan Anda kesal. Apa yang Anda lakukan sebagai penghubung program?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghubungi lembaga itu untuk mengklarifikasi dan menyepakati aturan penyebutan peran dalam publikasi berikutnya",
+        "score": 5,
+        "rationale": "Meluruskan masalah sambil menjaga kemitraan tetap berjalan."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan agar kerja sama dengan lembaga itu dihentikan",
+        "score": 1,
+        "rationale": "Memutus hubungan tanpa upaya dialog."
+      },
+      {
+        "key": "C",
+        "text": "Menerbitkan siaran pers dinas yang menegaskan bahwa program tersebut dibiayai dan dijalankan oleh dinas, tanpa menyebut peran lembaga tersebut",
+        "score": 2,
+        "rationale": "Membalas dengan cara yang sama dan merusak kemitraan."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan kepada atasan agar kerja sama tahun depan dituangkan dalam perjanjian yang memuat aturan publikasi",
+        "score": 4,
+        "rationale": "Mencegah terulang, tetapi belum mengklarifikasi kejadian saat ini."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena tujuan program literasi tetap tercapai",
+        "score": 3,
+        "rationale": "Berjiwa besar, tetapi kesepahaman kemitraan tidak diperbaiki."
+      }
+    ],
+    "explanation": "Menjaga kemitraan berarti meluruskan pengakuan peran tanpa memutus hubungan. Mengklarifikasi secara baik dan menyepakati aturan publikasi bersama mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0130",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda menggantikan tugas seorang rekan yang sedang menunaikan ibadah haji selama 40 hari. Sebuah kelompok tani mendatangi Anda dan menagih janji rekan Anda untuk menjadwalkan pelatihan bulan ini, padahal tidak ada catatan tentang janji itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat permintaan mereka dan berjanji menyampaikannya kepada rekan setelah ia kembali",
+        "score": 4,
+        "rationale": "Tertib, tetapi kelompok tani harus menunggu lebih dari sebulan tanpa kepastian."
+      },
+      {
+        "key": "B",
+        "text": "Menanyakan singkat kepada rekan melalui pesan, lalu memberi kelompok tani kepastian jadwal sesuai hasil konfirmasi",
+        "score": 5,
+        "rationale": "Menjaga kepercayaan mitra dengan informasi yang terkonfirmasi."
+      },
+      {
+        "key": "C",
+        "text": "Menjadwalkan pelatihan bulan ini sesuai permintaan mereka tanpa memastikan kepada rekan atau atasan",
+        "score": 3,
+        "rationale": "Melayani cepat, tetapi berisiko bertabrakan dengan rencana yang sebenarnya."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan bahwa Anda tidak bisa menindaklanjuti janji yang tidak tercatat",
+        "score": 2,
+        "rationale": "Sesuai prosedur, tetapi merusak kepercayaan mitra."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan bahwa rekan Anda memang sering berjanji tanpa mencatatnya",
+        "score": 1,
+        "rationale": "Menjelekkan rekan di depan mitra."
+      }
+    ],
+    "explanation": "Menggantikan rekan berarti menjaga kepercayaan mitra yang sudah dibangunnya. Memastikan informasi kepada rekan dan memberi kepastian kepada kelompok tani mencerminkan nilai Kolaboratif dan Berorientasi Pelayanan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0131",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Setelah kembali dari cuti panjang, Anda mendapati rekan yang menggantikan Anda telah mengubah sistem penamaan dan penyimpanan arsip yang Anda kelola. Sistem barunya cukup rapi, tetapi Anda belum terbiasa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai sistem baru untuk arsip baru dan sistem lama untuk arsip lama",
+        "score": 3,
+        "rationale": "Kompromi, tetapi membuat arsip tidak seragam."
+      },
+      {
+        "key": "B",
+        "text": "Mempelajari sendiri sistem barunya karena hasilnya rapi",
+        "score": 4,
+        "rationale": "Adaptif, tetapi tanpa dialog bisa menimbulkan salah paham."
+      },
+      {
+        "key": "C",
+        "text": "Mengembalikan semua arsip ke sistem lama karena Anda yang bertanggung jawab atas arsip tersebut",
+        "score": 2,
+        "rationale": "Menegaskan tanggung jawab, tetapi mengabaikan usaha rekan."
+      },
+      {
+        "key": "D",
+        "text": "Berterima kasih, meminta ia menjelaskan sistem barunya, lalu menyepakati sistem mana yang akan dipakai ke depan",
+        "score": 5,
+        "rationale": "Menghargai kontribusinya dan memutuskan bersama."
+      },
+      {
+        "key": "E",
+        "text": "Mengeluh kepada atasan bahwa rekan itu mengubah pekerjaan Anda tanpa izin dan membuat Anda kesulitan bekerja",
+        "score": 1,
+        "rationale": "Mengadukan tanpa berbicara langsung dan merusak hubungan."
+      }
+    ],
+    "explanation": "Menghargai kontribusi rekan yang menggantikan adalah bagian dari jejaring kerja. Meminta penjelasan dan menyepakati sistem bersama mencerminkan nilai Harmonis dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0132",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda memimpin rapat koordinasi persiapan pemilihan kepala desa serentak yang melibatkan empat instansi. Ternyata dua instansi hanya mengirim staf yang menyatakan tidak berwenang memutuskan, sehingga beberapa keputusan penting tertunda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membahas hal yang bisa diputuskan, meminta konfirmasi tertulis instansi tersebut atas sisanya, dan mencantumkan kebutuhan pejabat berwenang di undangan berikutnya",
+        "score": 5,
+        "rationale": "Menjaga rapat tetap produktif sambil memperbaiki koordinasi selanjutnya."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan dalam rapat bahwa instansi tersebut tidak serius mendukung pemilihan kepala desa",
+        "score": 2,
+        "rationale": "Menyalahkan secara terbuka dan merusak hubungan antarinstansi."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan kepada pimpinan bahwa koordinasi gagal karena instansi lain dan menghentikan pembahasan",
+        "score": 1,
+        "rationale": "Menyerah dan melempar kesalahan."
+      },
+      {
+        "key": "D",
+        "text": "Tetap memutuskan semua hal dan menganggap instansi yang tidak berwenang menyetujui",
+        "score": 3,
+        "rationale": "Rapat cepat selesai, tetapi keputusan tidak mengikat pihak yang belum menyetujui."
+      },
+      {
+        "key": "E",
+        "text": "Menunda rapat dan menjadwalkan ulang dengan meminta kehadiran pejabat yang berwenang",
+        "score": 4,
+        "rationale": "Memastikan keputusan sah, tetapi waktu semua peserta yang hadir terbuang."
+      }
+    ],
+    "explanation": "Rapat lintas instansi perlu perwakilan yang tepat agar keputusan dapat diambil. Tetap memanfaatkan rapat untuk hal yang bisa disepakati sambil memastikan konfirmasi dan perbaikan undangan mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0133",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Setiap kali tim Anda mempresentasikan hasil kerja di depan pimpinan, seorang rekan selalu mengambil alih seluruh paparan, termasuk bagian yang disiapkan anggota lain. Beberapa anggota mulai merasa kontribusinya tidak terlihat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkannya karena ia memang pembicara yang paling baik di tim",
+        "score": 3,
+        "rationale": "Menghargai kemampuannya, tetapi anggota lain kehilangan kesempatan."
+      },
+      {
+        "key": "B",
+        "text": "Berbicara empat mata dengan rekan itu bahwa anggota lain juga ingin memaparkan bagiannya",
+        "score": 4,
+        "rationale": "Langsung kepada orangnya, tetapi belum menjadi kesepakatan tim."
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan kepada tim agar setiap anggota memaparkan bagian yang ia susun pada presentasi berikutnya",
+        "score": 5,
+        "rationale": "Memberi kesempatan semua anggota berkontribusi melalui kesepakatan bersama."
+      },
+      {
+        "key": "D",
+        "text": "Mengurangi kontribusi Anda karena toh tidak akan terlihat oleh pimpinan",
+        "score": 1,
+        "rationale": "Menurunkan kinerja tim karena kecewa."
+      },
+      {
+        "key": "E",
+        "text": "Saat presentasi berikutnya, langsung menyela rekan itu ketika ia mulai membahas bagian Anda dan mengambil alih penjelasan di depan pimpinan",
+        "score": 2,
+        "rationale": "Menegaskan peran, tetapi mempermalukan rekan di depan pimpinan."
+      }
+    ],
+    "explanation": "Tim yang sehat memberi kesempatan setiap anggota tampil. Mengusulkan pembagian peran paparan dalam tim mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0134",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda koordinator tim kerja yang beranggotakan perwakilan dari lima instansi. Dua anggota dari instansi lain selalu diam dalam rapat dan hanya mengikuti keputusan, karena merasa sekadar tamu dalam kegiatan yang dipimpin instansi Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengusulkan agar instansi mereka tidak perlu dilibatkan lagi pada kegiatan berikutnya",
+        "score": 1,
+        "rationale": "Memutus jejaring dengan instansi mitra."
+      },
+      {
+        "key": "B",
+        "text": "Mengirim hasil rapat kepada pimpinan instansi mereka agar mereka lebih aktif",
+        "score": 3,
+        "rationale": "Mendorong keterlibatan lewat atasan mereka, tetapi bisa terasa menekan."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkan karena yang penting keputusan tetap bisa diambil",
+        "score": 2,
+        "rationale": "Melewatkan kontribusi yang menjadi alasan instansi mereka dilibatkan."
+      },
+      {
+        "key": "D",
+        "text": "Menanyakan pendapat mereka secara khusus setiap kali ada keputusan penting",
+        "score": 4,
+        "rationale": "Membuka ruang bicara, tetapi peran mereka tetap sebatas memberi pendapat."
+      },
+      {
+        "key": "E",
+        "text": "Menegaskan bahwa semua anggota setara dan memberi mereka tanggung jawab tertentu sesuai keahlian instansinya",
+        "score": 5,
+        "rationale": "Membangun rasa memiliki dan membuka ruang kontribusi."
+      }
+    ],
+    "explanation": "Kolaborasi lintas instansi menuntut kesetaraan peran semua anggota. Memberi tanggung jawab yang jelas dan meminta pandangan mereka mencerminkan nilai Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0135",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Di tim Anda, seorang pegawai senior yang setahun lagi pensiun enggan memakai sistem kerja baru dan sering menunda bagiannya. Anggota muda mulai frustrasi dan meminta Anda sebagai ketua tim mengeluarkannya dari tim. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta anggota muda mendampinginya memakai sistem baru",
+        "score": 4,
+        "rationale": "Memberi bantuan belajar, tetapi belum memahami penyebab keengganannya."
+      },
+      {
+        "key": "B",
+        "text": "Berbicara dengan pegawai senior itu tentang kendalanya, lalu menyesuaikan perannya pada bagian yang memanfaatkan pengalamannya",
+        "score": 5,
+        "rationale": "Mencari akar masalah dan memanfaatkan kekuatan anggota tanpa menyingkirkannya."
+      },
+      {
+        "key": "C",
+        "text": "Menuruti permintaan anggota muda dan mengeluarkannya dari pembagian tugas tim",
+        "score": 1,
+        "rationale": "Menyingkirkan rekan dan merusak hubungan antargenerasi."
+      },
+      {
+        "key": "D",
+        "text": "Meminta atasan memindahkan pegawai senior itu ke tim lain",
+        "score": 2,
+        "rationale": "Menghindari konflik dengan memindahkan masalah."
+      },
+      {
+        "key": "E",
+        "text": "Mengambil alih bagian pegawai senior itu agar pekerjaan tim tidak tertunda",
+        "score": 3,
+        "rationale": "Menyelamatkan target, tetapi masalah tidak diselesaikan dan beban Anda bertambah."
+      }
+    ],
+    "explanation": "Ketua tim menjembatani perbedaan generasi dan memanfaatkan kekuatan setiap anggota. Berbicara dengan pegawai senior dan menempatkannya pada peran yang sesuai mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0136",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang rekan muda di tim Anda mengirim surel kepada instansi mitra dengan bahasa santai, singkatan pesan singkat, dan tanpa salam pembuka. Mitra membalas dengan nada kurang berkenan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membalas surel mitra atas nama tim dengan permintaan maaf",
+        "score": 3,
+        "rationale": "Memulihkan hubungan, tetapi rekan tidak belajar dari kejadian ini."
+      },
+      {
+        "key": "B",
+        "text": "Mengirim contoh surel resmi yang baik kepada seluruh tim sebagai panduan",
+        "score": 4,
+        "rationale": "Berguna bagi semua, tetapi tidak menjelaskan langsung masalahnya kepada rekan tersebut."
+      },
+      {
+        "key": "C",
+        "text": "Memberi masukan kepadanya secara pribadi tentang tata bahasa surel resmi dan membantunya menyusun surel berikutnya",
+        "score": 5,
+        "rationale": "Membantu rekan belajar sambil memulihkan hubungan dengan mitra."
+      },
+      {
+        "key": "D",
+        "text": "Menertawakan surelnya bersama rekan lain",
+        "score": 1,
+        "rationale": "Merendahkan rekan dan merusak suasana kerja."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan agar ia tidak lagi berkorespondensi dengan mitra",
+        "score": 2,
+        "rationale": "Menghindari masalah, tetapi menghambat perkembangan rekan."
+      }
+    ],
+    "explanation": "Komunikasi resmi yang santun menjaga hubungan dengan mitra. Memberi masukan secara pribadi dan membantu memperbaiki surel berikutnya mencerminkan nilai Kompeten (membantu orang lain belajar) dan Harmonis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0137",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dinas kesehatan tempat Anda bekerja akan menyosialisasikan program imunisasi lanjutan. Organisasi profesi bidan di daerah Anda memiliki anggota yang tersebar hingga ke desa-desa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengundang pengurus organisasi untuk hadir dalam acara peluncuran program",
+        "score": 2,
+        "rationale": "Ada pelibatan, tetapi sebatas seremoni."
+      },
+      {
+        "key": "B",
+        "text": "Tidak melibatkan organisasi profesi karena bukan bagian dari struktur dinas",
+        "score": 1,
+        "rationale": "Menutup peluang kerja sama yang bermanfaat."
+      },
+      {
+        "key": "C",
+        "text": "Menyosialisasikan program melalui puskesmas saja karena itu jalur resmi dinas",
+        "score": 3,
+        "rationale": "Sesuai jalur, tetapi jangkauannya lebih sempit."
+      },
+      {
+        "key": "D",
+        "text": "Melibatkan organisasi bidan sejak perencanaan sosialisasi",
+        "score": 5,
+        "rationale": "Menggerakkan jejaring yang luas untuk tujuan bersama."
+      },
+      {
+        "key": "E",
+        "text": "Mengirim bahan sosialisasi kepada pengurus organisasi untuk disebarkan kepada anggotanya",
+        "score": 4,
+        "rationale": "Memanfaatkan jejaring, tetapi tanpa melibatkan mereka dalam perencanaan."
+      }
+    ],
+    "explanation": "Organisasi profesi adalah mitra strategis untuk menjangkau masyarakat. Mengajak mereka terlibat sejak perencanaan sosialisasi mencerminkan nilai Kolaboratif (menggerakkan sumber daya untuk tujuan bersama).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0138",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Daerah Anda menerima dukungan dari sebuah lembaga mitra pembangunan internasional untuk program air bersih. Lembaga itu meminta laporan perkembangan dalam bahasa Inggris, sedangkan kemampuan bahasa Inggris tim Anda terbatas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta mitra menerima laporan dalam bahasa Indonesia saja",
+        "score": 3,
+        "rationale": "Jujur tentang keterbatasan, tetapi membebankan penyesuaian kepada mitra."
+      },
+      {
+        "key": "B",
+        "text": "Menunda pengiriman laporan sampai ada anggaran untuk penerjemah resmi",
+        "score": 2,
+        "rationale": "Menjaga mutu, tetapi melanggar tenggat kerja sama."
+      },
+      {
+        "key": "C",
+        "text": "Meminta bantuan rekan yang mahir berbahasa Inggris dan menanyakan format laporan yang dibutuhkan mitra",
+        "score": 5,
+        "rationale": "Menggerakkan sumber daya internal dan memperjelas kebutuhan mitra."
+      },
+      {
+        "key": "D",
+        "text": "Menyusun laporan dalam bahasa Indonesia lalu menerjemahkannya dengan aplikasi penerjemah dan memeriksanya sebisa mungkin",
+        "score": 4,
+        "rationale": "Berusaha mandiri, tetapi mutu bahasa laporan bisa kurang terjaga."
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan urusan laporan kepada konsultan mitra agar mereka yang menyusun sendiri dari kunjungan lapangan",
+        "score": 1,
+        "rationale": "Melepas tanggung jawab pelaporan program."
+      }
+    ],
+    "explanation": "Membina kerja sama dengan mitra internasional memerlukan solusi yang menjaga kualitas komunikasi. Memanfaatkan rekan yang mampu dan berkoordinasi dengan mitra soal format mencerminkan nilai Kolaboratif dan Kompeten.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0139",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Kementerian meminta kabupaten Anda menjadi lokasi uji coba aplikasi perizinan baru. Dalam minggu pertama, aplikasi sering gagal menyimpan data sehingga petugas layanan kerepotan. Apa yang Anda lakukan sebagai penghubung uji coba?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat setiap kegagalan secara rinci dan mengirimkannya secara rutin kepada tim pengembang di kementerian",
+        "score": 5,
+        "rationale": "Memberi umpan balik yang dibutuhkan agar uji coba berhasil."
+      },
+      {
+        "key": "B",
+        "text": "Meminta petugas kembali memakai sistem lama sampai aplikasi diperbaiki, tanpa memberitahu kementerian",
+        "score": 2,
+        "rationale": "Melindungi layanan, tetapi menggagalkan tujuan uji coba secara diam-diam."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan kepada warga bahwa keterlambatan layanan terjadi karena aplikasi buatan kementerian yang buruk",
+        "score": 1,
+        "rationale": "Menyalahkan mitra di depan publik."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan kepada atasan bahwa aplikasi bermasalah dan menunggu keputusan apakah uji coba dilanjutkan atau dihentikan sementara",
+        "score": 3,
+        "rationale": "Melapor, tetapi tanpa data yang berguna bagi pengembang."
+      },
+      {
+        "key": "E",
+        "text": "Menyiapkan pencatatan manual sebagai cadangan agar layanan tidak terganggu",
+        "score": 4,
+        "rationale": "Menjaga layanan, tetapi tidak membantu perbaikan aplikasinya."
+      }
+    ],
+    "explanation": "Uji coba bersama berhasil jika daerah memberi umpan balik yang terstruktur. Mencatat kendala secara rinci dan menyampaikannya rutin kepada pengembang mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0140",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang kepala seksi di dinas lain yang sering membantu unit Anda meminta agar kegiatan bimbingan teknis unitnya dititipkan pada anggaran kegiatan unit Anda, karena anggaran unitnya sudah habis. Kegiatan itu tidak ada dalam rencana kerja unit Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan dengan santun bahwa anggaran tidak bisa dipakai di luar rencana, lalu membantu mencari jalan sah seperti kegiatan bersama atau usulan perubahan anggaran",
+        "score": 5,
+        "rationale": "Menjaga akuntabilitas tanpa memutus hubungan."
+      },
+      {
+        "key": "B",
+        "text": "Menyetujui karena ia sering membantu unit Anda dan kegiatan itu juga bermanfaat",
+        "score": 1,
+        "rationale": "Membalas budi dengan menyalahgunakan anggaran."
+      },
+      {
+        "key": "C",
+        "text": "Menolak dengan alasan anggaran unit Anda juga terbatas",
+        "score": 3,
+        "rationale": "Hasilnya tepat, tetapi alasannya tidak jujur dan tidak menawarkan jalan keluar."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan agar sebagian peserta dari unitnya ikut dalam kegiatan unit Anda yang sudah terjadwal tanpa mengubah tujuan kegiatan",
+        "score": 2,
+        "rationale": "Kompromi yang masuk akal sebagian, tetapi dilakukan tanpa persetujuan atasan."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan permintaan itu kepada atasan untuk diputuskan",
+        "score": 4,
+        "rationale": "Tertib, tetapi tidak menjelaskan sendiri batas aturan yang sudah Anda ketahui."
+      }
+    ],
+    "explanation": "Menjaga hubungan baik tidak boleh mengorbankan akuntabilitas anggaran. Menolak dengan santun sambil membantu mencari jalan yang sah mencerminkan nilai Akuntabel dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0141",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda baru dipindahtugaskan dari kantor daerah ke kantor pusat. Selama di daerah, Anda memiliki banyak kenalan di instansi mitra yang sangat membantu pekerjaan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memperkenalkan pengganti Anda kepada para mitra dan tetap menjaga komunikasi yang berkaitan dengan pekerjaan",
+        "score": 5,
+        "rationale": "Memastikan jejaring tetap berguna bagi instansi dan terus terpelihara."
+      },
+      {
+        "key": "B",
+        "text": "Menyerahkan daftar kontak mitra kepada pengganti tanpa memperkenalkannya",
+        "score": 3,
+        "rationale": "Membantu pengganti, tetapi tanpa perkenalan hubungan bisa canggung."
+      },
+      {
+        "key": "C",
+        "text": "Berpamitan kepada para mitra dan menyampaikan kontak baru Anda",
+        "score": 4,
+        "rationale": "Menjaga hubungan, tetapi pengganti belum terhubung dengan mitra."
+      },
+      {
+        "key": "D",
+        "text": "Memutus komunikasi dengan mitra lama karena sudah tidak relevan",
+        "score": 1,
+        "rationale": "Menyia-nyiakan relasi yang berguna bagi instansi."
+      },
+      {
+        "key": "E",
+        "text": "Fokus membangun jejaring baru di kantor pusat karena tugas dan mitra kerja Anda sekarang sudah berbeda dengan ketika masih di daerah",
+        "score": 2,
+        "rationale": "Wajar, tetapi jejaring lama tidak dimanfaatkan maupun diwariskan."
+      }
+    ],
+    "explanation": "Jejaring kerja perlu dirawat dan diwariskan agar tetap bermanfaat bagi instansi. Memperkenalkan pengganti dan tetap menjaga komunikasi mencerminkan nilai Kolaboratif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0142",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda ditunjuk menjadi anggota tim penyusun kajian yang anggotanya bekerja di tiga kota berbeda dan hanya bertemu secara daring. Pada pertemuan pertama, belum ada kesepakatan tentang cara berbagi berkas dan memantau perkembangan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunggu sampai ada masalah baru membahas cara kerja",
+        "score": 1,
+        "rationale": "Membiarkan potensi kekacauan koordinasi."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan agar tim menyepakati folder bersama, jadwal pertemuan rutin, dan cara melaporkan perkembangan",
+        "score": 5,
+        "rationale": "Membangun dasar kerja sama jarak jauh yang jelas."
+      },
+      {
+        "key": "C",
+        "text": "Membuat folder bersama dan membagikan tautannya kepada semua anggota",
+        "score": 4,
+        "rationale": "Inisiatif praktis, tetapi aspek kerja sama lain belum disepakati."
+      },
+      {
+        "key": "D",
+        "text": "Mengikuti saja cara kerja yang nanti ditetapkan ketua tim",
+        "score": 3,
+        "rationale": "Kooperatif, tetapi pasif pada tahap awal yang menentukan."
+      },
+      {
+        "key": "E",
+        "text": "Mengerjakan bagian Anda sendiri sebaik mungkin dan mengirimkannya ke ketua tim melalui surel sesuai tenggat, karena koordinasi adalah tugas ketua tim",
+        "score": 2,
+        "rationale": "Bertanggung jawab atas bagian sendiri, tetapi tidak membangun kerja sama tim."
+      }
+    ],
+    "explanation": "Tim jarak jauh membutuhkan aturan kerja yang disepakati sejak awal. Mengusulkan kesepakatan cara kerja mencerminkan nilai Kolaboratif dan Adaptif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0143",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang rekan sering mengirim pesan pekerjaan di grup tim pada larut malam dan berharap segera dibalas. Beberapa anggota merasa terganggu, tetapi tidak ada yang menyampaikannya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyindirnya di grup dengan mengucapkan selamat beristirahat setiap kali ia mengirim pesan malam",
+        "score": 1,
+        "rationale": "Menyindir di depan umum dan merusak hubungan."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan kepada ketua tim agar ada aturan jam berkirim pesan pekerjaan",
+        "score": 4,
+        "rationale": "Memperbaiki aturan, tetapi tidak berbicara langsung dengan rekan."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan kepadanya secara pribadi, lalu mengusulkan kepada tim kesepakatan jam berkirim pesan dan cara menghubungi untuk hal mendesak",
+        "score": 5,
+        "rationale": "Menyelesaikan masalah lewat dialog dan aturan bersama."
+      },
+      {
+        "key": "D",
+        "text": "Mematikan notifikasi grup di malam hari dan membalas pesannya keesokan pagi",
+        "score": 3,
+        "rationale": "Menjaga batas pribadi, tetapi tidak menyelesaikan masalah tim."
+      },
+      {
+        "key": "E",
+        "text": "Selalu membalas pesannya malam itu juga agar tidak dianggap tidak kooperatif",
+        "score": 2,
+        "rationale": "Kooperatif, tetapi membiarkan kebiasaan yang mengganggu tim berlanjut."
+      }
+    ],
+    "explanation": "Hubungan kerja yang sehat memerlukan kesepakatan tentang waktu berkomunikasi. Menyampaikan langsung dan mengusulkan aturan bersama mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0144",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang pegawai yang baru bergabung dari sektor swasta melalui jalur profesional sering membandingkan kantor Anda dengan perusahaan lamanya dan menyebut banyak prosedur di sini lambat. Beberapa rekan mulai menjauhinya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut menjauhinya karena sikapnya dianggap merendahkan",
+        "score": 1,
+        "rationale": "Mengucilkan rekan baru."
+      },
+      {
+        "key": "B",
+        "text": "Mendengarkan keluhannya tanpa menanggapi agar tidak terjadi perdebatan",
+        "score": 2,
+        "rationale": "Menghindari konflik, tetapi tidak membantu apa pun."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan kepadanya bahwa birokrasi memang berbeda dengan swasta sehingga ia sebaiknya menyesuaikan diri",
+        "score": 3,
+        "rationale": "Memberi pemahaman, tetapi menutup ruang perbaikan."
+      },
+      {
+        "key": "D",
+        "text": "Mengajaknya berdiskusi tentang alasan prosedur yang berlaku dan menyarankan ia menyalurkan usulan perbaikan secara konkret",
+        "score": 5,
+        "rationale": "Menjembatani perbedaan dan mengubah kritik menjadi usulan yang berguna."
+      },
+      {
+        "key": "E",
+        "text": "Mengajak rekan lain tetap bersikap terbuka kepadanya karena ia masih beradaptasi",
+        "score": 4,
+        "rationale": "Menjaga suasana tim, tetapi belum membantunya beradaptasi."
+      }
+    ],
+    "explanation": "Membina hubungan dengan rekan dari latar belakang berbeda berarti menjembatani, bukan menjauhi. Mengajaknya berdiskusi dan menyalurkan idenya secara konstruktif mencerminkan nilai Harmonis dan Kolaboratif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0145",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda menyusun sebagian besar naskah kajian unit Anda. Menjelang penerbitan, atasan meminta nama Anda dihapus dari daftar penyusun dan diganti dengan nama dua pejabat yang tidak terlibat agar kajian terlihat lebih berbobot. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menuruti permintaan atasan agar hubungan tetap baik",
+        "score": 3,
+        "rationale": "Menjaga hubungan, tetapi membiarkan pencantuman yang tidak jujur."
+      },
+      {
+        "key": "B",
+        "text": "Menceritakan permintaan atasan itu kepada rekan-rekan sebagai bentuk ketidakadilan",
+        "score": 2,
+        "rationale": "Mengeluh di belakang tanpa menyelesaikan masalah."
+      },
+      {
+        "key": "C",
+        "text": "Meminta agar nama Anda tetap dicantumkan bersama nama kedua pejabat tersebut",
+        "score": 4,
+        "rationale": "Mempertahankan pengakuan, tetapi tetap mencantumkan pihak yang tidak menyusun."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan dengan santun bahwa daftar penyusun sebaiknya sesuai kontribusi, dan mengusulkan pejabat itu dicantumkan sebagai pengarah",
+        "score": 5,
+        "rationale": "Menjaga kejujuran tanpa menentang atasan secara kasar."
+      },
+      {
+        "key": "E",
+        "text": "Menolak menyerahkan naskah sampai atasan membatalkan permintaannya",
+        "score": 1,
+        "rationale": "Menekan atasan dan menghambat pekerjaan."
+      }
+    ],
+    "explanation": "Pengakuan kontribusi harus jujur. Menyampaikan keberatan secara santun dengan menawarkan alternatif penyebutan yang tepat mencerminkan nilai Akuntabel dan Harmonis.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0146",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Anda anggota satuan tugas penanganan kebakaran lahan yang melibatkan pemerintah daerah dan sebuah BUMN perkebunan. Perwakilan BUMN menolak membagikan peta titik api di areal kebunnya dengan alasan data rahasia perusahaan, padahal data itu penting untuk menyusun rencana pemadaman bersama. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyusun rencana pemadaman dengan data satelit publik saja tanpa melibatkan BUMN",
+        "score": 3,
+        "rationale": "Pekerjaan berjalan, tetapi kualitas rencana dan kerja sama berkurang."
+      },
+      {
+        "key": "B",
+        "text": "Meminta kenalan Anda di BUMN itu mengirimkan petanya secara pribadi",
+        "score": 2,
+        "rationale": "Mendapatkan data, tetapi melalui jalur yang tidak sah."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan dalam rapat satgas bahwa BUMN itu menghambat penanganan kebakaran dan meminta sanksi",
+        "score": 1,
+        "rationale": "Menyerang mitra di forum dan merusak kerja sama."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan tujuan penggunaan data dan menawarkan kesepakatan tertulis bahwa data hanya dipakai untuk penanganan kebakaran oleh satgas",
+        "score": 5,
+        "rationale": "Menjawab kekhawatiran mitra sehingga data dapat dibagikan dengan aman."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan penolakan itu kepada ketua satgas agar dibahas pada tingkat pimpinan",
+        "score": 4,
+        "rationale": "Memakai jalur yang tepat, tetapi belum mencoba menjawab kekhawatiran mitra."
+      }
+    ],
+    "explanation": "Kolaborasi lintas lembaga memerlukan kesepakatan berbagi data yang menjaga kepentingan semua pihak. Menawarkan batasan penggunaan data dan dasar tugas satgas mencerminkan nilai Kolaboratif dan Akuntabel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0147",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang jurnalis televisi meminta wawancara khusus dengan Anda tentang dugaan kebocoran data penerima bantuan di dinas Anda yang sedang diselidiki. Anda tidak berwenang memberi keterangan resmi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak sopan dan mengantarnya ke humas",
+        "score": 5,
+        "rationale": "Menghormati kewenangan sambil tetap membantu jurnalis memperoleh sumber resmi."
+      },
+      {
+        "key": "B",
+        "text": "Bersedia diwawancarai asalkan identitas Anda dirahasiakan",
+        "score": 3,
+        "rationale": "Ingin membantu, tetapi memberi keterangan tanpa kewenangan."
+      },
+      {
+        "key": "C",
+        "text": "Memberikan keterangan panjang tentang dugaan kebocoran itu berdasarkan informasi yang Anda dengar dari rekan-rekan, karena publik berhak tahu dan dinas selama ini terkesan menutupi",
+        "score": 1,
+        "rationale": "Menyebarkan informasi yang belum pasti di luar kewenangan."
+      },
+      {
+        "key": "D",
+        "text": "Menolak dengan sopan dan menyampaikan bahwa keterangan hanya diberikan oleh humas",
+        "score": 4,
+        "rationale": "Sesuai kewenangan, tetapi kurang membantu jurnalis terhubung dengan sumber resmi."
+      },
+      {
+        "key": "E",
+        "text": "Menghindari jurnalis tersebut dan tidak menjawab pesannya",
+        "score": 2,
+        "rationale": "Menghindar dan merusak hubungan dengan media."
+      }
+    ],
+    "explanation": "Menjaga hubungan dengan media tetap mengikuti kewenangan juru bicara. Menolak dengan sopan sambil menghubungkan jurnalis dengan humas mencerminkan nilai Kolaboratif dan Loyal.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0148",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Kerja sama dinas Anda dengan sebuah politeknik dalam pelatihan teknisi muda baru saja selesai dan hasilnya baik. Anda yang menjadi penghubung kerja sama tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim ucapan terima kasih resmi kepada pimpinan politeknik",
+        "score": 4,
+        "rationale": "Sopan, tetapi tidak memanfaatkan momentum untuk evaluasi dan kelanjutan."
+      },
+      {
+        "key": "B",
+        "text": "Tidak melakukan apa-apa karena kegiatan sudah selesai",
+        "score": 1,
+        "rationale": "Mengabaikan hubungan yang telah terbangun."
+      },
+      {
+        "key": "C",
+        "text": "Menyimpan kontak para dosen untuk dihubungi bila suatu saat dibutuhkan",
+        "score": 3,
+        "rationale": "Menjaga akses, tetapi pasif dalam membina hubungan."
+      },
+      {
+        "key": "D",
+        "text": "Menyusun laporan kegiatan yang lengkap untuk atasan, termasuk dokumentasi dan daftar hadir peserta, lalu menganggap kerja sama sudah selesai",
+        "score": 2,
+        "rationale": "Tugas administrasi selesai, tetapi hubungan tidak dibina."
+      },
+      {
+        "key": "E",
+        "text": "Mengirim ucapan terima kasih, mengajak evaluasi bersama, dan menjajaki peluang kerja sama berikutnya",
+        "score": 5,
+        "rationale": "Merawat hubungan dan menjadikan pengalaman sebagai dasar kerja sama lanjutan."
+      }
+    ],
+    "explanation": "Jejaring yang baik dirawat setelah kegiatan selesai. Menyampaikan terima kasih, evaluasi bersama, dan menjajaki kerja sama lanjutan mencerminkan nilai Kolaboratif.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0149",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Seorang pegawai dari kabupaten tetangga menghubungi Anda. Ia mendengar unit Anda berhasil menyelenggarakan pelatihan daring bagi kader desa dan ingin mengetahui cara penyelenggaraannya karena daerahnya akan melakukan hal serupa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Berbagi pengalaman dan bahan yang boleh dibagikan",
+        "score": 5,
+        "rationale": "Terbuka membantu daerah lain belajar dengan tetap memilah bahan."
+      },
+      {
+        "key": "B",
+        "text": "Menghindar dengan alasan sibuk karena khawatir daerah lain meniru dan menyaingi inovasi unit Anda",
+        "score": 1,
+        "rationale": "Menutup diri dan memandang daerah lain sebagai pesaing."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan secara singkat lewat telepon bahwa kuncinya hanya persiapan yang matang",
+        "score": 2,
+        "rationale": "Menanggapi, tetapi terlalu dangkal untuk dipakai."
+      },
+      {
+        "key": "D",
+        "text": "Memintanya mengirim surat resmi dari dinasnya kepada pimpinan Anda sebelum Anda menjelaskan apa pun, agar pertukaran informasi antardaerah tercatat dengan baik",
+        "score": 3,
+        "rationale": "Tertib, tetapi berlebihan untuk berbagi pengalaman yang tidak bersifat rahasia."
+      },
+      {
+        "key": "E",
+        "text": "Mengirimkan laporan kegiatan resmi yang sudah dipublikasikan agar ia bisa mempelajarinya sendiri",
+        "score": 4,
+        "rationale": "Membantu, tetapi kurang menjawab hal praktis yang ia butuhkan."
+      }
+    ],
+    "explanation": "Berbagi praktik baik antardaerah memperkuat jejaring dan membantu orang lain belajar. Membagikan pengalaman dan bahan yang boleh dibagikan mencerminkan nilai Kolaboratif dan Kompeten.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-jejaring_kerja-jejaring_kerja-0150",
+    "subtest": "TKP",
+    "group": "jejaring_kerja",
+    "tag": "jejaring_kerja",
+    "stem": "Dalam tim penyusun rencana anggaran, seorang rekan selalu menjawab \"terserah\" setiap kali dimintai pendapat. Namun, setelah keputusan diambil, ia sering mengeluhkan keputusan itu kepada rekan lain di luar rapat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanyakan langsung keberatannya dan memintanya menyampaikan pendapat sebelum keputusan diambil",
+        "score": 5,
+        "rationale": "Membuka komunikasi langsung dan mendorong rekan berkontribusi di forum yang tepat."
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan agar setiap anggota menuliskan pendapatnya sebelum rapat sehingga semua masukan tercatat dan dibahas",
+        "score": 4,
+        "rationale": "Memberi saluran bagi anggota pasif, tetapi tidak menyentuh kebiasaan mengeluh di belakang."
+      },
+      {
+        "key": "C",
+        "text": "Ikut mengeluhkan sikapnya kepada rekan-rekan lain",
+        "score": 1,
+        "rationale": "Menambah gunjingan dan merusak suasana kerja."
+      },
+      {
+        "key": "D",
+        "text": "Menganggap jawaban \"terserah\" sebagai persetujuan dan tidak menanggapi keluhannya",
+        "score": 2,
+        "rationale": "Mengabaikan keberatan yang bisa jadi penting bagi tim."
+      },
+      {
+        "key": "E",
+        "text": "Meminta ketua tim menegurnya karena mengeluh setelah keputusan diambil",
+        "score": 3,
+        "rationale": "Menyerahkan masalah kepada orang lain tanpa berbicara lebih dulu dengannya."
+      }
+    ],
+    "explanation": "Rekan yang pasif di forum tetapi mengeluh di belakang perlu diajak terbuka. Menanyakan keberatannya secara langsung dan mendorongnya bersuara sebelum keputusan mencerminkan nilai Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

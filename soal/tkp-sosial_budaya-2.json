@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0076",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda guru ASN yang baru ditempatkan di sebuah SD di pulau terluar. Siaran televisi dan radio yang tertangkap di pulau itu kebanyakan berasal dari negara tetangga, sehingga murid lebih hafal lagu-lagu dari negara tetangga daripada lagu nasional. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menegur murid yang menyanyikan lagu dari negara tetangga di sekolah dan menyebut kebiasaan itu tanda kurang cinta tanah air",
+        "score": 1,
+        "rationale": "Mempermalukan murid atas kondisi lingkungan yang bukan kesalahan mereka."
+      },
+      {
+        "key": "B",
+        "text": "Memasukkan lagu nasional ke kegiatan upacara dan pembukaan kelas setiap hari agar murid terbiasa",
+        "score": 4,
+        "rationale": "Membiasakan lagu nasional, tetapi masih berupa rutinitas tanpa pendekatan yang menarik."
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan kepada dinas agar sekolah diberi perangkat penerima siaran nasional terlebih dahulu sebelum mengubah cara mengajar di kelas",
+        "score": 2,
+        "rationale": "Menunda tindakan yang sebenarnya bisa langsung dilakukan di kelas."
+      },
+      {
+        "key": "D",
+        "text": "Mengajarkan lagu nasional secara rutin dengan cara yang menyenangkan, tanpa merendahkan lagu yang disukai murid",
+        "score": 5,
+        "rationale": "Menumbuhkan rasa kebangsaan tanpa merendahkan lingkungan budaya murid."
+      },
+      {
+        "key": "E",
+        "text": "Meminta orang tua murid membatasi tontonan siaran dari negara tetangga di rumah",
+        "score": 3,
+        "rationale": "Niatnya baik, tetapi membebani orang tua dan tidak menyentuh pembelajaran di sekolah."
+      }
+    ],
+    "explanation": "Aspek sosial budaya dan nilai Loyal menuntut ASN menumbuhkan wawasan kebangsaan di daerah perbatasan dengan cara yang Adaptif dan Harmonis: mengajar dengan menarik, bukan menyalahkan kondisi murid.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0077",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda dokter ASN di puskesmas sebuah kecamatan di perbatasan darat. Banyak warga lebih memilih berobat ke klinik di negara tetangga karena merasa lebih percaya, padahal puskesmas Anda memiliki layanan yang memadai dan biayanya ditanggung jaminan kesehatan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunggu warga datang sendiri sambil memastikan setiap pasien yang berobat dilayani dengan baik",
+        "score": 3,
+        "rationale": "Pelayanan baik, tetapi pasif terhadap masalah kepercayaan warga."
+      },
+      {
+        "key": "B",
+        "text": "Mengingatkan warga dalam setiap pertemuan bahwa berobat ke negara tetangga menunjukkan kurangnya rasa nasionalisme",
+        "score": 1,
+        "rationale": "Menghakimi pilihan warga sehingga kepercayaan makin menurun."
+      },
+      {
+        "key": "C",
+        "text": "Gencar menyosialisasikan layanan dan jaminan kesehatan puskesmas melalui kegiatan desa dan posyandu",
+        "score": 4,
+        "rationale": "Proaktif, tetapi belum memahami alasan warga memilih klinik di seberang."
+      },
+      {
+        "key": "D",
+        "text": "Mencari tahu alasan warga, lalu memperbaiki layanan dan membangun kepercayaan lewat tokoh masyarakat setempat",
+        "score": 5,
+        "rationale": "Menyentuh akar masalah dan memakai jalur sosial yang dipercaya warga."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan kepada dinas kesehatan bahwa jumlah kunjungan rendah karena warga lebih suka berobat ke luar negeri",
+        "score": 2,
+        "rationale": "Hanya melaporkan tanpa upaya memperbaiki keadaan."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan Adaptif: kepercayaan masyarakat perbatasan dibangun dengan memahami alasan mereka dan menggandeng tokoh lokal, bukan dengan menghakimi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0078",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas di pos lintas batas negara. Sekelompok warga yang memiliki kerabat di seberang perbatasan hendak menyeberang untuk menghadiri upacara adat keluarga. Dokumen pas lintas batas salah satu dari mereka sudah habis masa berlakunya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mempersilakan warga yang dokumennya lengkap menyeberang dan meminta warga tersebut mengurus perpanjangan",
+        "score": 4,
+        "rationale": "Sesuai aturan, tetapi kurang membantu warga mendapatkan jalan keluar."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan dengan ramah bahwa dokumen itu harus diperpanjang dan menunjukkan cara mengurusnya secepat mungkin",
+        "score": 5,
+        "rationale": "Menegakkan aturan sambil menghormati kepentingan adat warga dan memberi jalan keluar yang sah."
+      },
+      {
+        "key": "C",
+        "text": "Menolak seluruh rombongan karena mereka berangkat bersama dan salah satunya tidak memenuhi syarat",
+        "score": 3,
+        "rationale": "Terlalu kaku dan merugikan warga yang dokumennya sudah lengkap."
+      },
+      {
+        "key": "D",
+        "text": "Mengizinkan warga itu ikut menyeberang karena tujuannya upacara adat dan masa berlaku dokumennya baru lewat beberapa hari",
+        "score": 1,
+        "rationale": "Melanggar aturan lintas batas dengan dalih menghormati adat."
+      },
+      {
+        "key": "E",
+        "text": "Meminta warga itu menunggu di pos sampai Anda mendapat petunjuk atasan, meskipun aturannya sudah jelas",
+        "score": 2,
+        "rationale": "Menunda layanan untuk hal yang sebenarnya sudah diatur."
+      }
+    ],
+    "explanation": "Menghormati adat tidak berarti melanggar aturan. Nilai Akuntabel dan Harmonis: ketentuan lintas batas ditegakkan dengan santun sambil membantu warga menempuh jalur yang sah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0079",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda dan seorang rekan sama-sama baru ditempatkan di sebuah pulau kecil terluar yang listrik dan sinyalnya terbatas. Rekan Anda sering mengunggah keluhan di media sosial yang menyebut daerah itu tertinggal dan warganya kolot. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut berkomentar sambil bercanda bahwa penempatan di pulau itu memang ujian kesabaran bagi pegawai dari kota",
+        "score": 1,
+        "rationale": "Ikut merendahkan daerah tempat bertugas."
+      },
+      {
+        "key": "B",
+        "text": "Tidak menanggapi unggahan itu, tetapi Anda sendiri berusaha membaur dengan warga",
+        "score": 3,
+        "rationale": "Memberi contoh baik, tetapi membiarkan perilaku rekan yang merendahkan warga."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan akun media sosial rekan kepada atasan agar ia dikenai sanksi disiplin",
+        "score": 2,
+        "rationale": "Langsung melapor tanpa menegur sebagai rekan lebih dulu."
+      },
+      {
+        "key": "D",
+        "text": "Mengajak rekan berbicara empat mata agar berhenti mengunggah hal yang merendahkan, dan saling membantu menyesuaikan diri",
+        "score": 5,
+        "rationale": "Menegur dengan santun sekaligus membantu rekan beradaptasi."
+      },
+      {
+        "key": "E",
+        "text": "Mengingatkan rekan bahwa unggahannya bisa menyinggung warga dan mencoreng nama instansi",
+        "score": 4,
+        "rationale": "Teguran tepat, tetapi tidak membantu rekan mengatasi kesulitan adaptasinya."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan Adaptif: ASN di daerah terpencil menjaga martabat warga setempat dan saling menguatkan rekan untuk beradaptasi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0080",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas dinas kelautan dan perikanan yang ditugasi mendata hasil tangkapan nelayan di sebuah pulau. Saat Anda tiba, masyarakat adat sedang memberlakukan larangan adat mengambil hasil laut di wilayah tertentu selama beberapa bulan, sehingga data tangkapan wilayah itu tidak bisa dikumpulkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendata wilayah lain lebih dulu dan kembali ke wilayah itu setelah larangan adat dicabut",
+        "score": 4,
+        "rationale": "Menghormati adat, tetapi tidak memanfaatkan informasi praktik adat itu dalam laporan."
+      },
+      {
+        "key": "B",
+        "text": "Menghormati larangan itu, mencatatnya sebagai praktik pengelolaan laut adat, dan menyesuaikan jadwal pendataan",
+        "score": 5,
+        "rationale": "Menghargai kearifan lokal yang juga mendukung kelestarian sumber daya laut."
+      },
+      {
+        "key": "C",
+        "text": "Meminta izin khusus kepada tetua adat agar beberapa nelayan boleh melaut di wilayah itu demi kepentingan pendataan dinas",
+        "score": 3,
+        "rationale": "Mendahulukan kepentingan tugas dengan cara yang mengganggu aturan adat."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada warga bahwa larangan adat tidak boleh menghambat program pemerintah",
+        "score": 1,
+        "rationale": "Merendahkan adat dan memicu penolakan warga."
+      },
+      {
+        "key": "E",
+        "text": "Mengisi data wilayah itu dengan perkiraan dari tahun sebelumnya agar laporan selesai tepat waktu",
+        "score": 2,
+        "rationale": "Menghasilkan data yang tidak akurat."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: kearifan lokal seperti larangan adat mengambil hasil laut dihormati, bahkan dicatat sebagai praktik konservasi yang mendukung tujuan dinas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0081",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas loket kelurahan yang fasih berbahasa daerah setempat. Saat Anda melayani warga lansia dengan bahasa daerah sambil bercakap akrab, seorang warga pendatang di antrean berikutnya menggerutu bahwa warga yang sebahasa dengan petugas dilayani lebih ramah dan lebih lama. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjawab bahwa warga yang tinggal di daerah ini seharusnya belajar bahasa setempat agar bisa dilayani dengan akrab juga",
+        "score": 1,
+        "rationale": "Membedakan layanan berdasarkan bahasa dan asal warga."
+      },
+      {
+        "key": "B",
+        "text": "Beralih ke bahasa Indonesia untuk semua warga, termasuk lansia yang kurang paham, agar tidak ada yang merasa dibedakan",
+        "score": 3,
+        "rationale": "Adil secara formal, tetapi mengorbankan pemahaman warga lansia."
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan gerutuan itu karena Anda merasa tidak melakukan kesalahan apa pun",
+        "score": 2,
+        "rationale": "Mengabaikan keluhan warga tanpa refleksi."
+      },
+      {
+        "key": "D",
+        "text": "Meminta maaf kepada warga pendatang dan menjelaskan bahwa warga lansia itu kurang lancar berbahasa Indonesia",
+        "score": 4,
+        "rationale": "Sopan, tetapi belum memperbaiki cara melayani yang memicu kesan pilih kasih."
+      },
+      {
+        "key": "E",
+        "text": "Tetap memakai bahasa daerah bila membantu warga paham, tetapi menjaga waktu dan keramahan yang sama bagi semua warga",
+        "score": 5,
+        "rationale": "Memakai bahasa sebagai alat bantu tanpa membeda-bedakan pelayanan."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Harmonis: bahasa daerah dipakai untuk memudahkan pemahaman, sementara keramahan dan waktu layanan tetap sama untuk semua warga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0082",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas kesehatan yang menyiapkan poster pencegahan demam berdarah untuk desa-desa di pedalaman. Dari kunjungan sebelumnya Anda tahu banyak warga lansia di sana tidak lancar membaca bahasa Indonesia. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuat poster bergambar dengan teks bahasa Indonesia dan bahasa daerah yang diperiksa warga setempat",
+        "score": 5,
+        "rationale": "Materi mudah dipahami sasaran dan terjemahannya terjamin tepat."
+      },
+      {
+        "key": "B",
+        "text": "Menerjemahkan teks sendiri ke bahasa daerah dengan bantuan kamus daring tanpa memeriksanya ke penutur asli",
+        "score": 2,
+        "rationale": "Berisiko salah makna dan membingungkan warga."
+      },
+      {
+        "key": "C",
+        "text": "Mencetak poster standar dari kementerian, lalu meminta kader desa menjelaskannya kepada warga dalam bahasa setempat saat pertemuan rutin",
+        "score": 3,
+        "rationale": "Mengandalkan kader tanpa menyesuaikan materinya."
+      },
+      {
+        "key": "D",
+        "text": "Mencetak poster standar dan menempelkannya di balai desa sesuai jadwal",
+        "score": 1,
+        "rationale": "Sekadar menggugurkan kewajiban tanpa memperhatikan kebutuhan warga."
+      },
+      {
+        "key": "E",
+        "text": "Membuat poster bergambar yang jelas dengan teks bahasa Indonesia yang sederhana",
+        "score": 4,
+        "rationale": "Lebih mudah dipahami, tetapi belum memanfaatkan bahasa daerah warga."
+      }
+    ],
+    "explanation": "Nilai Adaptif: media sosialisasi disesuaikan dengan bahasa dan kemampuan baca masyarakat, dengan melibatkan warga setempat untuk memastikan ketepatan pesan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0083",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf inspektorat yang menghadiri pertemuan warga di sebuah desa untuk menampung pengaduan. Seorang warga lansia menyampaikan keluhan panjang dalam bahasa daerah yang tidak Anda pahami, dan dari beberapa kata Anda menangkap bahwa keluhannya menyangkut kepala desa. Kepala desa yang hadir segera menawarkan diri menerjemahkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima terjemahan kepala desa, lalu mengecek ulang isinya kepada warga lain seusai pertemuan",
+        "score": 3,
+        "rationale": "Ada upaya verifikasi, tetapi keluhan sudah tersaring oleh pihak yang dikeluhkan."
+      },
+      {
+        "key": "B",
+        "text": "Menerima terjemahan kepala desa karena ia yang paling memahami bahasa dan persoalan warganya",
+        "score": 2,
+        "rationale": "Mengabaikan konflik kepentingan dalam penerjemahan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta warga itu datang ke kantor inspektorat kabupaten dan menyediakan penerjemah di sana",
+        "score": 4,
+        "rationale": "Netral, tetapi membebani warga lansia untuk datang jauh."
+      },
+      {
+        "key": "D",
+        "text": "Meminta warga itu menyampaikan keluhannya dalam bahasa Indonesia saja agar semua peserta pertemuan dapat memahaminya",
+        "score": 1,
+        "rationale": "Menutup akses warga yang tidak lancar berbahasa Indonesia untuk mengadu."
+      },
+      {
+        "key": "E",
+        "text": "Berterima kasih atas tawarannya, lalu meminta penerjemah lain yang netral agar keluhan tercatat apa adanya",
+        "score": 5,
+        "rationale": "Menjaga objektivitas pengaduan tanpa mempermalukan kepala desa."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan Akuntabel: layanan pengaduan harus bisa diakses dalam bahasa warga melalui perantara yang netral, dan disampaikan dengan santun kepada semua pihak.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0084",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda menyusun kalender kegiatan pelatihan tahunan di kantor. Saat draf hampir final, seorang rekan menunjukkan bahwa salah satu pelatihan wajib dijadwalkan tepat pada hari raya agama yang dianut beberapa pegawai, meskipun hari itu bukan hari libur nasional. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mempertahankan jadwal karena hari itu bukan libur nasional dan pegawai yang ingin merayakan dapat mengajukan cuti",
+        "score": 2,
+        "rationale": "Kaku dan kurang peka terhadap keberagaman pegawai."
+      },
+      {
+        "key": "B",
+        "text": "Menggeser jadwal pelatihan itu dan memeriksa ulang seluruh draf terhadap hari besar semua agama",
+        "score": 5,
+        "rationale": "Memperbaiki masalah sekaligus mencegah bentrokan serupa."
+      },
+      {
+        "key": "C",
+        "text": "Mempertahankan jadwal karena draf sudah disetujui dan perubahan akan merepotkan banyak bagian di kantor",
+        "score": 1,
+        "rationale": "Mendahulukan kenyamanan administratif di atas penghormatan pada keyakinan pegawai."
+      },
+      {
+        "key": "D",
+        "text": "Menggeser jadwal pelatihan itu ke pekan berikutnya",
+        "score": 4,
+        "rationale": "Memperbaiki masalah yang ditunjukkan, tetapi belum memeriksa jadwal lainnya."
+      },
+      {
+        "key": "E",
+        "text": "Tetap memakai jadwal itu dan menyediakan sesi susulan bagi pegawai yang merayakan hari raya tersebut",
+        "score": 3,
+        "rationale": "Ada jalan keluar, tetapi pegawai itu tetap dirugikan oleh jadwal yang sebenarnya bisa diubah."
+      }
+    ],
+    "explanation": "Nilai Harmonis: perencanaan kegiatan yang peka terhadap hari besar seluruh agama pegawai mencegah perlakuan tidak adil.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0085",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda panitia uji kompetensi yang diadakan dinas untuk tenaga kesehatan di kabupaten. Jadwal yang ditetapkan jatuh pada Minggu pagi, dan beberapa peserta memohon agar dapat mengikuti sesi lain karena waktu itu adalah jadwal ibadah mingguan mereka. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta peserta memilih antara ibadah dan uji kompetensi karena jadwal berlaku sama untuk semua",
+        "score": 2,
+        "rationale": "Kaku dan mengabaikan kebebasan beribadah."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan peserta itu mengikuti uji kompetensi pada periode berikutnya yang jadwalnya mungkin lebih sesuai",
+        "score": 3,
+        "rationale": "Ada jalan keluar, tetapi membebani peserta tanpa mencari alternatif pada periode ini."
+      },
+      {
+        "key": "C",
+        "text": "Memeriksa apakah ketentuan uji membolehkan sesi lain, lalu menyampaikan hasilnya kepada peserta",
+        "score": 4,
+        "rationale": "Tepat prosedur, tetapi kurang aktif mencari jalan keluar."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan sesi alternatif dengan soal setara, sesuai kemampuan panitia",
+        "score": 5,
+        "rationale": "Mengakomodasi kebebasan beribadah tanpa mengorbankan keadilan uji."
+      },
+      {
+        "key": "E",
+        "text": "Menolak permohonan itu karena peserta dari agama lain tidak pernah meminta perlakuan khusus",
+        "score": 1,
+        "rationale": "Membandingkan antarumat beragama secara tidak adil."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: penjadwalan kegiatan publik sejauh mungkin mengakomodasi waktu ibadah, dengan tetap menjaga kesetaraan uji.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0086",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda admin media sosial pemerintah kabupaten. Akun resmi selalu mengunggah ucapan hari raya agama mayoritas, tetapi pada hari raya agama lain tahun ini tidak ada unggahan. Sejumlah warganet memprotes di kolom komentar. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghapus komentar yang paling keras agar suasana kolom komentar kembali kondusif",
+        "score": 2,
+        "rationale": "Membungkam kritik warga."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan karena akun resmi tidak wajib mengunggah ucapan untuk setiap hari raya",
+        "score": 1,
+        "rationale": "Mengabaikan perlakuan setara terhadap semua umat beragama."
+      },
+      {
+        "key": "C",
+        "text": "Mengunggah ucapan secepatnya, meminta maaf secara wajar, dan menyusun kalender konten untuk semua hari raya",
+        "score": 5,
+        "rationale": "Memperbaiki kelalaian dan mencegahnya terulang."
+      },
+      {
+        "key": "D",
+        "text": "Membalas komentar satu per satu dengan menjelaskan bahwa kelalaian itu sama sekali tidak disengaja oleh pengelola akun",
+        "score": 3,
+        "rationale": "Menanggapi keluhan, tetapi tidak memperbaiki inti masalah."
+      },
+      {
+        "key": "E",
+        "text": "Segera mengunggah ucapan hari raya tersebut walaupun sudah terlambat beberapa jam",
+        "score": 4,
+        "rationale": "Memperbaiki kelalaian, tetapi tanpa pencegahan untuk ke depan."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: instansi pemerintah memperlakukan semua umat beragama secara setara, termasuk dalam komunikasi publik.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0087",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Seorang rekan baru pulang dari kampung halamannya dan membawa oleh-oleh makanan khas yang mengandung bahan nonhalal. Ia menaruhnya di meja pantri bersama tanpa keterangan apa pun, sementara banyak rekan muslim biasa mengambil makanan di meja itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi tahu rekan-rekan muslim secara lisan satu per satu agar tidak mengambil makanan di meja itu",
+        "score": 3,
+        "rationale": "Melindungi sebagian rekan, tetapi tidak menyentuh sumber masalah dan bisa terkesan mengucilkan."
+      },
+      {
+        "key": "B",
+        "text": "Memindahkan oleh-oleh itu ke meja rekan tersebut tanpa menjelaskan alasannya kepada siapa pun",
+        "score": 2,
+        "rationale": "Mencegah salah ambil, tetapi bisa menyinggung rekan yang berniat berbagi."
+      },
+      {
+        "key": "C",
+        "text": "Menempelkan keterangan sendiri setelah memastikan bahannya kepada rekan tersebut",
+        "score": 4,
+        "rationale": "Mencegah salah makan, tetapi rekan tidak diajak memahami kebutuhan itu."
+      },
+      {
+        "key": "D",
+        "text": "Menegur rekan itu di depan banyak orang karena dianggap tidak peka membawa makanan seperti itu ke kantor",
+        "score": 1,
+        "rationale": "Mempermalukan rekan yang berniat baik."
+      },
+      {
+        "key": "E",
+        "text": "Berterima kasih, lalu menyarankan rekan itu memberi keterangan bahan agar semua bisa memilih",
+        "score": 5,
+        "rationale": "Menjaga keakraban sekaligus melindungi hak rekan lain untuk tahu."
+      }
+    ],
+    "explanation": "Nilai Harmonis: perbedaan pantangan makanan dihormati dengan komunikasi yang santun dan informasi yang jelas, bukan dengan larangan atau teguran keras.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0088",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda panitia rapat kerja regional yang diadakan di daerah Anda, yang kuliner khasnya banyak mengandung bahan nonhalal. Tuan rumah ingin menonjolkan kuliner khas itu dalam jamuan, sementara peserta datang dari berbagai daerah dengan latar agama berbeda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengganti seluruh menu dengan makanan halal agar aman, tanpa menampilkan kuliner khas daerah",
+        "score": 3,
+        "rationale": "Aman, tetapi menghilangkan kesempatan memperkenalkan budaya setempat."
+      },
+      {
+        "key": "B",
+        "text": "Menyajikan kuliner khas dan menu halal di meja terpisah dengan label jelas serta peralatan terpisah",
+        "score": 5,
+        "rationale": "Menampilkan budaya lokal sekaligus menjamin semua peserta dapat makan dengan tenang."
+      },
+      {
+        "key": "C",
+        "text": "Menyajikan kuliner khas saja karena peserta yang datang ke daerah ini sewajarnya menyesuaikan diri",
+        "score": 1,
+        "rationale": "Memaksakan kebiasaan tuan rumah kepada tamu."
+      },
+      {
+        "key": "D",
+        "text": "Menyajikan kuliner khas dan meminta peserta yang berpantangan bertanya sendiri kepada pelayan katering tentang bahan setiap hidangan",
+        "score": 2,
+        "rationale": "Membebani peserta dan berisiko salah makan."
+      },
+      {
+        "key": "E",
+        "text": "Menyajikan kuliner khas daerah dan menyediakan nasi kotak halal bagi peserta yang memerlukannya",
+        "score": 4,
+        "rationale": "Peserta terlayani, tetapi pemisahan penyajian dan penandaannya kurang terjamin."
+      }
+    ],
+    "explanation": "Nilai Harmonis: identitas kuliner daerah dihormati bersamaan dengan kebutuhan keyakinan para tamu.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0089",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Di pantri kantor, rekan-rekan biasa memasak bersama saat lembur. Seorang rekan muslim mengatakan kepada Anda bahwa ia ragu memakai panci kantor karena pernah dipakai memasak bahan nonhalal oleh rekan lain. Anda pengelola rumah tangga kantor. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengatakan bahwa panci sudah dicuci bersih sehingga tidak perlu dipersoalkan",
+        "score": 1,
+        "rationale": "Meremehkan keyakinan rekan."
+      },
+      {
+        "key": "B",
+        "text": "Membeli satu set peralatan khusus untuk rekan tersebut dan menyimpannya di lemari terpisah",
+        "score": 4,
+        "rationale": "Membantu, tetapi belum menjadi aturan bersama yang diketahui semua pegawai."
+      },
+      {
+        "key": "C",
+        "text": "Melarang semua pegawai memasak bahan nonhalal di pantri kantor tanpa membicarakannya lebih dulu dengan mereka",
+        "score": 2,
+        "rationale": "Memenuhi satu kebutuhan dengan mengabaikan kebutuhan pegawai lain."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan rekan itu membawa peralatan masak sendiri dari rumah bila masih merasa ragu",
+        "score": 3,
+        "rationale": "Tidak salah, tetapi membebani rekan dan tidak menata fasilitas bersama."
+      },
+      {
+        "key": "E",
+        "text": "Menyediakan peralatan masak terpisah yang diberi tanda, lalu menginformasikannya kepada semua pegawai",
+        "score": 5,
+        "rationale": "Solusi praktis yang menghormati semua pihak tanpa menyalahkan siapa pun."
+      }
+    ],
+    "explanation": "Nilai Harmonis: fasilitas bersama ditata agar semua pegawai, apa pun keyakinannya, merasa nyaman memakainya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0090",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas pariwisata yang menyusun daftar peserta festival kuliner kabupaten. Seorang rekan mengusulkan agar stan kuliner nonhalal milik pelaku usaha setempat tidak diikutkan supaya festival terasa nyaman bagi mayoritas pengunjung. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyetujui usulan rekan karena festival harus mengutamakan kenyamanan mayoritas pengunjung",
+        "score": 1,
+        "rationale": "Mendiskriminasi pelaku usaha berdasarkan jenis kuliner yang terkait keyakinan."
+      },
+      {
+        "key": "B",
+        "text": "Tetap mengikutsertakan stan tersebut dengan zona tersendiri dan penanda yang jelas",
+        "score": 5,
+        "rationale": "Adil kepada semua pelaku usaha dan memudahkan pengunjung memilih."
+      },
+      {
+        "key": "C",
+        "text": "Membawa usulan itu ke rapat panitia tanpa menyampaikan pendapat Anda tentang usulan tersebut",
+        "score": 3,
+        "rationale": "Tidak memihak, tetapi juga tidak menyuarakan prinsip perlakuan setara."
+      },
+      {
+        "key": "D",
+        "text": "Mengikutsertakan stan tersebut dan meminta pemiliknya memasang keterangan bahan di stannya",
+        "score": 4,
+        "rationale": "Adil, tetapi penataan lokasi belum dipikirkan."
+      },
+      {
+        "key": "E",
+        "text": "Mengikutsertakan stan tersebut hanya bila jumlah pendaftar halal tidak memenuhi kuota festival",
+        "score": 2,
+        "rationale": "Menjadikan pelaku usaha tertentu sebagai pilihan cadangan."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Harmonis: semua pelaku usaha yang sah diperlakukan setara; perbedaan dikelola dengan penataan, bukan pengucilan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0091",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Ketentuan di kantor Anda mewajibkan pegawai memakai pakaian adat Nusantara pada hari tertentu. Seorang rekan pendatang memakai pakaian adat daerah asalnya, lalu beberapa rekan menyindir bahwa seharusnya ia memakai pakaian adat setempat karena bekerja di daerah ini. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memuji pakaian rekan pendatang itu dan menanyakan makna motifnya di depan rekan-rekan lain",
+        "score": 4,
+        "rationale": "Mengubah suasana menjadi apresiasi, tetapi belum meluruskan anggapan keliru."
+      },
+      {
+        "key": "B",
+        "text": "Diam saja karena sindiran itu dianggap sebagai candaan biasa antarpegawai",
+        "score": 2,
+        "rationale": "Membiarkan sindiran yang menyudutkan rekan."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan dengan santai bahwa ketentuan kantor membolehkan pakaian adat Nusantara mana pun",
+        "score": 5,
+        "rationale": "Meluruskan berdasarkan aturan tanpa memperuncing suasana."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan rekan pendatang memakai pakaian adat setempat lain kali agar tidak menjadi bahan pembicaraan",
+        "score": 3,
+        "rationale": "Menghindari konflik dengan mengorbankan hak rekan."
+      },
+      {
+        "key": "E",
+        "text": "Ikut menyindir sambil bercanda bahwa rekan itu belum sepenuhnya menjadi warga daerah ini",
+        "score": 1,
+        "rationale": "Ikut menyudutkan rekan berdasarkan asal daerah."
+      }
+    ],
+    "explanation": "Nilai Harmonis: ketentuan pakaian adat Nusantara mewadahi keberagaman, dan ASN meluruskan anggapan keliru dengan santun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0092",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas dinas kesehatan yang akan melakukan pemeriksaan kesehatan di sebuah kampung adat. Aturan adat kampung itu mewajibkan setiap tamu memakai kain adat yang disediakan di gerbang, sementara Anda wajib memakai seragam dinas saat bertugas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta pemeriksaan dilakukan di luar gerbang kampung agar Anda tidak perlu memakai kain adat",
+        "score": 2,
+        "rationale": "Menghindari adat dan menyulitkan warga."
+      },
+      {
+        "key": "B",
+        "text": "Melepas seragam dan hanya memakai kain adat agar lebih diterima warga",
+        "score": 3,
+        "rationale": "Menghormati adat, tetapi meninggalkan ketentuan seragam dinas."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan kepada penjaga gerbang bahwa petugas pemerintah yang sedang bertugas tidak terikat aturan berpakaian adat",
+        "score": 1,
+        "rationale": "Merendahkan adat dengan menempatkan diri di atasnya."
+      },
+      {
+        "key": "D",
+        "text": "Memakai kain adat yang disediakan bersama seragam dinas",
+        "score": 5,
+        "rationale": "Memenuhi aturan adat dan ketentuan dinas sekaligus."
+      },
+      {
+        "key": "E",
+        "text": "Menanyakan kepada pemangku adat bagaimana tamu berseragam biasanya menyesuaikan diri, lalu mengikutinya",
+        "score": 4,
+        "rationale": "Menghormati adat, meskipun jalan keluarnya sebenarnya sudah cukup jelas."
+      }
+    ],
+    "explanation": "Nilai Adaptif: aturan adat dan ketentuan dinas sering bisa dipenuhi bersamaan; ASN mencari titik temu, bukan mempertentangkannya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0093",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda panitia upacara hari jadi kabupaten yang mewajibkan pegawai memakai pakaian adat setempat. Beberapa pegawai perempuan berjilbab bertanya apakah boleh memadukan pakaian adat itu dengan jilbab, sementara seorang anggota panitia menganggapnya merusak keaslian pakaian adat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan keputusan kepada anggota panitia yang keberatan karena ia dianggap lebih paham soal pakaian adat",
+        "score": 2,
+        "rationale": "Melepas tanggung jawab dan berpotensi diskriminatif."
+      },
+      {
+        "key": "B",
+        "text": "Mempersilakan pegawai berjilbab memakai pakaian dinas biasa pada hari itu sebagai jalan tengah",
+        "score": 3,
+        "rationale": "Tampak kompromi, tetapi justru mengecualikan mereka dari kebersamaan acara."
+      },
+      {
+        "key": "C",
+        "text": "Membolehkan pemaduan dengan jilbab dan meminta masukan tokoh adat tentang padanan yang pantas",
+        "score": 5,
+        "rationale": "Menghormati keyakinan pegawai dan tetap menjaga martabat pakaian adat."
+      },
+      {
+        "key": "D",
+        "text": "Membolehkan pegawai berjilbab memadukannya sesuai kreasi masing-masing",
+        "score": 4,
+        "rationale": "Menghormati keyakinan, tetapi tanpa arahan kepantasan bisa menimbulkan perbedaan pendapat baru."
+      },
+      {
+        "key": "E",
+        "text": "Meminta pegawai berjilbab mengikuti pakaian adat sesuai pakem aslinya karena acara ini hanya setahun sekali",
+        "score": 1,
+        "rationale": "Memaksa pegawai melanggar keyakinannya."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: pelestarian adat dan kebebasan menjalankan keyakinan dapat berjalan berdampingan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0094",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda guru di SMP negeri. Seorang siswa datang dengan gelang benang dari upacara adat keluarganya yang menurut kepercayaan keluarganya tidak boleh dilepas selama seminggu. Aturan sekolah melarang siswa memakai aksesori di luar seragam. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyita gelang itu dan mengatakan bahwa kepercayaan semacam itu tidak sesuai dengan lingkungan sekolah",
+        "score": 1,
+        "rationale": "Merendahkan kepercayaan keluarga siswa."
+      },
+      {
+        "key": "B",
+        "text": "Meminta siswa melepas gelang selama jam sekolah dan memakainya lagi saat pulang",
+        "score": 2,
+        "rationale": "Menegakkan aturan tanpa mempertimbangkan keyakinan keluarga siswa."
+      },
+      {
+        "key": "C",
+        "text": "Mengizinkan siswa tetap memakai gelang itu dan memberi tahu wali kelasnya",
+        "score": 4,
+        "rationale": "Menghormati adat, tetapi belum memastikan informasi dari orang tua."
+      },
+      {
+        "key": "D",
+        "text": "Mengonfirmasi kepada orang tua, lalu memberi kelonggaran sementara sesuai kebijakan sekolah",
+        "score": 5,
+        "rationale": "Menghormati adat siswa secara terbatas dan tetap tertib."
+      },
+      {
+        "key": "E",
+        "text": "Meminta siswa menutupi gelang dengan lengan baju agar tidak terlihat oleh guru lain selama di sekolah",
+        "score": 3,
+        "rationale": "Menghindari masalah dengan cara yang tidak terbuka."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: aturan sekolah diterapkan dengan kepekaan terhadap adat siswa melalui komunikasi dengan orang tua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0095",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas pelayanan di kantor pertanahan. Anda memperhatikan rekan di meja sebelah selalu ramah dan sigap kepada warga berpenampilan mewah, tetapi bersikap ketus kepada warga berpakaian sederhana. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memaklumi karena warga berpenampilan mewah biasanya mengurus berkas bernilai besar sehingga wajar dilayani lebih baik",
+        "score": 1,
+        "rationale": "Membenarkan diskriminasi berdasarkan status sosial."
+      },
+      {
+        "key": "B",
+        "text": "Menceritakan perilaku rekan tersebut kepada pegawai lain saat jam istirahat",
+        "score": 2,
+        "rationale": "Bergunjing tanpa menyelesaikan masalah."
+      },
+      {
+        "key": "C",
+        "text": "Melayani semua warga dengan setara di meja Anda tanpa mengomentari sikap rekan",
+        "score": 3,
+        "rationale": "Contoh yang baik, tetapi pasif terhadap perilaku diskriminatif rekan."
+      },
+      {
+        "key": "D",
+        "text": "Mengingatkan rekan secara pribadi bahwa semua warga berhak atas layanan yang sama",
+        "score": 5,
+        "rationale": "Menegur dengan santun berdasarkan prinsip pelayanan setara."
+      },
+      {
+        "key": "E",
+        "text": "Membantu melayani warga berpakaian sederhana yang tampak kebingungan di meja rekan Anda",
+        "score": 4,
+        "rationale": "Menolong warga, tetapi tidak menyentuh perilaku rekan."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif: pelayanan publik setara bagi semua warga tanpa memandang kelas sosial, dan teguran kepada rekan disampaikan dengan santun.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0096",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda ketua panitia kegiatan rekreasi bersama pegawai kantor. Panitia menetapkan iuran yang cukup besar, dan Anda mendengar beberapa pegawai golongan rendah serta tenaga honorer memilih tidak ikut karena keberatan biaya, lalu merasa tidak dianggap bagian dari kantor. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menawarkan keringanan iuran secara diam-diam kepada pegawai yang keberatan",
+        "score": 4,
+        "rationale": "Membantu, tetapi bisa membuat mereka merasa dikasihani dan rencana yang memberatkan tetap ada."
+      },
+      {
+        "key": "B",
+        "text": "Tetap menjalankan rencana karena sebagian besar pegawai sudah setuju dan membayar",
+        "score": 1,
+        "rationale": "Mengabaikan pegawai dengan kemampuan ekonomi rendah."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan bahwa kegiatan ini sukarela sehingga tidak ada yang dirugikan bila tidak ikut",
+        "score": 2,
+        "rationale": "Benar secara formal, tetapi mengabaikan kesenjangan yang dirasakan."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan iuran tetap, tetapi mengadakan makan bersama sederhana di kantor untuk pegawai yang tidak ikut rekreasi",
+        "score": 3,
+        "rationale": "Ada perhatian, tetapi justru memisahkan pegawai berdasarkan kemampuan ekonomi."
+      },
+      {
+        "key": "E",
+        "text": "Meninjau ulang rencana bersama panitia agar biayanya terjangkau bagi semua pegawai",
+        "score": 5,
+        "rationale": "Menjaga kebersamaan dengan memperhatikan kemampuan semua pegawai."
+      }
+    ],
+    "explanation": "Nilai Harmonis: kegiatan kebersamaan dirancang inklusif sehingga perbedaan kemampuan ekonomi tidak memisahkan pegawai.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0097",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Kantor Anda mengadakan makan bersama untuk merayakan tercapainya target kinerja. Petugas kebersihan dan satpam alih daya yang setiap hari ikut mendukung pekerjaan kantor tidak masuk daftar undangan. Anda anggota panitia. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengusulkan kepada panitia agar mereka ikut diundang karena turut mendukung kinerja kantor",
+        "score": 5,
+        "rationale": "Menghargai semua pihak yang berkontribusi tanpa memandang status."
+      },
+      {
+        "key": "B",
+        "text": "Mengajak mereka secara pribadi untuk ikut, tanpa membicarakannya dengan panitia",
+        "score": 3,
+        "rationale": "Niat baik, tetapi bisa menimbulkan kecanggungan karena di luar rencana panitia."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkan karena mereka bukan pegawai instansi dan anggarannya terbatas",
+        "score": 2,
+        "rationale": "Pasif terhadap perlakuan yang mengucilkan."
+      },
+      {
+        "key": "D",
+        "text": "Menyisihkan makanan untuk mereka dan mengantarkannya ke pos jaga serta ruang petugas kebersihan",
+        "score": 4,
+        "rationale": "Peduli, tetapi tetap memisahkan mereka dari kebersamaan."
+      },
+      {
+        "key": "E",
+        "text": "Menganggap wajar karena acara itu untuk pegawai yang langsung mencapai target, bukan untuk petugas pendukung",
+        "score": 1,
+        "rationale": "Merendahkan kontribusi pekerja berdasarkan status pekerjaan."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: kontribusi setiap orang dihargai tanpa memandang status kepegawaian atau jenis pekerjaan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0098",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda fasilitator dari dinas pertanian dalam rapat kelompok tani untuk menentukan penerima bantuan alat pertanian. Pemilik lahan luas mendominasi pembicaraan, sedangkan buruh tani dan petani penggarap hanya diam meskipun mereka juga anggota kelompok. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan rapat berjalan karena pemilik lahan luas dianggap lebih memahami kebutuhan kelompok",
+        "score": 2,
+        "rationale": "Menguatkan dominasi kelompok berpengaruh."
+      },
+      {
+        "key": "B",
+        "text": "Menyediakan kotak usulan tertulis tanpa nama yang dapat diisi semua anggota setelah rapat selesai",
+        "score": 4,
+        "rationale": "Memberi saluran, tetapi forum rapat tetap didominasi."
+      },
+      {
+        "key": "C",
+        "text": "Menemui petani penggarap secara terpisah setelah rapat untuk menanyakan pendapat mereka",
+        "score": 3,
+        "rationale": "Menampung aspirasi, tetapi di luar forum keputusan."
+      },
+      {
+        "key": "D",
+        "text": "Menetapkan penerima bantuan sesuai usulan pemilik lahan luas karena merekalah yang paling banyak berpendapat",
+        "score": 1,
+        "rationale": "Keputusan yang bias kelas sosial."
+      },
+      {
+        "key": "E",
+        "text": "Mengatur giliran bicara dan secara khusus meminta pendapat petani penggarap dan buruh tani",
+        "score": 5,
+        "rationale": "Memastikan semua anggota bersuara secara setara."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Harmonis: fasilitator memastikan kelompok yang lemah secara sosial mendapat ruang bicara yang setara.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0099",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda guru SMA negeri. Saat Anda memberi tugas yang dikerjakan lewat ponsel, beberapa siswa menertawakan seorang teman yang tidak memiliki ponsel dan menyebutnya ketinggalan zaman. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan siswa itu berbicara dengan orang tuanya tentang kemungkinan membeli ponsel agar tidak tertinggal tugas-tugas berikutnya",
+        "score": 2,
+        "rationale": "Membebani keluarga dan membenarkan anggapan teman-temannya."
+      },
+      {
+        "key": "B",
+        "text": "Menegur siswa yang mengejek dan meminjamkan perangkat sekolah kepada siswa tersebut",
+        "score": 4,
+        "rationale": "Menyelesaikan kejadian, tetapi tugas berikutnya masih bisa memicu hal serupa."
+      },
+      {
+        "key": "C",
+        "text": "Memasangkan siswa itu dengan teman yang memiliki ponsel tanpa membahas ejekan tersebut",
+        "score": 3,
+        "rationale": "Tugas terselesaikan, tetapi ejekan dibiarkan."
+      },
+      {
+        "key": "D",
+        "text": "Menghentikan ejekan, menyediakan cara mengerjakan tugas tanpa ponsel, dan mengajak kelas saling menghargai",
+        "score": 5,
+        "rationale": "Melindungi siswa, memperbaiki desain tugas, dan mendidik kelas."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan karena candaan semacam itu wajar di antara remaja",
+        "score": 1,
+        "rationale": "Membiarkan perundungan berbasis ekonomi."
+      }
+    ],
+    "explanation": "Nilai Harmonis: guru ASN mencegah perendahan berbasis status ekonomi dan menyusun tugas yang inklusif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0100",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Dalam rapat perencanaan program perbaikan permukiman, seorang rekan berkata bahwa warga di kawasan padat dan kumuh sulit dibantu karena pada dasarnya malas dan tidak mau berubah. Beberapa peserta mengangguk setuju. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengalihkan pembicaraan ke soal anggaran agar suasana rapat tidak memanas",
+        "score": 2,
+        "rationale": "Menghindar dari persoalan."
+      },
+      {
+        "key": "B",
+        "text": "Menanggapi dengan santun bahwa kondisi warga dipengaruhi banyak faktor, lalu mengusulkan warga dilibatkan dalam perencanaan",
+        "score": 5,
+        "rationale": "Meluruskan stereotip dan mengarahkan rapat ke solusi."
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan survei kebutuhan warga sebelum merancang program, tanpa menanggapi pernyataan rekan",
+        "score": 4,
+        "rationale": "Konstruktif, tetapi membiarkan stereotip itu tak terbantah."
+      },
+      {
+        "key": "D",
+        "text": "Diam dalam rapat, lalu menyampaikan keberatan kepada rekan tersebut setelah rapat",
+        "score": 3,
+        "rationale": "Menegur, tetapi stereotip sudah memengaruhi peserta rapat."
+      },
+      {
+        "key": "E",
+        "text": "Menambahkan cerita tentang warga yang menjual bantuan yang pernah diterimanya sebagai bukti bahwa anggapan rekan itu benar",
+        "score": 1,
+        "rationale": "Ikut memperkuat stereotip terhadap kelompok miskin."
+      }
+    ],
+    "explanation": "Tidak berpikir stereotip adalah indikator aspek sosial budaya; nilai Harmonis menuntut ASN meluruskan prasangka dan melibatkan warga sasaran.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0101",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda penyuluh pertanian di kecamatan yang dihuni warga lokal dan warga eks transmigran. Saat kemarau, kedua kelompok saling menuduh mengambil air irigasi melebihi jatah, dan perselisihan mulai membawa-bawa asal daerah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan perselisihan itu kepada camat agar diselesaikan oleh aparat kecamatan",
+        "score": 3,
+        "rationale": "Melibatkan pihak berwenang, tetapi melepaskan peran penyuluh sebagai penengah."
+      },
+      {
+        "key": "B",
+        "text": "Menemui masing-masing kelompok secara terpisah dan meminta mereka saling mengalah demi kerukunan antarwarga di kecamatan",
+        "score": 2,
+        "rationale": "Imbauan umum tanpa penyelesaian."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan agar warga lokal didahulukan karena mereka lebih dulu menggarap lahan di daerah itu",
+        "score": 1,
+        "rationale": "Memihak berdasarkan asal daerah."
+      },
+      {
+        "key": "D",
+        "text": "Mengajak perwakilan kedua kelompok dan pengurus perkumpulan petani pemakai air menyusun jadwal giliran air bersama",
+        "score": 5,
+        "rationale": "Menengahi dengan solusi teknis yang adil dan melibatkan kedua pihak."
+      },
+      {
+        "key": "E",
+        "text": "Mengukur debit dan pemakaian air di lapangan, lalu menyampaikan hasilnya kepada kedua kelompok",
+        "score": 4,
+        "rationale": "Objektif, tetapi belum memfasilitasi kesepakatan."
+      }
+    ],
+    "explanation": "Peran ASN dalam aspek sosial budaya adalah penengah, bukan pihak. Nilai Harmonis dan asas tidak diskriminatif menuntut penyelesaian yang adil bagi warga lokal maupun pendatang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0102",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas tenaga kerja yang menyeleksi peserta pelatihan kerja gratis. Syaratnya ber-KTP kabupaten setempat. Beberapa tokoh warga meminta agar warga asli diprioritaskan dibandingkan pendatang yang sudah ber-KTP setempat, dengan alasan program ini untuk putra daerah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunda pengumuman hasil seleksi sampai ada arahan pimpinan atas permintaan para tokoh tersebut",
+        "score": 3,
+        "rationale": "Menunda layanan untuk hal yang aturannya sudah jelas."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan dengan santun bahwa seleksi mengikuti syarat yang berlaku sama bagi semua pendaftar",
+        "score": 5,
+        "rationale": "Taat aturan dan adil, dengan komunikasi yang tetap menghargai para tokoh."
+      },
+      {
+        "key": "C",
+        "text": "Meneruskan masukan itu kepada atasan sebagai bahan evaluasi program, sementara seleksi tetap berjalan sesuai syarat",
+        "score": 4,
+        "rationale": "Seleksi tetap adil, tetapi penjelasan kepada para tokoh belum tuntas."
+      },
+      {
+        "key": "D",
+        "text": "Mencoret pendaftar pendatang karena tokoh warga dianggap lebih memahami kebutuhan daerahnya",
+        "score": 1,
+        "rationale": "Diskriminasi yang melanggar ketentuan program."
+      },
+      {
+        "key": "E",
+        "text": "Memberi nilai tambahan kepada pendaftar warga asli agar para tokoh warga tidak kecewa dengan hasil seleksi",
+        "score": 2,
+        "rationale": "Menyimpang dari syarat seleksi demi tekanan kelompok."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Akuntabel: warga yang memenuhi syarat diperlakukan setara tanpa memandang asal daerah, dan keputusan dijelaskan dengan santun.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0103",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda penyuluh pertanian. Seorang petani pendatang berhasil meningkatkan panen dengan metode tanam yang berbeda dari kebiasaan setempat. Saat Anda mengusulkan metode itu ditiru, sebagian petani lokal tersinggung karena merasa cara mereka dianggap kuno. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuat petak percontohan bersama seorang petani lokal yang bersedia agar hasilnya bisa dilihat warga",
+        "score": 4,
+        "rationale": "Pendekatan bukti yang baik, tetapi belum mempertemukan kedua kelompok."
+      },
+      {
+        "key": "B",
+        "text": "Mengadakan tukar pengalaman di lahan, tempat petani pendatang dan lokal saling berbagi dan mencoba bersama",
+        "score": 5,
+        "rationale": "Mendorong pembelajaran dua arah tanpa merendahkan pihak mana pun."
+      },
+      {
+        "key": "C",
+        "text": "Menghentikan usulan itu agar tidak menimbulkan ketegangan antara petani lokal dan petani pendatang",
+        "score": 3,
+        "rationale": "Menghindari konflik dengan mengorbankan peningkatan hasil panen."
+      },
+      {
+        "key": "D",
+        "text": "Membandingkan hasil panen kedua kelompok di depan forum untuk menunjukkan bahwa cara lama memang tertinggal",
+        "score": 1,
+        "rationale": "Mempermalukan petani lokal dan mempertajam sekat."
+      },
+      {
+        "key": "E",
+        "text": "Mempersilakan petani pendatang mengajari siapa saja yang berminat tanpa pendampingan penyuluh",
+        "score": 2,
+        "rationale": "Melepas peran fasilitasi."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: inovasi diperkenalkan lewat dialog setara yang menghargai pengetahuan lokal.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0104",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas kelautan dan perikanan provinsi. Nelayan pendatang mulai menangkap ikan di perairan yang secara adat dianggap wilayah kelola masyarakat setempat. Nelayan lokal mengancam akan mengusir mereka secara paksa, sedangkan nelayan pendatang merasa perairan itu terbuka untuk umum. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta nelayan pendatang menjauh dari perairan itu sampai ada keputusan resmi",
+        "score": 3,
+        "rationale": "Meredakan sementara, tetapi memihak sebelum ada kejelasan."
+      },
+      {
+        "key": "B",
+        "text": "Segera mempertemukan kedua kelompok, tokoh adat, dan aparat setempat untuk bermusyawarah berdasarkan aturan zonasi",
+        "score": 5,
+        "rationale": "Mencegah kekerasan dan menyelesaikan sengketa lewat dialog dan aturan."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkan kedua kelompok menyelesaikan sendiri karena itu urusan antarnelayan",
+        "score": 1,
+        "rationale": "Pasif terhadap potensi konflik terbuka."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan aturan zonasi perairan kepada kedua kelompok secara terpisah dan meminta mereka menahan diri",
+        "score": 4,
+        "rationale": "Memberi dasar aturan, tetapi tanpa forum kesepakatan bersama."
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan masalah sepenuhnya kepada aparat keamanan karena sudah ada ancaman kekerasan dari nelayan lokal",
+        "score": 2,
+        "rationale": "Pengamanan perlu, tetapi peran penyelesaian sengketa ditinggalkan."
+      }
+    ],
+    "explanation": "Nilai Harmonis: ASN mencegah konflik antarkelompok dengan memfasilitasi dialog yang berpijak pada aturan dan menghormati hak masyarakat adat.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0105",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda panitia lomba peringatan Hari Kemerdekaan di kantor. Semua mata lomba yang direncanakan, seperti balap karung dan panjat pinang, tidak bisa diikuti oleh seorang rekan pengguna kursi roda dan beberapa pegawai yang sudah lanjut usia. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mempersilakan mereka menonton dan menyediakan tempat duduk yang nyaman di area lomba",
+        "score": 2,
+        "rationale": "Peduli kenyamanan, tetapi mengecualikan dari kegiatan."
+      },
+      {
+        "key": "B",
+        "text": "Tetap menjalankan rencana karena lomba tradisional sudah menjadi kebiasaan dan tidak semua pegawai harus ikut",
+        "score": 1,
+        "rationale": "Mengabaikan inklusi."
+      },
+      {
+        "key": "C",
+        "text": "Menanyakan minat mereka, lalu menambah mata lomba yang bisa diikuti semua pegawai",
+        "score": 5,
+        "rationale": "Melibatkan mereka dan membuat kegiatan inklusif."
+      },
+      {
+        "key": "D",
+        "text": "Meminta mereka menjadi juri atau pembawa acara agar tetap terlibat dalam kemeriahan lomba",
+        "score": 3,
+        "rationale": "Terlibat, tetapi tidak sebagai peserta."
+      },
+      {
+        "key": "E",
+        "text": "Menambahkan mata lomba ringan seperti catur khusus untuk pegawai lansia dan penyandang disabilitas",
+        "score": 4,
+        "rationale": "Memberi kesempatan, tetapi masih memisahkan mereka dari pegawai lain."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: kegiatan kantor dirancang agar bisa diikuti pegawai penyandang disabilitas dan lansia.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0106",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Puskesmas tempat Anda bertugas mulai mewajibkan pendaftaran melalui aplikasi daring. Banyak pasien lansia datang tanpa mendaftar karena tidak memiliki ponsel pintar atau tidak paham cara memakainya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta mereka pulang dan mendaftar lebih dulu karena aturan pendaftaran berlaku bagi semua pasien tanpa kecuali",
+        "score": 1,
+        "rationale": "Kaku dan menelantarkan kelompok rentan."
+      },
+      {
+        "key": "B",
+        "text": "Melayani mereka lewat loket bantuan pendaftaran dan mengusulkan jalur luring khusus lansia",
+        "score": 5,
+        "rationale": "Memastikan lansia tidak tertinggal dan memperbaiki sistem."
+      },
+      {
+        "key": "C",
+        "text": "Meminta mereka membawa anggota keluarga yang paham aplikasi pada kunjungan berikutnya agar pendaftaran lebih lancar",
+        "score": 3,
+        "rationale": "Memberi saran, tetapi menunda layanan."
+      },
+      {
+        "key": "D",
+        "text": "Membantu mendaftarkan mereka lewat aplikasi di ponsel Anda saat itu juga",
+        "score": 4,
+        "rationale": "Menolong langsung, tetapi tidak menyelesaikan kendala secara berkelanjutan."
+      },
+      {
+        "key": "E",
+        "text": "Memasang pengumuman cara mendaftar melalui aplikasi di ruang tunggu puskesmas",
+        "score": 2,
+        "rationale": "Informasi yang tidak menjawab kendala lansia."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan asas tidak diskriminatif: digitalisasi layanan harus menyediakan jalur bagi lansia agar tidak tersisih.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0107",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Unit Anda menerima seorang peserta magang dengan spektrum autisme. Ia teliti dalam mengolah data, tetapi kesulitan memahami perintah yang disampaikan secara tersirat. Beberapa rekan mulai kesal dan menganggapnya tidak sopan karena jarang menatap lawan bicara. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengurangi tugasnya agar ia tidak banyak berinteraksi dengan rekan lain",
+        "score": 2,
+        "rationale": "Mengucilkan dengan dalih menghindari masalah."
+      },
+      {
+        "key": "B",
+        "text": "Memberinya tugas pengolahan data sesuai kekuatannya dengan instruksi tertulis yang rinci",
+        "score": 4,
+        "rationale": "Memanfaatkan kekuatannya, tetapi sikap rekan belum diluruskan."
+      },
+      {
+        "key": "C",
+        "text": "Memberinya instruksi yang jelas dan tertulis, serta membantu rekan memahami cara berkomunikasi dengannya",
+        "score": 5,
+        "rationale": "Menyesuaikan cara kerja dan membangun pemahaman tim."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan agar peserta magang itu dipindahkan ke unit lain yang pekerjaannya lebih sederhana",
+        "score": 1,
+        "rationale": "Merendahkan kemampuan dan menghindari tanggung jawab."
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan-rekan bersabar tanpa menjelaskan apa yang perlu disesuaikan dalam berkomunikasi dengannya",
+        "score": 3,
+        "rationale": "Menenangkan sementara tanpa menumbuhkan pemahaman."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: lingkungan kerja menyesuaikan diri dengan keberagaman cara berkomunikasi, termasuk pada penyandang disabilitas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0108",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf BPBD yang menyusun rencana evakuasi banjir di sebuah desa. Saat simulasi, Anda mendapati warga lansia yang tinggal sendiri dan warga penyandang disabilitas tidak tercatat di daftar evakuasi, dan tim relawan hanya terdiri atas pemuda desa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menambahkan nama warga lansia dan penyandang disabilitas yang Anda temui saat simulasi ke daftar",
+        "score": 4,
+        "rationale": "Memperbaiki sebagian, tetapi pendataan belum menyeluruh."
+      },
+      {
+        "key": "B",
+        "text": "Mengimbau keluarga warga rentan agar menyiapkan sendiri cara evakuasi anggota keluarganya bila banjir datang",
+        "score": 2,
+        "rationale": "Melepas tanggung jawab perencanaan."
+      },
+      {
+        "key": "C",
+        "text": "Mendata warga rentan bersama kader dan ketua RT, lalu menetapkan relawan pendamping untuk masing-masing",
+        "score": 5,
+        "rationale": "Rencana evakuasi menjadi inklusif dan konkret."
+      },
+      {
+        "key": "D",
+        "text": "Meminta kepala desa melengkapi data warga rentan sebelum simulasi berikutnya",
+        "score": 3,
+        "rationale": "Mendelegasikan tanpa pendampingan dan tanpa tenggat jelas."
+      },
+      {
+        "key": "E",
+        "text": "Melanjutkan simulasi sesuai rencana karena warga rentan biasanya dibantu tetangganya saat bencana terjadi",
+        "score": 1,
+        "rationale": "Mengabaikan kebutuhan kelompok rentan."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Harmonis: penanggulangan bencana memastikan lansia dan penyandang disabilitas tidak tertinggal.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0109",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Unit Anda rutin mengadakan rapat daring. Seorang rekan dengan gangguan pendengaran sering tertinggal informasi karena rapat tidak menyediakan teks. Anda bertugas mengatur rapat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menganggap rekan itu bisa bertanya sendiri bila ada yang kurang jelas",
+        "score": 1,
+        "rationale": "Pasif terhadap hambatan yang dialami rekan."
+      },
+      {
+        "key": "B",
+        "text": "Mengirimkan notula lengkap kepada rekan tersebut setiap kali rapat selesai",
+        "score": 4,
+        "rationale": "Membantu, tetapi rekan tetap tidak bisa berpartisipasi saat rapat berlangsung."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankan rekan itu cukup membaca ringkasan hasil rapat yang dibagikan di grup percakapan kantor",
+        "score": 2,
+        "rationale": "Membuatnya hanya menjadi penerima informasi."
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan lain menjelaskan hasil rapat kepadanya secara pribadi",
+        "score": 3,
+        "rationale": "Bergantung pada orang lain dan tidak konsisten."
+      },
+      {
+        "key": "E",
+        "text": "Mengaktifkan fitur teks otomatis, meminta peserta bergiliran bicara, dan segera mengirim notula",
+        "score": 5,
+        "rationale": "Menyesuaikan rapat agar rekan dapat berpartisipasi penuh."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: akomodasi yang layak bagi penyandang disabilitas dalam kegiatan kerja.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0110",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas loket bantuan sosial. Seorang warga lansia tidak bisa membaca dan menulis, dan tampak malu saat diminta mengisi formulir. Beberapa warga di belakangnya mulai tidak sabar. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta rekan membantunya mengisi formulir di meja samping agar antrean tetap berjalan",
+        "score": 4,
+        "rationale": "Tetap terlayani, tetapi kurang personal."
+      },
+      {
+        "key": "B",
+        "text": "Membantunya mengisi formulir dengan membacakan setiap isian pelan-pelan sambil menjaga privasinya",
+        "score": 5,
+        "rationale": "Melayani dengan hormat tanpa mempermalukan."
+      },
+      {
+        "key": "C",
+        "text": "Mengumumkan kepada antrean bahwa pelayanan agak lambat karena ada warga yang tidak bisa menulis",
+        "score": 1,
+        "rationale": "Mempermalukan warga."
+      },
+      {
+        "key": "D",
+        "text": "Meminta warga itu menunggu sampai antrean sepi, lalu membantunya mengisi formulir",
+        "score": 3,
+        "rationale": "Terbantu, tetapi harus menunggu lebih lama dari haknya."
+      },
+      {
+        "key": "E",
+        "text": "Meminta warga itu membawa formulir pulang dan mengisinya dengan bantuan keluarga",
+        "score": 2,
+        "rationale": "Menunda layanan."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan pelayanan setara: lansia dan warga yang tidak bisa baca tulis dilayani dengan hormat dan menjaga martabatnya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0111",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas kesehatan jiwa di puskesmas. Anda mendapat informasi bahwa sebuah keluarga memasung anggota keluarganya yang mengalami gangguan jiwa di belakang rumah karena malu dan khawatir ia mengamuk. Keluarga itu menolak didatangi petugas karena takut menjadi bahan omongan tetangga. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan kasus itu kepada dinas kesehatan dan menunggu instruksi penanganan",
+        "score": 3,
+        "rationale": "Prosedural, tetapi menunda bantuan."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan kasus itu di grup warga agar tetangga ikut mendorong keluarga melepas pasung",
+        "score": 1,
+        "rationale": "Membuka aib keluarga dan memperkuat stigma."
+      },
+      {
+        "key": "C",
+        "text": "Menghormati penolakan keluarga dan menunggu sampai mereka siap menerima kunjungan petugas",
+        "score": 2,
+        "rationale": "Terlalu pasif terhadap pelanggaran hak dan risiko kesehatan."
+      },
+      {
+        "key": "D",
+        "text": "Mendatangi keluarga bersama kepala desa dan menjelaskan bahwa pengobatan tersedia tanpa biaya",
+        "score": 4,
+        "rationale": "Proaktif, tetapi kehadiran pejabat bisa menambah rasa malu keluarga."
+      },
+      {
+        "key": "E",
+        "text": "Mendekati keluarga lewat tokoh yang mereka percaya, menjaga kerahasiaan, dan menawarkan pengobatan untuk melepas pasung",
+        "score": 5,
+        "rationale": "Menghormati rasa malu keluarga sambil mengutamakan hak dan keselamatan pasien."
+      }
+    ],
+    "explanation": "Nilai Harmonis: stigma terhadap gangguan jiwa dihadapi dengan pendekatan yang menjaga martabat keluarga, melibatkan tokoh yang dipercaya, dan tetap mengutamakan hak pasien.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0112",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda pendamping desa. Desa menerima dana untuk membangun jalan lingkungan dengan pola padat karya yang mewajibkan pembayaran upah kepada pekerja. Kepala dusun mengusulkan agar pekerjaan dilakukan secara gotong royong tanpa upah, seperti kebiasaan warga selama ini, supaya dananya bisa dipakai membeli material tambahan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa upah wajib dibayar sesuai ketentuan, sambil mengajak warga tetap bergotong royong di luar kegiatan yang didanai",
+        "score": 5,
+        "rationale": "Taat aturan sekaligus menjaga budaya gotong royong."
+      },
+      {
+        "key": "B",
+        "text": "Menyerahkan keputusan kepada musyawarah dusun karena gotong royong adalah kebiasaan warga",
+        "score": 3,
+        "rationale": "Menghargai musyawarah, tetapi membiarkan kemungkinan pelanggaran ketentuan program."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan ketentuan upah padat karya kepada kepala dusun dan meminta pelaksanaan mengikuti aturan",
+        "score": 4,
+        "rationale": "Taat aturan, tetapi kurang menghargai semangat gotong royong."
+      },
+      {
+        "key": "D",
+        "text": "Menyetujui usulan itu karena gotong royong adalah budaya luhur",
+        "score": 1,
+        "rationale": "Melanggar ketentuan dengan dalih budaya."
+      },
+      {
+        "key": "E",
+        "text": "Menyetujui usulan itu asalkan seluruh warga menandatangani pernyataan bersedia bekerja tanpa upah",
+        "score": 2,
+        "rationale": "Mencari pembenaran administratif atas penyimpangan."
+      }
+    ],
+    "explanation": "Nilai Akuntabel dan Harmonis: budaya gotong royong dihargai, tetapi tidak dijadikan alasan menyimpangi ketentuan penggunaan dana.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0113",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda penyuluh yang mengundang warga desa untuk pertemuan pukul 09.00. Seperti biasa, warga baru berdatangan menjelang pukul 10.00. Belakangan Anda tahu bahwa pagi hari sebagian besar warga masih bekerja di kebun. Apa yang Anda lakukan untuk pertemuan berikutnya?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memundurkan jam pertemuan ke pukul 10.00 tanpa membicarakannya dengan warga",
+        "score": 4,
+        "rationale": "Menyesuaikan, tetapi belum melibatkan warga dalam kesepakatan."
+      },
+      {
+        "key": "B",
+        "text": "Menyepakati waktu pertemuan bersama tokoh warga sesuai pola kerja mereka, lalu memulai tepat waktu",
+        "score": 5,
+        "rationale": "Menyesuaikan diri dengan kebiasaan warga sekaligus membangun disiplin waktu."
+      },
+      {
+        "key": "C",
+        "text": "Menulis jam undangan pukul 08.00 agar warga datang sekitar pukul 09.00",
+        "score": 2,
+        "rationale": "Mengakali warga dan mengabaikan alasan sebenarnya."
+      },
+      {
+        "key": "D",
+        "text": "Menegur warga yang terlambat di awal pertemuan agar mereka tidak mengulanginya lagi",
+        "score": 1,
+        "rationale": "Menyalahkan warga tanpa memahami keadaan mereka."
+      },
+      {
+        "key": "E",
+        "text": "Tetap mengundang pukul 09.00 dan memulai acara saat peserta yang hadir sudah cukup banyak",
+        "score": 3,
+        "rationale": "Menerima keterlambatan tanpa memperbaiki penjadwalan."
+      }
+    ],
+    "explanation": "Nilai Adaptif: memahami pola hidup masyarakat dan menyepakati waktu bersama, bukan menghakimi kebiasaan mereka.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0114",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda kepala seksi pendatang di sebuah kantor kecamatan. Beberapa staf lokal sering meminta pulang lebih awal untuk membantu persiapan upacara adat di kampungnya, yang menurut mereka merupakan kewajiban sosial. Akibatnya, beberapa pekerjaan sore hari tertunda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajak staf menyusun pengaturan bergiliran dan menyelesaikan pekerjaan lebih awal, sesuai ketentuan izin",
+        "score": 5,
+        "rationale": "Menghormati kewajiban adat staf tanpa mengorbankan layanan."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa urusan adat kampung bukan tanggung jawab kantor dan seharusnya diurus di luar jam kerja",
+        "score": 1,
+        "rationale": "Meremehkan nilai sosial yang penting bagi staf."
+      },
+      {
+        "key": "C",
+        "text": "Mengizinkan staf pulang lebih awal asalkan pekerjaannya selesai atau dialihkan ke rekan lain",
+        "score": 4,
+        "rationale": "Menghargai adat, tetapi tanpa pengaturan yang jelas dan merata."
+      },
+      {
+        "key": "D",
+        "text": "Menolak permintaan pulang lebih awal kecuali dengan cuti resmi karena aturan jam kerja berlaku sama bagi semua pegawai",
+        "score": 3,
+        "rationale": "Sesuai aturan, tetapi kurang peka terhadap kewajiban sosial staf."
+      },
+      {
+        "key": "E",
+        "text": "Mengizinkan secara lisan tanpa pencatatan agar staf tidak perlu memotong cuti",
+        "score": 2,
+        "rationale": "Melonggarkan disiplin tanpa dasar."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Akuntabel: pimpinan menghormati budaya setempat sambil menjaga disiplin dan kelangsungan layanan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0115",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda baru dipindahkan ke kantor di sebuah kota kecil. Rekan-rekan terbiasa berkumpul minum kopi bersama setiap jam istirahat sambil bercerita, sedangkan Anda terbiasa makan cepat di meja lalu lanjut bekerja. Beberapa rekan mulai menganggap Anda menjaga jarak. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut berkumpul setiap hari sampai sering melewati jam istirahat agar cepat diterima oleh rekan-rekan",
+        "score": 2,
+        "rationale": "Beradaptasi berlebihan sampai melanggar disiplin."
+      },
+      {
+        "key": "B",
+        "text": "Tetap dengan kebiasaan Anda karena yang penting pekerjaan selesai dengan baik",
+        "score": 3,
+        "rationale": "Profesional, tetapi kurang adaptif terhadap budaya kerja setempat."
+      },
+      {
+        "key": "C",
+        "text": "Sesekali ikut berkumpul saat jam istirahat untuk mengenal rekan-rekan",
+        "score": 5,
+        "rationale": "Membaur dengan budaya kantor sambil tetap profesional."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada atasan bahwa kebiasaan berkumpul itu membuang waktu dan sebaiknya dibatasi",
+        "score": 1,
+        "rationale": "Memaksakan kebiasaan sendiri dan merusak hubungan."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bahwa kebiasaan Anda bukan karena menjaga jarak, lalu mengajak mereka makan bersama sesekali",
+        "score": 4,
+        "rationale": "Menjernihkan salah paham, tetapi kurang aktif mengikuti kebiasaan rekan."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: pendatang menyesuaikan diri dengan budaya kerja setempat tanpa meninggalkan disiplin.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0116",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda ketua tim program penyediaan air bersih dari dinas. Pemasangan pipa ditargetkan selesai dalam tiga bulan, tetapi masyarakat adat di desa sasaran menyatakan bahwa jalur pipa harus disepakati melalui tiga kali musyawarah adat yang masing-masing diadakan sebulan sekali. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memulai pemasangan sesuai rencana karena program ini untuk kepentingan warga sendiri",
+        "score": 1,
+        "rationale": "Mengabaikan hak masyarakat adat."
+      },
+      {
+        "key": "B",
+        "text": "Memasang pipa di jalur yang tidak melalui tanah adat meskipun lebih mahal dan panjang, tanpa membahasnya dengan masyarakat",
+        "score": 2,
+        "rationale": "Menghindari dialog dan membebani anggaran."
+      },
+      {
+        "key": "C",
+        "text": "Meminta tokoh adat mempercepat musyawarah dengan mengadakannya sekaligus dalam satu pertemuan",
+        "score": 3,
+        "rationale": "Mengutamakan target dengan menekan proses adat."
+      },
+      {
+        "key": "D",
+        "text": "Mengikuti tahapan musyawarah adat dan mengajukan perpanjangan waktu kepada atasan",
+        "score": 4,
+        "rationale": "Menghormati adat, tetapi belum mengupayakan pekerjaan berjalan paralel."
+      },
+      {
+        "key": "E",
+        "text": "Mengikuti musyawarah adat sambil mengerjakan bagian yang sudah disepakati, dan melaporkan penyesuaian jadwal kepada atasan",
+        "score": 5,
+        "rationale": "Menghormati proses adat dan tetap menjaga kemajuan program."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: program pemerintah disesuaikan dengan proses pengambilan keputusan masyarakat adat melalui perencanaan yang cermat.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0117",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Tetangga Anda di desa akan membangun rumah dan warga bergotong royong membantu pada hari Rabu. Anda ASN yang hari itu harus bekerja seperti biasa. Beberapa tetangga menyindir bahwa pegawai negeri tidak mau membantu warga. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengabaikan sindiran itu karena kewajiban kepada negara lebih penting daripada urusan tetangga",
+        "score": 1,
+        "rationale": "Menjauhkan diri dari kehidupan sosial masyarakat."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ikut membantu, tetapi menjelaskan kepada tetangga bahwa Anda terikat jam kerja kantor",
+        "score": 3,
+        "rationale": "Jujur, tetapi pasif terhadap kebersamaan warga."
+      },
+      {
+        "key": "C",
+        "text": "Tetap bekerja, lalu ikut membantu sepulang kerja atau pada akhir pekan, dan menjelaskannya dengan baik",
+        "score": 5,
+        "rationale": "Menunaikan kewajiban dinas sambil tetap ambil bagian dalam gotong royong."
+      },
+      {
+        "key": "D",
+        "text": "Ikut membantu pada pagi hari, lalu datang terlambat ke kantor tanpa izin",
+        "score": 2,
+        "rationale": "Melanggar disiplin demi diterima lingkungan."
+      },
+      {
+        "key": "E",
+        "text": "Mengirim bantuan berupa konsumsi atau bahan bangunan sebagai ganti tidak bisa hadir",
+        "score": 4,
+        "rationale": "Peduli, tetapi tidak ikut membaur."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan Akuntabel: ASN tetap menjadi bagian dari kehidupan sosial masyarakat tanpa melanggar kewajiban dinas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0118",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda koordinator tim pemeriksaan jentik nyamuk di sebuah kelurahan. Seorang warga laki-laki menolak rumahnya diperiksa oleh petugas perempuan di tim Anda dan meminta diganti petugas laki-laki karena menurutnya perempuan tidak paham urusan teknis. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menegur warga dengan keras bahwa sikapnya merendahkan perempuan",
+        "score": 1,
+        "rationale": "Konfrontatif dan memperkeruh suasana."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan kompetensi petugas kepada warga, lalu menyerahkan pilihan petugas kepada warga tersebut",
+        "score": 4,
+        "rationale": "Meluruskan, tetapi tetap membuka ruang perlakuan berdasarkan stereotip."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan dengan sopan bahwa semua petugas berkompetensi sama, lalu mendampingi petugas itu menyelesaikan pemeriksaan",
+        "score": 5,
+        "rationale": "Mendukung petugas perempuan dan meluruskan stereotip tanpa konfrontasi."
+      },
+      {
+        "key": "D",
+        "text": "Melewati rumah tersebut dan mencatatnya sebagai rumah yang menolak diperiksa",
+        "score": 2,
+        "rationale": "Mengorbankan tujuan program."
+      },
+      {
+        "key": "E",
+        "text": "Mengganti dengan petugas laki-laki agar pemeriksaan cepat selesai dan tidak terjadi perdebatan",
+        "score": 3,
+        "rationale": "Praktis, tetapi membenarkan stereotip gender."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: ASN meluruskan stereotip gender secara santun dan mendukung rekan dalam bertugas.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0119",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda, seorang laki-laki, adalah tenaga gizi ASN yang ditugasi mendampingi posyandu balita. Beberapa ibu tampak canggung, dan seorang kader berkata bahwa urusan posyandu sebaiknya ditangani petugas perempuan saja. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kepada kader bahwa anggapan seperti itu kolot dan tidak sesuai zaman",
+        "score": 1,
+        "rationale": "Merendahkan pandangan kader."
+      },
+      {
+        "key": "B",
+        "text": "Tetap bertugas dengan ramah, membangun kepercayaan lewat kader, dan melibatkan kader perempuan untuk hal yang menyangkut privasi",
+        "score": 5,
+        "rationale": "Menjalankan tugas sambil peka terhadap kenyamanan warga."
+      },
+      {
+        "key": "C",
+        "text": "Meminta atasan memindahkan Anda ke tugas lain yang dianggap lebih cocok untuk petugas laki-laki",
+        "score": 2,
+        "rationale": "Menyerah pada stereotip dan meninggalkan tugas."
+      },
+      {
+        "key": "D",
+        "text": "Bertugas di bagian pencatatan saja dan membiarkan kader menangani interaksi dengan ibu dan balita",
+        "score": 3,
+        "rationale": "Menghindari peran utama."
+      },
+      {
+        "key": "E",
+        "text": "Menunjukkan kemampuan Anda dengan memberi penyuluhan gizi yang menarik dan bermanfaat",
+        "score": 4,
+        "rationale": "Profesional, tetapi belum memperhatikan rasa canggung warga."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: menjalankan tugas tanpa terpengaruh stereotip gender sambil menghormati norma kesopanan masyarakat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0120",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda penyuluh perikanan perempuan yang mendampingi kelompok pembudidaya ikan yang seluruh anggotanya laki-laki. Saat Anda menjelaskan teknik pemberian pakan, beberapa anggota bercanda bahwa mereka lebih percaya pada saran penyuluh laki-laki sebelumnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanggapi dengan tenang, lalu mempraktikkan teknik itu langsung di kolam bersama anggota yang mau mencoba",
+        "score": 5,
+        "rationale": "Membangun kepercayaan lewat kompetensi dan praktik nyata."
+      },
+      {
+        "key": "B",
+        "text": "Mengabaikan candaan itu dan melanjutkan penjelasan sesuai materi",
+        "score": 3,
+        "rationale": "Tetap profesional, tetapi tidak membangun kepercayaan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta ketua kelompok menegur anggota yang bercanda agar menghormati penyuluh dari dinas",
+        "score": 2,
+        "rationale": "Melibatkan pihak lain secara konfrontatif."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan kepada atasan bahwa kelompok itu tidak menghargai penyuluh perempuan dan meminta dipindahkan",
+        "score": 1,
+        "rationale": "Menyerah dan melabeli kelompok."
+      },
+      {
+        "key": "E",
+        "text": "Meminta penyuluh sebelumnya memperkenalkan Anda pada pertemuan berikutnya",
+        "score": 4,
+        "rationale": "Membantu penerimaan, tetapi bergantung pada pihak lain."
+      }
+    ],
+    "explanation": "Nilai Harmonis: stereotip gender dihadapi dengan ketenangan dan bukti kompetensi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0121",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda kepala subbagian. Atasan Anda selalu meminta agar tugas pemeriksaan ke kabupaten terpencil hanya diberikan kepada pegawai laki-laki dengan alasan keamanan. Seorang pegawai perempuan yang berkompeten mengeluh bahwa ia kehilangan kesempatan belajar dan pengalaman lapangan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan kepada pegawai itu bahwa kebijakan atasan bertujuan melindunginya sehingga sebaiknya diterima",
+        "score": 2,
+        "rationale": "Membenarkan pembatasan berbasis gender."
+      },
+      {
+        "key": "B",
+        "text": "Menugaskan pegawai perempuan itu ke lokasi yang lebih dekat sebagai awal pengalaman lapangan",
+        "score": 4,
+        "rationale": "Memberi kesempatan, tetapi masih membedakan berdasarkan gender."
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan kepada atasan pembagian tugas berdasarkan kompetensi dengan pengaturan keamanan yang sama bagi semua anggota tim",
+        "score": 5,
+        "rationale": "Menjawab kekhawatiran keamanan tanpa membatasi kesempatan karena gender."
+      },
+      {
+        "key": "D",
+        "text": "Mengabaikan keluhan itu karena pembagian tugas adalah kewenangan atasan",
+        "score": 1,
+        "rationale": "Pasif terhadap ketidakadilan."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan pegawai perempuan itu menyampaikan keinginannya langsung kepada atasan",
+        "score": 3,
+        "rationale": "Melempar persoalan kepada pegawai."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif: kesempatan pengembangan diberikan berdasarkan kompetensi, dengan perlindungan keamanan yang setara bagi semua pegawai.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0122",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda, seorang perempuan, adalah pengawas teknis bangunan dari dinas pekerjaan umum. Saat Anda menemukan ketidaksesuaian spesifikasi, mandor proyek menjawab, \"Ibu cukup tanda tangan saja, urusan teknis biar kami yang paham.\" Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menegur mandor dengan keras bahwa ucapannya merendahkan perempuan",
+        "score": 2,
+        "rationale": "Emosional dan menggeser fokus dari temuan teknis."
+      },
+      {
+        "key": "B",
+        "text": "Menandatangani laporan agar tidak terjadi perdebatan dan membicarakannya nanti bila muncul masalah pada bangunan",
+        "score": 1,
+        "rationale": "Melalaikan tugas pengawasan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta pertemuan dengan pimpinan kontraktor untuk membahas temuan tersebut",
+        "score": 4,
+        "rationale": "Jalurnya tepat, tetapi persoalan di lapangan belum dijelaskan langsung."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan sikap mandor kepada atasan dan meminta pengawas laki-laki mendampingi Anda pada kunjungan berikutnya",
+        "score": 3,
+        "rationale": "Mencari dukungan, tetapi ikut membenarkan anggapan bahwa Anda perlu pendamping laki-laki."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan temuan dengan tenang berdasarkan gambar kerja dan mencatatnya dalam berita acara",
+        "score": 5,
+        "rationale": "Tegas dan profesional tanpa terpancing."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan profesionalisme: stereotip gender dijawab dengan kompetensi dan prosedur, bukan dengan emosi atau mengalah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0123",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda anggota tim yang memilih pegawai untuk bertugas di meja layanan depan. Atasan berpesan agar memilih pegawai yang logat daerahnya tidak terlalu kental supaya terdengar lebih profesional. Salah satu kandidat terbaik berlogat daerah yang kuat, tetapi tutur katanya jelas dan santun. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan kandidat itu berlatih mengurangi logatnya agar bisa diusulkan pada kesempatan berikutnya",
+        "score": 3,
+        "rationale": "Membebani kandidat dengan standar yang bias."
+      },
+      {
+        "key": "B",
+        "text": "Mencoret kandidat itu karena logat kental memang membuat layanan terkesan kurang profesional",
+        "score": 1,
+        "rationale": "Menyetujui stereotip berbasis logat."
+      },
+      {
+        "key": "C",
+        "text": "Mencoret kandidat itu sesuai pesan atasan, tetapi mencatat keberatan Anda secara pribadi",
+        "score": 2,
+        "rationale": "Mengikuti kriteria diskriminatif."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada atasan bahwa kandidat itu unggul dalam kejelasan dan kesantunan, lalu mengusulkan penilaian berdasarkan kriteria itu",
+        "score": 5,
+        "rationale": "Menggeser penilaian dari stereotip ke kompetensi nyata."
+      },
+      {
+        "key": "E",
+        "text": "Memasukkan kandidat itu ke daftar usulan dan menyerahkan keputusan akhir kepada atasan",
+        "score": 4,
+        "rationale": "Adil kepada kandidat, tetapi tanpa meluruskan kriteria yang bias."
+      }
+    ],
+    "explanation": "Tidak berpikir stereotip dan asas tidak diskriminatif: logat daerah bukan ukuran profesionalisme pelayanan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0124",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas kebudayaan. Minat pemuda di kabupaten Anda untuk belajar tari tradisional terus menurun karena menganggapnya kuno. Pimpinan meminta usulan program. Apa yang Anda usulkan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengadakan pentas tari tradisional berskala besar dengan penari profesional dari luar daerah",
+        "score": 2,
+        "rationale": "Meriah, tetapi tidak melibatkan pemuda setempat."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan bahwa minat pemuda memang sulit diubah sehingga anggarannya lebih baik dialihkan ke kegiatan lain yang lebih diminati",
+        "score": 1,
+        "rationale": "Menyerah pada upaya pelestarian budaya."
+      },
+      {
+        "key": "C",
+        "text": "Mengadakan pelatihan tari tradisional gratis di sanggar dengan sertifikat bagi peserta",
+        "score": 4,
+        "rationale": "Membuka akses, tetapi belum menjawab anggapan kuno."
+      },
+      {
+        "key": "D",
+        "text": "Mengajak pemuda dan sanggar setempat merancang kegiatan yang memadukan tari tradisional dengan media digital",
+        "score": 5,
+        "rationale": "Melestarikan budaya dengan cara yang dekat dengan generasi muda."
+      },
+      {
+        "key": "E",
+        "text": "Mewajibkan sekolah memasukkan tari tradisional ke dalam kegiatan ekstrakurikuler",
+        "score": 3,
+        "rationale": "Menjangkau luas, tetapi bersifat memaksa tanpa membangun minat."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Loyal: pelestarian budaya daerah dilakukan secara kreatif dan melibatkan generasi muda.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0125",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf kecamatan. Setelah pertandingan sepak bola antarkampung, terjadi perkelahian antarpemuda dari dua kampung yang sejak lama memiliki sejarah perselisihan. Pesan provokatif yang membawa nama kampung mulai beredar di media sosial, disertai ajakan membalas malam itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Segera berkoordinasi dengan aparat keamanan dan mengumpulkan tokoh kedua kampung untuk meredam dan menyiapkan dialog damai",
+        "score": 5,
+        "rationale": "Mencegah eskalasi dan menyentuh akar perselisihan lewat tokoh."
+      },
+      {
+        "key": "B",
+        "text": "Membuat imbauan di media sosial kecamatan agar warga tidak terprovokasi",
+        "score": 3,
+        "rationale": "Upaya baik, tetapi tidak cukup untuk ancaman yang mendesak."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan ajakan pembalasan kepada aparat keamanan agar dilakukan penjagaan malam itu",
+        "score": 4,
+        "rationale": "Mencegah bentrok, tetapi belum mengupayakan perdamaian."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan agar pertandingan antarkampung dilarang selamanya di wilayah kecamatan untuk mencegah kejadian serupa",
+        "score": 2,
+        "rationale": "Reaksi berlebihan yang tidak menyelesaikan akar masalah."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu laporan resmi dari kepala desa sebelum bertindak karena kejadiannya di luar jam kerja",
+        "score": 1,
+        "rationale": "Pasif di tengah potensi konflik."
+      }
+    ],
+    "explanation": "Nilai Harmonis: ASN bertindak cepat sebagai penengah, melibatkan aparat dan tokoh masyarakat untuk mencegah konflik antarkelompok.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0126",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas pencatatan di Disdukcapil. Seorang warga datang dengan kecewa karena nama marga pada akta kelahiran anaknya tertulis salah, sehingga menurutnya memutus garis keturunan keluarga. Kesalahan itu terjadi karena petugas sebelumnya mengetik sesuai pelafalan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memproses pembetulan sesuai prosedur setelah warga melengkapi seluruh dokumen pendukung yang diperlukan",
+        "score": 4,
+        "rationale": "Tepat prosedur, tetapi kurang menunjukkan empati atas makna nama bagi warga."
+      },
+      {
+        "key": "B",
+        "text": "Meminta maaf dan segera memproses pembetulan sesuai prosedur",
+        "score": 5,
+        "rationale": "Menghargai identitas budaya warga dan memperbaiki kesalahan layanan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta warga memaklumi karena marga dari daerahnya memang sulit dieja oleh petugas",
+        "score": 1,
+        "rationale": "Merendahkan identitas budaya warga."
+      },
+      {
+        "key": "D",
+        "text": "Menenangkan warga bahwa nama di akta tidak memengaruhi hubungan keluarga secara hukum sehingga tidak perlu terlalu dikhawatirkan",
+        "score": 2,
+        "rationale": "Meremehkan arti marga bagi warga."
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan bahwa kesalahan itu dibuat petugas sebelumnya dan meminta warga mengajukan permohonan pembetulan",
+        "score": 3,
+        "rationale": "Melempar tanggung jawab instansi."
+      }
+    ],
+    "explanation": "Nilai Harmonis: identitas budaya seperti marga dihormati, dan kesalahan layanan diperbaiki dengan empati.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0127",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Seorang rekan baru menerima surat penempatan ke sebuah kabupaten di provinsi lain. Ia berencana meminta pembatalan karena membaca di media sosial bahwa warga daerah itu kasar dan tidak ramah kepada pendatang. Ia meminta pendapat Anda. Apa yang Anda sampaikan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendukungnya meminta pembatalan karena keselamatan diri lebih penting daripada penempatan",
+        "score": 1,
+        "rationale": "Membenarkan stereotip dan mengabaikan kewajiban."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankannya berangkat dulu lalu mengajukan pindah setelah satu tahun bila memang tidak betah tinggal di sana",
+        "score": 2,
+        "rationale": "Mendorong sikap setengah hati."
+      },
+      {
+        "key": "C",
+        "text": "Menyarankannya menerima penempatan dan membuktikan sendiri bagaimana keadaan di sana",
+        "score": 4,
+        "rationale": "Mendorong komitmen, tetapi kecemasannya tidak dijawab dengan informasi."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankannya menerima penempatan sambil berhati-hati karena kabar di media sosial itu mungkin ada benarnya",
+        "score": 3,
+        "rationale": "Mendorong komitmen, tetapi ikut menguatkan prasangka."
+      },
+      {
+        "key": "E",
+        "text": "Mengajaknya mencari informasi dari pegawai yang pernah bertugas di sana",
+        "score": 5,
+        "rationale": "Meluruskan stereotip dengan informasi nyata."
+      }
+    ],
+    "explanation": "Nilai Loyal dan Harmonis: ASN siap ditempatkan di seluruh wilayah NKRI dan tidak menilai masyarakat suatu daerah dari stereotip.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0128",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda pembimbing pegawai baru yang berasal dari kota besar. Saat melayani warga desa yang kebingungan memakai mesin antrean, pegawai baru itu tertawa dan berkata kepada Anda, \"Orang kampung memang susah diajari teknologi.\" Warga itu mendengarnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membantu warga dengan ramah, lalu menasihati pegawai baru itu empat mata",
+        "score": 5,
+        "rationale": "Memulihkan martabat warga dan membina pegawai secara santun."
+      },
+      {
+        "key": "B",
+        "text": "Segera meminta maaf kepada warga atas ucapan rekan Anda, lalu membantunya memakai mesin antrean sampai selesai",
+        "score": 4,
+        "rationale": "Memulihkan hubungan dengan warga, tetapi pegawai baru belum dibina."
+      },
+      {
+        "key": "C",
+        "text": "Ikut tersenyum agar pegawai baru itu tidak canggung, lalu melanjutkan pekerjaan",
+        "score": 1,
+        "rationale": "Membenarkan perendahan terhadap warga."
+      },
+      {
+        "key": "D",
+        "text": "Menasihati pegawai baru itu saat itu juga di depan warga agar warga tahu ucapannya tidak dibenarkan",
+        "score": 3,
+        "rationale": "Tujuannya baik, tetapi mempermalukan rekan di depan publik."
+      },
+      {
+        "key": "E",
+        "text": "Mengalihkan perhatian dengan bercanda agar suasana tidak canggung",
+        "score": 2,
+        "rationale": "Menghindari persoalan."
+      }
+    ],
+    "explanation": "Nilai Harmonis: tidak merendahkan warga berdasarkan asal desa atau tingkat literasi digital, dan pembinaan rekan dilakukan dengan santun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0129",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda pekerja sosial di dinas sosial. Dalam pendataan keluarga miskin, Anda menemukan beberapa keluarga terjerat utang besar karena menyelenggarakan upacara adat kematian yang membutuhkan banyak hewan dan biaya. Mereka merasa tidak bisa menolak karena tekanan adat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendampingi keluarga menyusun rencana pelunasan utang dan menghubungkan mereka dengan program bantuan yang tersedia di daerah",
+        "score": 4,
+        "rationale": "Membantu keluarga, tetapi belum menyentuh sumber persoalan."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan keluarga menyederhanakan upacara walaupun harus menghadapi tekanan kerabat dan masyarakat adat",
+        "score": 2,
+        "rationale": "Membiarkan keluarga sendirian menghadapi tekanan adat."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan dalam penyuluhan bahwa adat yang memiskinkan sebaiknya ditinggalkan",
+        "score": 1,
+        "rationale": "Merendahkan adat dan memicu penolakan."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan temuan itu dalam laporan pendataan sebagai salah satu penyebab kemiskinan",
+        "score": 3,
+        "rationale": "Objektif, tetapi tanpa tindak lanjut."
+      },
+      {
+        "key": "E",
+        "text": "Berdialog dengan tokoh adat tentang penyesuaian yang tetap menjaga makna upacara, sambil mendampingi keluarga",
+        "score": 5,
+        "rationale": "Menghormati adat dan menyentuh akar persoalan melalui tokohnya."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan Adaptif: perubahan praktik adat yang memberatkan dilakukan bersama tokoh adat dengan tetap menghormati maknanya.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0130",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas sosial kabupaten. Puluhan keluarga korban bencana dari kabupaten lain ditampung sementara di sebuah desa. Sebagian warga desa cemas karena perbedaan bahasa dan kebiasaan, dan mulai beredar kabar bahwa pengungsi akan menetap dan mengambil lahan warga. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mempercepat pemindahan pengungsi ke lokasi lain untuk menghindari keresahan warga",
+        "score": 2,
+        "rationale": "Menghindari masalah tanpa menyelesaikannya."
+      },
+      {
+        "key": "B",
+        "text": "Meminta pengungsi membatasi kegiatan di luar lokasi penampungan agar tidak memicu gesekan dengan warga setempat",
+        "score": 3,
+        "rationale": "Mencegah gesekan dengan membatasi hak pengungsi."
+      },
+      {
+        "key": "C",
+        "text": "Bersama perangkat desa, mempertemukan warga dan perwakilan pengungsi untuk meluruskan kabar dan menyepakati aturan bersama",
+        "score": 5,
+        "rationale": "Meluruskan kabar dan membangun saling pengertian."
+      },
+      {
+        "key": "D",
+        "text": "Menyebarkan informasi resmi tentang masa penampungan dan rencana pemulangan pengungsi kepada warga desa",
+        "score": 4,
+        "rationale": "Meluruskan kabar, tetapi belum mempertemukan kedua pihak."
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan urusan hubungan pengungsi dan warga kepada kepala desa karena tugas dinas hanya menyalurkan logistik",
+        "score": 1,
+        "rationale": "Mengabaikan dimensi sosial penanganan pengungsi."
+      }
+    ],
+    "explanation": "Nilai Harmonis: ASN mencegah prasangka antarkelompok dengan informasi yang benar dan dialog.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0131",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda guru di sebuah SMA negeri yang siswanya berasal dari berbagai daerah. Setiap kali diminta membentuk kelompok belajar, siswa selalu berkelompok dengan teman yang berasal dari daerah yang sama. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menasihati siswa agar mau bergaul dengan teman dari daerah lain di dalam maupun di luar kelas",
+        "score": 3,
+        "rationale": "Imbauan tanpa langkah nyata."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan karena siswa lebih nyaman dan lebih cepat menyelesaikan tugas bersama teman sedaerah",
+        "score": 2,
+        "rationale": "Mengabaikan potensi sekat antarkelompok."
+      },
+      {
+        "key": "C",
+        "text": "Menyusun kelompok campuran dan memberi tugas yang menuntut kerja sama lintas latar belakang",
+        "score": 5,
+        "rationale": "Membangun interaksi lintas budaya secara terarah."
+      },
+      {
+        "key": "D",
+        "text": "Menegur siswa di depan kelas dan menyebut kebiasaan itu sebagai sikap kedaerahan yang sempit",
+        "score": 1,
+        "rationale": "Mempermalukan siswa tanpa membangun pemahaman."
+      },
+      {
+        "key": "E",
+        "text": "Mengacak anggota kelompok dengan undian setiap kali ada tugas kelompok",
+        "score": 4,
+        "rationale": "Mendorong pembauran, tetapi tanpa upaya membangun saling pengertian."
+      }
+    ],
+    "explanation": "Nilai Harmonis: guru ASN merekatkan siswa dari berbagai latar budaya secara terencana.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0132",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda menilai kinerja lima staf di unit Anda. Saat meninjau ulang, Anda menyadari nilai yang Anda berikan kepada dua staf yang berasal dari daerah yang sama dengan Anda cenderung lebih tinggi, padahal capaian kerja mereka tidak jauh berbeda dengan staf lain. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menilai ulang semua staf berdasarkan bukti capaian yang terukur",
+        "score": 5,
+        "rationale": "Mengoreksi bias pribadi dengan dasar objektif."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan nilai itu karena selisihnya kecil dan tidak memengaruhi tunjangan",
+        "score": 2,
+        "rationale": "Mengabaikan ketidakadilan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta rekan sesama atasan meninjau penilaian Anda sebelum dikirim ke bagian kepegawaian",
+        "score": 4,
+        "rationale": "Mencari pemeriksa luar, tetapi belum mengoreksi bias sendiri."
+      },
+      {
+        "key": "D",
+        "text": "Menaikkan sedikit nilai staf lain agar selisihnya dengan dua staf tersebut tidak terlalu jauh",
+        "score": 3,
+        "rationale": "Menutupi bias dengan penyesuaian yang juga tidak berdasar."
+      },
+      {
+        "key": "E",
+        "text": "Mempertahankan nilai karena Anda merasa lebih memahami cara kerja staf yang sedaerah dengan Anda",
+        "score": 1,
+        "rationale": "Membenarkan favoritisme berbasis asal daerah."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif: penilaian kinerja harus objektif, dan ASN berani mengoreksi bias primordial dirinya sendiri.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0133",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda panitia pelatihan dasar CPNS yang menyusun pembagian kamar asrama. Beberapa peserta meminta agar dibolehkan sekamar dengan sesama peserta dari daerah atau agama yang sama agar lebih nyaman. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membagi kamar secara campuran dengan tetap memperhatikan kebutuhan khusus peserta",
+        "score": 5,
+        "rationale": "Mendorong pembauran sambil menghormati kebutuhan peserta."
+      },
+      {
+        "key": "B",
+        "text": "Menampung permintaan itu bagi peserta yang memintanya, sedangkan peserta lain dibagi secara acak oleh panitia",
+        "score": 3,
+        "rationale": "Mengakomodasi, tetapi membuka pengelompokan."
+      },
+      {
+        "key": "C",
+        "text": "Membagi kamar secara acak berdasarkan nomor urut peserta",
+        "score": 4,
+        "rationale": "Netral, tetapi tidak memperhatikan kebutuhan khusus peserta."
+      },
+      {
+        "key": "D",
+        "text": "Membagi kamar berdasarkan asal daerah agar peserta lebih cepat beradaptasi dengan lingkungan asrama",
+        "score": 2,
+        "rationale": "Membentuk sekat antarkelompok."
+      },
+      {
+        "key": "E",
+        "text": "Membagi kamar berdasarkan agama karena dianggap paling mudah untuk mengatur waktu ibadah peserta selama pelatihan",
+        "score": 1,
+        "rationale": "Mengelompokkan peserta berdasarkan identitas agama."
+      }
+    ],
+    "explanation": "Nilai Harmonis: kegiatan pembentukan ASN mendorong pembauran lintas daerah dan agama.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0134",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Seorang rekan di ruang kerja bersama sering memutar lagu rohani agamanya melalui pengeras suara laptop dengan volume cukup keras. Beberapa rekan merasa terganggu konsentrasinya, tetapi enggan menegur karena khawatir dianggap tidak menghormati agamanya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkan karena menegur soal lagu rohani bisa dianggap tidak menghormati agama orang lain",
+        "score": 1,
+        "rationale": "Takut berlebihan sehingga masalah dibiarkan."
+      },
+      {
+        "key": "B",
+        "text": "Dengan santun menyarankan rekan itu memakai penyuara telinga, sebagaimana berlaku untuk musik apa pun",
+        "score": 5,
+        "rationale": "Teguran yang adil dan tidak menyasar keyakinannya."
+      },
+      {
+        "key": "C",
+        "text": "Memakai penyuara telinga sendiri agar tidak terganggu",
+        "score": 3,
+        "rationale": "Menyelesaikan untuk diri sendiri saja."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan aturan ruang kerja bersama agar semua jenis musik diputar dengan penyuara telinga",
+        "score": 4,
+        "rationale": "Solusi umum yang adil, tetapi tidak langsung berbicara dengan rekan."
+      },
+      {
+        "key": "E",
+        "text": "Meminta atasan menegur rekan tersebut tanpa membicarakannya lebih dulu dengan rekan itu secara langsung",
+        "score": 2,
+        "rationale": "Melompati komunikasi langsung."
+      }
+    ],
+    "explanation": "Nilai Harmonis: menghormati keyakinan tidak berarti membiarkan gangguan; teguran disampaikan santun dan berlaku setara bagi semua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0135",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf kecamatan. Seorang warga meninggal dunia dan keluarganya hendak memakamkannya di tempat pemakaman umum milik pemerintah desa. Sekelompok warga menolak karena almarhum menganut agama yang berbeda dari mayoritas warga desa. Jenazah harus segera dimakamkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan masalah itu kepada warga untuk diselesaikan secara kekeluargaan karena menyangkut urusan agama",
+        "score": 1,
+        "rationale": "Melepas tanggung jawab dan membiarkan diskriminasi."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan keluarga memakamkan jenazah di lahan pribadi untuk menghindari keributan dengan sebagian warga",
+        "score": 2,
+        "rationale": "Memindahkan beban kepada keluarga yang berduka."
+      },
+      {
+        "key": "C",
+        "text": "Mencarikan lahan pemakaman umum di desa lain agar pemakaman tidak tertunda",
+        "score": 3,
+        "rationale": "Cepat, tetapi tunduk pada penolakan yang tidak berdasar."
+      },
+      {
+        "key": "D",
+        "text": "Segera mempertemukan kepala desa, tokoh lintas agama, dan keluarga agar pemakaman berjalan sesuai ketentuan",
+        "score": 5,
+        "rationale": "Menjamin hak warga sambil meredam penolakan melalui tokoh."
+      },
+      {
+        "key": "E",
+        "text": "Meminta aparat keamanan mengawal pemakaman di pemakaman umum desa sesuai hak keluarga almarhum",
+        "score": 4,
+        "rationale": "Menjamin hak, tetapi tanpa dialog untuk mencegah gesekan berkepanjangan."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Harmonis: fasilitas umum melayani semua warga, dan ASN memfasilitasi dialog lintas tokoh untuk meredam penolakan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0136",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas peternakan. Di sebuah desa yang warganya beragam agama, sebagian peternak membiarkan babi peliharaannya berkeliaran hingga masuk ke pekarangan warga dan mendekati rumah ibadah. Warga yang keberatan menuntut ternak itu dilarang, sedangkan peternak menyatakan beternak babi adalah tradisi dan mata pencaharian mereka. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyarankan peternak memindahkan usahanya ke luar desa agar tidak terjadi keributan",
+        "score": 2,
+        "rationale": "Mengorbankan mata pencaharian salah satu kelompok."
+      },
+      {
+        "key": "B",
+        "text": "Memberi penyuluhan kepada peternak tentang manfaat sistem kandang bagi kesehatan ternak dan kebersihan lingkungan desa",
+        "score": 4,
+        "rationale": "Solusi teknis tepat, tetapi tanpa forum kesepakatan dengan warga."
+      },
+      {
+        "key": "C",
+        "text": "Meminta kepala desa membuat peraturan desa yang mewajibkan ternak dikandangkan",
+        "score": 3,
+        "rationale": "Tepat arah, tetapi tanpa proses dialog."
+      },
+      {
+        "key": "D",
+        "text": "Mendukung tuntutan pelarangan ternak tersebut karena keberatan disampaikan oleh banyak warga",
+        "score": 1,
+        "rationale": "Memihak berdasarkan jumlah dan mengabaikan hak peternak."
+      },
+      {
+        "key": "E",
+        "text": "Memfasilitasi musyawarah kedua pihak untuk menyepakati sistem kandang, lalu mendampingi penerapannya",
+        "score": 5,
+        "rationale": "Menghormati mata pencaharian dan kenyamanan semua pihak."
+      }
+    ],
+    "explanation": "Peran ASN adalah penengah, bukan pihak. Nilai Harmonis dan asas tidak diskriminatif menuntut solusi yang menghormati keyakinan sebagian warga sekaligus mata pencaharian warga lain.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0137",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas ESDM yang mengelola program listrik desa. Sebuah komunitas adat di wilayah program menolak pemasangan jaringan listrik di kampung mereka karena aturan adat membatasi penggunaan peralatan modern, meskipun desa sekitarnya sudah menerima. Atasan khawatir target program tidak tercapai. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghormati keputusan itu, menjelaskannya kepada atasan, dan tetap membuka komunikasi dengan komunitas",
+        "score": 5,
+        "rationale": "Menghormati hak masyarakat adat dan bertanggung jawab atas program."
+      },
+      {
+        "key": "B",
+        "text": "Memasang jaringan sampai batas kampung agar sewaktu-waktu bisa disambungkan tanpa menunggu persetujuan komunitas",
+        "score": 2,
+        "rationale": "Memaksakan infrastruktur tanpa persetujuan."
+      },
+      {
+        "key": "C",
+        "text": "Menghormati keputusan itu dan mengalihkan alokasi sambungan ke desa lain yang membutuhkan",
+        "score": 4,
+        "rationale": "Menghormati adat dan efisien, tetapi tanpa komunikasi lanjutan."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan pemasangan tetap dilakukan karena listrik adalah program nasional untuk seluruh warga",
+        "score": 1,
+        "rationale": "Mengabaikan hak masyarakat adat."
+      },
+      {
+        "key": "E",
+        "text": "Meminta tokoh adat mempertimbangkan ulang dengan menjelaskan manfaat listrik bagi pendidikan dan kesehatan anak-anak mereka",
+        "score": 3,
+        "rationale": "Informatif, tetapi berpotensi menekan pilihan adat."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: pembangunan menghormati pilihan masyarakat adat, dan ASN menjelaskan konsekuensinya secara jujur kepada pimpinan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0138",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas pendataan sosial ekonomi. Prosedur meminta foto rumah dan anggota keluarga, tetapi warga sebuah kampung adat menolak difoto karena kepercayaan mereka. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memotret dari kejauhan tanpa sepengetahuan warga agar data tetap lengkap sesuai prosedur",
+        "score": 1,
+        "rationale": "Melanggar kepercayaan dan privasi warga."
+      },
+      {
+        "key": "B",
+        "text": "Melewati keluarga itu dan mencatatnya sebagai tidak bersedia didata",
+        "score": 2,
+        "rationale": "Menghilangkan hak warga atas program."
+      },
+      {
+        "key": "C",
+        "text": "Mendata tanpa foto dan mencatat penolakan itu di kolom keterangan",
+        "score": 4,
+        "rationale": "Menghormati warga, tetapi belum memastikan prosedur pengecualian."
+      },
+      {
+        "key": "D",
+        "text": "Meminta izin memotret rumahnya saja tanpa anggota keluarga agar data tetap memenuhi sebagian syarat prosedur",
+        "score": 3,
+        "rationale": "Kompromi, tetapi masih berpotensi menyinggung kepercayaan warga."
+      },
+      {
+        "key": "E",
+        "text": "Mendata melalui wawancara, mencatat alasannya, dan menanyakan prosedur pengecualian kepada pengawas",
+        "score": 5,
+        "rationale": "Menghormati kepercayaan warga dan tetap menjalankan prosedur dengan benar."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: tugas tetap berjalan dengan menghormati kepercayaan warga dan menempuh jalur pengecualian yang sah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0139",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda guru SD negeri di daerah pertanian. Setiap musim panen, banyak murid absen beberapa hari karena membantu orang tua di sawah, sebagaimana kebiasaan turun-temurun di desa itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi tugas mandiri kepada murid yang absen selama musim panen agar tidak tertinggal pelajaran",
+        "score": 4,
+        "rationale": "Adaptif, tetapi belum melibatkan orang tua."
+      },
+      {
+        "key": "B",
+        "text": "Mengunjungi rumah murid yang absen dan meminta orang tua menyekolahkan anaknya setiap hari",
+        "score": 3,
+        "rationale": "Peduli, tetapi kurang memahami kebutuhan keluarga."
+      },
+      {
+        "key": "C",
+        "text": "Mencatat ketidakhadiran murid sesuai aturan dan memberi nilai sikap yang lebih rendah kepada murid yang sering absen saat panen",
+        "score": 2,
+        "rationale": "Kaku dan menghukum anak atas kebiasaan keluarganya."
+      },
+      {
+        "key": "D",
+        "text": "Berdialog dengan orang tua dan komite sekolah untuk menyepakati pengaturan belajar selama musim panen",
+        "score": 5,
+        "rationale": "Menghargai kebiasaan setempat dan menjaga hak belajar anak."
+      },
+      {
+        "key": "E",
+        "text": "Mengatakan kepada murid bahwa membantu di sawah tidak sepenting sekolah",
+        "score": 1,
+        "rationale": "Merendahkan kehidupan keluarga murid."
+      }
+    ],
+    "explanation": "Nilai Adaptif: pendidikan disesuaikan dengan pola kehidupan masyarakat melalui kesepakatan bersama orang tua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0140",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Dalam acara hiburan akhir tahun kantor, seorang rekan menampilkan lawakan yang meniru logat dan kebiasaan dari daerah asal Anda secara berlebihan. Penonton tertawa, dan Anda merasa kurang nyaman. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Setelah acara, berbicara baik-baik dengan rekan itu bahwa lawakan seperti itu bisa menyinggung",
+        "score": 5,
+        "rationale": "Menyampaikan perasaan secara santun dan membangun pemahaman."
+      },
+      {
+        "key": "B",
+        "text": "Membalas dengan meniru logat daerah asal rekan tersebut di panggung yang sama",
+        "score": 1,
+        "rationale": "Membalas dengan perilaku yang sama."
+      },
+      {
+        "key": "C",
+        "text": "Diam saja dan menganggapnya hiburan sesaat",
+        "score": 3,
+        "rationale": "Menahan diri, tetapi stereotip dibiarkan."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan rekan tersebut kepada atasan atas penampilan yang menyinggung asal daerah pegawai lain",
+        "score": 2,
+        "rationale": "Langsung ke jalur formal tanpa komunikasi."
+      },
+      {
+        "key": "E",
+        "text": "Menanggapi dengan senyum, lalu di kesempatan lain menceritakan hal menarik dari daerah asal Anda kepada rekan-rekan",
+        "score": 4,
+        "rationale": "Meluruskan citra daerah secara positif, tetapi tidak menyampaikan keberatan."
+      }
+    ],
+    "explanation": "Nilai Harmonis: keberatan atas candaan kedaerahan disampaikan secara santun tanpa membalas.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0141",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda koordinator suporter kantor dalam turnamen olahraga antarinstansi. Saat pertandingan berlangsung, beberapa rekan meneriakkan sorakan yang mengejek asal daerah pemain tim lawan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Segera menghentikan sorakan itu dan mengajak rekan mendukung secara sportif",
+        "score": 5,
+        "rationale": "Menjaga sportivitas dan menghormati semua daerah."
+      },
+      {
+        "key": "B",
+        "text": "Mengajak rekan beralih ke yel-yel dukungan untuk tim sendiri tanpa menyinggung sorakan sebelumnya",
+        "score": 4,
+        "rationale": "Mengalihkan dengan baik, tetapi tidak meluruskan kesalahan."
+      },
+      {
+        "key": "C",
+        "text": "Memisahkan diri dari kelompok suporter agar tidak dianggap ikut mengejek",
+        "score": 2,
+        "rationale": "Menyelamatkan citra sendiri tanpa menghentikan ejekan."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan karena sorakan semacam itu biasa dalam pertandingan untuk menekan mental lawan",
+        "score": 1,
+        "rationale": "Membenarkan ejekan berbasis kedaerahan."
+      },
+      {
+        "key": "E",
+        "text": "Menegur rekan-rekan setelah pertandingan selesai agar tidak mengganggu suasana pertandingan yang sedang seru",
+        "score": 3,
+        "rationale": "Menegur, tetapi terlambat sehingga ejekan berlangsung lama."
+      }
+    ],
+    "explanation": "Nilai Harmonis: ASN mencegah ejekan berbasis suku atau daerah, termasuk dalam kegiatan olahraga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0142",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda guru muatan lokal bahasa daerah di SMP negeri. Orang tua seorang siswa pendatang meminta anaknya dibebaskan dari pelajaran itu karena bahasa tersebut bukan bahasa keluarganya. Pelajaran itu wajib menurut kurikulum sekolah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meneruskan permintaan itu kepada kepala sekolah tanpa memberikan penjelasan apa pun kepada orang tua siswa",
+        "score": 2,
+        "rationale": "Melempar persoalan."
+      },
+      {
+        "key": "B",
+        "text": "Menyatakan bahwa pendatang wajib menyesuaikan diri dengan budaya setempat sehingga keberatan itu tidak pantas disampaikan",
+        "score": 1,
+        "rationale": "Menyampaikan aturan dengan nada merendahkan."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan bahwa pelajaran itu wajib dan membantu anak bergaul, lalu menawarkan pendampingan dari dasar",
+        "score": 5,
+        "rationale": "Taat kurikulum dan mendukung adaptasi siswa."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan aturan kurikulum kepada orang tua dan menilai siswa tersebut dengan standar yang sama",
+        "score": 4,
+        "rationale": "Tepat aturan, tetapi tanpa dukungan bagi kesulitan siswa."
+      },
+      {
+        "key": "E",
+        "text": "Mengizinkan siswa tetap hadir di kelas tanpa dinilai agar orang tuanya tidak keberatan",
+        "score": 3,
+        "rationale": "Kompromi yang menyimpang dari kurikulum."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: mempelajari budaya setempat membantu pembauran, dan guru mendukung siswa pendatang dengan santun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0143",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda kepala puskesmas di daerah yang beberapa tahun lalu mengalami konflik antarkelompok. Sebagian warga dari dua kelompok yang pernah berkonflik enggan duduk di ruang tunggu yang sama, dan muncul usulan membuat jadwal layanan terpisah bagi masing-masing kelompok. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuat jadwal terpisah secara permanen karena keamanan dan kenyamanan pasien lebih utama",
+        "score": 1,
+        "rationale": "Diskriminasi berbasis kelompok."
+      },
+      {
+        "key": "B",
+        "text": "Membuat jadwal terpisah untuk sementara sampai keadaan dirasa sudah membaik oleh kedua kelompok",
+        "score": 2,
+        "rationale": "Melembagakan pemisahan antarkelompok."
+      },
+      {
+        "key": "C",
+        "text": "Menyediakan nomor antrean yang bisa diambil lewat pesan singkat sehingga warga tidak perlu lama berada di ruang tunggu",
+        "score": 3,
+        "rationale": "Mengurangi interaksi, tetapi tidak menyentuh akar masalah."
+      },
+      {
+        "key": "D",
+        "text": "Mempertahankan layanan bersama dan meminta petugas keamanan berjaga di ruang tunggu",
+        "score": 4,
+        "rationale": "Mencegah pemisahan, tetapi tanpa membangun kepercayaan."
+      },
+      {
+        "key": "E",
+        "text": "Mempertahankan layanan bersama dan menggandeng tokoh kedua kelompok untuk membangun rasa aman",
+        "score": 5,
+        "rationale": "Mencegah pemisahan sambil menjawab kecemasan warga."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Harmonis: layanan publik menjadi ruang perjumpaan yang aman bagi semua kelompok.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0144",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas loket di kantor pajak daerah. Setelah melayani seorang warga lansia yang lama memahami penjelasan, rekan Anda menirukan cara bicara lansia itu sambil tertawa di belakang meja. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kejadian itu kepada atasan agar rekan tersebut mendapat pembinaan tentang etika pelayanan",
+        "score": 3,
+        "rationale": "Melibatkan atasan sebelum menegur sebagai rekan."
+      },
+      {
+        "key": "B",
+        "text": "Ikut menimpali dengan cerita tentang warga lansia lain yang juga sulit diberi penjelasan di loket",
+        "score": 1,
+        "rationale": "Ikut merendahkan lansia."
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkan rekan dengan santun bahwa sikap itu tidak pantas",
+        "score": 5,
+        "rationale": "Menegur langsung dengan cara yang membangun."
+      },
+      {
+        "key": "D",
+        "text": "Tersenyum sekadarnya agar rekan tidak tersinggung, lalu melanjutkan pekerjaan",
+        "score": 2,
+        "rationale": "Membiarkan perilaku merendahkan."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ikut tertawa dan segera melayani warga berikutnya dengan ramah",
+        "score": 4,
+        "rationale": "Tidak ikut merendahkan, tetapi perilaku rekan dibiarkan."
+      }
+    ],
+    "explanation": "Nilai Harmonis: warga lansia dihormati, dan budaya kerja yang sehat membiasakan saling menegur dengan santun.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0145",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda petugas pusat panggilan pengaduan pemerintah kota. Seorang penelepon menyampaikan keluhan dengan campuran bahasa daerah yang hanya sebagian Anda pahami, dan ia mulai kesal karena merasa Anda tidak menanggapinya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa layanan hanya memakai bahasa Indonesia, lalu meminta penelepon menghubungi kembali bersama orang yang bisa membantunya",
+        "score": 1,
+        "rationale": "Menutup akses layanan karena kendala bahasa."
+      },
+      {
+        "key": "B",
+        "text": "Meminta penelepon mengulang keluhannya perlahan dalam bahasa Indonesia",
+        "score": 4,
+        "rationale": "Sopan, tetapi membebani penelepon yang kurang lancar."
+      },
+      {
+        "key": "C",
+        "text": "Mengonfirmasi bagian yang Anda pahami, menanyakan sisanya dengan sabar, dan bila perlu melibatkan rekan yang menguasai bahasanya",
+        "score": 5,
+        "rationale": "Memastikan pengaduan tertangkap utuh dengan sabar."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan penelepon mengirim pengaduan secara tertulis melalui aplikasi agar lebih jelas",
+        "score": 2,
+        "rationale": "Mengalihkan beban tanpa melayani saat itu."
+      },
+      {
+        "key": "E",
+        "text": "Mencatat bagian keluhan yang Anda pahami dan menutup panggilan dengan janji tindak lanjut",
+        "score": 3,
+        "rationale": "Responsif, tetapi pengaduan tercatat tidak utuh."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan pelayanan tanpa diskriminasi: kendala bahasa diatasi dengan sabar dan memanfaatkan sumber daya yang ada.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0146",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda staf dinas perumahan. Program bedah rumah membuka pendaftaran di kantor desa, tetapi sejumlah keluarga yang paling membutuhkan tidak mendaftar. Dari kader, Anda tahu mereka malu dicap miskin oleh tetangga dan merasa urusan kantor desa hanya untuk warga terpandang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendata dari rumah ke rumah bersama kader yang mereka percaya dan menjaga kerahasiaan data",
+        "score": 5,
+        "rationale": "Menjemput kelompok yang terpinggirkan sambil menjaga martabat mereka."
+      },
+      {
+        "key": "B",
+        "text": "Mengumumkan melalui pengeras suara desa bahwa semua warga berhak mendaftar tanpa rasa malu",
+        "score": 3,
+        "rationale": "Imbauan umum yang belum menjawab hambatan sosial."
+      },
+      {
+        "key": "C",
+        "text": "Memperpanjang masa pendaftaran dan meminta kader mengajak keluarga tersebut datang mendaftar ke kantor desa",
+        "score": 4,
+        "rationale": "Memberi kesempatan, tetapi hambatan rasa malu belum teratasi."
+      },
+      {
+        "key": "D",
+        "text": "Menetapkan penerima dari pendaftar yang ada karena kesempatan sudah dibuka untuk semua warga",
+        "score": 2,
+        "rationale": "Formal, tetapi program meleset dari sasaran."
+      },
+      {
+        "key": "E",
+        "text": "Menyimpulkan bahwa keluarga yang tidak mendaftar berarti belum terlalu membutuhkan bantuan",
+        "score": 1,
+        "rationale": "Kesimpulan keliru yang menyingkirkan kelompok miskin."
+      }
+    ],
+    "explanation": "Asas tidak diskriminatif dan nilai Harmonis: kesenjangan kelas sosial diatasi dengan menjemput warga dan menjaga martabat mereka.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0147",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda moderator musyawarah perencanaan pembangunan tingkat kabupaten. Seorang tokoh adat menyampaikan aspirasi sepenuhnya dalam bahasa daerah sebagai bentuk penghormatan kepada leluhurnya, sementara sebagian peserta dan notulis tidak memahaminya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghargai penyampaian itu dan meminta penerjemah netral menyampaikan intinya dalam bahasa Indonesia",
+        "score": 5,
+        "rationale": "Menghormati identitas budaya tanpa mengorbankan pemahaman forum resmi."
+      },
+      {
+        "key": "B",
+        "text": "Mempersilakan tokoh itu berbicara tanpa terjemahan karena menghormati tokoh adat dianggap lebih penting daripada kelancaran forum",
+        "score": 2,
+        "rationale": "Menghormati satu pihak, tetapi peserta lain tidak memahami aspirasinya."
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkan bahwa forum resmi wajib berbahasa Indonesia sehingga penyampaian dalam bahasa daerah tidak dapat dicatat",
+        "score": 1,
+        "rationale": "Kaku dan menutup aspirasi tokoh adat."
+      },
+      {
+        "key": "D",
+        "text": "Mempersilakan tokoh itu berbicara, lalu Anda merangkum intinya dalam bahasa Indonesia sebisanya",
+        "score": 4,
+        "rationale": "Menghormati, tetapi rangkuman bisa kurang akurat."
+      },
+      {
+        "key": "E",
+        "text": "Meminta tokoh itu dengan hormat menyampaikan ulang secara singkat dalam bahasa Indonesia",
+        "score": 3,
+        "rationale": "Sopan, tetapi mengabaikan pilihannya berbahasa daerah."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan Adaptif: forum resmi memakai bahasa Indonesia sebagai bahasa pengantar, tetapi aspirasi dalam bahasa daerah dihormati dan dijembatani dengan penerjemahan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0148",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda mengikuti kunjungan kerja ke daerah lain. Saat bertemu warga, Anda spontan mengusap kepala seorang anak sebagai tanda sayang, lalu orang tuanya tampak tidak senang. Pendamping lokal berbisik bahwa menyentuh kepala dianggap tidak sopan di sana. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Segera meminta maaf kepada orang tua anak itu dan bertanya kepada pendamping tentang adat lain yang perlu dijaga",
+        "score": 5,
+        "rationale": "Mengakui kekeliruan dan mau belajar budaya setempat."
+      },
+      {
+        "key": "B",
+        "text": "Diam saja karena Anda tidak berniat buruk dan kejadiannya hanya sebentar",
+        "score": 2,
+        "rationale": "Mengabaikan perasaan warga."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan kepada orang tua itu bahwa di daerah Anda mengusap kepala anak justru tanda kasih sayang",
+        "score": 1,
+        "rationale": "Membela diri dengan ukuran budaya sendiri."
+      },
+      {
+        "key": "D",
+        "text": "Meminta maaf kepada orang tua anak itu dan lebih berhati-hati selama kunjungan",
+        "score": 4,
+        "rationale": "Tepat, tetapi kurang aktif mempelajari adat setempat."
+      },
+      {
+        "key": "E",
+        "text": "Meminta pendamping lokal menyampaikan permintaan maaf Anda kepada orang tua anak itu",
+        "score": 3,
+        "rationale": "Bermaksud baik, tetapi kurang menunjukkan ketulusan."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: ASN mau belajar adat setempat dan mengakui kekeliruan budaya dengan rendah hati.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0149",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Kantor Anda mewajibkan senam bersama setiap Jumat pagi. Seorang pegawai senior menjelang pensiun yang memiliki masalah sendi hanya bisa berjalan santai di pinggir lapangan, dan beberapa rekan muda menyindirnya malas. Anda koordinator kegiatan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta pegawai senior itu ikut gerakan semampunya di dalam barisan agar tidak menjadi bahan sindiran",
+        "score": 2,
+        "rationale": "Mengabaikan keterbatasan kesehatannya."
+      },
+      {
+        "key": "B",
+        "text": "Menegur rekan muda yang menyindir dan membiarkan pegawai senior itu tetap berjalan santai",
+        "score": 4,
+        "rationale": "Melindungi, tetapi kegiatan belum disesuaikan."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkan sindiran itu karena hanya candaan antarpegawai",
+        "score": 1,
+        "rationale": "Membiarkan perendahan terhadap pegawai lansia."
+      },
+      {
+        "key": "D",
+        "text": "Menyediakan pilihan gerakan ringan bagi pegawai dengan keterbatasan fisik dan meminta sindiran dihentikan",
+        "score": 5,
+        "rationale": "Menyesuaikan kegiatan dan melindungi martabat pegawai senior."
+      },
+      {
+        "key": "E",
+        "text": "Mengizinkan pegawai senior itu tidak ikut senam dengan menunjukkan surat keterangan dokter tentang kondisi sendinya",
+        "score": 3,
+        "rationale": "Sah, tetapi justru mengecualikannya dari kebersamaan."
+      }
+    ],
+    "explanation": "Nilai Harmonis dan asas tidak diskriminatif: kegiatan kantor menyesuaikan kondisi fisik pegawai lanjut usia.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-sosial_budaya-sosial_budaya-0150",
+    "subtest": "TKP",
+    "group": "sosial_budaya",
+    "tag": "sosial_budaya",
+    "stem": "Anda pegawai baru di sebuah pulau terluar. Warga setempat terbiasa saling berkunjung tanpa memberi kabar lebih dulu, sedangkan Anda terbiasa menjaga privasi. Suatu malam seorang tetangga datang membawa ikan hasil tangkapannya untuk Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima pemberian itu, lalu dengan halus meminta tetangga memberi kabar lebih dulu bila hendak berkunjung",
+        "score": 3,
+        "rationale": "Sopan, tetapi memaksakan kebiasaan sendiri terlalu dini."
+      },
+      {
+        "key": "B",
+        "text": "Menolak pemberian itu dengan halus karena khawatir dianggap menerima gratifikasi sebagai pegawai negeri",
+        "score": 2,
+        "rationale": "Keliru menganggap pemberian antartetangga yang tidak terkait jabatan sebagai gratifikasi dan terkesan menjaga jarak."
+      },
+      {
+        "key": "C",
+        "text": "Menerima pemberian itu dengan berterima kasih di depan pintu, lalu berjanji berkunjung lain waktu",
+        "score": 4,
+        "rationale": "Menghargai, tetapi kurang hangat terhadap niat baik tetangga."
+      },
+      {
+        "key": "D",
+        "text": "Menyambutnya dengan ramah, mengajaknya berbincang sejenak, dan kelak berkunjung balik",
+        "score": 5,
+        "rationale": "Beradaptasi dengan keramahan setempat dan membangun hubungan."
+      },
+      {
+        "key": "E",
+        "text": "Berpura-pura tidak ada di rumah agar tidak terganggu pada malam hari",
+        "score": 1,
+        "rationale": "Menghindar dan merusak hubungan dengan warga."
+      }
+    ],
+    "explanation": "Nilai Adaptif dan Harmonis: penyesuaian diri dengan pola pergaulan masyarakat setempat di daerah penempatan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

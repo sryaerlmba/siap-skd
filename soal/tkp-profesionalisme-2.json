@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0076",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda analis di bidang perizinan. Saat menyusun perjanjian kinerja tahun ini, kepala bidang menetapkan target Anda menyelesaikan 1.200 rekomendasi izin, dua kali lipat realisasi tahun lalu, tanpa tambahan pegawai maupun perbaikan sistem. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajukan perhitungan kapasitas kerja kepada kepala bidang dan mengusulkan target yang terukur beserta langkah percepatan yang bisa ditempuh.",
+        "score": 5,
+        "rationale": "Menyikapi target secara profesional dengan data dan tetap menawarkan upaya peningkatan."
+      },
+      {
+        "key": "B",
+        "text": "Menandatangani perjanjian kinerja apa adanya, sambil berencana menjelaskan kendala jumlah pegawai dan sistem kepada atasan ketika evaluasi triwulan menunjukkan capaian jauh di bawah target.",
+        "score": 3,
+        "rationale": "Kendala baru disampaikan setelah terlambat sehingga tidak ada perbaikan sejak awal."
+      },
+      {
+        "key": "C",
+        "text": "Menerima target tersebut dan langsung menyusun jadwal kerja harian agar sebanyak mungkin rekomendasi dapat diselesaikan.",
+        "score": 4,
+        "rationale": "Bersikap patuh dan bekerja keras, tetapi tidak menyampaikan risiko target yang sejak awal tidak realistis."
+      },
+      {
+        "key": "D",
+        "text": "Menerima target, lalu nanti mencatat rekomendasi yang masih dalam proses sebagai sudah selesai agar capaian terlihat memenuhi.",
+        "score": 1,
+        "rationale": "Memalsukan capaian kinerja merupakan pelanggaran integritas."
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan seunit ikut menolak target itu secara bersama-sama agar kepala bidang terpaksa menurunkannya.",
+        "score": 2,
+        "rationale": "Menekan atasan secara berkelompok alih-alih berdialog berdasarkan data."
+      }
+    ],
+    "explanation": "Target kinerja yang tidak realistis disikapi dengan dialog berbasis data dan tetap berorientasi pada peningkatan hasil, bukan dengan menolak atau memanipulasi capaian (Akuntabel, Kompeten).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0077",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda pegawai di kantor pusat sebuah instansi vertikal. Tanpa pemberitahuan sebelumnya, terbit surat keputusan yang memutasi Anda ke kantor di kabupaten terpencil mulai bulan depan. Pasangan Anda bekerja di kota dan anak baru masuk sekolah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak melapor ke kantor baru sampai ada keputusan lain yang membatalkan mutasi.",
+        "score": 1,
+        "rationale": "Membangkang terhadap keputusan resmi dan dapat dikenai sanksi disiplin."
+      },
+      {
+        "key": "B",
+        "text": "Meminta penundaan keberangkatan beberapa bulan sampai anak menyelesaikan semester pertamanya.",
+        "score": 3,
+        "rationale": "Alasannya manusiawi, tetapi menunda pelaksanaan keputusan tanpa dasar yang jelas."
+      },
+      {
+        "key": "C",
+        "text": "Mendatangi pejabat yang Anda kenal di kantor pusat dan meminta bantuannya agar keputusan mutasi Anda dibatalkan diam-diam sebelum tanggal berlaku, karena menurut Anda mutasi itu tidak mempertimbangkan kondisi keluarga.",
+        "score": 2,
+        "rationale": "Memakai kedekatan pribadi untuk menggagalkan keputusan kepegawaian."
+      },
+      {
+        "key": "D",
+        "text": "Menjalankan keputusan mutasi sambil mencari tahu ke bagian kepegawaian tentang prosedur pengajuan pertimbangan keluarga yang tersedia.",
+        "score": 5,
+        "rationale": "Patuh pada keputusan yang sah sekaligus menempuh jalur resmi untuk kebutuhan keluarga."
+      },
+      {
+        "key": "E",
+        "text": "Menerima mutasi dan mulai menyiapkan kepindahan, termasuk mengatur pembagian waktu pulang ke keluarga pada akhir pekan.",
+        "score": 4,
+        "rationale": "Patuh dan siap bertugas, tetapi belum memanfaatkan jalur resmi yang mungkin tersedia."
+      }
+    ],
+    "explanation": "ASN bersedia ditempatkan di seluruh wilayah Indonesia; keberatan pribadi disampaikan melalui jalur kepegawaian tanpa mengabaikan keputusan (Loyal, Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0078",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Kepala seksi Anda baru saja diganti. Atasan baru meminta setiap staf mengirim laporan kemajuan pekerjaan singkat setiap sore, padahal atasan lama cukup menerima laporan bulanan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kepada atasan baru bahwa selama ini laporan bulanan sudah cukup dan tidak pernah ada masalah, sehingga laporan harian hanya menambah beban administrasi tanpa manfaat yang jelas bagi unit.",
+        "score": 2,
+        "rationale": "Menolak menyesuaikan diri dengan gaya kerja atasan yang sah."
+      },
+      {
+        "key": "B",
+        "text": "Mengirim laporan harian sesuai permintaan dengan format yang sama seperti laporan bulanan.",
+        "score": 4,
+        "rationale": "Patuh, tetapi tidak memastikan kebutuhan atasan baru."
+      },
+      {
+        "key": "C",
+        "text": "Mengirim laporan harian sesuai permintaan dan menanyakan format yang beliau inginkan agar ringkas.",
+        "score": 5,
+        "rationale": "Beradaptasi dengan gaya atasan baru dan memastikan laporan berguna."
+      },
+      {
+        "key": "D",
+        "text": "Mengabaikan permintaan itu sambil menunggu atasan baru terbiasa dengan pola lama.",
+        "score": 1,
+        "rationale": "Tidak melaksanakan perintah atasan yang wajar."
+      },
+      {
+        "key": "E",
+        "text": "Mengirim laporan harian hanya ketika ada kemajuan pekerjaan yang berarti.",
+        "score": 3,
+        "rationale": "Menjalankan permintaan setengah-setengah sesuai penilaian sendiri."
+      }
+    ],
+    "explanation": "Pergantian atasan menuntut kemampuan beradaptasi dengan cara kerja baru yang sah dan wajar (Adaptif, Loyal).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0079",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf di dinas kependudukan. Anda melihat pengumuman di situs dinas yang diunggah rekan Anda menyebut layanan perekaman KTP-el tetap buka pada hari Sabtu, padahal kantor tutup. Pengumuman itu sudah dibagikan ratusan kali. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat kesalahan itu untuk disampaikan pada rapat evaluasi bulanan karena situs dinas tanggung jawab rekan tersebut.",
+        "score": 2,
+        "rationale": "Membiarkan informasi keliru terus merugikan warga."
+      },
+      {
+        "key": "B",
+        "text": "Segera memberi tahu rekan yang mengunggah agar ia memperbaiki pengumuman itu hari ini.",
+        "score": 4,
+        "rationale": "Tanggap, tetapi belum memastikan penanganan bagi warga yang sudah terdampak."
+      },
+      {
+        "key": "C",
+        "text": "Mengomentari unggahan itu dari akun pribadi untuk mengoreksi informasinya.",
+        "score": 3,
+        "rationale": "Niatnya baik, tetapi koreksi tidak resmi dan bisa membingungkan warga."
+      },
+      {
+        "key": "D",
+        "text": "Membagikan tangkapan layar kesalahan itu di grup rekan kerja sebagai bahan candaan.",
+        "score": 1,
+        "rationale": "Mempermalukan rekan dan tidak menyelesaikan masalah."
+      },
+      {
+        "key": "E",
+        "text": "Segera memberi tahu rekan dan atasan, lalu membantu menyiapkan ralat dan penanganan bagi warga yang telanjur datang.",
+        "score": 5,
+        "rationale": "Cepat menghentikan dampak ke publik melalui jalur yang benar dan ikut menangani akibatnya."
+      }
+    ],
+    "explanation": "Kesalahan informasi yang berdampak ke publik harus segera dikoreksi melalui jalur resmi dan dampaknya ditangani (Akuntabel, Berorientasi Pelayanan).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0080",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda auditor di inspektorat yang sedang menempuh magister dengan izin belajar. Jadwal sidang tesis yang sudah ditetapkan kampus ternyata bertepatan dengan hari kedua penugasan audit lapangan di kecamatan, dan Anda ketua tim audit tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap mengikuti sidang dan mencatat diri hadir di lokasi audit karena hanya meninggalkan tim sehari dan laporan tetap Anda tanda tangani.",
+        "score": 1,
+        "rationale": "Memalsukan kehadiran dan menelantarkan tanggung jawab sebagai ketua tim."
+      },
+      {
+        "key": "B",
+        "text": "Mengikuti audit hari pertama, lalu izin pada hari kedua dengan meminta anggota tim melanjutkan pemeriksaan sesuai catatan yang Anda tinggalkan.",
+        "score": 3,
+        "rationale": "Tugas tetap jalan, tetapi pendelegasian dilakukan sepihak tanpa persetujuan atasan."
+      },
+      {
+        "key": "C",
+        "text": "Membatalkan sidang tesis dan menunggu periode sidang berikutnya.",
+        "score": 2,
+        "rationale": "Mengorbankan studi yang sudah diizinkan instansi tanpa mencari solusi terlebih dahulu."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan bentrokan jadwal kepada atasan sejak dini dan mengusulkan pengaturan tim agar audit tetap berjalan, misalnya pendelegasian sementara kepada anggota yang siap.",
+        "score": 5,
+        "rationale": "Terbuka, mengutamakan kelangsungan tugas, dan mencari solusi yang sah untuk kepentingan studi."
+      },
+      {
+        "key": "E",
+        "text": "Mengajukan permohonan kepada kampus agar jadwal sidang dipindah, dan baru melapor ke atasan jika kampus menolak.",
+        "score": 4,
+        "rationale": "Berupaya menjaga tugas, tetapi atasan tidak dilibatkan sejak awal."
+      }
+    ],
+    "explanation": "Konflik antara studi dan tugas diselesaikan dengan keterbukaan kepada atasan dan pengaturan kerja yang sah, tanpa mengorbankan tugas atau kejujuran (Akuntabel, Kompeten).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0081",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda pranata komputer di dinas kesehatan. Direktur perusahaan penyedia aplikasi yang sedang dikontrak dinas menawari Anda proyek sampingan membuat aplikasi untuk klien swastanya dengan bayaran besar, dikerjakan di luar jam kerja. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak tawaran itu dengan sopan karena perusahaannya sedang bekerja sama dengan dinas.",
+        "score": 4,
+        "rationale": "Sikapnya tepat, tetapi tawaran yang berpotensi memengaruhi tidak dilaporkan."
+      },
+      {
+        "key": "B",
+        "text": "Menunda jawaban sampai kontrak perusahaan itu dengan dinas berakhir, lalu mempertimbangkannya kembali.",
+        "score": 3,
+        "rationale": "Membuka peluang hubungan bisnis dengan pihak yang masih terkait pekerjaan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima proyek itu dan memakai kode yang sudah dibuat untuk dinas agar pekerjaan cepat selesai.",
+        "score": 1,
+        "rationale": "Konflik kepentingan sekaligus penyalahgunaan aset milik instansi."
+      },
+      {
+        "key": "D",
+        "text": "Menolak tawaran itu dengan sopan karena perusahaannya rekanan dinas, dan melaporkan tawaran tersebut kepada atasan.",
+        "score": 5,
+        "rationale": "Menghindari konflik kepentingan dan bersikap transparan."
+      },
+      {
+        "key": "E",
+        "text": "Menerima proyek itu karena dikerjakan di luar jam kerja dan tidak memakai fasilitas kantor.",
+        "score": 2,
+        "rationale": "Menempatkan diri dalam konflik kepentingan yang nyata."
+      }
+    ],
+    "explanation": "Hubungan bisnis pribadi dengan rekanan instansi menimbulkan konflik kepentingan sehingga harus ditolak dan dilaporkan (Akuntabel, Loyal).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0082",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf bidang tata ruang yang ikut membahas rencana jalan lingkar baru yang belum diumumkan. Saat makan malam, pasangan Anda bercerita ingin membeli tanah dan bertanya apakah ada lokasi yang harganya akan naik. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa Anda tidak boleh membocorkan rencana yang belum diumumkan dan menyarankan menunggu informasi resmi.",
+        "score": 5,
+        "rationale": "Menjaga rahasia jabatan dengan memberi pengertian kepada keluarga."
+      },
+      {
+        "key": "B",
+        "text": "Mengalihkan pembicaraan tanpa menjelaskan alasannya.",
+        "score": 4,
+        "rationale": "Rahasia terjaga, tetapi keluarga tidak memahami batas yang harus dihormati."
+      },
+      {
+        "key": "C",
+        "text": "Memberi saran umum agar membeli tanah di pinggiran kota yang sedang berkembang, tanpa menyebut lokasi jalan secara tepat walaupun pasangan Anda kemungkinan dapat menebaknya dari arah pembicaraan.",
+        "score": 3,
+        "rationale": "Secara tidak langsung tetap membocorkan arah informasi rahasia."
+      },
+      {
+        "key": "D",
+        "text": "Menyebut kawasan yang akan dilalui jalan itu, tetapi meminta pasangan Anda tidak menceritakannya kepada orang lain.",
+        "score": 2,
+        "rationale": "Membocorkan informasi jabatan untuk keuntungan keluarga."
+      },
+      {
+        "key": "E",
+        "text": "Membeli tanah di jalur rencana jalan atas nama kerabat agar tidak terlacak.",
+        "score": 1,
+        "rationale": "Memanfaatkan informasi jabatan untuk memperkaya diri, sebuah pelanggaran berat."
+      }
+    ],
+    "explanation": "ASN wajib menyimpan rahasia jabatan dan tidak memanfaatkan informasi internal untuk kepentingan pribadi atau keluarga (Akuntabel, Loyal).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0083",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda bekerja dari rumah sesuai jadwal yang ditetapkan kantor. Pukul 11.00 semua tugas hari itu sudah selesai. Seorang rekan menyarankan agar Anda tetap menyalakan status daring di aplikasi kantor sambil mengurus keperluan pribadi di luar rumah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pergi sebentar untuk urusan pribadi dengan membawa ponsel karena pekerjaan hari itu sudah tuntas dan atasan pun tidak menghubungi.",
+        "score": 2,
+        "rationale": "Meninggalkan tugas pada jam kerja tanpa izin."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan tugas yang selesai kepada atasan dan menanyakan pekerjaan lain yang bisa Anda kerjakan.",
+        "score": 5,
+        "rationale": "Jujur atas penggunaan jam kerja dan proaktif menambah kontribusi."
+      },
+      {
+        "key": "C",
+        "text": "Tetap di rumah dan siaga membalas pesan, sambil mengerjakan urusan rumah tangga ringan.",
+        "score": 3,
+        "rationale": "Tidak melanggar berat, tetapi jam kerja tidak dimanfaatkan secara optimal."
+      },
+      {
+        "key": "D",
+        "text": "Mengikuti saran rekan dan mengurus keperluan pribadi seharian dengan status tetap daring.",
+        "score": 1,
+        "rationale": "Menipu sistem kehadiran dan tidak jujur."
+      },
+      {
+        "key": "E",
+        "text": "Memakai sisa waktu untuk mempelajari materi yang berkaitan dengan pekerjaan sambil tetap siaga di rumah.",
+        "score": 4,
+        "rationale": "Waktu kerja dipakai produktif, tetapi atasan tidak diberi tahu bahwa ada kapasitas tersisa."
+      }
+    ],
+    "explanation": "Integritas diuji justru ketika tidak diawasi; jam kerja dari rumah tetap jam kerja yang harus dipertanggungjawabkan (Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0084",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda baru tiga bulan mempelajari sistem akuntansi berbasis akrual di kantor. Panitia bimbingan teknis meminta Anda menjadi narasumber bagi bendahara desa minggu depan karena narasumber utama berhalangan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima, tetapi meminta panitia memotong durasi sesi menjadi setengahnya dan menambah waktu diskusi kelompok antarpeserta, agar materi yang belum Anda kuasai tidak perlu dibahas mendalam.",
+        "score": 3,
+        "rationale": "Mengurangi beban sendiri dengan mengorbankan kebutuhan peserta."
+      },
+      {
+        "key": "B",
+        "text": "Menerima, mendalami materi dengan bantuan rekan yang lebih ahli, dan meminta ia mendampingi sesi tanya jawab.",
+        "score": 5,
+        "rationale": "Bersedia mengembangkan diri sambil menjaga mutu materi bagi peserta."
+      },
+      {
+        "key": "C",
+        "text": "Menerima dan menyiapkan materi sebaik mungkin secara mandiri berdasarkan pemahaman Anda selama tiga bulan ini.",
+        "score": 4,
+        "rationale": "Bertanggung jawab, tetapi tidak memitigasi keterbatasan pemahaman."
+      },
+      {
+        "key": "D",
+        "text": "Menolak karena khawatir salah menyampaikan materi.",
+        "score": 2,
+        "rationale": "Melewatkan kesempatan pengembangan dan tidak membantu panitia."
+      },
+      {
+        "key": "E",
+        "text": "Menerima, lalu memakai salindia narasumber lain tanpa izin dan membacakannya apa adanya.",
+        "score": 1,
+        "rationale": "Menggunakan karya orang lain tanpa izin dan tidak profesional."
+      }
+    ],
+    "explanation": "Profesional berarti terus meningkatkan kompetensi dan berani menerima tantangan dengan persiapan yang memadai (Kompeten).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0085",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Instansi Anda menerapkan penilaian 360 derajat. Hasilnya, rekan-rekan menilai Anda sulit diajak berkoordinasi dan jarang membalas pesan kerja. Anda merasa sibuk dengan pekerjaan sendiri. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membalas dengan memberi nilai rendah kepada rekan-rekan pada periode penilaian berikutnya.",
+        "score": 1,
+        "rationale": "Bersikap balas dendam dan merusak objektivitas penilaian."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan kepada atasan bahwa beban kerja Anda paling tinggi di unit sehingga wajar jika respons Anda lambat.",
+        "score": 3,
+        "rationale": "Membela diri tanpa mengubah perilaku."
+      },
+      {
+        "key": "C",
+        "text": "Mencari tahu siapa saja rekan yang memberi nilai rendah agar dapat berbicara langsung dengan mereka dan meluruskan kesan bahwa Anda tidak mau bekerja sama.",
+        "score": 2,
+        "rationale": "Melanggar sifat anonim penilaian dan berpotensi menekan penilai."
+      },
+      {
+        "key": "D",
+        "text": "Menerima masukan itu dan berusaha lebih cepat membalas pesan.",
+        "score": 4,
+        "rationale": "Ada niat memperbaiki, tetapi tanpa memahami akar masalah."
+      },
+      {
+        "key": "E",
+        "text": "Menerima masukan itu, meminta contoh kejadian kepada atasan atau rekan, lalu menetapkan waktu rutin untuk merespons pesan kerja.",
+        "score": 5,
+        "rationale": "Terbuka terhadap umpan balik dan mengubahnya menjadi perbaikan konkret."
+      }
+    ],
+    "explanation": "Umpan balik negatif adalah bahan perbaikan diri; profesional menanggapinya dengan terbuka dan tindakan nyata (Kompeten, Harmonis).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0086",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda kepala seksi yang menjadi pejabat penilai kinerja. Seorang staf yang sangat Anda sukai secara pribadi dan sering membantu urusan Anda di luar kantor ternyata kinerjanya tahun ini jauh di bawah target dan sering terlambat menyelesaikan tugas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi nilai sesuai bukti kinerja dan menyampaikan hasilnya secara tertulis.",
+        "score": 4,
+        "rationale": "Objektif, tetapi tidak disertai pembinaan."
+      },
+      {
+        "key": "B",
+        "text": "Meminta pejabat lain menilai staf itu agar Anda tidak dianggap pilih kasih.",
+        "score": 2,
+        "rationale": "Menghindari tanggung jawab penilaian yang melekat pada jabatan."
+      },
+      {
+        "key": "C",
+        "text": "Memberi nilai sedikit di atas capaian sebenarnya karena ia sering membantu pekerjaan tim, sambil menegurnya secara lisan agar tahun depan lebih baik.",
+        "score": 3,
+        "rationale": "Teguran ada, tetapi nilai tidak mencerminkan kinerja sebenarnya."
+      },
+      {
+        "key": "D",
+        "text": "Memberi nilai baik karena hubungan Anda dengannya selama ini sangat dekat.",
+        "score": 1,
+        "rationale": "Penilaian bias karena hubungan pribadi."
+      },
+      {
+        "key": "E",
+        "text": "Memberi nilai sesuai bukti kinerja dan membahas rencana perbaikan bersamanya dalam sesi umpan balik.",
+        "score": 5,
+        "rationale": "Objektif dan tetap membina staf menuju perbaikan."
+      }
+    ],
+    "explanation": "Pejabat penilai wajib menilai secara objektif berdasarkan bukti dan membina staf yang kinerjanya kurang (Akuntabel, Kompeten).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0087",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Pada bulan kesembilan, target kinerja tahunan Anda sudah tercapai seluruhnya. Seorang rekan berkata Anda boleh bersantai sampai akhir tahun karena nilai kinerja sudah aman. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyimpan sebagian hasil kerja agar baru dilaporkan tahun depan supaya target tahun depan mudah dicapai, sebab menurut Anda strategi itu juga membuat penilaian lebih merata dari tahun ke tahun.",
+        "score": 1,
+        "rationale": "Memanipulasi pelaporan kinerja."
+      },
+      {
+        "key": "B",
+        "text": "Mengurangi ritme kerja, tetapi tetap mengerjakan tugas yang diminta atasan.",
+        "score": 3,
+        "rationale": "Tidak melanggar, tetapi tidak optimal."
+      },
+      {
+        "key": "C",
+        "text": "Tetap bekerja seperti biasa dan menanyakan kepada atasan pekerjaan tambahan atau perbaikan yang dapat Anda kerjakan.",
+        "score": 5,
+        "rationale": "Menunjukkan dedikasi yang tidak hanya berorientasi pada angka."
+      },
+      {
+        "key": "D",
+        "text": "Tetap bekerja seperti biasa sesuai tugas rutin hingga akhir tahun.",
+        "score": 4,
+        "rationale": "Disiplin, tetapi belum mencari kontribusi tambahan."
+      },
+      {
+        "key": "E",
+        "text": "Mengambil cuti panjang tanpa koordinasi karena merasa target sudah terpenuhi.",
+        "score": 2,
+        "rationale": "Mengutamakan kepentingan pribadi tanpa memperhatikan kebutuhan unit."
+      }
+    ],
+    "explanation": "Target kinerja adalah batas minimal, bukan alasan berhenti berkontribusi (Akuntabel, Loyal).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0088",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda menyusun indikator kinerja bidang. Atasan menyarankan memakai indikator jumlah sosialisasi yang dilaksanakan karena mudah dicapai, padahal tujuan program adalah menurunkan angka stunting. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyusun indikator sesuai saran atasan karena penetapan indikator adalah wewenang pimpinan.",
+        "score": 3,
+        "rationale": "Patuh, tetapi membiarkan kinerja diukur dengan cara yang kurang bermakna."
+      },
+      {
+        "key": "B",
+        "text": "Menolak menyusun indikator sampai atasan mengganti sarannya.",
+        "score": 1,
+        "rationale": "Menolak tugas yang sah dan menghambat pekerjaan."
+      },
+      {
+        "key": "C",
+        "text": "Menyusun indikator sesuai saran atasan, lalu menyampaikan catatan tertulis tentang perlunya indikator hasil.",
+        "score": 4,
+        "rationale": "Patuh dan memberi masukan, tetapi tidak mengupayakan perbaikan secara langsung."
+      },
+      {
+        "key": "D",
+        "text": "Menyusun indikator jumlah sosialisasi, tetapi menetapkan targetnya sangat tinggi supaya bidang tetap terdorong bekerja keras walaupun dampak terhadap stunting tidak pernah benar-benar diukur.",
+        "score": 2,
+        "rationale": "Tetap tidak menyentuh tujuan program dan menambah beban tanpa arah."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan agar indikator jumlah sosialisasi dilengkapi indikator hasil yang terkait penurunan stunting, disertai sumber datanya.",
+        "score": 5,
+        "rationale": "Menjaga agar kinerja diukur dari hasil nyata dengan usulan yang dapat dijalankan."
+      }
+    ],
+    "explanation": "Profesionalisme mendorong pengukuran kinerja yang mencerminkan hasil nyata bagi masyarakat, disampaikan secara konstruktif kepada atasan (Akuntabel, Kompeten).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0089",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda dimutasi menjadi kepala subbagian di kantor yang dahulu Anda tempati sebagai staf. Kini Anda menjadi atasan beberapa mantan rekan dekat, termasuk yang lebih senior. Salah satunya mulai sering terlambat menyerahkan laporan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengerjakan sendiri laporan yang terlambat agar tidak terjadi konflik dengan mantan rekan.",
+        "score": 3,
+        "rationale": "Menghindari konflik dengan mengambil alih tugas orang lain."
+      },
+      {
+        "key": "B",
+        "text": "Membiarkannya karena ia lebih senior dan dulu sering membantu Anda.",
+        "score": 2,
+        "rationale": "Tidak menjalankan fungsi pengawasan sebagai atasan."
+      },
+      {
+        "key": "C",
+        "text": "Mengingatkannya dengan sopan setiap kali tenggat laporan mendekat.",
+        "score": 4,
+        "rationale": "Ada upaya, tetapi akar masalah dan kesepakatan tidak dibahas."
+      },
+      {
+        "key": "D",
+        "text": "Langsung menegurnya keras di depan staf lain supaya semua orang tahu bahwa kedudukan Anda sekarang sudah berbeda dan tidak ada perlakuan istimewa bagi siapa pun.",
+        "score": 1,
+        "rationale": "Mempermalukan staf dan merusak suasana kerja."
+      },
+      {
+        "key": "E",
+        "text": "Mengajaknya berbicara empat mata tentang keterlambatan itu, mencari penyebabnya, dan menyepakati tenggat yang harus dipenuhi.",
+        "score": 5,
+        "rationale": "Tegas sesuai peran baru sambil tetap menjaga hubungan kerja yang baik."
+      }
+    ],
+    "explanation": "Pejabat yang baru dimutasi harus menjalankan perannya secara profesional tanpa terpengaruh hubungan pribadi sebelumnya (Akuntabel, Harmonis).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0090",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Atasan baru Anda terbiasa mengirim perintah kerja lewat pesan singkat sampai pukul 22.00. Beberapa perintah sebenarnya tidak mendesak. Hal ini mulai mengganggu waktu istirahat dan keluarga Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengerjakan semua perintah malam itu juga agar atasan baru terkesan, walaupun keluarga Anda keberatan.",
+        "score": 3,
+        "rationale": "Loyal, tetapi tidak sehat dan tidak membedakan tingkat urgensi."
+      },
+      {
+        "key": "B",
+        "text": "Mengeluhkan kebiasaan atasan baru itu di grup pesan rekan kerja dan mengajak semua orang tidak membalas pesan setelah jam kerja agar beliau menyadari kebiasaannya mengganggu.",
+        "score": 1,
+        "rationale": "Bersikap tidak santun dan menggalang perlawanan terhadap atasan."
+      },
+      {
+        "key": "C",
+        "text": "Membalas pesan malam dengan konfirmasi singkat dan mengerjakan perintahnya keesokan pagi.",
+        "score": 4,
+        "rationale": "Tetap responsif dan wajar, tetapi masalah tidak dibicarakan."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan dengan sopan kepada atasan keinginan menyepakati cara komunikasi, misalnya perintah tidak mendesak dikerjakan esok pagi.",
+        "score": 5,
+        "rationale": "Menyelesaikan masalah dengan komunikasi terbuka tanpa menolak tugas."
+      },
+      {
+        "key": "E",
+        "text": "Mematikan ponsel setiap pukul 18.00 sehingga perintah mendesak pun tidak terbaca.",
+        "score": 2,
+        "rationale": "Berisiko melewatkan tugas yang benar-benar mendesak."
+      }
+    ],
+    "explanation": "Perbedaan gaya kerja dengan atasan baru diselesaikan dengan komunikasi yang santun dan solutif (Adaptif, Harmonis).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0091",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda menyusun prosedur operasional standar layanan yang sudah berjalan dua tahun. Atasan baru merombak prosedur itu tanpa meminta pendapat Anda. Menurut Anda, beberapa perubahan berisiko memperlambat layanan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjalankan prosedur baru dan menyampaikan kepada atasan data risiko yang Anda lihat beserta usulan penyesuaiannya.",
+        "score": 5,
+        "rationale": "Patuh terhadap keputusan atasan sekaligus memberi masukan berbasis data."
+      },
+      {
+        "key": "B",
+        "text": "Menjalankan prosedur baru dan mencatat hambatannya untuk dilaporkan pada evaluasi berikutnya.",
+        "score": 4,
+        "rationale": "Patuh dan teliti, tetapi masukan baru disampaikan belakangan."
+      },
+      {
+        "key": "C",
+        "text": "Tetap memakai prosedur lama di loket yang Anda tangani sampai terbukti prosedur baru lebih baik, karena Anda yang paling memahami alur layanan selama dua tahun terakhir.",
+        "score": 2,
+        "rationale": "Membangkang terhadap keputusan atasan yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Menjalankan prosedur baru tanpa memberi masukan apa pun karena itu keputusan atasan.",
+        "score": 3,
+        "rationale": "Patuh, tetapi tidak menyumbangkan keahlian yang Anda miliki."
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan-rekan mengabaikan prosedur baru itu.",
+        "score": 1,
+        "rationale": "Menghasut pembangkangan dan mengganggu layanan."
+      }
+    ],
+    "explanation": "Adaptasi terhadap atasan baru tidak berarti diam; masukan disampaikan dengan data sambil tetap menjalankan keputusan yang sah (Adaptif, Kompeten).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0092",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda analis laboratorium kesehatan daerah. Anda menemukan bahwa rekan Anda tertukar memberi label pada dua sampel air sumur warga. Akibatnya, satu keluarga telah menerima hasil uji bahwa air mereka aman, padahal sebenarnya tercemar bakteri. Rekan Anda meminta masalah ini tidak diperpanjang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghubungi keluarga itu langsung dari ponsel pribadi Anda dan menyarankan mereka merebus air, tanpa memberi tahu siapa pun di laboratorium agar rekan Anda tidak terkena sanksi.",
+        "score": 2,
+        "rationale": "Melindungi warga sebagian, tetapi menutupi kesalahan dari instansi."
+      },
+      {
+        "key": "B",
+        "text": "Meminta rekan Anda menguji ulang sampel itu secara diam-diam sebelum memutuskan langkah selanjutnya.",
+        "score": 3,
+        "rationale": "Ada upaya memastikan, tetapi menutup proses dari atasan dan warga."
+      },
+      {
+        "key": "C",
+        "text": "Menuruti permintaan rekan karena hubungan baik di tim lebih penting.",
+        "score": 1,
+        "rationale": "Membiarkan kesalahan yang membahayakan kesehatan warga."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan temuan itu kepada kepala laboratorium hari itu juga agar hasil uji diralat dan keluarga tersebut segera diberi tahu.",
+        "score": 5,
+        "rationale": "Mengutamakan keselamatan warga dan memastikan koreksi resmi."
+      },
+      {
+        "key": "E",
+        "text": "Mengajak rekan Anda melapor bersama kepada kepala laboratorium dan memberinya waktu sampai besok untuk menyiapkan diri.",
+        "score": 4,
+        "rationale": "Melibatkan rekan, tetapi menunda koreksi pada kasus yang menyangkut kesehatan."
+      }
+    ],
+    "explanation": "Kesalahan yang mengancam keselamatan publik wajib segera dilaporkan dan dikoreksi secara resmi, bukan ditutupi demi rekan (Akuntabel, Berorientasi Pelayanan).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0093",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf di dinas perdagangan. Anda mengetahui bahwa rekan Anda salah memasukkan tarif retribusi kios pasar di aplikasi sehingga puluhan pedagang membayar lebih mahal selama dua bulan. Rekan Anda belum menyadarinya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi tahu rekan Anda agar ia segera memperbaiki tarif di aplikasi.",
+        "score": 4,
+        "rationale": "Kesalahan diperbaiki, tetapi kelebihan bayar pedagang belum tertangani."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan kesalahan itu langsung kepada atasan tanpa berbicara dengan rekan Anda.",
+        "score": 3,
+        "rationale": "Kesalahan tertangani, tetapi mengabaikan cara yang lebih baik bagi rekan."
+      },
+      {
+        "key": "C",
+        "text": "Memperbaiki tarif di aplikasi sendiri tanpa memberi tahu siapa pun agar rekan tidak malu.",
+        "score": 2,
+        "rationale": "Mengubah data tanpa kewenangan dan kelebihan bayar tidak dikembalikan."
+      },
+      {
+        "key": "D",
+        "text": "Memberi tahu rekan dan bersama-sama melaporkannya kepada atasan agar tarif diperbaiki dan kelebihan bayar dikembalikan.",
+        "score": 5,
+        "rationale": "Membantu rekan mengoreksi kesalahan dan memulihkan hak pedagang."
+      },
+      {
+        "key": "E",
+        "text": "Diam saja karena tidak ada pedagang yang mengeluh, dan selisih tarif itu tetap masuk sebagai pendapatan daerah sehingga tidak ada kerugian negara yang perlu dipersoalkan.",
+        "score": 1,
+        "rationale": "Membiarkan warga dirugikan oleh kesalahan instansi."
+      }
+    ],
+    "explanation": "Kesalahan yang merugikan warga harus diperbaiki secara resmi, termasuk memulihkan hak warga yang dirugikan (Akuntabel, Harmonis).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0094",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda pengawas di badan pengawas obat dan makanan daerah. Sebuah perusahaan makanan yang sedang dalam pengawasan Anda mengundang Anda menjadi pembicara di seminar internasional di luar negeri, dengan seluruh biaya perjalanan ditanggung perusahaan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak undangan itu dan melaporkannya kepada atasan karena pengundangnya pihak yang sedang Anda awasi.",
+        "score": 5,
+        "rationale": "Menghindari konflik kepentingan dan gratifikasi terselubung secara transparan."
+      },
+      {
+        "key": "B",
+        "text": "Menolak undangan itu dengan alasan jadwal kerja padat.",
+        "score": 4,
+        "rationale": "Terhindar dari risiko, tetapi alasan tidak jujur dan tidak dilaporkan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima undangan, tetapi menolak uang saku dan hanya menerima tiket serta penginapan.",
+        "score": 2,
+        "rationale": "Tetap menerima fasilitas dari pihak yang diawasi."
+      },
+      {
+        "key": "D",
+        "text": "Menerima undangan karena seminar itu bermanfaat untuk kompetensi Anda dan menurut Anda tidak berkaitan langsung dengan tugas pengawasan, terlebih nama instansi juga akan ikut dikenal di forum internasional.",
+        "score": 1,
+        "rationale": "Menerima gratifikasi dari pihak yang sedang diawasi."
+      },
+      {
+        "key": "E",
+        "text": "Meneruskan undangan kepada atasan dan menyerahkan keputusan sepenuhnya kepada beliau tanpa menyampaikan pendapat tentang risikonya.",
+        "score": 3,
+        "rationale": "Transparan, tetapi tidak menunjukkan sikap integritas pribadi."
+      }
+    ],
+    "explanation": "Fasilitas dari pihak yang sedang diawasi tergolong gratifikasi yang berkaitan dengan jabatan; ASN wajib menolak dan melaporkannya (Akuntabel).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0095",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf teknis di dinas pekerjaan umum. Konsultan perencana yang memenangi tender di dinas Anda menawari Anda menjadi tenaga ahli lepas di proyek lain miliknya, dengan honor bulanan yang besar. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak tawaran itu dengan sopan dan tidak menceritakannya kepada siapa pun.",
+        "score": 4,
+        "rationale": "Sikapnya benar, tetapi potensi pengaruh tidak dilaporkan."
+      },
+      {
+        "key": "B",
+        "text": "Menolak tawaran itu dan melaporkannya kepada atasan karena konsultan itu sedang berkontrak dengan dinas Anda.",
+        "score": 5,
+        "rationale": "Tegas menghindari konflik kepentingan dan transparan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima dengan syarat nama Anda tidak dicantumkan dalam dokumen proyek.",
+        "score": 2,
+        "rationale": "Menyembunyikan konflik kepentingan."
+      },
+      {
+        "key": "D",
+        "text": "Menanyakan kepada bagian kepegawaian apakah ASN boleh bekerja sampingan, sambil menunda jawaban kepada konsultan.",
+        "score": 3,
+        "rationale": "Mencari aturan, tetapi masih membuka peluang konflik kepentingan."
+      },
+      {
+        "key": "E",
+        "text": "Menerima karena proyeknya berbeda dari proyek dinas dan dikerjakan di akhir pekan, sehingga menurut Anda tidak ada hubungan antara honor itu dengan pengawasan yang Anda lakukan terhadap pekerjaan konsultan di dinas.",
+        "score": 1,
+        "rationale": "Menerima keuntungan dari rekanan yang diawasi."
+      }
+    ],
+    "explanation": "Menerima honor dari rekanan instansi menimbulkan konflik kepentingan yang dapat merusak objektivitas pengawasan (Akuntabel, Loyal).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0096",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda pegawai kantor pajak. Seorang kerabat meminta Anda mengecek berapa besar pajak yang dibayar tetangganya, karena ia curiga tetangganya menyembunyikan harta. Anda punya akses ke data tersebut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengecek datanya dan memberitahukan angkanya karena ia keluarga dekat yang tidak akan menyebarkannya.",
+        "score": 1,
+        "rationale": "Membocorkan rahasia jabatan dan menyalahgunakan akses."
+      },
+      {
+        "key": "B",
+        "text": "Tidak menyebut angka, tetapi memberi petunjuk bahwa pajak tetangganya memang tergolong kecil dibandingkan rumah dan kendaraannya.",
+        "score": 2,
+        "rationale": "Tetap membocorkan informasi rahasia secara tidak langsung."
+      },
+      {
+        "key": "C",
+        "text": "Menolak karena data wajib pajak bersifat rahasia.",
+        "score": 4,
+        "rationale": "Menjaga rahasia jabatan, tetapi tidak menawarkan solusi."
+      },
+      {
+        "key": "D",
+        "text": "Menolak karena data wajib pajak bersifat rahasia, dan menjelaskan saluran pengaduan resmi jika ia punya dugaan pelanggaran.",
+        "score": 5,
+        "rationale": "Menjaga kerahasiaan sambil memberi jalan yang sah."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan kerabat Anda tidak mencampuri urusan tetangga tanpa menjelaskan aturan kerahasiaan data.",
+        "score": 3,
+        "rationale": "Tidak membocorkan, tetapi tidak menegaskan prinsip yang benar."
+      }
+    ],
+    "explanation": "Data yang diperoleh karena jabatan wajib dirahasiakan, termasuk dari keluarga (Akuntabel, Loyal).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0097",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda anggota kelompok kerja pemilihan penyedia di unit pengadaan. Dalam acara keluarga, paman Anda yang memiliki perusahaan konstruksi menanyakan nilai harga perkiraan sendiri paket gedung sekolah yang akan segera ditender. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan nilai lengkapnya agar perusahaan keluarga punya peluang menang.",
+        "score": 1,
+        "rationale": "Membocorkan rahasia dan mengatur persaingan, pelanggaran berat."
+      },
+      {
+        "key": "B",
+        "text": "Memberi kisaran angka yang dibulatkan.",
+        "score": 2,
+        "rationale": "Membocorkan informasi pengadaan yang bersifat rahasia."
+      },
+      {
+        "key": "C",
+        "text": "Menolak memberi tahu dan meminta paman Anda membaca dokumen pemilihan saat diumumkan.",
+        "score": 4,
+        "rationale": "Menjaga rahasia, tetapi potensi konflik kepentingan tidak dilaporkan."
+      },
+      {
+        "key": "D",
+        "text": "Menolak memberi tahu, menjelaskan bahwa Anda terikat kerahasiaan, dan melaporkan hubungan keluarga itu kepada pimpinan jika perusahaannya ikut tender.",
+        "score": 5,
+        "rationale": "Menjaga kerahasiaan dan mengelola konflik kepentingan secara terbuka."
+      },
+      {
+        "key": "E",
+        "text": "Menghindari pertanyaan itu dengan berpura-pura tidak tahu.",
+        "score": 3,
+        "rationale": "Tidak membocorkan, tetapi tidak jujur."
+      }
+    ],
+    "explanation": "Informasi pengadaan yang dirahasiakan tidak boleh dibocorkan, dan hubungan keluarga dengan peserta wajib diungkapkan (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0098",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda mengikuti rapat daring dari rumah. Pimpinan meminta semua peserta menyalakan kamera, sementara anak balita Anda sedang rewel dan tidak ada orang lain di rumah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Keluar dari rapat dengan alasan sinyal buruk agar bisa mengurus anak dengan tenang.",
+        "score": 2,
+        "rationale": "Tidak jujur dan meninggalkan tugas."
+      },
+      {
+        "key": "B",
+        "text": "Memasang foto diri sebagai latar kamera supaya terlihat hadir, lalu meninggalkan laptop untuk mengurus anak sampai rapat selesai, karena menurut Anda isi rapat nanti bisa dibaca di notula.",
+        "score": 1,
+        "rationale": "Menipu kehadiran dalam rapat."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan kendala Anda kepada pimpinan rapat, lalu tetap mengikuti rapat dengan kamera menyala sebisanya.",
+        "score": 5,
+        "rationale": "Jujur atas kendala dan tetap berusaha memenuhi aturan rapat."
+      },
+      {
+        "key": "D",
+        "text": "Menyalakan kamera dan tetap mengikuti rapat sambil sesekali menenangkan anak.",
+        "score": 4,
+        "rationale": "Mematuhi aturan rapat, meski kendalanya tidak dikomunikasikan."
+      },
+      {
+        "key": "E",
+        "text": "Mengikuti rapat dengan kamera mati tanpa memberi penjelasan karena kondisi rumah sedang tidak kondusif.",
+        "score": 3,
+        "rationale": "Melanggar aturan rapat tanpa komunikasi."
+      }
+    ],
+    "explanation": "Kerja jarak jauh menuntut kejujuran dan komunikasi terbuka tentang kendala (Akuntabel, Adaptif).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0099",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda membawa pulang laptop kantor untuk bekerja dari rumah. Anak Anda meminta izin memakai laptop itu untuk bermain gim daring dan memasang aplikasi gim di dalamnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengizinkan anak hanya memakai peramban tanpa memasang aplikasi, dengan Anda mendampingi.",
+        "score": 4,
+        "rationale": "Ada pengawasan, tetapi tetap memakai aset kantor untuk kepentingan pribadi."
+      },
+      {
+        "key": "B",
+        "text": "Mengizinkan sebentar saja karena pekerjaan Anda hari itu sudah selesai.",
+        "score": 2,
+        "rationale": "Memakai aset kantor untuk keperluan keluarga."
+      },
+      {
+        "key": "C",
+        "text": "Menolak dengan menjelaskan bahwa laptop itu milik kantor dan berisi data kerja.",
+        "score": 5,
+        "rationale": "Menjaga aset dan keamanan data instansi."
+      },
+      {
+        "key": "D",
+        "text": "Mengizinkan anak memasang aplikasi gim karena laptop itu sudah dipinjamkan kepada Anda dan selama ini tidak pernah diperiksa oleh bagian aset, jadi tidak ada yang akan tahu.",
+        "score": 1,
+        "rationale": "Menyalahgunakan aset dan membahayakan keamanan data."
+      },
+      {
+        "key": "E",
+        "text": "Mengizinkan setelah memindahkan dokumen kerja ke diska lepas pribadi agar aman.",
+        "score": 3,
+        "rationale": "Memindahkan data kantor ke perangkat pribadi menambah risiko kebocoran."
+      }
+    ],
+    "explanation": "Aset kantor dipakai untuk kepentingan dinas, termasuk saat bekerja dari rumah (Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0100",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda bekerja dari rumah dan harus mengirim laporan pukul 15.00. Pukul 13.00 koneksi jaringan privat kantor terputus sehingga Anda tidak bisa mengakses data di server. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Segera memberi tahu atasan dan tim teknologi informasi, lalu menawarkan untuk datang ke kantor agar laporan tetap selesai tepat waktu.",
+        "score": 5,
+        "rationale": "Komunikatif dan mencari jalan agar tugas tetap selesai."
+      },
+      {
+        "key": "B",
+        "text": "Meminta rekan di kantor mengirimkan data server lewat surel pribadi supaya Anda tetap dapat bekerja dari rumah tanpa harus menunggu perbaikan jaringan selesai.",
+        "score": 2,
+        "rationale": "Memindahkan data kantor lewat kanal pribadi yang tidak aman."
+      },
+      {
+        "key": "C",
+        "text": "Menunggu jaringan pulih, lalu memberi tahu atasan jika pukul 15.00 laporan belum selesai.",
+        "score": 3,
+        "rationale": "Pemberitahuan terlambat dan tanpa upaya alternatif."
+      },
+      {
+        "key": "D",
+        "text": "Mengisi laporan dengan angka perkiraan dan memperbaikinya kemudian.",
+        "score": 1,
+        "rationale": "Menyerahkan data yang tidak sahih kepada atasan."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan gangguan ke tim teknologi informasi dan menunggu perbaikan sambil menyiapkan bagian laporan yang tidak memerlukan data server.",
+        "score": 4,
+        "rationale": "Produktif, tetapi atasan tidak diberi tahu risiko keterlambatan."
+      }
+    ],
+    "explanation": "Kendala teknis saat bekerja jarak jauh harus dikomunikasikan cepat dan diatasi dengan cara yang tetap aman (Akuntabel, Adaptif).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0101",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Instansi Anda mendapat kuota sertifikasi kompetensi pengadaan selama satu minggu, dan Anda termasuk pegawai yang memenuhi syarat. Namun, minggu itu bertepatan dengan penyusunan laporan akhir tahun yang juga menjadi tugas Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti sertifikasi dan menyelesaikan laporan pada malam hari selama pelatihan.",
+        "score": 4,
+        "rationale": "Berkomitmen pada keduanya, tetapi tanpa koordinasi dan berisiko pada mutu."
+      },
+      {
+        "key": "B",
+        "text": "Membicarakan dengan atasan cara menyelesaikan laporan lebih awal atau membaginya, agar Anda tetap dapat mengikuti sertifikasi.",
+        "score": 5,
+        "rationale": "Menyeimbangkan pengembangan kompetensi dan tanggung jawab tugas melalui koordinasi."
+      },
+      {
+        "key": "C",
+        "text": "Melepas kuota sertifikasi karena laporan akhir tahun lebih mendesak dan menunggu kesempatan tahun depan.",
+        "score": 3,
+        "rationale": "Mendahulukan tugas, tetapi melewatkan pengembangan yang dibutuhkan instansi."
+      },
+      {
+        "key": "D",
+        "text": "Mendaftar sertifikasi, tetapi hanya mengisi daftar hadir dan kembali ke kantor untuk menyusun laporan.",
+        "score": 1,
+        "rationale": "Tidak jujur dan menyia-nyiakan anggaran pengembangan."
+      },
+      {
+        "key": "E",
+        "text": "Mengikuti sertifikasi dan menitipkan seluruh penyusunan laporan kepada rekan tanpa memberi tahu atasan.",
+        "score": 2,
+        "rationale": "Melempar tugas tanpa koordinasi resmi."
+      }
+    ],
+    "explanation": "Pengembangan kompetensi dan tugas rutin dapat berjalan bersama melalui perencanaan dan koordinasi dengan atasan (Kompeten, Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0102",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Kantor Anda mulai menerapkan aplikasi tata naskah dinas elektronik menggantikan surat kertas. Anda staf senior yang sudah dua puluh tahun terbiasa dengan cara manual dan merasa kesulitan memakai aplikasi itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap memakai surat kertas sampai ada teguran resmi.",
+        "score": 1,
+        "rationale": "Menolak kebijakan kantor yang sah."
+      },
+      {
+        "key": "B",
+        "text": "Mengikuti pelatihan yang tersedia dan meminta bimbingan rekan yang sudah mahir sampai Anda lancar memakainya.",
+        "score": 5,
+        "rationale": "Terbuka terhadap perubahan dan aktif meningkatkan kompetensi."
+      },
+      {
+        "key": "C",
+        "text": "Mempelajari panduan aplikasi secara mandiri di rumah.",
+        "score": 4,
+        "rationale": "Ada upaya belajar, tetapi tidak memanfaatkan dukungan yang tersedia."
+      },
+      {
+        "key": "D",
+        "text": "Meminta staf yang lebih muda mengoperasikan aplikasi untuk semua surat Anda, dengan alasan mereka lebih cepat dan Anda bisa fokus pada substansi surat yang memang lebih Anda pahami.",
+        "score": 2,
+        "rationale": "Menghindari pembelajaran dan membebani rekan."
+      },
+      {
+        "key": "E",
+        "text": "Memakai aplikasi hanya untuk fitur yang paling sederhana dan tetap membuat surat kertas untuk sisanya.",
+        "score": 3,
+        "rationale": "Beradaptasi sebagian dan membuat pekerjaan ganda."
+      }
+    ],
+    "explanation": "ASN dituntut adaptif terhadap perubahan teknologi dan terus mengembangkan kompetensi tanpa memandang usia atau masa kerja (Adaptif, Kompeten).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0103",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda baru saja kembali dari pelatihan analisis data yang dibiayai kantor. Atasan meminta Anda berbagi materi pelatihan itu kepada rekan-rekan satu bidang. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyiapkan sesi berbagi pengetahuan dengan contoh dari pekerjaan bidang sendiri, lalu membagikan materinya.",
+        "score": 5,
+        "rationale": "Menyebarkan manfaat pelatihan secara nyata bagi unit kerja."
+      },
+      {
+        "key": "B",
+        "text": "Membagikan salindia pelatihan kepada rekan-rekan lewat surel dan bersedia menjawab pertanyaan.",
+        "score": 4,
+        "rationale": "Membagi materi, tetapi kurang efektif untuk transfer pengetahuan."
+      },
+      {
+        "key": "C",
+        "text": "Menceritakan garis besar pelatihan secara singkat dalam rapat rutin.",
+        "score": 3,
+        "rationale": "Hanya memenuhi permintaan secara minimal."
+      },
+      {
+        "key": "D",
+        "text": "Menunda berbagi materi sampai pekerjaan Anda yang tertunda selama pelatihan selesai.",
+        "score": 2,
+        "rationale": "Mengabaikan permintaan atasan dengan alasan yang dibuat-buat."
+      },
+      {
+        "key": "E",
+        "text": "Menolak karena khawatir rekan lain menjadi pesaing dalam penilaian kinerja.",
+        "score": 1,
+        "rationale": "Bersikap egois terhadap pengetahuan yang dibiayai instansi."
+      }
+    ],
+    "explanation": "Pengetahuan dari pelatihan yang dibiayai negara perlu dibagikan agar kompetensi organisasi meningkat (Kompeten, Kolaboratif).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0104",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Hasil survei kepuasan masyarakat di loket Anda menyebut nama Anda secara langsung: beberapa responden menilai Anda kurang ramah dan terburu-buru. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Berusaha lebih tersenyum dan sabar saat melayani mulai hari itu.",
+        "score": 4,
+        "rationale": "Ada perbaikan, tetapi tanpa mencari tahu kekurangan yang sebenarnya."
+      },
+      {
+        "key": "B",
+        "text": "Meminta dipindahkan ke bagian administrasi yang tidak berhadapan langsung dengan warga.",
+        "score": 2,
+        "rationale": "Menghindari masalah alih-alih memperbaiki diri."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan kepada atasan bahwa antrean di loket Anda paling panjang sehingga wajar jika terkesan terburu-buru.",
+        "score": 3,
+        "rationale": "Membela diri tanpa upaya perbaikan."
+      },
+      {
+        "key": "D",
+        "text": "Mencari tahu identitas responden yang menulis nama Anda melalui data antrean, karena Anda ingin memastikan penilaian itu tidak berasal dari warga yang sebelumnya permohonannya Anda tolak.",
+        "score": 1,
+        "rationale": "Menyalahgunakan data dan berpotensi mengintimidasi warga."
+      },
+      {
+        "key": "E",
+        "text": "Menerima masukan itu, meminta atasan atau rekan mengamati cara Anda melayani, lalu memperbaiki sikap dan cara menjelaskan.",
+        "score": 5,
+        "rationale": "Terbuka terhadap kritik dan memperbaikinya secara sistematis."
+      }
+    ],
+    "explanation": "Umpan balik masyarakat adalah dasar perbaikan layanan dan diri, bukan untuk dibantah atau dibalas (Berorientasi Pelayanan, Kompeten).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0105",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Dalam rapat bidang, atasan mengkritik materi paparan Anda di depan rekan-rekan karena dianggap terlalu panjang dan tidak menyampaikan pokok masalah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunjukkan rasa tersinggung dan menolak membuat paparan lagi.",
+        "score": 1,
+        "rationale": "Tidak profesional dalam menerima kritik."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan saat itu juga bahwa paparan dibuat panjang karena data yang diminta memang banyak dan waktu penyusunannya sangat singkat.",
+        "score": 2,
+        "rationale": "Membela diri di depan umum dan tidak fokus pada perbaikan."
+      },
+      {
+        "key": "C",
+        "text": "Diam saja dalam rapat, lalu meminta rekan lain menyusun paparan berikutnya.",
+        "score": 3,
+        "rationale": "Menghindari tantangan alih-alih belajar."
+      },
+      {
+        "key": "D",
+        "text": "Menerima kritik itu dan memperbaiki paparan berikutnya sesuai pemahaman Anda.",
+        "score": 4,
+        "rationale": "Terbuka, tetapi tidak memastikan harapan atasan."
+      },
+      {
+        "key": "E",
+        "text": "Menerima kritik itu, mencatat poin yang perlu diperbaiki, dan menanyakan contoh paparan yang baik setelah rapat.",
+        "score": 5,
+        "rationale": "Bersikap terbuka dan menjadikan kritik sebagai bahan belajar."
+      }
+    ],
+    "explanation": "Kritik dari atasan, termasuk di depan umum, disikapi dengan kepala dingin dan dijadikan bahan perbaikan (Kompeten, Harmonis).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0106",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda pegawai yang baru lulus magister dengan status tugas belajar yang dibiayai instansi. Aturan mewajibkan Anda kembali bekerja dalam jangka waktu tertentu. Sebuah perusahaan swasta menawari Anda jabatan bergaji empat kali lipat dan meminta Anda bergabung bulan depan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanyakan kepada bagian kepegawaian besaran ganti rugi jika berhenti sebelum masa ikatan dinas berakhir.",
+        "score": 3,
+        "rationale": "Mempertimbangkan pelanggaran komitmen yang telah disepakati."
+      },
+      {
+        "key": "B",
+        "text": "Menerima tawaran itu dan berjanji akan mengembalikan biaya pendidikan secara mencicil setelah bekerja di perusahaan, karena menurut Anda yang penting negara tidak dirugikan secara keuangan.",
+        "score": 2,
+        "rationale": "Mengutamakan kepentingan pribadi di atas kewajiban pengabdian."
+      },
+      {
+        "key": "C",
+        "text": "Menolak tawaran itu dan kembali bertugas untuk menerapkan ilmu yang diperoleh sesuai ikatan dinas.",
+        "score": 5,
+        "rationale": "Menepati komitmen ikatan dinas dan mengabdikan kompetensi bagi instansi."
+      },
+      {
+        "key": "D",
+        "text": "Menerima tawaran itu dan bekerja di perusahaan sambil tetap tercatat sebagai pegawai.",
+        "score": 1,
+        "rationale": "Melanggar disiplin berat dan merugikan negara."
+      },
+      {
+        "key": "E",
+        "text": "Menunda jawaban dan berencana mempertimbangkannya kembali setelah masa ikatan dinas selesai.",
+        "score": 4,
+        "rationale": "Menepati komitmen, tetapi masih membagi perhatian."
+      }
+    ],
+    "explanation": "ASN yang dibiayai negara untuk tugas belajar wajib menepati ikatan dinas dan mengabdikan kompetensinya bagi instansi (Loyal, Akuntabel).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0107",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda baru mendapat izin belajar untuk kuliah sarjana dengan biaya sendiri. Kampus menawarkan dua pilihan kelas: kelas reguler pada hari kerja pukul 10.00 sampai 14.00, atau kelas akhir pekan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memilih kelas reguler dan meminta rekan menangani pekerjaan Anda selama kuliah, karena materi kelas reguler dianggap lebih lengkap dan dosennya lebih berpengalaman.",
+        "score": 2,
+        "rationale": "Membebani rekan dan mengorbankan tugas demi kepentingan pribadi."
+      },
+      {
+        "key": "B",
+        "text": "Memilih kelas akhir pekan agar kuliah tidak mengganggu jam kerja.",
+        "score": 5,
+        "rationale": "Mendahulukan kewajiban kerja tanpa mengorbankan pengembangan diri."
+      },
+      {
+        "key": "C",
+        "text": "Memilih kelas akhir pekan dan menyesuaikan jadwal keluarga.",
+        "score": 4,
+        "rationale": "Pilihan tepat, meski sedikit berbeda penekanan dari pilihan terbaik."
+      },
+      {
+        "key": "D",
+        "text": "Memilih kelas reguler dan tetap mengisi presensi sebelum berangkat kuliah.",
+        "score": 1,
+        "rationale": "Meninggalkan tugas dan memanipulasi kehadiran."
+      },
+      {
+        "key": "E",
+        "text": "Memilih kelas reguler, tetapi berjanji kepada atasan mengganti jam kerja yang hilang dengan lembur.",
+        "score": 3,
+        "rationale": "Tetap mengurangi jam kerja pada waktu utama layanan."
+      }
+    ],
+    "explanation": "Izin belajar tidak membebaskan ASN dari jam kerja; studi diatur agar tidak mengganggu tugas (Akuntabel, Loyal).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0108",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda ditugaskan mendampingi tim kementerian ke lokasi bencana selama empat hari. Jadwal itu bertepatan dengan ujian akhir semester di kampus tempat Anda kuliah dengan izin belajar. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta izin pulang lebih awal setelah dua hari pendampingan dengan alasan keluarga sakit, karena menurut Anda tim kementerian sudah cukup memahami kondisi lokasi pada hari ketiga dan keempat.",
+        "score": 2,
+        "rationale": "Memberi alasan palsu dan meninggalkan tugas."
+      },
+      {
+        "key": "B",
+        "text": "Mengikuti ujian dan melaporkan diri ikut ke lokasi bencana.",
+        "score": 1,
+        "rationale": "Memalsukan pelaksanaan tugas."
+      },
+      {
+        "key": "C",
+        "text": "Meminta atasan mengganti Anda dengan pegawai lain karena ujian tidak bisa diulang.",
+        "score": 3,
+        "rationale": "Belum memastikan opsi ujian susulan sebelum menghindari tugas."
+      },
+      {
+        "key": "D",
+        "text": "Menjalankan penugasan dan mengurus ujian susulan ke kampus dengan surat tugas sebagai bukti.",
+        "score": 5,
+        "rationale": "Mendahulukan tugas dinas sambil menempuh jalur sah untuk studi."
+      },
+      {
+        "key": "E",
+        "text": "Menjalankan penugasan dan merelakan nilai ujian semester itu.",
+        "score": 4,
+        "rationale": "Mendahulukan tugas, tetapi tidak mencari solusi bagi studi."
+      }
+    ],
+    "explanation": "Tugas dinas didahulukan, dan kepentingan studi diselesaikan melalui prosedur yang sah (Loyal, Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0109",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda baru dimutasi ke bidang lain. Kepala bidang lama terus meminta Anda menyelesaikan pekerjaan lamanya karena pengganti Anda belum menguasai, sementara pekerjaan di bidang baru juga menumpuk. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengerjakan pekerjaan bidang lama setiap kali diminta karena Anda yang paling memahaminya.",
+        "score": 3,
+        "rationale": "Membantu, tetapi mengorbankan tugas di bidang baru tanpa koordinasi."
+      },
+      {
+        "key": "B",
+        "text": "Menyiapkan catatan serah terima dan membimbing pengganti Anda dalam waktu terbatas, dengan sepengetahuan atasan baru.",
+        "score": 5,
+        "rationale": "Bertanggung jawab atas transisi tanpa mengabaikan tugas baru."
+      },
+      {
+        "key": "C",
+        "text": "Menolak semua permintaan bidang lama karena secara resmi Anda sudah tidak bertanggung jawab di sana.",
+        "score": 2,
+        "rationale": "Tidak peduli pada kelancaran transisi pekerjaan."
+      },
+      {
+        "key": "D",
+        "text": "Meminta imbalan dari bidang lama untuk setiap pekerjaan yang Anda bantu.",
+        "score": 1,
+        "rationale": "Meminta imbalan atas tugas kedinasan."
+      },
+      {
+        "key": "E",
+        "text": "Membantu bidang lama di luar jam kerja agar tugas di bidang baru tidak terganggu.",
+        "score": 4,
+        "rationale": "Bertanggung jawab, tetapi tidak menyelesaikan akar masalah transisi."
+      }
+    ],
+    "explanation": "Mutasi menuntut serah terima yang bertanggung jawab sambil tetap fokus pada tugas baru (Akuntabel, Kolaboratif).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0110",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda dilantik menggantikan pejabat sebelumnya sebagai kepala seksi. Ternyata banyak pekerjaan yang ditinggalkan pendahulu Anda belum selesai dan arsipnya tidak teratur, sementara pimpinan menagih hasilnya dalam dua minggu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melapor kepada pimpinan bahwa keterlambatan itu kesalahan pendahulu Anda.",
+        "score": 2,
+        "rationale": "Menyalahkan orang lain alih-alih mengambil alih tanggung jawab."
+      },
+      {
+        "key": "B",
+        "text": "Menunggu pendahulu Anda menyelesaikan sisa pekerjaannya meskipun ia sudah pindah jabatan.",
+        "score": 1,
+        "rationale": "Melepas tanggung jawab jabatan yang kini Anda emban."
+      },
+      {
+        "key": "C",
+        "text": "Mengerjakan pekerjaan yang paling mudah terlebih dahulu agar ada hasil yang bisa dilaporkan.",
+        "score": 3,
+        "rationale": "Ada hasil, tetapi tanpa memperhatikan prioritas."
+      },
+      {
+        "key": "D",
+        "text": "Langsung membagi seluruh pekerjaan yang tertunda kepada staf agar cepat selesai.",
+        "score": 4,
+        "rationale": "Bergerak cepat, tetapi tanpa prioritas dan laporan kepada pimpinan."
+      },
+      {
+        "key": "E",
+        "text": "Menginventarisasi pekerjaan yang tertunda, menyusun prioritas dan jadwal bersama staf, lalu melaporkan kondisi dan rencananya kepada pimpinan.",
+        "score": 5,
+        "rationale": "Mengambil alih tanggung jawab secara terencana dan transparan."
+      }
+    ],
+    "explanation": "Pejabat baru bertanggung jawab atas pekerjaan di unitnya, termasuk yang ditinggalkan pendahulu (Akuntabel, Kompeten).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0111",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda baru menjabat sebagai bendahara pengeluaran menggantikan pejabat lama. Saat memeriksa buku kas yang diserahterimakan, Anda menemukan selisih kas yang tidak dapat dijelaskan. Pejabat lama meminta Anda menandatangani berita acara serah terima tanpa catatan karena katanya selisih itu akan ia selesaikan sendiri. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencantumkan selisih kas itu dalam berita acara serah terima dan melaporkannya kepada atasan.",
+        "score": 5,
+        "rationale": "Menjaga akuntabilitas dan melindungi diri dari tanggung jawab yang bukan milik Anda."
+      },
+      {
+        "key": "B",
+        "text": "Menandatangani berita acara tanpa catatan dan memberi pejabat lama waktu satu minggu untuk menutup selisih, karena ia sudah lama bekerja dan selama ini dikenal baik oleh pimpinan.",
+        "score": 2,
+        "rationale": "Ikut menutupi masalah keuangan dan menanggung risikonya."
+      },
+      {
+        "key": "C",
+        "text": "Menandatangani berita acara, tetapi menyimpan catatan pribadi tentang selisih kas itu.",
+        "score": 3,
+        "rationale": "Ada bukti, tetapi tidak tercatat secara resmi."
+      },
+      {
+        "key": "D",
+        "text": "Menutup selisih itu dengan uang dari kegiatan berjalan agar buku kas seimbang.",
+        "score": 1,
+        "rationale": "Menyalahgunakan dana dan memalsukan pertanggungjawaban."
+      },
+      {
+        "key": "E",
+        "text": "Menunda penandatanganan sampai pejabat lama menjelaskan selisih itu secara tertulis.",
+        "score": 4,
+        "rationale": "Berhati-hati, tetapi belum melibatkan atasan."
+      }
+    ],
+    "explanation": "Serah terima jabatan harus mencerminkan kondisi sebenarnya; menandatangani dokumen yang tidak benar melanggar akuntabilitas (Akuntabel).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0112",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Atasan baru Anda sangat teliti dan sering mengembalikan surat yang Anda buat karena kesalahan kecil seperti tanda baca dan format tanggal, hal yang dahulu tidak dipersoalkan atasan lama. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat koreksi yang sering muncul, membuat daftar periksa, dan memeriksa ulang surat sebelum diserahkan.",
+        "score": 5,
+        "rationale": "Beradaptasi dan meningkatkan ketelitian secara sistematis."
+      },
+      {
+        "key": "B",
+        "text": "Memperbaiki setiap surat yang dikembalikan sesuai coretan beliau.",
+        "score": 4,
+        "rationale": "Patuh, tetapi tidak mencegah kesalahan berulang."
+      },
+      {
+        "key": "C",
+        "text": "Mengeluh kepada rekan bahwa atasan baru terlalu mencari-cari kesalahan.",
+        "score": 1,
+        "rationale": "Bersikap negatif tanpa perbaikan."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan kepada atasan bahwa format Anda sudah diterima atasan lama selama bertahun-tahun.",
+        "score": 2,
+        "rationale": "Menolak beradaptasi dengan standar atasan yang sah."
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan lain memeriksa surat Anda sebelum diserahkan kepada atasan.",
+        "score": 3,
+        "rationale": "Ada upaya, tetapi tidak memperbaiki ketelitian sendiri."
+      }
+    ],
+    "explanation": "Standar kerja atasan baru yang lebih ketat dijawab dengan peningkatan mutu kerja (Adaptif, Kompeten).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0113",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Kepala subbagian Anda yang baru dilantik berusia sepuluh tahun lebih muda dari Anda dan belum lama menjadi pegawai. Beberapa rekan senior meremehkan perintahnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjalankan perintahnya dengan baik seperti kepada atasan lainnya.",
+        "score": 4,
+        "rationale": "Profesional, tetapi tidak memanfaatkan pengalaman untuk mendukung."
+      },
+      {
+        "key": "B",
+        "text": "Menjalankan perintahnya, tetapi tidak ikut campur dalam sikap rekan-rekan senior.",
+        "score": 3,
+        "rationale": "Profesional secara pribadi, tetapi pasif."
+      },
+      {
+        "key": "C",
+        "text": "Ikut meremehkan beliau bersama rekan-rekan senior.",
+        "score": 1,
+        "rationale": "Tidak menghormati atasan yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Menjalankan perintahnya dengan baik dan menawarkan pengalaman Anda bila beliau membutuhkan.",
+        "score": 5,
+        "rationale": "Menghormati jabatan dan berkontribusi secara positif."
+      },
+      {
+        "key": "E",
+        "text": "Menjalankan perintahnya hanya jika sesuai dengan cara kerja yang menurut Anda paling tepat berdasarkan pengalaman bertahun-tahun di unit tersebut.",
+        "score": 2,
+        "rationale": "Mematuhi atasan secara selektif."
+      }
+    ],
+    "explanation": "Kepatuhan kepada atasan didasarkan pada jabatan yang sah, bukan usia atau senioritas (Loyal, Harmonis).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0114",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Atasan lama Anda pernah memberi perintah tertulis agar data penerima layanan diunggah setiap Jumat. Atasan baru secara lisan meminta pengunggahan dihentikan sementara. Perintah tertulis itu belum dicabut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap mengunggah data karena perintah tertulis belum dicabut.",
+        "score": 3,
+        "rationale": "Berpegang pada aturan, tetapi mengabaikan arahan atasan yang sah tanpa konfirmasi."
+      },
+      {
+        "key": "B",
+        "text": "Menghubungi atasan lama yang sudah pindah tugas untuk meminta pendapatnya tentang perintah mana yang sebaiknya Anda ikuti.",
+        "score": 2,
+        "rationale": "Meminta arahan dari pihak yang sudah tidak berwenang."
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti arahan atasan baru dan mencatat tanggal serta isi arahannya di catatan kerja Anda.",
+        "score": 4,
+        "rationale": "Mematuhi atasan baru, tetapi dasar resminya belum jelas."
+      },
+      {
+        "key": "D",
+        "text": "Mengonfirmasi kepada atasan baru apakah perintah tertulis sebelumnya dicabut, dan meminta arahan itu dicatat secara tertulis.",
+        "score": 5,
+        "rationale": "Memastikan dasar kerja yang jelas dan akuntabel."
+      },
+      {
+        "key": "E",
+        "text": "Berhenti mengunggah data tanpa memberi tahu siapa pun dan menunggu sampai ada yang bertanya.",
+        "score": 1,
+        "rationale": "Bertindak tanpa kejelasan dan tanpa tanggung jawab."
+      }
+    ],
+    "explanation": "Perintah yang tumpang-tindih perlu diklarifikasi kepada atasan yang berwenang dan didokumentasikan (Akuntabel, Loyal).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0115",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Rekan Anda di bagian perizinan salah mengirim surat keputusan berisi data pribadi lengkap seorang pemohon ke alamat surel pemohon lain. Kesalahan itu baru diketahui seminggu kemudian, dan rekan Anda meminta Anda merahasiakannya karena ia takut. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan kejadian itu kepada atasan tanpa mengajak rekan Anda.",
+        "score": 4,
+        "rationale": "Kebocoran tertangani, tetapi kurang mendukung rekan."
+      },
+      {
+        "key": "B",
+        "text": "Mendorong rekan melapor bersama Anda kepada atasan hari itu agar penerima diminta menghapus surel dan pemohon yang datanya bocor diberi tahu.",
+        "score": 5,
+        "rationale": "Menangani kebocoran data secara resmi sambil mendampingi rekan."
+      },
+      {
+        "key": "C",
+        "text": "Merahasiakan kejadian itu karena sudah lewat seminggu dan belum ada keluhan.",
+        "score": 2,
+        "rationale": "Menutupi pelanggaran perlindungan data."
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan menghubungi penerima surel agar menghapus surel itu tanpa melibatkan atasan.",
+        "score": 3,
+        "rationale": "Ada upaya pengendalian, tetapi pemilik data tidak diberi tahu dan tidak tercatat."
+      },
+      {
+        "key": "E",
+        "text": "Menceritakan kesalahan itu kepada rekan-rekan lain agar mereka berhati-hati, tanpa melaporkannya kepada atasan, sebab menurut Anda pelajaran bagi semua orang lebih penting daripada sanksi bagi satu orang.",
+        "score": 1,
+        "rationale": "Menyebarkan kesalahan rekan tanpa menangani dampaknya."
+      }
+    ],
+    "explanation": "Kebocoran data pribadi warga wajib dilaporkan dan ditangani, bukan ditutupi demi melindungi rekan (Akuntabel, Berorientasi Pelayanan).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0116",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda petugas layanan informasi. Seorang warga mengeluh di media sosial dan menandai akun instansi karena rekan Anda memberi informasi syarat yang keliru melalui telepon sehingga ia harus datang dua kali. Unggahannya ramai ditanggapi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membalas unggahan itu dari akun pribadi dengan penjelasan bahwa petugas telepon itu bukan Anda dan instansi sebenarnya sudah mencantumkan syarat lengkap di situs resmi.",
+        "score": 2,
+        "rationale": "Defensif dan melempar kesalahan di ruang publik."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan kepada atasan agar pengelola media sosial instansi segera menanggapi keluhan itu.",
+        "score": 4,
+        "rationale": "Penanganan resmi berjalan, tetapi tanpa perbaikan sistem."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan kepada atasan dan pengelola media sosial instansi agar warga dihubungi untuk meminta maaf dan dibantu, lalu mengusulkan daftar syarat baku untuk petugas telepon.",
+        "score": 5,
+        "rationale": "Memulihkan layanan dan memperbaiki sistem agar kesalahan tidak terulang."
+      },
+      {
+        "key": "D",
+        "text": "Menghubungi rekan Anda dan menyarankan ia sendiri yang meminta maaf kepada warga itu.",
+        "score": 3,
+        "rationale": "Ada penyelesaian, tetapi tidak melalui saluran resmi instansi."
+      },
+      {
+        "key": "E",
+        "text": "Mengabaikannya karena bukan Anda yang memberi informasi keliru.",
+        "score": 1,
+        "rationale": "Tidak peduli pada citra layanan dan warga yang dirugikan."
+      }
+    ],
+    "explanation": "Kesalahan rekan yang berdampak ke publik ditangani melalui saluran resmi dan diikuti perbaikan sistem (Berorientasi Pelayanan, Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0117",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf bagian umum. Penyedia jasa sewa kendaraan yang menjadi rekanan kantor menawarkan meminjamkan mobil secara gratis untuk mudik keluarga Anda saat libur hari raya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima karena mudik hanya beberapa hari dan Anda akan mengisi bahan bakar sendiri.",
+        "score": 2,
+        "rationale": "Menerima gratifikasi dengan pembenaran."
+      },
+      {
+        "key": "B",
+        "text": "Menerima tawaran itu dan sekaligus meminta sopirnya, karena menurut Anda hubungan baik dengan rekanan juga akan membantu kelancaran urusan kantor selama ini.",
+        "score": 1,
+        "rationale": "Menerima gratifikasi dan memanfaatkan jabatan."
+      },
+      {
+        "key": "C",
+        "text": "Menolak tawaran itu dengan sopan dan melaporkannya kepada atasan.",
+        "score": 5,
+        "rationale": "Menolak gratifikasi dari rekanan dan transparan."
+      },
+      {
+        "key": "D",
+        "text": "Menolak tawaran itu dengan sopan.",
+        "score": 4,
+        "rationale": "Menolak gratifikasi, tetapi tidak dilaporkan."
+      },
+      {
+        "key": "E",
+        "text": "Menerima, tetapi membayar biaya sewa dengan harga khusus yang ditawarkan rekanan.",
+        "score": 3,
+        "rationale": "Masih menerima keistimewaan dari rekanan."
+      }
+    ],
+    "explanation": "Fasilitas gratis dari rekanan kantor tergolong gratifikasi yang wajib ditolak dan dilaporkan (Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0118",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda pejabat pembuat komitmen di sebuah dinas. Perusahaan penyedia alat kesehatan yang beberapa kali menjadi pemenang pengadaan di dinas Anda menawarkan beasiswa magister di luar negeri melalui program tanggung jawab sosialnya, khusus untuk Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima beasiswa itu karena programnya resmi dan terbuka untuk umum.",
+        "score": 1,
+        "rationale": "Menerima gratifikasi yang terkait jabatan."
+      },
+      {
+        "key": "B",
+        "text": "Menolak tawaran itu dan mencari program beasiswa resmi pemerintah.",
+        "score": 4,
+        "rationale": "Menolak dengan benar, tetapi tidak melaporkan."
+      },
+      {
+        "key": "C",
+        "text": "Menolak tawaran itu dan melaporkannya kepada unit pengendalian gratifikasi.",
+        "score": 5,
+        "rationale": "Tegas menolak gratifikasi dan melapor sesuai ketentuan."
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan perusahaan mengalihkan beasiswa itu kepada pegawai lain di dinas yang tidak terkait pengadaan, melalui seleksi terbuka, karena menurut Anda program itu tetap bermanfaat bagi peningkatan kompetensi aparatur daerah.",
+        "score": 3,
+        "rationale": "Masih membuka hubungan istimewa dengan rekanan."
+      },
+      {
+        "key": "E",
+        "text": "Menerima beasiswa itu setelah masa jabatan Anda sebagai pejabat pembuat komitmen berakhir.",
+        "score": 2,
+        "rationale": "Tetap menerima keuntungan dari rekanan."
+      }
+    ],
+    "explanation": "Pemberian dari rekanan kepada pejabat yang terkait pengadaan, apa pun bentuknya, wajib ditolak dan dilaporkan (Akuntabel, Loyal).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0119",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf di dinas perikanan. Pemilik perusahaan pakan ikan yang menjadi penyedia program bantuan dinas mengajak Anda bermitra dalam usaha tambak dengan modal awal yang ia tanggung. Anda cukup menjadi pemegang saham pasif. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak ajakan itu dan memberi tahu atasan bahwa penyedia program menawarkan kerja sama usaha kepada Anda.",
+        "score": 5,
+        "rationale": "Menghindari konflik kepentingan dan bersikap terbuka."
+      },
+      {
+        "key": "B",
+        "text": "Menerima ajakan itu, tetapi mendaftarkan saham atas nama pasangan Anda.",
+        "score": 2,
+        "rationale": "Menyamarkan konflik kepentingan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima ajakan itu dengan syarat Anda ikut menyetor modal yang sama besar.",
+        "score": 3,
+        "rationale": "Mengurangi kesan pemberian, tetapi tetap berbisnis dengan penyedia."
+      },
+      {
+        "key": "D",
+        "text": "Menerima ajakan itu karena modal ditanggung mitra dan Anda tidak terlibat dalam operasional usaha, sehingga menurut Anda tidak ada aturan yang dilanggar.",
+        "score": 1,
+        "rationale": "Menerima keuntungan dari penyedia program dinas."
+      },
+      {
+        "key": "E",
+        "text": "Menolak ajakan itu dengan alasan belum punya waktu mengurus usaha.",
+        "score": 4,
+        "rationale": "Menolak, tetapi tidak menyampaikan alasan integritas dan tidak melapor."
+      }
+    ],
+    "explanation": "Kepemilikan usaha bersama penyedia program instansi menimbulkan konflik kepentingan dan berpotensi gratifikasi (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0120",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf di kantor kecamatan yang pandai matematika. Pemilik lembaga bimbingan belajar menawari Anda mengajar pada pukul 13.00 sampai 15.00 tiga kali seminggu, dengan honor yang menarik. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima dan pergi mengajar tanpa izin karena pekerjaan siang hari biasanya sepi.",
+        "score": 1,
+        "rationale": "Meninggalkan tugas tanpa izin."
+      },
+      {
+        "key": "B",
+        "text": "Menolak tawaran itu karena bentrok dengan jam kerja.",
+        "score": 4,
+        "rationale": "Tepat, tetapi tidak mencari alternatif."
+      },
+      {
+        "key": "C",
+        "text": "Menolak jadwal itu karena masih jam kerja, dan menawarkan diri mengajar setelah jam kerja jika diizinkan aturan.",
+        "score": 5,
+        "rationale": "Mendahulukan tugas dan mencari alternatif yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Menerima dan mengganti jam kerja yang hilang dengan datang lebih pagi, karena menurut Anda yang penting total jam kerja seminggu tetap terpenuhi dan pekerjaan tidak terbengkalai.",
+        "score": 2,
+        "rationale": "Mengatur jam kerja sendiri tanpa dasar aturan."
+      },
+      {
+        "key": "E",
+        "text": "Menerima dan meminta izin atasan untuk keluar kantor pada jam tersebut.",
+        "score": 3,
+        "rationale": "Meminta izin, tetapi tetap mengorbankan jam kerja untuk kepentingan pribadi."
+      }
+    ],
+    "explanation": "Pekerjaan sampingan tidak boleh mengganggu jam kerja dan kewajiban sebagai ASN (Loyal, Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0121",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf di badan kepegawaian daerah yang ikut mengolah hasil uji kompetensi seleksi jabatan pimpinan tinggi. Pasangan Anda bertanya apakah sahabatnya, salah satu peserta, mendapat nilai tertinggi, sebelum hasil diumumkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjawab bahwa hasilnya cukup baik tanpa menyebut angka atau peringkat.",
+        "score": 3,
+        "rationale": "Memberi petunjuk tentang informasi yang dirahasiakan."
+      },
+      {
+        "key": "B",
+        "text": "Menjawab bahwa Anda tidak ingat nilai peserta itu.",
+        "score": 4,
+        "rationale": "Rahasia terjaga, tetapi dengan jawaban yang tidak jujur."
+      },
+      {
+        "key": "C",
+        "text": "Menunjukkan dokumen hasil sementara kepada pasangan Anda.",
+        "score": 1,
+        "rationale": "Membocorkan dokumen rahasia secara langsung."
+      },
+      {
+        "key": "D",
+        "text": "Menjelaskan dengan lembut bahwa hasil seleksi rahasia sampai diumumkan dan Anda tidak boleh membicarakannya.",
+        "score": 5,
+        "rationale": "Menjaga rahasia jabatan sambil menjaga hubungan keluarga."
+      },
+      {
+        "key": "E",
+        "text": "Memberi tahu peringkatnya dengan syarat pasangan tidak menceritakannya kepada siapa pun, karena hasil itu toh akan diumumkan beberapa hari lagi.",
+        "score": 2,
+        "rationale": "Membocorkan hasil seleksi sebelum waktunya."
+      }
+    ],
+    "explanation": "Rahasia jabatan berlaku juga di dalam keluarga; kejujuran dan kerahasiaan harus berjalan bersama (Akuntabel, Loyal).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0122",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda auditor investigasi di inspektorat. Seorang paman Anda yang menjadi kepala desa sedang Anda periksa terkait dugaan penyimpangan dana desa. Keluarga besar mendesak Anda menceritakan perkembangan pemeriksaan agar mereka bisa membantunya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak membagikan informasi pemeriksaan kepada keluarga dan tetap bekerja secara objektif di tim.",
+        "score": 4,
+        "rationale": "Menjaga rahasia, tetapi konflik kepentingan tidak diungkapkan."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan keluarga agar paman Anda menyiapkan dokumen pendukung dan pengacara tanpa menceritakan isi pemeriksaan.",
+        "score": 3,
+        "rationale": "Tidak membocorkan isi, tetapi memberi keuntungan kepada pihak yang diperiksa."
+      },
+      {
+        "key": "C",
+        "text": "Memberi tahu paman Anda temuan sementara supaya ia bisa melengkapi bukti sebelum laporan final.",
+        "score": 1,
+        "rationale": "Membocorkan rahasia dan menghalangi pemeriksaan."
+      },
+      {
+        "key": "D",
+        "text": "Menceritakan perkembangan secara umum kepada keluarga tanpa menyebut temuan spesifik, agar keluarga tenang dan tidak terus-menerus menekan Anda di setiap pertemuan keluarga.",
+        "score": 2,
+        "rationale": "Membocorkan informasi pemeriksaan."
+      },
+      {
+        "key": "E",
+        "text": "Melaporkan hubungan keluarga itu kepada pimpinan agar Anda dikeluarkan dari tim, dan menolak membagikan informasi pemeriksaan.",
+        "score": 5,
+        "rationale": "Mengelola konflik kepentingan dan menjaga kerahasiaan pemeriksaan."
+      }
+    ],
+    "explanation": "Auditor harus independen; hubungan keluarga dengan pihak yang diperiksa wajib diungkapkan dan informasi pemeriksaan dirahasiakan (Akuntabel, Loyal).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0123",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda membawa pulang berkas usulan mutasi pegawai untuk diselesaikan di rumah karena tenggatnya besok. Saat Anda beristirahat, adik Anda membuka-buka berkas itu dan mengenali nama tetangga yang akan dimutasi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkannya karena keputusan mutasi itu akan segera diumumkan juga.",
+        "score": 2,
+        "rationale": "Mengabaikan kebocoran informasi rahasia."
+      },
+      {
+        "key": "B",
+        "text": "Meminta adik tidak menceritakan isi berkas itu kepada siapa pun.",
+        "score": 4,
+        "rationale": "Mengendalikan kebocoran, tetapi tidak memperbaiki kebiasaan."
+      },
+      {
+        "key": "C",
+        "text": "Meminta adik tidak menceritakan isi berkas kepada siapa pun dan sejak itu tidak meninggalkan dokumen rahasia dalam keadaan terbuka.",
+        "score": 5,
+        "rationale": "Mengendalikan kebocoran dan memperbaiki kebiasaan kerja."
+      },
+      {
+        "key": "D",
+        "text": "Meminta adik memberi tahu tetangga itu lebih dulu agar ia bisa bersiap.",
+        "score": 1,
+        "rationale": "Sengaja membocorkan informasi jabatan."
+      },
+      {
+        "key": "E",
+        "text": "Menyimpan berkas itu lebih rapat tanpa membicarakan apa pun kepada adik.",
+        "score": 3,
+        "rationale": "Mencegah kejadian berikutnya, tetapi kebocoran tidak dikendalikan."
+      }
+    ],
+    "explanation": "Dokumen kepegawaian yang belum diumumkan wajib dijaga kerahasiaannya, termasuk saat dibawa pulang (Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0124",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Kepala bidang Anda sedang dinas luar selama seminggu. Sejak hari pertama, beberapa rekan datang terlambat dan menghabiskan waktu menonton video di ruang kerja. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bekerja seperti biasa dan mencatat nama rekan yang terlambat untuk dilaporkan saat atasan kembali, tanpa menegur mereka terlebih dahulu selama seminggu itu.",
+        "score": 3,
+        "rationale": "Ada tanggung jawab, tetapi tanpa upaya mengingatkan secara langsung."
+      },
+      {
+        "key": "B",
+        "text": "Tetap bekerja seperti biasa tanpa memedulikan sikap rekan-rekan.",
+        "score": 4,
+        "rationale": "Berintegritas secara pribadi, tetapi pasif."
+      },
+      {
+        "key": "C",
+        "text": "Ikut datang terlambat karena atasan tidak ada.",
+        "score": 1,
+        "rationale": "Disiplin bergantung pada pengawasan."
+      },
+      {
+        "key": "D",
+        "text": "Ikut bersantai sesekali agar tidak dianggap berbeda sendiri.",
+        "score": 2,
+        "rationale": "Terbawa lingkungan yang tidak disiplin."
+      },
+      {
+        "key": "E",
+        "text": "Tetap bekerja sesuai jadwal dan target, serta mengajak rekan menyelesaikan pekerjaan bidang yang sudah direncanakan.",
+        "score": 5,
+        "rationale": "Berintegritas saat tidak diawasi dan mendorong rekan ke arah yang benar."
+      }
+    ],
+    "explanation": "Profesionalisme ditunjukkan dengan disiplin yang tetap terjaga walaupun tidak diawasi (Akuntabel, Loyal).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0125",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda bertugas piket malam di kantor. Tidak ada rekan lain, dan kamera pengawas sedang rusak. Lewat tengah malam Anda sangat mengantuk, sementara laporan piket harus mencatat pemeriksaan ruangan setiap dua jam. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap memeriksa ruangan sesuai jadwal dan mencatat hasilnya apa adanya.",
+        "score": 5,
+        "rationale": "Menjalankan tugas dengan jujur walaupun tidak ada yang mengawasi."
+      },
+      {
+        "key": "B",
+        "text": "Meminta satpam kompleks sebelah menggantikan pemeriksaan ruangan Anda.",
+        "score": 2,
+        "rationale": "Menyerahkan tugas kepada pihak yang tidak berwenang."
+      },
+      {
+        "key": "C",
+        "text": "Tidur sampai pagi, lalu mengisi semua kolom pemeriksaan dengan jam yang sesuai jadwal karena biasanya memang tidak pernah terjadi apa-apa pada malam hari dan kamera pengawas pun sedang rusak.",
+        "score": 1,
+        "rationale": "Memalsukan laporan dan melalaikan tugas."
+      },
+      {
+        "key": "D",
+        "text": "Memasang alarm ponsel tiap dua jam agar bisa tidur sebentar di antara jadwal pemeriksaan.",
+        "score": 4,
+        "rationale": "Tugas tetap dijalankan, tetapi kewaspadaan piket berkurang."
+      },
+      {
+        "key": "E",
+        "text": "Memeriksa ruangan dua kali saja dan mencatat waktu sesuai pemeriksaan yang benar-benar dilakukan.",
+        "score": 3,
+        "rationale": "Jujur, tetapi tidak menjalankan tugas sepenuhnya."
+      }
+    ],
+    "explanation": "Integritas diuji saat tidak ada pengawasan; laporan harus mencerminkan pekerjaan yang benar-benar dilakukan (Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0126",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda dijadwalkan perjalanan dinas lima hari ke ibu kota provinsi. Pekerjaan selesai dalam tiga hari sehingga Anda pulang lebih cepat. Petugas keuangan menyarankan uang harian tetap dicairkan untuk lima hari sesuai surat tugas karena dananya sudah dianggarkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima pencairan lima hari dan menggunakan kelebihannya untuk membeli perlengkapan kantor yang memang dibutuhkan unit, sehingga uang tersebut tetap kembali dipakai untuk kepentingan dinas.",
+        "score": 2,
+        "rationale": "Pertanggungjawaban tetap tidak sesuai fakta walaupun niatnya untuk kantor."
+      },
+      {
+        "key": "B",
+        "text": "Menerima pencairan lima hari karena surat tugas memang menyebut lima hari.",
+        "score": 1,
+        "rationale": "Menerima uang negara yang bukan haknya."
+      },
+      {
+        "key": "C",
+        "text": "Menerima pencairan lima hari, lalu menyetorkan kembali kelebihan dua hari ke kas negara.",
+        "score": 4,
+        "rationale": "Akhirnya jujur, tetapi menempuh jalan memutar yang membuka celah kesalahan administrasi."
+      },
+      {
+        "key": "D",
+        "text": "Menanyakan dulu kepada atasan apakah uang harian boleh dicairkan penuh.",
+        "score": 3,
+        "rationale": "Ragu terhadap hal yang aturannya sebenarnya jelas."
+      },
+      {
+        "key": "E",
+        "text": "Meminta uang harian dihitung sesuai tiga hari pelaksanaan dan melampirkan bukti kepulangan yang sebenarnya.",
+        "score": 5,
+        "rationale": "Mempertanggungjawabkan perjalanan dinas sesuai fakta."
+      }
+    ],
+    "explanation": "Pertanggungjawaban perjalanan dinas harus sesuai pelaksanaan yang sebenarnya (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0127",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda mengikuti uji kompetensi untuk kenaikan jenjang jabatan fungsional dan dinyatakan belum lulus. Rekan-rekan seangkatan Anda lulus semua. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bertanya kepada rekan yang lulus tentang soal-soal yang keluar agar ujian berikutnya lebih mudah.",
+        "score": 3,
+        "rationale": "Fokus pada menebak soal, bukan meningkatkan kompetensi."
+      },
+      {
+        "key": "B",
+        "text": "Mempelajari bagian yang belum memenuhi standar, menyusun rencana belajar, dan mendaftar ujian berikutnya.",
+        "score": 5,
+        "rationale": "Menjadikan kegagalan sebagai dasar pengembangan diri yang terarah."
+      },
+      {
+        "key": "C",
+        "text": "Belajar lebih giat dan mendaftar ujian berikutnya.",
+        "score": 4,
+        "rationale": "Bersemangat, tetapi tanpa analisis kekurangan."
+      },
+      {
+        "key": "D",
+        "text": "Mengajukan keberatan karena menganggap penguji tidak objektif terhadap Anda.",
+        "score": 1,
+        "rationale": "Menyalahkan pihak lain tanpa dasar."
+      },
+      {
+        "key": "E",
+        "text": "Menunda mengikuti ujian ulang sampai beberapa tahun karena merasa jabatan sekarang sudah cukup nyaman dan beban kerja di unit juga sedang tinggi.",
+        "score": 2,
+        "rationale": "Menghindari pengembangan diri."
+      }
+    ],
+    "explanation": "Kegagalan uji kompetensi disikapi dengan evaluasi diri dan rencana belajar yang jelas (Kompeten).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0128",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Hasil pemetaan kompetensi menunjukkan kemampuan analisis data Anda di bawah standar jabatan, padahal tugas Anda banyak berkaitan dengan pengolahan data. Atasan meminta Anda memperbaikinya tahun ini. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menganggap hasil pemetaan itu keliru karena selama ini laporan Anda selalu diterima.",
+        "score": 1,
+        "rationale": "Menolak umpan balik dan tidak berkembang."
+      },
+      {
+        "key": "B",
+        "text": "Menyusun rencana pengembangan bersama atasan, misalnya pelatihan, kursus daring, dan praktik pada data pekerjaan, lalu melaporkan kemajuannya.",
+        "score": 5,
+        "rationale": "Merespons kesenjangan kompetensi dengan rencana yang terukur dan terpantau."
+      },
+      {
+        "key": "C",
+        "text": "Meminta rekan yang mahir mengerjakan bagian analisis data pada laporan Anda, sementara Anda mengerjakan bagian lain yang lebih Anda kuasai, sehingga hasil laporan tetap baik.",
+        "score": 2,
+        "rationale": "Hasil kerja terjaga, tetapi kompetensi Anda sendiri tidak berkembang."
+      },
+      {
+        "key": "D",
+        "text": "Menunggu instansi mengadakan pelatihan analisis data.",
+        "score": 3,
+        "rationale": "Pasif dan menggantungkan pengembangan kepada instansi."
+      },
+      {
+        "key": "E",
+        "text": "Mengikuti kursus daring gratis secara mandiri di luar jam kerja.",
+        "score": 4,
+        "rationale": "Ada inisiatif belajar, tetapi tidak terarah dan tidak terpantau."
+      }
+    ],
+    "explanation": "ASN wajib menutup kesenjangan kompetensinya secara terencana (Kompeten).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0129",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda kepala seksi. Dalam rapat evaluasi, seorang staf menyampaikan bahwa pembagian tugas yang Anda buat tidak adil karena sebagian staf mendapat pekerjaan jauh lebih banyak. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menegur staf itu karena mengkritik atasan di depan forum.",
+        "score": 1,
+        "rationale": "Menutup diri terhadap umpan balik."
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan alasan pembagian tugas yang sudah Anda buat dan meminta staf menjalaninya dulu.",
+        "score": 3,
+        "rationale": "Memberi penjelasan, tetapi tidak membuka kemungkinan perbaikan."
+      },
+      {
+        "key": "C",
+        "text": "Berterima kasih atas masukannya, memeriksa beban kerja tiap staf dengan data, lalu menata ulang pembagian tugas jika memang timpang.",
+        "score": 5,
+        "rationale": "Terbuka terhadap kritik bawahan dan memperbaiki berdasarkan data."
+      },
+      {
+        "key": "D",
+        "text": "Berterima kasih dan langsung memindahkan sebagian tugas dari staf yang mengeluh kepada staf lain.",
+        "score": 4,
+        "rationale": "Responsif, tetapi tanpa analisis yang adil."
+      },
+      {
+        "key": "E",
+        "text": "Meminta staf itu menyampaikan keberatan secara tertulis agar dapat dipertimbangkan pada akhir tahun.",
+        "score": 2,
+        "rationale": "Menunda penyelesaian dengan prosedur yang memberatkan."
+      }
+    ],
+    "explanation": "Atasan yang profesional terbuka terhadap umpan balik bawahan dan memperbaiki pembagian kerja secara adil (Harmonis, Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0130",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Pada bulan ketujuh, pimpinan menaikkan target capaian layanan unit Anda menjadi dua kali lipat karena ada arahan dari pemerintah pusat. Anggaran dan jumlah pegawai tidak berubah. Anda koordinator layanan di unit itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima target baru dan meminta tim lembur setiap hari sampai akhir tahun.",
+        "score": 4,
+        "rationale": "Berkomitmen, tetapi tanpa perencanaan dan berisiko menurunkan mutu layanan."
+      },
+      {
+        "key": "B",
+        "text": "Menerima target baru dan menyampaikan kepada pimpinan bahwa target itu kemungkinan besar tidak tercapai.",
+        "score": 3,
+        "rationale": "Jujur, tetapi tidak menawarkan rencana atau solusi."
+      },
+      {
+        "key": "C",
+        "text": "Meminta pimpinan meninjau kembali target itu karena tidak tercantum dalam perjanjian kinerja awal tahun.",
+        "score": 2,
+        "rationale": "Menolak penyesuaian yang sah tanpa menawarkan upaya."
+      },
+      {
+        "key": "D",
+        "text": "Menerima target baru, menyusun rencana percepatan bersama tim, dan melaporkan kepada pimpinan dukungan yang dibutuhkan beserta risikonya.",
+        "score": 5,
+        "rationale": "Menerima tantangan secara bertanggung jawab dengan perencanaan dan komunikasi yang jujur."
+      },
+      {
+        "key": "E",
+        "text": "Memperpendek prosedur pemeriksaan berkas agar jumlah layanan cepat bertambah.",
+        "score": 1,
+        "rationale": "Mengorbankan mutu dan kepatuhan prosedur demi angka."
+      }
+    ],
+    "explanation": "Perubahan target di tengah tahun dihadapi dengan perencanaan ulang dan komunikasi yang jujur tentang kebutuhan dan risiko (Akuntabel, Adaptif).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0131",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Unit Anda memakai aplikasi kinerja yang mencatat kegiatan setiap pegawai. Seorang rekan mengusulkan agar kegiatan tim dicatat bergiliran atas nama anggota yang capaiannya masih rendah, walaupun mereka tidak ikut mengerjakan, supaya semua anggota mencapai target. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak ikut mencatat atas nama orang lain, tetapi membiarkan rekan-rekan melakukannya.",
+        "score": 3,
+        "rationale": "Menjaga diri, tetapi membiarkan pemalsuan terjadi."
+      },
+      {
+        "key": "B",
+        "text": "Menolak usulan itu dan mengusulkan kepada ketua tim agar pembagian tugas diatur ulang supaya setiap anggota benar-benar berkontribusi.",
+        "score": 5,
+        "rationale": "Menjaga kejujuran data kinerja dan menawarkan solusi yang sah."
+      },
+      {
+        "key": "C",
+        "text": "Setuju karena menurut Anda solidaritas tim lebih penting.",
+        "score": 1,
+        "rationale": "Ikut memalsukan catatan kinerja."
+      },
+      {
+        "key": "D",
+        "text": "Menolak usulan itu dan tetap mencatat kegiatan sesuai pelaksananya.",
+        "score": 4,
+        "rationale": "Jujur, tetapi tidak membantu menyelesaikan masalah tim."
+      },
+      {
+        "key": "E",
+        "text": "Setuju hanya untuk kegiatan yang sifatnya ringan.",
+        "score": 2,
+        "rationale": "Tetap memalsukan catatan kinerja walaupun skalanya kecil."
+      }
+    ],
+    "explanation": "Catatan kinerja harus mencerminkan pekerjaan yang benar-benar dilakukan setiap pegawai (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0132",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda dimutasi ke bidang arsip yang oleh banyak rekan disebut sebagai tempat buangan. Pekerjaan di sana jauh dari keahlian Anda sebelumnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjalankan tugas di bidang baru dengan sungguh-sungguh dan mempelajari tata kelola kearsipan.",
+        "score": 5,
+        "rationale": "Profesional dan siap mengembangkan diri di mana pun ditempatkan."
+      },
+      {
+        "key": "B",
+        "text": "Bekerja seadanya karena merasa mutasi itu bentuk hukuman dan menunggu kesempatan pindah tanpa berusaha mempelajari pekerjaan kearsipan yang menurut Anda tidak akan berguna bagi karier.",
+        "score": 2,
+        "rationale": "Kinerja turun karena sikap negatif terhadap penempatan."
+      },
+      {
+        "key": "C",
+        "text": "Menjalankan tugas sambil terus mengajukan permohonan pindah kembali ke bidang lama.",
+        "score": 3,
+        "rationale": "Menjalankan tugas, tetapi tidak sepenuh hati."
+      },
+      {
+        "key": "D",
+        "text": "Meminta bantuan kenalan di bagian kepegawaian agar segera dipindahkan.",
+        "score": 1,
+        "rationale": "Memakai jalur tidak resmi untuk kepentingan pribadi."
+      },
+      {
+        "key": "E",
+        "text": "Menjalankan tugas di bidang baru sesuai yang diperintahkan.",
+        "score": 4,
+        "rationale": "Patuh, tetapi kurang inisiatif untuk berkembang."
+      }
+    ],
+    "explanation": "ASN bekerja sungguh-sungguh di mana pun ditempatkan karena setiap unit punya peran bagi organisasi (Loyal, Kompeten).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0133",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda ditunjuk sebagai pelaksana tugas kepala bidang selama sebulan karena kepala bidang sakit. Pada minggu kedua, Anda harus memutuskan penetapan penerima bantuan alat usaha, padahal kewenangan pelaksana tugas dibatasi untuk keputusan strategis. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menandatangani penetapan karena Anda yakin datanya benar dan warga sudah lama menunggu bantuan.",
+        "score": 2,
+        "rationale": "Melampaui kewenangan meskipun niatnya baik."
+      },
+      {
+        "key": "B",
+        "text": "Menunda penetapan sampai kepala bidang sembuh agar tidak salah langkah.",
+        "score": 4,
+        "rationale": "Berhati-hati, tetapi berisiko menghambat layanan kepada warga."
+      },
+      {
+        "key": "C",
+        "text": "Memeriksa batas kewenangan pelaksana tugas, lalu berkonsultasi dengan pejabat di atasnya untuk keputusan yang di luar kewenangan Anda.",
+        "score": 5,
+        "rationale": "Bertindak dalam batas kewenangan dan memastikan layanan tetap berjalan."
+      },
+      {
+        "key": "D",
+        "text": "Menambahkan beberapa nama yang Anda kenal ke daftar penerima selagi memegang kewenangan.",
+        "score": 1,
+        "rationale": "Menyalahgunakan jabatan sementara untuk kepentingan pribadi."
+      },
+      {
+        "key": "E",
+        "text": "Menghubungi kepala bidang yang sedang dirawat dan meminta keputusannya lewat telepon.",
+        "score": 3,
+        "rationale": "Berupaya mencari arahan, tetapi membebani pejabat yang sedang sakit tanpa dasar formal."
+      }
+    ],
+    "explanation": "Pelaksana tugas harus memahami batas kewenangannya dan tetap menjaga layanan berjalan melalui jalur yang benar (Akuntabel, Loyal).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0134",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Selama ini Anda merekap data kunjungan pasien dengan lembar kerja buatan sendiri yang cepat dan akurat. Atasan baru meminta semua staf memakai formulir standar dari dinas yang menurut Anda lebih lambat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai formulir standar sesuai arahan, lalu menunjukkan kepada atasan lembar kerja Anda sebagai usulan perbaikan formulir.",
+        "score": 5,
+        "rationale": "Patuh pada arahan sambil menyumbangkan inovasi secara konstruktif."
+      },
+      {
+        "key": "B",
+        "text": "Memakai lembar kerja Anda untuk bekerja, lalu menyalin hasilnya ke formulir standar.",
+        "score": 3,
+        "rationale": "Hasil sesuai arahan, tetapi menambah pekerjaan ganda."
+      },
+      {
+        "key": "C",
+        "text": "Memakai formulir standar sesuai arahan atasan.",
+        "score": 4,
+        "rationale": "Patuh, tetapi tidak menyampaikan ide yang bermanfaat."
+      },
+      {
+        "key": "D",
+        "text": "Tetap memakai lembar kerja Anda sendiri dan menjelaskan kepada atasan bahwa hasilnya terbukti lebih cepat dan akurat selama bertahun-tahun, sehingga tidak ada alasan untuk menggantinya.",
+        "score": 2,
+        "rationale": "Menolak arahan atasan yang sah."
+      },
+      {
+        "key": "E",
+        "text": "Berhenti merekap data sampai formulir standar diperbaiki.",
+        "score": 1,
+        "rationale": "Menghentikan pekerjaan dan menghambat layanan."
+      }
+    ],
+    "explanation": "Ide perbaikan disampaikan secara konstruktif tanpa mengabaikan standar yang ditetapkan atasan (Adaptif, Inovatif).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0135",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Rekan Anda yang sedang dirawat di rumah sakit menyusun data capaian imunisasi yang sudah ditampilkan di dasbor publik pemerintah daerah. Saat menggantikannya, Anda menemukan angkanya tercatat dua kali sehingga capaian terlihat jauh lebih tinggi. Kepala dinas baru saja mengutip angka itu dalam wawancara. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyiapkan angka koreksi, lalu menunggu rekan Anda sembuh untuk memastikan sebelum melapor kepada atasan.",
+        "score": 4,
+        "rationale": "Hati-hati, tetapi menunda koreksi data yang sudah dikutip publik."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan kepada atasan secara lisan tanpa membawa bukti perhitungan.",
+        "score": 3,
+        "rationale": "Melapor, tetapi tanpa dasar yang memudahkan koreksi."
+      },
+      {
+        "key": "C",
+        "text": "Memperbaiki angka di dasbor secara diam-diam agar kepala dinas tidak malu dan tidak ada yang menyadari bahwa angka yang dikutip dalam wawancara sebelumnya keliru.",
+        "score": 2,
+        "rationale": "Mengubah data publik tanpa kewenangan dan menutupi kesalahan."
+      },
+      {
+        "key": "D",
+        "text": "Segera melaporkan temuan itu kepada atasan dengan bukti perhitungan, dan menyiapkan angka koreksi untuk dasbor.",
+        "score": 5,
+        "rationale": "Mengutamakan kebenaran data publik dengan langkah resmi yang cepat."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena angka itu sudah terlanjur dikutip pimpinan.",
+        "score": 1,
+        "rationale": "Membiarkan informasi publik yang salah."
+      }
+    ],
+    "explanation": "Data publik yang keliru harus dikoreksi secara terbuka melalui jalur resmi, meskipun sudah dikutip pimpinan (Akuntabel, Berorientasi Pelayanan).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0136",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Rekan Anda di badan pendapatan daerah salah memproses data sehingga ratusan warga menerima surat tagihan pajak bumi dan bangunan dengan nilai dua kali lipat. Telepon pengaduan mulai berdatangan, dan rekan Anda sedang cuti. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat semua pengaduan dan menyerahkannya kepada rekan saat ia kembali dari cuti.",
+        "score": 3,
+        "rationale": "Tertib mencatat, tetapi penyelesaian tertunda."
+      },
+      {
+        "key": "B",
+        "text": "Melaporkan kepada atasan, membantu menyiapkan penjelasan seragam untuk warga, dan mendukung penerbitan tagihan yang benar.",
+        "score": 5,
+        "rationale": "Ikut menangani dampak kesalahan bagi warga melalui jalur resmi."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan kepada penelepon bahwa kesalahan itu dibuat rekan Anda yang sedang cuti.",
+        "score": 1,
+        "rationale": "Melempar kesalahan dan tidak menyelesaikan masalah."
+      },
+      {
+        "key": "D",
+        "text": "Meminta warga membayar sesuai tagihan dahulu dan mengajukan pengembalian kelebihan bayar belakangan, karena surat tagihan sudah resmi diterbitkan dan memiliki tanggal jatuh tempo.",
+        "score": 2,
+        "rationale": "Membebani warga atas kesalahan instansi."
+      },
+      {
+        "key": "E",
+        "text": "Melayani setiap penelepon dengan menjelaskan bahwa tagihannya sedang diperiksa.",
+        "score": 4,
+        "rationale": "Melayani warga, tetapi tidak memastikan penanganan menyeluruh."
+      }
+    ],
+    "explanation": "Kesalahan instansi yang merugikan warga ditangani bersama dengan cepat, tanpa saling melempar tanggung jawab (Berorientasi Pelayanan, Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0137",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda CPNS yang sedang mengikuti pelatihan dasar. Jadwal pembelajaran daring bertepatan dengan acara besar kantor, dan rekan-rekan meminta Anda ikut membantu kepanitiaan selama jam pelatihan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti pelatihan sesuai jadwal dan menawarkan bantuan kepanitiaan di luar jam pelatihan.",
+        "score": 5,
+        "rationale": "Menjalankan kewajiban pelatihan sambil tetap berkontribusi."
+      },
+      {
+        "key": "B",
+        "text": "Meminta izin kepada penyelenggara pelatihan untuk tidak mengikuti satu sesi.",
+        "score": 3,
+        "rationale": "Mengorbankan pelatihan wajib untuk kegiatan lain."
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti pelatihan sesuai jadwal dan menjelaskan kepada rekan bahwa Anda tidak bisa membantu.",
+        "score": 4,
+        "rationale": "Mendahulukan kewajiban, tetapi tidak mencari cara membantu."
+      },
+      {
+        "key": "D",
+        "text": "Mengikuti pelatihan dari ponsel sambil membantu kepanitiaan, karena menurut Anda materi daring bisa disimak sambil bekerja dan rekaman sesi juga tersedia untuk diputar ulang nanti.",
+        "score": 2,
+        "rationale": "Tidak sungguh-sungguh mengikuti pelatihan."
+      },
+      {
+        "key": "E",
+        "text": "Hanya mengisi daftar hadir pelatihan lalu sepenuhnya membantu kepanitiaan.",
+        "score": 1,
+        "rationale": "Memanipulasi kehadiran dalam pelatihan."
+      }
+    ],
+    "explanation": "Pelatihan dasar adalah kewajiban CPNS yang harus diikuti sungguh-sungguh (Kompeten, Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0138",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Pekerjaan Anda menuntut kemampuan mengolah data spasial, dan ada pelatihan resmi yang sesuai. Atasan menolak permohonan Anda karena kegiatan unit sedang padat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima keputusan atasan, lalu mengusulkan agar pelatihan itu dimasukkan dalam rencana pengembangan pada periode berikutnya sambil belajar mandiri.",
+        "score": 5,
+        "rationale": "Menghormati keputusan dan tetap merencanakan pengembangan diri."
+      },
+      {
+        "key": "B",
+        "text": "Mengajukan permohonan langsung kepada kepala dinas tanpa sepengetahuan atasan Anda.",
+        "score": 2,
+        "rationale": "Melangkahi atasan langsung."
+      },
+      {
+        "key": "C",
+        "text": "Menerima keputusan atasan dan menunggu tawaran pelatihan berikutnya.",
+        "score": 3,
+        "rationale": "Patuh, tetapi pasif terhadap pengembangan diri."
+      },
+      {
+        "key": "D",
+        "text": "Menerima keputusan atasan dan belajar mandiri melalui materi daring.",
+        "score": 4,
+        "rationale": "Ada inisiatif belajar, tetapi tanpa perencanaan bersama atasan."
+      },
+      {
+        "key": "E",
+        "text": "Mengikuti pelatihan itu dengan mengambil cuti tanpa memberi tahu alasannya.",
+        "score": 1,
+        "rationale": "Tidak jujur dan mengabaikan keputusan atasan."
+      }
+    ],
+    "explanation": "Pengembangan kompetensi diselaraskan dengan kebutuhan organisasi dan direncanakan bersama atasan (Kompeten, Loyal).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0139",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda anggota tim penilai angka kredit. Saat memeriksa berkas, Anda menemukan sertifikat pelatihan milik seorang rekan seunit yang tampaknya dipalsukan: nomor sertifikat tidak terdaftar dan penyelenggaranya membantah pernah mengadakan pelatihan itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap menilai sertifikat itu karena ia rekan dekat yang sudah lama bekerja.",
+        "score": 1,
+        "rationale": "Ikut membenarkan dokumen palsu."
+      },
+      {
+        "key": "B",
+        "text": "Menghubungi rekan itu secara pribadi untuk meminta penjelasan sebelum mengambil sikap.",
+        "score": 3,
+        "rationale": "Memberi kesempatan, tetapi berisiko mengganggu proses penilaian."
+      },
+      {
+        "key": "C",
+        "text": "Tidak menilai sertifikat itu dan menuliskan catatan bahwa dokumennya tidak dapat diverifikasi.",
+        "score": 4,
+        "rationale": "Penilaian objektif, tetapi dugaan pemalsuan tidak dilaporkan."
+      },
+      {
+        "key": "D",
+        "text": "Mengembalikan berkas kepada rekan itu agar ia mengganti sertifikatnya dengan dokumen lain sebelum berkas diperiksa ulang, supaya kariernya tidak rusak karena satu kesalahan.",
+        "score": 2,
+        "rationale": "Menutupi dugaan pemalsuan dokumen."
+      },
+      {
+        "key": "E",
+        "text": "Tidak menilai sertifikat itu dan melaporkan temuan beserta buktinya kepada ketua tim penilai.",
+        "score": 5,
+        "rationale": "Menjaga integritas penilaian melalui jalur resmi."
+      }
+    ],
+    "explanation": "Penilai wajib objektif dan melaporkan dugaan pemalsuan dokumen tanpa memandang kedekatan (Akuntabel).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0140",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda bekerja dari rumah. Hari itu Anda demam dan tidak sanggup bekerja, tetapi tidak mengajukan izin sakit. Malam harinya, Anda harus mengisi laporan aktivitas harian di aplikasi kinerja. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengisi laporan dengan kegiatan membaca regulasi karena Anda sempat membaca beberapa halaman di sela istirahat, walaupun sebenarnya hampir seharian Anda tidur karena demam.",
+        "score": 2,
+        "rationale": "Melebih-lebihkan aktivitas yang tidak dikerjakan."
+      },
+      {
+        "key": "B",
+        "text": "Memberi tahu atasan bahwa Anda sakit dan mengosongkan laporan hari itu.",
+        "score": 4,
+        "rationale": "Jujur, tetapi prosedur izin tidak dilengkapi."
+      },
+      {
+        "key": "C",
+        "text": "Mengisi laporan apa adanya bahwa Anda sakit, memberi tahu atasan, dan mengajukan izin sakit sesuai prosedur.",
+        "score": 5,
+        "rationale": "Jujur dan mengikuti prosedur meskipun terlambat."
+      },
+      {
+        "key": "D",
+        "text": "Mengosongkan laporan hari itu tanpa memberi penjelasan kepada siapa pun.",
+        "score": 3,
+        "rationale": "Tidak memalsukan, tetapi tidak bertanggung jawab memberi kabar."
+      },
+      {
+        "key": "E",
+        "text": "Mengisi laporan dengan kegiatan rutin seperti hari biasa.",
+        "score": 1,
+        "rationale": "Memalsukan laporan kinerja."
+      }
+    ],
+    "explanation": "Kejujuran dalam laporan kerja tetap berlaku saat bekerja dari rumah tanpa pengawasan langsung (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0141",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Kepala bidang Anda sedang di luar negeri dan memberikan kata sandi akun aplikasi persetujuan anggaran miliknya kepada Anda agar Anda menyetujui beberapa dokumen atas namanya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai akun beliau dan sekaligus menyetujui pengajuan anggaran milik bidang Anda sendiri.",
+        "score": 1,
+        "rationale": "Menyalahgunakan akses untuk kepentingan sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Memakai akun beliau sesuai perintah.",
+        "score": 2,
+        "rationale": "Menjalankan perintah yang melanggar prinsip akuntabilitas."
+      },
+      {
+        "key": "C",
+        "text": "Menyiapkan dokumen dan mengirimkannya agar beliau menyetujui sendiri dari luar negeri.",
+        "score": 4,
+        "rationale": "Tidak menyalahgunakan akun, tetapi tidak memperbaiki praktik berbagi kata sandi."
+      },
+      {
+        "key": "D",
+        "text": "Memakai akun beliau hanya untuk dokumen yang sudah Anda pastikan benar.",
+        "score": 3,
+        "rationale": "Tetap melanggar keamanan dan akuntabilitas sistem."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan dengan sopan bahwa Anda tidak dapat memakai akun beliau dan mengusulkan pendelegasian resmi kepada pejabat yang berwenang.",
+        "score": 5,
+        "rationale": "Menjaga akuntabilitas sistem sambil memberi solusi yang sah."
+      }
+    ],
+    "explanation": "Akun dan kewenangan persetujuan bersifat pribadi; pelimpahan wewenang harus melalui mekanisme resmi (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0142",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Seorang teman yang bekerja di lembaga konsultan meminta Anda menulis kajian berbayar tentang potensi investasi di daerah Anda. Ia berharap Anda memakai data internal dinas yang belum dipublikasikan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima tawaran itu dan memakai data internal tanpa menyebut sumbernya.",
+        "score": 2,
+        "rationale": "Membocorkan data internal untuk keuntungan pribadi."
+      },
+      {
+        "key": "B",
+        "text": "Menerima tawaran itu, tetapi hanya memakai data yang sudah dipublikasikan.",
+        "score": 3,
+        "rationale": "Tidak membocorkan data, tetapi tetap rentan konflik kepentingan sebagai pegawai dinas terkait."
+      },
+      {
+        "key": "C",
+        "text": "Menolak tawaran itu karena data internal tidak boleh dipakai untuk kepentingan pribadi, dan menunjukkan data resmi yang sudah dipublikasikan.",
+        "score": 5,
+        "rationale": "Menjaga data instansi dan mengarahkan ke sumber yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Menerima tawaran itu dan meminta honor tambahan untuk data internal yang Anda berikan.",
+        "score": 1,
+        "rationale": "Memperdagangkan data instansi."
+      },
+      {
+        "key": "E",
+        "text": "Menolak tawaran itu dengan alasan sedang sibuk.",
+        "score": 4,
+        "rationale": "Terhindar dari pelanggaran, tetapi tidak menegaskan prinsip."
+      }
+    ],
+    "explanation": "Data internal instansi tidak boleh dimanfaatkan untuk kepentingan pribadi atau pihak lain (Akuntabel, Loyal).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0143",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda staf teknologi informasi di sebuah dinas. Perusahaan perangkat lunak yang produknya dipakai dinas Anda menawarkan komisi untuk setiap dinas lain yang membeli produk itu atas rekomendasi Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak tawaran komisi itu dan tidak lagi berhubungan dengan perusahaan tersebut di luar urusan dinas.",
+        "score": 4,
+        "rationale": "Menolak dengan tepat, tetapi tidak dilaporkan."
+      },
+      {
+        "key": "B",
+        "text": "Menolak tawaran komisi itu dan melaporkannya kepada atasan.",
+        "score": 5,
+        "rationale": "Menolak keuntungan pribadi dari jabatan dan transparan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima tawaran itu karena merekomendasikan produk yang bagus tidak merugikan siapa pun.",
+        "score": 1,
+        "rationale": "Menerima gratifikasi yang terkait jabatan."
+      },
+      {
+        "key": "D",
+        "text": "Menerima tawaran itu dan menyumbangkan komisinya untuk kegiatan sosial kantor, karena menurut Anda yang terpenting komisi itu tidak dinikmati secara pribadi dan produknya memang bagus.",
+        "score": 2,
+        "rationale": "Tetap menerima pemberian yang terkait jabatan."
+      },
+      {
+        "key": "E",
+        "text": "Menolak komisi, tetapi tetap merekomendasikan produk itu kepada dinas lain secara aktif.",
+        "score": 3,
+        "rationale": "Tidak menerima uang, tetapi tetap menjadi perantara bagi kepentingan rekanan."
+      }
+    ],
+    "explanation": "Komisi dari rekanan atas rekomendasi yang terkait jabatan tergolong gratifikasi (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0144",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda guru yang ditunjuk menjadi anggota tim penyusun soal ujian tingkat kabupaten. Anak Anda akan mengikuti ujian itu dan meminta Anda memberi tahu topik apa yang sebaiknya ia pelajari. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi saran agar anak Anda mengikuti les tambahan tanpa membahas isi ujian.",
+        "score": 3,
+        "rationale": "Tidak membocorkan, tetapi tidak menyelesaikan konflik kepentingan."
+      },
+      {
+        "key": "B",
+        "text": "Memberi tahu topik soal yang akan keluar karena itu anak Anda sendiri.",
+        "score": 1,
+        "rationale": "Membocorkan rahasia ujian."
+      },
+      {
+        "key": "C",
+        "text": "Menolak memberi petunjuk, menjelaskan alasannya, dan melaporkan kepada ketua tim bahwa anak Anda menjadi peserta ujian.",
+        "score": 5,
+        "rationale": "Menjaga kerahasiaan dan mengungkapkan konflik kepentingan."
+      },
+      {
+        "key": "D",
+        "text": "Menolak memberi petunjuk dan meminta anak belajar seluruh materi.",
+        "score": 4,
+        "rationale": "Menjaga kerahasiaan, tetapi konflik kepentingan tidak diungkapkan."
+      },
+      {
+        "key": "E",
+        "text": "Menyebutkan bab yang menurut Anda sulit secara umum.",
+        "score": 2,
+        "rationale": "Berisiko membocorkan kisi-kisi secara tidak langsung."
+      }
+    ],
+    "explanation": "Penyusun soal wajib menjaga kerahasiaan dan mengungkapkan konflik kepentingan (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0145",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda ditugaskan mendampingi delegasi asing dalam kunjungan kerja ke dinas Anda bulan depan. Kemampuan bahasa Inggris Anda masih terbatas, sedangkan tidak ada penerjemah resmi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima tugas dan mengandalkan aplikasi penerjemah di ponsel selama kunjungan.",
+        "score": 3,
+        "rationale": "Tugas dijalankan, tetapi persiapannya kurang."
+      },
+      {
+        "key": "B",
+        "text": "Meminta atasan menunjuk pegawai lain yang lebih fasih berbahasa Inggris, karena Anda khawatir kesalahan berbahasa dapat mempermalukan dinas di hadapan tamu asing.",
+        "score": 2,
+        "rationale": "Menghindari tugas dan kesempatan berkembang."
+      },
+      {
+        "key": "C",
+        "text": "Menolak tugas karena bahasa Inggris bukan syarat jabatan Anda.",
+        "score": 1,
+        "rationale": "Menolak tugas yang sah."
+      },
+      {
+        "key": "D",
+        "text": "Menerima tugas, memperdalam bahasa Inggris terkait topik kunjungan, dan menyiapkan materi pendukung tertulis.",
+        "score": 5,
+        "rationale": "Bersedia mengembangkan kompetensi demi menjalankan tugas."
+      },
+      {
+        "key": "E",
+        "text": "Menerima tugas dan meminta rekan yang lebih fasih ikut mendampingi.",
+        "score": 4,
+        "rationale": "Solutif, tetapi kurang upaya mengembangkan diri."
+      }
+    ],
+    "explanation": "Profesional berarti siap menerima tugas baru dan mengembangkan kompetensi yang dibutuhkan (Kompeten, Adaptif).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0146",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Nilai kinerja Anda tahun ini turun karena Anda sering izin mengurus orang tua yang sakit. Anda merasa sudah menyelesaikan pekerjaan pokok, tetapi atasan menilai banyak tugas tambahan terhambat. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajukan keberatan atas nilai itu dengan alasan kemanusiaan.",
+        "score": 2,
+        "rationale": "Menolak penilaian tanpa menimbang dampak izin bagi tugas."
+      },
+      {
+        "key": "B",
+        "text": "Menerima penilaian itu dan berusaha mengurangi izin tahun depan.",
+        "score": 4,
+        "rationale": "Menerima umpan balik, tetapi tanpa solusi yang jelas."
+      },
+      {
+        "key": "C",
+        "text": "Menyalahkan atasan karena tidak memahami kondisi keluarga Anda.",
+        "score": 1,
+        "rationale": "Menyalahkan pihak lain atas konsekuensi yang wajar."
+      },
+      {
+        "key": "D",
+        "text": "Menerima penilaian itu tanpa membicarakannya dengan atasan.",
+        "score": 3,
+        "rationale": "Pasif dan masalah berulang."
+      },
+      {
+        "key": "E",
+        "text": "Membicarakan kondisi Anda dengan atasan, menerima catatannya, dan menyepakati pengaturan kerja agar tugas tetap terpenuhi.",
+        "score": 5,
+        "rationale": "Terbuka terhadap penilaian dan mencari solusi kerja yang berkelanjutan."
+      }
+    ],
+    "explanation": "Penurunan nilai kinerja disikapi dengan dialog terbuka dan pengaturan kerja yang tetap memenuhi tanggung jawab (Akuntabel, Harmonis).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0147",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda kepala seksi. Pimpinan memberi seksi Anda tambahan target penyusunan tiga kajian baru tahun ini, padahal staf Anda sudah mengeluh kewalahan dengan tugas rutin. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan kepada pimpinan bahwa seksi Anda hanya sanggup menyusun satu kajian.",
+        "score": 2,
+        "rationale": "Menolak sebagian besar target tanpa mencari solusi."
+      },
+      {
+        "key": "B",
+        "text": "Memetakan beban kerja staf, menata ulang prioritas tugas rutin, lalu menyampaikan kepada pimpinan rencana dan dukungan yang diperlukan.",
+        "score": 5,
+        "rationale": "Menerima target secara bertanggung jawab dengan perencanaan dan komunikasi."
+      },
+      {
+        "key": "C",
+        "text": "Menerima target, lalu meminta konsultan menyusun kajian dengan memakai anggaran kegiatan lain.",
+        "score": 1,
+        "rationale": "Menyalahgunakan anggaran yang bukan peruntukannya."
+      },
+      {
+        "key": "D",
+        "text": "Menerima target dan mengerjakan sebagian besar kajian sendiri agar staf tidak terbebani.",
+        "score": 4,
+        "rationale": "Bertanggung jawab, tetapi tidak berkelanjutan dan tidak memberdayakan tim."
+      },
+      {
+        "key": "E",
+        "text": "Membagi tiga kajian itu kepada staf secara merata tanpa mengubah tugas rutin.",
+        "score": 3,
+        "rationale": "Target dibagi, tetapi beban staf tidak dipertimbangkan."
+      }
+    ],
+    "explanation": "Pemimpin unit menerima target dengan merencanakan ulang beban kerja dan mengomunikasikan kebutuhan secara jujur (Akuntabel, Kolaboratif).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0148",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda ditunjuk menjadi mentor bagi dua CPNS baru di unit Anda. Pada saat yang sama, pekerjaan Anda sedang banyak karena menjelang akhir tahun anggaran. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerima tugas, menyusun jadwal bimbingan rutin, dan melibatkan CPNS dalam pekerjaan Anda sebagai sarana belajar.",
+        "score": 5,
+        "rationale": "Menjalankan tugas mentor secara efektif tanpa mengorbankan pekerjaan."
+      },
+      {
+        "key": "B",
+        "text": "Meminta atasan menunjuk mentor lain karena pekerjaan Anda sedang banyak.",
+        "score": 2,
+        "rationale": "Menghindari tugas pembinaan."
+      },
+      {
+        "key": "C",
+        "text": "Menerima tugas dan membimbing CPNS setiap kali mereka bertanya.",
+        "score": 4,
+        "rationale": "Bersedia, tetapi tanpa perencanaan bimbingan."
+      },
+      {
+        "key": "D",
+        "text": "Memberikan pekerjaan rutin Anda kepada CPNS tanpa bimbingan agar beban Anda berkurang.",
+        "score": 1,
+        "rationale": "Memanfaatkan CPNS tanpa membimbing."
+      },
+      {
+        "key": "E",
+        "text": "Menerima tugas, tetapi menunda bimbingan sampai pekerjaan akhir tahun selesai.",
+        "score": 3,
+        "rationale": "Menunda kewajiban pada masa yang penting bagi CPNS."
+      }
+    ],
+    "explanation": "Membimbing pegawai baru termasuk tanggung jawab profesional yang dapat dipadukan dengan pekerjaan sehari-hari (Kompeten, Kolaboratif).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0149",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda bekerja dari rumah, tetapi listrik di rumah padam. Anda pindah ke kafe yang menyediakan jaringan nirkabel gratis untuk melanjutkan verifikasi data kependudukan warga. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunda verifikasi data dan mengerjakan tugas lain yang tidak memakai data pribadi warga sambil menunggu listrik menyala.",
+        "score": 4,
+        "rationale": "Aman, tetapi pekerjaan utama tertunda."
+      },
+      {
+        "key": "B",
+        "text": "Memakai jaringan kafe seperti biasa karena hanya bekerja sebentar.",
+        "score": 1,
+        "rationale": "Mengabaikan keamanan data pribadi warga."
+      },
+      {
+        "key": "C",
+        "text": "Memakai jaringan kafe dan memilih duduk di sudut agar layar tidak terlihat orang lain.",
+        "score": 3,
+        "rationale": "Ada kehati-hatian, tetapi jaringan publik tetap berisiko."
+      },
+      {
+        "key": "D",
+        "text": "Memakai jaringan kafe dan menyimpan berkas data warga di laptop agar bisa bekerja tanpa jaringan.",
+        "score": 2,
+        "rationale": "Menambah risiko kebocoran data warga."
+      },
+      {
+        "key": "E",
+        "text": "Memakai jaringan dari ponsel sendiri atau jaringan privat kantor, dan memastikan layar tidak terlihat orang lain.",
+        "score": 5,
+        "rationale": "Menjaga keamanan data warga meski bekerja di tempat umum."
+      }
+    ],
+    "explanation": "Data pribadi warga harus dilindungi di mana pun ASN bekerja (Akuntabel).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-profesionalisme-profesionalisme-0150",
+    "subtest": "TKP",
+    "group": "profesionalisme",
+    "tag": "profesionalisme",
+    "stem": "Anda petugas di dinas perhubungan. Saat melintas di jalan baru, Anda melihat rambu larangan belok yang dipasang tim lapangan rekan Anda menghadap arah yang salah sehingga membingungkan pengendara. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membalik arah rambu itu sendiri tanpa memberi tahu siapa pun, karena menurut Anda pekerjaannya ringan dan lebih cepat daripada menunggu tim lapangan datang ke lokasi.",
+        "score": 2,
+        "rationale": "Bertindak di luar prosedur dan tanpa pencatatan."
+      },
+      {
+        "key": "B",
+        "text": "Memotret rambu itu, melaporkannya kepada rekan dan atasan, serta mengusulkan agar diperbaiki segera.",
+        "score": 5,
+        "rationale": "Cepat dan tepat menindaklanjuti kesalahan yang berdampak ke publik."
+      },
+      {
+        "key": "C",
+        "text": "Mengunggah foto rambu itu ke media sosial sambil menyindir tim lapangan.",
+        "score": 1,
+        "rationale": "Mempermalukan rekan dan instansi."
+      },
+      {
+        "key": "D",
+        "text": "Memberi tahu rekan Anda agar rambu itu segera diperbaiki.",
+        "score": 4,
+        "rationale": "Tanggap, tetapi tanpa bukti dan tanpa melibatkan atasan."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu laporan warga sebelum mempersoalkannya.",
+        "score": 3,
+        "rationale": "Pasif terhadap masalah yang jelas."
+      }
+    ],
+    "explanation": "Kesalahan yang berdampak ke publik segera dilaporkan dan diperbaiki melalui jalur resmi (Berorientasi Pelayanan, Akuntabel).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]
