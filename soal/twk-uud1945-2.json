@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "twk-pilar_negara-uud_1945-0061",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Indonesia mengirim Kontingen Garuda untuk bergabung dalam misi pemeliharaan perdamaian Perserikatan Bangsa-Bangsa di wilayah konflik. Kebijakan ini paling tepat merupakan pelaksanaan tujuan negara dalam Pembukaan UUD NRI 1945, yaitu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kemerdekaan ialah hak segala bangsa, alinea pertama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Melindungi segenap bangsa Indonesia, alinea keempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Memajukan kesejahteraan umum, alinea keempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Ikut melaksanakan ketertiban dunia, alinea keempat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Mewujudkan negara yang berdaulat, alinea kedua",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Alinea keempat memuat tujuan negara, salah satunya ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Misi perdamaian PBB adalah wujud langsung tujuan ini. Alinea pertama berisi pernyataan bahwa kemerdekaan ialah hak segala bangsa, bukan rumusan tujuan negara.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pembukaan alinea keempat",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0062",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Kalimat \"maka rakyat Indonesia menyatakan dengan ini kemerdekaannya\" menunjukkan bahwa salah satu alinea Pembukaan UUD NRI 1945 memuat pernyataan ulang kemerdekaan yang diproklamasikan pada 17 Agustus 1945. Alinea tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Alinea pertama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Alinea kedua",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Alinea keempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Alinea ketiga",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Alinea kedua dan keempat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Alinea ketiga berbunyi 'Atas berkat rakhmat Allah Yang Maha Kuasa dan dengan didorongkan oleh keinginan luhur, supaya berkehidupan kebangsaan yang bebas, maka rakyat Indonesia menyatakan dengan ini kemerdekaannya.' Karena itu alinea ketiga dipandang sebagai pernyataan ulang Proklamasi.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pembukaan alinea ketiga",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0063",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Alinea kedua Pembukaan UUD NRI 1945 menyebut perjuangan pergerakan kemerdekaan telah mengantarkan rakyat Indonesia \"ke depan pintu gerbang kemerdekaan Negara Indonesia\". Makna frasa tersebut yang paling tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Perjuangan bangsa dianggap selesai begitu kemerdekaan diproklamasikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kemerdekaan adalah awal perjuangan mewujudkan cita-cita nasional",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kemerdekaan Indonesia merupakan pemberian pemerintah pendudukan Jepang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Indonesia membuka diri bagi semua bentuk kerja sama dengan bangsa lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kemerdekaan dicapai semata-mata karena rahmat Tuhan tanpa usaha manusia",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pintu gerbang menggambarkan bahwa Proklamasi baru membuka jalan. Setelah merdeka, bangsa Indonesia masih harus mewujudkan negara yang merdeka, bersatu, berdaulat, adil, dan makmur sebagaimana cita-cita nasional dalam alinea kedua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0064",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Berikut ini termasuk muatan alinea keempat Pembukaan UUD NRI 1945, kecuali ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tujuan negara, antara lain memajukan kesejahteraan umum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Keharusan menyusun kemerdekaan kebangsaan dalam suatu UUD",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Penegasan bahwa penjajahan di atas dunia harus dihapuskan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Susunan Negara Republik Indonesia yang berkedaulatan rakyat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dasar negara yang kemudian dikenal sebagai Pancasila",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penegasan bahwa penjajahan di atas dunia harus dihapuskan karena tidak sesuai dengan perikemanusiaan dan perikeadilan terdapat pada alinea pertama. Empat hal lainnya dimuat dalam alinea keempat.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pembukaan alinea pertama dan keempat",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0065",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Sebelum perubahan, naskah UUD 1945 yang dikenal luas terdiri atas Pembukaan, Batang Tubuh, dan Penjelasan. Menurut Pasal II Aturan Tambahan, setelah perubahan UUD NRI 1945 terdiri atas ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembukaan dan pasal-pasal",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pembukaan, Batang Tubuh, dan Penjelasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pembukaan, pasal-pasal, dan Penjelasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal-pasal dan Penjelasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pembukaan, pasal-pasal, dan Ketetapan MPR",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal II Aturan Tambahan menyatakan bahwa dengan ditetapkannya perubahan, UUD terdiri atas Pembukaan dan pasal-pasal. Penjelasan tidak lagi menjadi bagian UUD; materi normatifnya dimasukkan ke dalam pasal-pasal.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Aturan Tambahan Pasal II",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0066",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Naskah UUD 1945 yang disahkan PPKI dan berlaku sebelum perubahan 1999-2002 memuat ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "21 bab dan 73 pasal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "16 bab dan 73 pasal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "16 bab dan 37 pasal",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "21 bab dan 37 pasal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "15 bab dan 37 pasal",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Naskah asli terdiri atas 16 bab (Bab I sampai Bab XVI) dan 37 pasal, ditambah Aturan Peralihan dan Aturan Tambahan. Angka 21 bab dan 73 pasal adalah hitungan MPR setelah empat kali perubahan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0067",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Dalam UUD NRI 1945 terdapat Pasal 22C, Pasal 28A sampai 28J, dan Pasal 36A, tetapi nomor pasal terakhir tetap Pasal 37. Penomoran seperti ini terjadi karena ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "MPR menyusun ulang seluruh naskah menjadi UUD yang sama sekali baru",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal bernomor huruf berasal dari bagian Penjelasan UUD 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal sisipan hanya berlaku sementara sampai ada undang-undang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Perubahan dilakukan dengan cara adendum",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Nomor pasal baru ditetapkan Presiden dengan keputusan presiden",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "MPR sepakat mengubah UUD dengan cara adendum: naskah asli tetap dipertahankan dan materi baru disisipkan dengan nomor berhuruf, sehingga pasal-pasal tidak dinomori ulang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0068",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Perubahan Ketiga UUD 1945, yang antara lain menetapkan pemilihan Presiden dan Wakil Presiden secara langsung serta membentuk Mahkamah Konstitusi, disahkan MPR pada ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "19 Oktober 1999",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "18 Agustus 2000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "10 Agustus 2002",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "9 November 2001",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "1 Oktober 2001",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perubahan Ketiga disahkan dalam Sidang Tahunan MPR pada 9 November 2001. Tanggal 19 Oktober 1999 adalah Perubahan Pertama, 18 Agustus 2000 Perubahan Kedua, dan 10 Agustus 2002 Perubahan Keempat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0069",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Pasangan tahap perubahan UUD 1945 dan salah satu pokok perubahannya yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Perubahan Pertama (1999): pembentukan Dewan Perwakilan Daerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Perubahan Pertama (1999): pembatasan masa jabatan Presiden",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perubahan Kedua (2000): pemilihan Presiden secara langsung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Perubahan Ketiga (2001): penghapusan Dewan Pertimbangan Agung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Perubahan Keempat (2002): penambahan bab hak asasi manusia",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 7 tentang pembatasan masa jabatan Presiden diubah pada Perubahan Pertama 1999. DPD dan pemilihan Presiden langsung lahir dari Perubahan Ketiga 2001, penghapusan DPA dari Perubahan Keempat 2002, dan Bab XA tentang hak asasi manusia dari Perubahan Kedua 2000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0070",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Pasal 6A ayat (4) mengatur bahwa jika tidak ada pasangan calon Presiden dan Wakil Presiden terpilih, dua pasangan dengan suara terbanyak pertama dan kedua dipilih langsung oleh rakyat. Ketentuan ini disahkan pada ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Perubahan Pertama tahun 1999",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Perubahan Kedua tahun 2000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perubahan Ketiga tahun 2001",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Perubahan Keempat tahun 2002",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Naskah asli yang disahkan PPKI tahun 1945",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perubahan Ketiga (2001) menetapkan pemilihan Presiden secara langsung dalam Pasal 6A, tetapi mekanisme putaran kedua dalam ayat (4) baru disepakati pada Perubahan Keempat (2002).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0071",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Salah satu kesepakatan dasar MPR dalam mengubah UUD 1945 adalah mempertegas sistem pemerintahan presidensial. Ketentuan hasil perubahan yang paling mencerminkan kesepakatan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menteri bertanggung jawab kepada DPR atas kebijakan kementeriannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "MPR memilih Presiden dan menetapkan garis-garis besar haluan negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Presiden dapat membubarkan DPR bila terjadi kebuntuan politik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Presiden dan Wakil Presiden dipilih langsung oleh rakyat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kabinet dipimpin seorang perdana menteri yang diangkat Presiden",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dengan dipilih langsung oleh rakyat dalam satu pasangan (Pasal 6A ayat (1)), Presiden memperoleh mandat sendiri dan tidak lagi bergantung pada MPR, ciri pokok sistem presidensial. Pilihan lain merupakan ciri sistem parlementer atau praktik sebelum perubahan.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 6A ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0072",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 2 ayat (2) UUD NRI 1945, Majelis Permusyawaratan Rakyat bersidang ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sedikitnya sekali setiap tahun di ibu kota negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sedikitnya sekali dalam lima tahun di ibu kota negara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sedikitnya dua kali dalam lima tahun di ibu kota negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sedikitnya sekali dalam lima tahun di tempat yang ditetapkan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hanya apabila ada usul perubahan undang-undang dasar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 2 ayat (2): MPR bersidang sedikitnya sekali dalam lima tahun di ibu kota negara. Ketentuan bersidang sedikitnya sekali dalam setahun berlaku untuk DPD (Pasal 22C ayat (3)).",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 2 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0073",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Di tengah masa jabatan, Wakil Presiden meninggal dunia sehingga jabatan itu kosong, sedangkan Presiden tetap menjabat. Menurut UUD NRI 1945, pengisian jabatan Wakil Presiden dilakukan dengan cara ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "MPR memilih dari dua calon yang diusulkan Presiden",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pemilihan umum khusus untuk memilih Wakil Presiden baru",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Presiden langsung menunjuk dan melantik Wakil Presiden pengganti",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "DPR memilih dari dua calon yang diusulkan partai pemenang pemilu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jabatan dibiarkan kosong sampai pemilihan umum berikutnya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 8 ayat (2): dalam hal terjadi kekosongan Wakil Presiden, selambat-lambatnya dalam waktu enam puluh hari MPR menyelenggarakan sidang untuk memilih Wakil Presiden dari dua calon yang diusulkan oleh Presiden.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 8 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0074",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 8 ayat (3) UUD NRI 1945, jika Presiden dan Wakil Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya secara bersamaan, pelaksana tugas kepresidenan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menteri Luar Negeri, Dalam Negeri, dan Pertahanan bersama-sama",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ketua MPR sampai terpilihnya Presiden yang baru",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ketua DPR bersama-sama dengan Ketua DPD",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Menteri Sekretaris Negara, Dalam Negeri, dan Pertahanan bersama-sama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Panglima TNI dan Kepala Kepolisian Negara bersama-sama",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 8 ayat (3) menetapkan Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama sebagai pelaksana tugas kepresidenan. Selambat-lambatnya tiga puluh hari kemudian MPR bersidang untuk memilih Presiden dan Wakil Presiden baru.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 8 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0075",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Pasal 20A UUD NRI 1945 membedakan hak DPR sebagai lembaga dan hak setiap anggota DPR. Hak berikut yang dimiliki setiap anggota DPR secara perorangan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hak interpelasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hak angket",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hak imunitas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hak menyatakan pendapat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hak memberi amnesti",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 20A ayat (2) memberi DPR sebagai lembaga hak interpelasi, hak angket, dan hak menyatakan pendapat. Pasal 20A ayat (3) memberi setiap anggota hak mengajukan pertanyaan, menyampaikan usul dan pendapat, serta hak imunitas. Amnesti adalah kewenangan Presiden dengan memperhatikan pertimbangan DPR.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 20A ayat (2) dan (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0076",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Sebuah komisi DPR memanggil seorang menteri untuk menjelaskan mengapa sebuah undang-undang di bidang ketenagakerjaan tidak dilaksanakan sebagaimana mestinya oleh kementeriannya. Kegiatan itu merupakan pelaksanaan fungsi DPR, yaitu fungsi ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Legislasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Anggaran",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pengawasan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Yudikasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pertimbangan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 20A ayat (1) menyebut tiga fungsi DPR: legislasi, anggaran, dan pengawasan. Mengawasi pelaksanaan undang-undang oleh pemerintah termasuk fungsi pengawasan.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 20A ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0077",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Dalam hal ihwal kegentingan yang memaksa, Presiden menetapkan peraturan pemerintah sebagai pengganti undang-undang (Perppu). Pada persidangan berikutnya, DPR menolak memberikan persetujuan. Menurut UUD NRI 1945, akibatnya adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Perppu tetap berlaku sampai diuji Mahkamah Konstitusi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Perppu itu harus dicabut",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perppu berubah status menjadi peraturan pemerintah biasa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Perppu diserahkan kepada MPR untuk diputus",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Perppu berlaku sampai masa jabatan Presiden berakhir",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 22 ayat (2) mewajibkan Perppu mendapat persetujuan DPR dalam persidangan yang berikut, dan ayat (3) menyatakan jika tidak mendapat persetujuan, peraturan pemerintah itu harus dicabut.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 22 ayat (2) dan (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0078",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "DPR dan Presiden membahas rancangan undang-undang tentang sistem pendidikan nasional. Menurut Pasal 22D UUD NRI 1945, peran DPD terhadap RUU tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan pertimbangan kepada DPR",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ikut membahas dan ikut memberi persetujuan bersama DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tidak berperan karena pendidikan bukan urusan daerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mengesahkan RUU itu bersama-sama dengan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Menguji RUU itu sebelum disahkan menjadi undang-undang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 22D ayat (2): DPD memberikan pertimbangan kepada DPR atas RUU APBN dan RUU yang berkaitan dengan pajak, pendidikan, dan agama. Hak ikut membahas berlaku untuk RUU tentang otonomi daerah, hubungan pusat dan daerah, pembentukan, pemekaran, dan penggabungan daerah, pengelolaan sumber daya alam, serta perimbangan keuangan pusat dan daerah. DPD tidak pernah ikut memberi persetujuan.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 22D ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0079",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Ketentuan UUD NRI 1945 yang menyatakan bahwa Presiden memegang kekuasaan yang tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 11",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 13",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 10",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 30",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 10 memuat kekuasaan tertinggi Presiden atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara. Pasal 11 mengatur perang, perdamaian, dan perjanjian; Pasal 12 keadaan bahaya; Pasal 13 duta dan konsul; Pasal 30 pertahanan dan keamanan negara.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 10",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0080",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Kewenangan Presiden menyatakan keadaan bahaya, dengan syarat-syarat dan akibat keadaan bahaya ditetapkan dengan undang-undang, diatur dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 11",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 22",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 30",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 12",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 12: Presiden menyatakan keadaan bahaya; syarat-syarat dan akibatnya ditetapkan dengan undang-undang. Pasal 22 mengatur Perppu dalam hal ihwal kegentingan yang memaksa, yang merupakan kewenangan berbeda.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 12",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0081",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Seorang terpidana yang putusannya telah berkekuatan hukum tetap memohon kepada Presiden agar pidananya diringankan. Menurut UUD NRI 1945, bentuk pengampunan dan mekanisme yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Grasi, dengan memperhatikan pertimbangan DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Amnesti, dengan memperhatikan pertimbangan DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Abolisi, dengan memperhatikan pertimbangan Mahkamah Agung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Grasi, dengan memperhatikan pertimbangan Mahkamah Agung",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rehabilitasi, dengan persetujuan Mahkamah Konstitusi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 14 ayat (1): Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan MA. Ayat (2): amnesti dan abolisi dengan memperhatikan pertimbangan DPR. Grasi adalah pengampunan berupa perubahan, peringanan, pengurangan, atau penghapusan pelaksanaan pidana kepada terpidana.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 14 ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0082",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 13 UUD NRI 1945, dalam hal mengangkat duta, Presiden ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Harus mendapat persetujuan DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Memperhatikan pertimbangan Mahkamah Agung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Memperhatikan pertimbangan DPR",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Harus mendapat persetujuan MPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Memperhatikan pertimbangan DPD",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 13 ayat (2): dalam hal mengangkat duta, Presiden memperhatikan pertimbangan DPR. Ayat (3): Presiden menerima penempatan duta negara lain juga dengan memperhatikan pertimbangan DPR. Bentuknya pertimbangan, bukan persetujuan seperti dalam Pasal 11.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 13 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0083",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Seorang tokoh lahir sebagai warga negara Indonesia, kemudian atas kehendaknya sendiri menjadi warga negara lain selama sepuluh tahun, lalu kembali menjadi WNI. Kini ia berniat mencalonkan diri sebagai Presiden. Menurut UUD NRI 1945, kedudukannya adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memenuhi syarat karena saat ini sudah kembali berstatus WNI",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Memenuhi syarat jika pencalonannya mendapat persetujuan DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tidak memenuhi syarat karena pernah menerima kewarganegaraan lain atas kehendaknya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Memenuhi syarat asalkan diusulkan gabungan partai politik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak memenuhi syarat sebelum lima tahun sejak kembali menjadi WNI",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 6 ayat (1) mensyaratkan calon Presiden dan Wakil Presiden warga negara Indonesia sejak kelahirannya dan tidak pernah menerima kewarganegaraan lain karena kehendaknya sendiri. Kembali menjadi WNI tidak menghapus fakta bahwa ia pernah menerima kewarganegaraan lain atas kehendaknya.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 6 ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0084",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menjelang pelantikan Presiden terpilih, terjadi keadaan yang membuat MPR maupun DPR tidak dapat mengadakan sidang. Menurut Pasal 9 ayat (2) UUD NRI 1945, Presiden bersumpah atau berjanji ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Di hadapan pimpinan MPR, disaksikan pimpinan Mahkamah Agung",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Di hadapan pimpinan Mahkamah Agung, disaksikan pimpinan MPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Di hadapan Ketua Mahkamah Konstitusi, disaksikan pimpinan DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Di hadapan pimpinan DPD, disaksikan Ketua Komisi Pemilihan Umum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Di hadapan Presiden sebelumnya, disaksikan para menteri",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 9 ayat (1): Presiden dan Wakil Presiden bersumpah di hadapan MPR atau DPR. Ayat (2): jika MPR atau DPR tidak dapat mengadakan sidang, sumpah atau janji dilakukan di hadapan pimpinan MPR dengan disaksikan oleh pimpinan Mahkamah Agung.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 9 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0085",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut UUD NRI 1945, lembaga yang berwenang menguji peraturan perundang-undangan di bawah undang-undang, misalnya peraturan pemerintah, terhadap undang-undang adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mahkamah Konstitusi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mahkamah Agung",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Komisi Yudisial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Dewan Perwakilan Rakyat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Majelis Permusyawaratan Rakyat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 24A ayat (1): MA berwenang mengadili pada tingkat kasasi dan menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang. MK menguji undang-undang terhadap UUD (Pasal 24C ayat (1)).",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 24A ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0086",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 24A ayat (3) UUD NRI 1945, alur pengisian jabatan hakim agung adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Diusulkan MA kepada Presiden, lalu dilantik oleh MPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Diusulkan DPR kepada KY, lalu ditetapkan oleh Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Diusulkan Presiden kepada DPR, lalu dipilih oleh KY",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Dipilih MK dari para hakim tinggi, lalu ditetapkan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Diusulkan KY kepada DPR untuk disetujui, lalu ditetapkan Presiden",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 24A ayat (3): calon hakim agung diusulkan Komisi Yudisial kepada DPR untuk mendapatkan persetujuan dan selanjutnya ditetapkan sebagai hakim agung oleh Presiden.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 24A ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0087",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "DPD dan DPR berselisih tentang ada tidaknya kewenangan DPD untuk ikut membahas suatu rancangan undang-undang, padahal kewenangan kedua lembaga itu bersumber dari UUD. Lembaga yang berwenang memutus sengketa tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mahkamah Agung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Majelis Permusyawaratan Rakyat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Komisi Yudisial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Mahkamah Konstitusi",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 24C ayat (1): MK berwenang mengadili pada tingkat pertama dan terakhir yang putusannya final, antara lain untuk memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD. MPR memang beranggotakan anggota DPR dan DPD, tetapi tidak berwenang mengadili sengketa.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 24C ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0088",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Mahkamah Konstitusi mempunyai sembilan hakim konstitusi yang ditetapkan oleh Presiden. Menurut Pasal 24C ayat (3), masing-masing tiga orang hakim konstitusi diajukan oleh ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mahkamah Agung, DPR, dan DPD",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Komisi Yudisial, DPR, dan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mahkamah Agung, MPR, dan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "DPR, DPD, dan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Mahkamah Agung, DPR, dan Presiden",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 24C ayat (3): sembilan hakim konstitusi ditetapkan Presiden, yang diajukan masing-masing tiga orang oleh Mahkamah Agung, tiga orang oleh DPR, dan tiga orang oleh Presiden.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 24C ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0089",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Persyaratan \"negarawan yang menguasai konstitusi dan ketatanegaraan\" serta tidak merangkap sebagai pejabat negara secara tegas ditetapkan UUD NRI 1945 bagi ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hakim agung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Anggota Komisi Yudisial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Anggota Badan Pemeriksa Keuangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Anggota Dewan Perwakilan Daerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hakim konstitusi",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 24C ayat (5) mensyaratkan hakim konstitusi memiliki integritas dan kepribadian yang tidak tercela, adil, negarawan yang menguasai konstitusi dan ketatanegaraan, serta tidak merangkap sebagai pejabat negara. Hakim agung disyaratkan profesional dan berpengalaman di bidang hukum (Pasal 24A ayat (2)); anggota KY berpengetahuan dan berpengalaman di bidang hukum (Pasal 24B ayat (2)).",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 24C ayat (5)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0090",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 24B ayat (3) UUD NRI 1945, anggota Komisi Yudisial ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dipilih DPR dengan memperhatikan pertimbangan DPD",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Diusulkan Mahkamah Agung lalu ditetapkan oleh Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Dipilih dari dan oleh para hakim agung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Diajukan masing-masing oleh MA, DPR, dan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Diangkat dan diberhentikan Presiden dengan persetujuan DPR",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 24B ayat (3): anggota Komisi Yudisial diangkat dan diberhentikan oleh Presiden dengan persetujuan DPR. Dipilih DPR dengan pertimbangan DPD adalah cara pengisian anggota BPK, sedangkan pengajuan oleh MA, DPR, dan Presiden berlaku bagi hakim konstitusi.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 24B ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0091",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "BPK selesai memeriksa pengelolaan dan tanggung jawab keuangan Pemerintah Provinsi X. Menurut Pasal 23E ayat (2) UUD NRI 1945, hasil pemeriksaan itu diserahkan sesuai kewenangannya kepada ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mahkamah Agung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "DPRD Provinsi X",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Menteri Dalam Negeri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Komisi Pemberantasan Korupsi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 23E ayat (2): hasil pemeriksaan keuangan negara diserahkan kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya. Pemeriksaan atas keuangan pemerintah provinsi menjadi kewenangan DPRD provinsi yang bersangkutan untuk ditindaklanjuti.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 23E ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0092",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 23F ayat (1) UUD NRI 1945, anggota Badan Pemeriksa Keuangan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dipilih DPD dengan memperhatikan pertimbangan DPR dan diresmikan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Diangkat Presiden dengan persetujuan DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Diusulkan Komisi Yudisial dan ditetapkan Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Dipilih MPR atas usul Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dipilih DPR dengan memperhatikan pertimbangan DPD dan diresmikan Presiden",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 23F ayat (1): anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD dan diresmikan oleh Presiden. Pimpinan BPK dipilih dari dan oleh anggota (ayat (2)).",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 23F ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0093",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 22E ayat (2) UUD NRI 1945, pemilihan umum diselenggarakan untuk memilih hal-hal berikut, kecuali ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anggota DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Gubernur, bupati, dan wali kota",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Anggota DPD",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Presiden dan Wakil Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Anggota DPRD",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 22E ayat (2) menyebut pemilu untuk memilih anggota DPR, DPD, Presiden dan Wakil Presiden, serta DPRD. Kepala daerah diatur tersendiri dalam Pasal 18 ayat (4), yaitu dipilih secara demokratis.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 22E ayat (2) dan Pasal 18 ayat (4)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0094",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 22E UUD NRI 1945, peserta pemilihan umum untuk memilih anggota Dewan Perwakilan Daerah adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Partai politik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Partai politik dan perseorangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perseorangan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Gabungan partai politik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Organisasi kemasyarakatan di daerah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 22E ayat (4): peserta pemilu untuk memilih anggota DPD adalah perseorangan. Ayat (3): peserta pemilu untuk memilih anggota DPR dan DPRD adalah partai politik.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 22E ayat (4)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0095",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 22E ayat (5) UUD NRI 1945, pemilihan umum diselenggarakan oleh suatu komisi pemilihan umum yang bersifat ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Nasional, sementara, dan mandiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Nasional, tetap, dan mandiri",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Nasional, tetap, dan bertanggung jawab kepada Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kedaerahan, tetap, dan mandiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Nasional, ad hoc, dan bertanggung jawab kepada DPR",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 22E ayat (5): pemilihan umum diselenggarakan oleh suatu komisi pemilihan umum yang bersifat nasional, tetap, dan mandiri. Mandiri berarti tidak berada di bawah pengaruh Presiden, DPR, maupun peserta pemilu.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 22E ayat (5)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0096",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Sebuah pemerintah kabupaten berencana membuka kantor perwakilan diplomatik sendiri di luar negeri dan membuat perjanjian politik dengan negara lain dengan alasan otonomi daerah. Menurut Pasal 18 ayat (5) UUD NRI 1945, rencana itu tidak dapat dibenarkan karena ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kabupaten tidak memiliki otonomi karena otonomi hanya untuk provinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Otonomi seluas-luasnya tidak mencakup urusan yang oleh UU ditentukan sebagai urusan pusat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Setiap urusan daerah harus lebih dulu disetujui DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Daerah hanya menjalankan urusan yang dilimpahkan oleh gubernur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Otonomi daerah hanya berlaku di daerah khusus dan istimewa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 18 ayat (5): pemerintahan daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat. Undang-undang pemerintahan daerah menempatkan politik luar negeri sebagai urusan pusat.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 18 ayat (5)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0097",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Dasar konstitusional bagi pemerintahan daerah untuk menetapkan peraturan daerah dan peraturan-peraturan lain guna melaksanakan otonomi dan tugas pembantuan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 18 ayat (4)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 18A ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 18B ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 22A",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 18 ayat (6)",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 18 ayat (6): pemerintahan daerah berhak menetapkan peraturan daerah dan peraturan-peraturan lain untuk melaksanakan otonomi dan tugas pembantuan. Pasal 18 ayat (4) mengatur pemilihan kepala daerah, sedangkan Pasal 22A mengatur tata cara pembentukan undang-undang.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 18 ayat (6)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0098",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Aceh dapat memiliki qanun dan partai politik lokal, sedangkan Daerah Istimewa Yogyakarta memiliki ketentuan khusus tentang pengisian jabatan gubernur. Pengakuan negara terhadap satuan pemerintahan daerah yang bersifat khusus atau istimewa seperti ini didasarkan pada ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 18B ayat (1)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 18B ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 18 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 18 ayat (4)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 18 ayat (6)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 18B ayat (1): negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan undang-undang. Pasal 18B ayat (2) mengatur pengakuan kesatuan masyarakat hukum adat beserta hak tradisionalnya.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 18B ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0099",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Sebuah provinsi penghasil gas bumi menuntut pembagian hasil sumber daya alam yang lebih adil antara pemerintah pusat dan daerahnya. Ketentuan UUD yang secara khusus mengatur hubungan keuangan dan pemanfaatan sumber daya alam antara pusat dan daerah adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 18A ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 18B ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 33 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 18 ayat (5)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 18A ayat (2)",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 18A ayat (2): hubungan keuangan, pelayanan umum, pemanfaatan sumber daya alam dan sumber daya lainnya antara pemerintah pusat dan pemerintahan daerah diatur dan dilaksanakan secara adil dan selaras berdasarkan undang-undang. Pasal 18A ayat (1) mengatur hubungan wewenang, sedangkan Pasal 33 ayat (3) mengatur penguasaan negara atas kekayaan alam tanpa menyinggung hubungan pusat dan daerah.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 18A ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0100",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Seorang anak berusia sembilan tahun sering dipukuli dan dikurung di rumah oleh orang tua tirinya. Hak konstitusional anak yang paling relevan dilanggar diatur dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 28B ayat (2)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 28B ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 28C ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 28E ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 28D ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 28B ayat (2): setiap anak berhak atas kelangsungan hidup, tumbuh, dan berkembang serta berhak atas perlindungan dari kekerasan dan diskriminasi. Pasal 28B ayat (1) mengatur hak membentuk keluarga melalui perkawinan yang sah.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 28B ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0101",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Manajemen sebuah perusahaan memecat beberapa pekerja hanya karena mereka mendirikan serikat pekerja di perusahaan itu. Hak konstitusional yang paling relevan dilanggar diatur dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 28E ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 28F",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 28H ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 28E ayat (3)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 28G ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 28E ayat (3): setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Mendirikan serikat pekerja adalah wujud kebebasan berserikat. Pasal 28F tentang komunikasi dan informasi, Pasal 28H ayat (3) tentang jaminan sosial.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 28E ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0102",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Pemerintah daerah memagari dan menguasai sebidang tanah bersertifikat milik warga untuk proyek pasar tanpa prosedur pengadaan tanah dan tanpa ganti kerugian. Ketentuan UUD yang paling relevan dilanggar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 28H ayat (4)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 28H ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 28H ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 28C ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 28E ayat (2)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 28H ayat (4): setiap orang berhak mempunyai hak milik pribadi dan hak milik tersebut tidak boleh diambil alih secara sewenang-wenang oleh siapa pun. Pasal 28H ayat (1) tentang hidup sejahtera, tempat tinggal, lingkungan, dan kesehatan; ayat (3) tentang jaminan sosial.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 28H ayat (4)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0103",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Seorang warga mengunggah konten yang menghina dan merendahkan martabat pemeluk agama lain, lalu berdalih bahwa ia hanya menggunakan kebebasan berpendapat. Ketentuan UUD yang menegaskan kewajiban yang ia abaikan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 28E ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 28F",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 28J ayat (1)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 28I ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 28D ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 28J ayat (1): setiap orang wajib menghormati hak asasi manusia orang lain dalam tertib kehidupan bermasyarakat, berbangsa, dan bernegara. Pasal 28E ayat (3) dan 28F justru memuat hak yang ia klaim, bukan kewajiban.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 28J ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0104",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Hak setiap orang untuk memperoleh suaka politik dari negara lain secara tegas disebut dalam UUD NRI 1945 pada ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 28G ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 28G ayat (2)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 28E ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 28I ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 26 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 28G ayat (2): setiap orang berhak untuk bebas dari penyiksaan atau perlakuan yang merendahkan derajat martabat manusia dan berhak memperoleh suaka politik dari negara lain. Pasal 28G ayat (1) tentang perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 28G ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0105",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 26 ayat (1) UUD NRI 1945, orang-orang bangsa lain dapat menjadi warga negara Indonesia apabila ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Lahir di wilayah Negara Kesatuan Republik Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Menikah dengan seorang warga negara Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Disahkan dengan undang-undang sebagai warga negara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Memperoleh pengesahan dari Majelis Permusyawaratan Rakyat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Telah membayar pajak di Indonesia selama lima tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 26 ayat (1): yang menjadi warga negara ialah orang-orang bangsa Indonesia asli dan orang-orang bangsa lain yang disahkan dengan undang-undang sebagai warga negara. Rincian syaratnya diatur undang-undang kewarganegaraan sesuai Pasal 26 ayat (3).",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 26 ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0106",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Pemerintah membuka program padat karya dan penempatan kerja bagi warga yang kehilangan pekerjaan agar mereka dapat kembali memperoleh penghidupan yang layak. Program ini merupakan pelaksanaan ketentuan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 27 ayat (2)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 27 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 27 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 31 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 33 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 27 ayat (2): tiap-tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan. Pasal 27 ayat (1) tentang persamaan kedudukan di dalam hukum dan pemerintahan, ayat (3) tentang bela negara.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 27 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0107",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Rumusan \"Negara berdasar atas Ketuhanan Yang Maha Esa\" dalam pasal-pasal UUD NRI 1945 tercantum pada ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 29 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 28E ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 28I ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 29 ayat (1)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 1 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 29 ayat (1): Negara berdasar atas Ketuhanan Yang Maha Esa. Ayat (2) menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya dan beribadat menurut agama dan kepercayaannya itu.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 29 ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0108",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Aparat membubarkan tawuran antarkelompok pemuda, mengamankan lingkungan, dan menangkap para pelaku untuk diproses hukum. Tugas tersebut menurut UUD NRI 1945 dijalankan oleh ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "TNI, Pasal 30 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Polri, Pasal 30 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "TNI dan Polri sebagai kekuatan pendukung, Pasal 30 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Polri, Pasal 30 ayat (4)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rakyat sebagai kekuatan utama, Pasal 30 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 30 ayat (4): Kepolisian Negara Republik Indonesia sebagai alat negara yang menjaga keamanan dan ketertiban masyarakat bertugas melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum. Ayat (3) mengatur TNI yang bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 30 ayat (4)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0109",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "DPRD sebuah kota bersama wali kota menetapkan APBD yang alokasi anggaran pendidikannya hanya 12 persen. Ketentuan UUD yang tidak dipenuhi adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 31 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 31 ayat (4)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 31 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 23 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 18 ayat (6)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 31 ayat (4): negara memprioritaskan anggaran pendidikan sekurang-kurangnya dua puluh persen dari APBN serta dari APBD untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional. Pasal 31 ayat (2) mengatur wajib pendidikan dasar yang dibiayai pemerintah.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 31 ayat (4)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0110",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 31 ayat (5) UUD NRI 1945, pemerintah memajukan ilmu pengetahuan dan teknologi dengan menjunjung tinggi ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Nilai-nilai Pancasila dan kearifan lokal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Nilai-nilai agama dan persatuan bangsa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hak asasi manusia dan demokrasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kemandirian dan daya saing bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Nilai budaya dan kesatuan wilayah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 31 ayat (5): pemerintah memajukan ilmu pengetahuan dan teknologi dengan menjunjung tinggi nilai-nilai agama dan persatuan bangsa untuk kemajuan peradaban serta kesejahteraan umat manusia.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 31 ayat (5)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0111",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Pemerintah provinsi menjalankan program revitalisasi bahasa daerah yang penuturnya terus berkurang, antara lain melalui muatan lokal di sekolah. Ketentuan UUD yang paling langsung menjadi dasar program ini adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 36",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 31 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 32 ayat (2)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 18B ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 28C ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 32 ayat (2): negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. Pasal 36 menetapkan Bahasa Indonesia sebagai bahasa negara, dan Pasal 18B ayat (2) mengatur pengakuan masyarakat hukum adat.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 32 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0112",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Rumusan bahwa perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan, yang sering dikaitkan dengan koperasi, tercantum dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 33 ayat (1)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 33 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 33 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 33 ayat (4)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 34 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 33 ayat (1): perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan. Ayat (2) tentang cabang produksi penting, ayat (3) tentang bumi, air, dan kekayaan alam, ayat (4) tentang demokrasi ekonomi.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 33 ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0113",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 33 ayat (4) UUD NRI 1945, perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip-prinsip berikut, kecuali ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Efisiensi berkeadilan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Berwawasan lingkungan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kemandirian",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Persaingan bebas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Berkelanjutan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 33 ayat (4) menyebut prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional. Persaingan bebas tidak termasuk.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 33 ayat (4)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0114",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Ketentuan bahwa fakir miskin dan anak-anak yang terlantar dipelihara oleh negara tercantum dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 34 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 34 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 34 ayat (1)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 27 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 28H ayat (3)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 34 ayat (1): fakir miskin dan anak-anak yang terlantar dipelihara oleh negara. Ayat (2) tentang sistem jaminan sosial, ayat (3) tentang fasilitas pelayanan kesehatan dan pelayanan umum.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Pasal 34 ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0115",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Warga sebuah pulau terpencil harus menyeberang laut berjam-jam untuk berobat karena di pulau itu tidak ada puskesmas. Ketentuan UUD yang menegaskan tanggung jawab negara menyediakan fasilitas tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 34 ayat (3)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 34 ayat (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 34 ayat (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 34 ayat (4)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 33 ayat (3)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 34 ayat (3): negara bertanggung jawab atas penyediaan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak. Ayat (4) hanya menyatakan ketentuan lebih lanjut diatur dalam undang-undang.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 34 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0116",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Lebih dari sepertiga anggota MPR menyampaikan usul perubahan UUD secara lisan dalam sebuah forum, tanpa menyebut pasal yang hendak diubah dan alasannya. Menurut Pasal 37 UUD NRI 1945, usul tersebut ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sah karena jumlah pengusul sudah melebihi sepertiga anggota MPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sah apabila kemudian disetujui oleh Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Belum memenuhi syarat karena usul perubahan hanya dapat diajukan DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Belum memenuhi syarat karena harus didahului referendum nasional",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Belum memenuhi syarat karena harus tertulis, menyebut bagian yang diubah, dan alasannya",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 37 ayat (2): setiap usul perubahan pasal-pasal UUD diajukan secara tertulis dan ditunjukkan dengan jelas bagian yang diusulkan untuk diubah beserta alasannya. Jumlah pengusul saja tidak cukup.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Pasal 37 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0117",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal 37 ayat (1) UUD NRI 1945, yang dapat diagendakan untuk diubah dalam sidang MPR atas usul sekurang-kurangnya sepertiga jumlah anggota MPR adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembukaan dan pasal-pasal Undang-Undang Dasar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pembukaan Undang-Undang Dasar saja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Seluruh isi UUD, termasuk bentuk Negara Kesatuan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal-pasal dan Penjelasan Undang-Undang Dasar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal-pasal Undang-Undang Dasar",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 37 ayat (1) hanya menyebut usul perubahan pasal-pasal UUD. Pembukaan tidak termasuk objek Pasal 37, Penjelasan sudah ditiadakan, dan ayat (5) menyatakan khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Pasal 37 ayat (1) dan (5)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0118",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Sebuah undang-undang yang dibentuk sebelum perubahan UUD dan belum pernah diganti dipersoalkan keberlakuannya hanya karena lahir sebelum perubahan. Menurut Aturan Peralihan UUD NRI 1945, undang-undang tersebut ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap berlaku selama belum diadakan yang baru menurut UUD ini",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Otomatis tidak berlaku sejak Perubahan Keempat disahkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Baru berlaku setelah dikukuhkan kembali oleh MPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hanya berlaku sampai 17 Agustus 2003",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Berubah statusnya menjadi peraturan pemerintah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal I Aturan Peralihan: segala peraturan perundang-undangan yang ada masih tetap berlaku selama belum diadakan yang baru menurut UUD ini. Jika isinya dianggap bertentangan dengan UUD, jalurnya adalah pengujian ke Mahkamah Konstitusi, bukan gugur otomatis.",
+    "difficulty": 2,
+    "source": "UUD NRI 1945 Aturan Peralihan Pasal I",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0119",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Menurut Pasal III Aturan Peralihan UUD NRI 1945, sebelum Mahkamah Konstitusi dibentuk (paling lambat 17 Agustus 2003), segala kewenangannya dilakukan oleh ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Majelis Permusyawaratan Rakyat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mahkamah Agung",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Dewan Perwakilan Rakyat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Komisi Yudisial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Presiden",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal III Aturan Peralihan: Mahkamah Konstitusi dibentuk selambat-lambatnya pada 17 Agustus 2003 dan sebelum dibentuk segala kewenangannya dilakukan oleh Mahkamah Agung.",
+    "difficulty": 1,
+    "source": "UUD NRI 1945 Aturan Peralihan Pasal III",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-uud_1945-0120",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "uud_1945",
+    "stem": "Pasal I Aturan Tambahan UUD NRI 1945 memberi tugas kepada MPR untuk diputus dalam Sidang MPR tahun 2003, yaitu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyusun garis-garis besar haluan negara yang terakhir",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Membentuk Mahkamah Konstitusi dan Komisi Yudisial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Menyusun Penjelasan baru bagi UUD hasil perubahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Menetapkan jumlah provinsi dan kabupaten di Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Meninjau materi dan status hukum Ketetapan MPRS dan Ketetapan MPR",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal I Aturan Tambahan: MPR ditugasi melakukan peninjauan terhadap materi dan status hukum Ketetapan MPRS dan Ketetapan MPR untuk diambil putusan pada Sidang MPR tahun 2003.",
+    "difficulty": 3,
+    "source": "UUD NRI 1945 Aturan Tambahan Pasal I",
+    "status": "draft"
+  }
+]

@@ -77,3 +77,32 @@ Semua kunci numerik, silogisme, analitis, dan figural sudah dibuktikan dengan sk
 - **Perbandingan kuantitatif** memakai format opsi baku A "P > Q", B "P < Q", C "P = Q", D "tidak dapat ditentukan", E relasi khusus.
 - `bank-soal.json` = gabungan 16 file dengan metadata `version`, `generatedAt`, `count`. Bangun ulang dengan skrip gabung bila file sumber diedit.
 - Untuk 10 paket tryout tanpa pengulangan dan kuis harian, bank ini cukup untuk sekitar 10 tryout + 2 minggu kuis harian. Target berikutnya 2.200 soal.
+
+## Batch 2 (15 November 2026)
+
+Batch 2 menambah 1.100 soal (id melanjutkan batch 1, file berakhiran `-2`), sehingga bank berisi 2.200 soal. Semua file lolos `validate.py`; kunci TIU dibuktikan dengan `check-tiu-*-2.py`. Fakta TWK ditulis dari ingatan model dan belum dicocokkan dengan naskah resmi, jadi daftar di bawah adalah prioritas tinjauan manusia. File `tkp-*-2.json` dan `tiu-numerik-a-2.json` tidak punya catatan khusus selain yang sudah dicek validator.
+
+| File | Id | Catatan |
+| --- | --- | --- |
+| twk-pancasila-2 | pancasila-0098 | Butir "memelihara ketertiban dunia" dikunci ke sila ketiga (versi 45 butir); banyak peserta menebak sila kedua |
+| twk-pancasila-2 | pancasila-0074, 0075, 0066 | Inpres 12/1968, bunyi Dekrit 5 Juli 1959, dan peran Hatta pagi 18 Agustus: cocokkan dengan sumber |
+| twk-pancasila-2 | pancasila-0099, 0109, 0111 | Soal kasus; sila lain bisa dibela (sila 4, 2, 5) |
+| twk-uud1945-2 | uud_1945-0068, 0070 | Tanggal Perubahan Ketiga (9 November 2001; sebagian sumber menulis 10 November) dan Pasal 6A ayat (4) dari Perubahan Keempat |
+| twk-uud1945-2 | uud_1945-0084, 0091 | Bunyi Pasal 9 ayat (2) dan Pasal 23E ayat (2): cocokkan dengan naskah |
+| twk-uud1945-2 | uud_1945-0099, 0111, 0063 | Soal kasus/tafsir dengan frasa "paling langsung" |
+| twk-nkri-2 | nkri-0085, 0086 | Putusan MK 93/PUU-XV/2017 ("dihentikan" dimaknai "ditunda") dan 138/PUU-VII/2009 (Perppu): cek nomor putusan |
+| twk-nkri-2 | nkri-0071, 0072, 0082 | Nomor pasal UU 2/2002, UU 23/2014, dan status UU 2/2021 sebagai perubahan kedua UU Otsus Papua |
+| twk-nasionalisme-2 | identitas_nasional-0013, 0014, 0019 | Nomor pasal UU 24/2009 (Pasal 4, 28, 55); frasa "dengan juru bahasa" adalah tambahan penulis |
+| twk-nasionalisme-2 | wawasan_nusantara-0011, 0012, 0014 | Unsur wadah/isi/tata laku berbeda antarbuku; asas "kesetiaan terhadap kesepakatan" dekat dengan "kerja sama" |
+| twk-nasionalisme-2 | proklamasi_kemerdekaan-0019, 0020 | Kantor berita Domei, RRI 11 September 1945, dan nama gubernur pertama |
+| twk-integritas-belanegara-2 | kode_etik_asn-0008, 0012 | Fungsi ASN di UU 20/2023 dan larangan sewenang-wenang di PP 94/2021 Pasal 5: cek rumusan |
+| twk-integritas-belanegara-2 | sishankamrata-0008, 0012; dasar_hukum-0012, 0013 | Pemberontakan bersenjata = ancaman militer (TNI); usia Komcad 18-35; nomor ayat UU 3/2002 dan UU 23/2019 |
+| twk-integritas-belanegara-2 | konflik_kepentingan-0005, 0006 | Rujukan UU 30/2014 ditulis tanpa angka/ayat |
+| twk-bhinneka-bahasa-2 | bhinneka_tunggal_ika-0018, 0019, 0020 | PP 66/1951 Pasal 5, UU 24/2009 Pasal 46, tipologi integrasi vertikal/horizontal |
+| twk-bhinneka-bahasa-2 | paragraf-0007; kalimat_efektif-0008; kata_baku-0009; ejaan-0009 | Paragraf campuran vs deduktif; "di mana" dan "antara ... dengan"; "hierarkis"; huruf miring vs tanda petik menurut EYD V |
+| tiu-numerik-b-2 | perbandingan_kuantitatif-0050, 0063 | P >= Q dikunci D; |m| vs m dikunci E (P² = Q²) |
+| tiu-numerik-b-2 | soal_cerita-0071, 0077, 0098; 0084, 0099 | Tafsir cerita (promo kelipatan, anak sudah lahir, "sejak awal menabung"); dua pengecoh lemah |
+| tiu-verbal-2 | analogi-0040, 0048, 0062, 0063 | Relasi rawan debat (intensitas, kekurangan-akibat, anggota-kumpulan, benda-sifat) |
+| tiu-verbal-2 | silogisme-0058, 0061, 0067 | Kunci "Tidak dapat ditarik kesimpulan" sah secara logika tetapi berlawanan dengan intuisi |
+| tiu-figural-2 | analogi_gambar-0028, 0029, 0034, 0038, 0046, 0048; serial-0026, 0047 | Aturan baru: geser sel melingkar dan geser satu sel di tepi grid; nilai kewajarannya untuk peserta |
+| tiu-figural-2 | serial-0040, 0045; ketidaksamaan-0021, 0036, 0037 | Kesan visual pada bangun simetris; kunci menonjol karena dua ciri sekaligus. Lihat hasil gambar di aplikasi |

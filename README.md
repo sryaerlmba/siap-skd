@@ -5,7 +5,7 @@ Bahan belajar dan aplikasi Android untuk SKD CPNS (TWK, TIU, TKP). Dibuat untuk 
 | Folder | Isi |
 | --- | --- |
 | `android/` | Aplikasi Android (Kotlin, Jetpack Compose, Room): tryout CAT, kuis harian, latihan per materi, materi, progres. Lihat `android/README.md`. |
-| `soal/` | Bank soal 1.100 butir dalam JSON (`SCHEMA.md` menjelaskan formatnya), validator, skrip cek jawaban TIU, dan `REVIEW.md` berisi daftar soal yang perlu ditinjau manusia. |
+| `soal/` | Bank soal 2.200 butir dalam JSON (`SCHEMA.md` menjelaskan formatnya), validator, skrip cek jawaban TIU, dan `REVIEW.md` berisi daftar soal yang perlu ditinjau manusia. |
 | `materi/` | Materi belajar dalam Markdown: TWK (2 bagian), TIU, TKP. |
 | `riset-cpns.html` | Riset aturan SKD: struktur, skor, passing grade, kisi-kisi, sumber. |
 

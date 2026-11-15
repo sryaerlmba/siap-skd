@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "twk-integritas-antikorupsi-0011",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Bendahara pengeluaran sebuah kantor kecamatan memakai uang kas yang disimpannya karena jabatan untuk membayar cicilan mobil pribadi, dengan niat menggantinya bulan depan. Menurut UU 31/1999 jo. UU 20/2001, perbuatan itu termasuk kelompok korupsi...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "suap-menyuap",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pemerasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "gratifikasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "penggelapan dalam jabatan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "perbuatan curang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 8 menjerat pegawai negeri yang dengan sengaja menggelapkan uang yang disimpan karena jabatannya. Niat mengganti tidak menghapus perbuatan; Pasal 4 menegaskan pengembalian kerugian negara tidak menghapus pidananya. Tidak ada pemberian atau paksaan, jadi bukan suap, pemerasan, atau gratifikasi.",
+    "difficulty": 1,
+    "source": "UU 31/1999 jo. UU 20/2001 Pasal 8",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0012",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Wahyu, ASN yang ditugasi mengawasi pembangunan gedung sekolah, mengetahui pemborong mengurangi takaran semen sehingga bangunan berisiko roboh. Ia sengaja membiarkannya tanpa menegur atau melaporkan. Perbuatan Wahyu termasuk kelompok korupsi...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pemerasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "perbuatan curang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "penggelapan dalam jabatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "gratifikasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "suap-menyuap",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 7 ayat (1) huruf a menjerat pemborong yang berbuat curang sehingga membahayakan keamanan orang atau barang, dan huruf b menjerat orang yang bertugas mengawasi pembangunan yang sengaja membiarkan perbuatan curang itu. Dalam kasus ini tidak ada pemberian, permintaan, atau uang yang digelapkan.",
+    "difficulty": 3,
+    "source": "UU 31/1999 jo. UU 20/2001 Pasal 7 ayat (1) huruf a dan b",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0013",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Pasal 2 ayat (1) dan Pasal 3 UU 31/1999 jo. UU 20/2001 sama-sama termasuk kelompok kerugian keuangan negara. Unsur yang menjadi ciri khas Pasal 3 adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "memaksa seseorang memberikan sesuatu dengan menyalahgunakan kekuasaannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menerima hadiah yang berhubungan dengan jabatan tanpa melaporkannya ke KPK",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menyalahgunakan kewenangan, kesempatan, atau sarana karena jabatan atau kedudukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menggelapkan uang atau surat berharga yang disimpan karena jabatannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "turut serta dalam pengadaan yang ditugaskan kepadanya untuk diurus atau diawasi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 2 ayat (1) menekankan perbuatan melawan hukum yang memperkaya diri sendiri, orang lain, atau korporasi. Pasal 3 menekankan penyalahgunaan kewenangan, kesempatan, atau sarana yang ada karena jabatan atau kedudukan. Opsi lain adalah unsur pemerasan, gratifikasi, penggelapan dalam jabatan, dan benturan kepentingan dalam pengadaan.",
+    "difficulty": 3,
+    "source": "UU 31/1999 jo. UU 20/2001 Pasal 2 ayat (1) dan Pasal 3",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0014",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Menurut Penjelasan Pasal 12B ayat (1) UU 31/1999 jo. UU 20/2001, cakupan gratifikasi adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "uang tunai saja, karena barang dan fasilitas sulit dinilai dengan pasti",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pemberian yang diterima di dalam negeri saja, bukan di luar negeri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "pemberian yang nilainya Rp10 juta atau lebih saja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pemberian dalam arti luas, termasuk rabat, pinjaman tanpa bunga, dan tiket perjalanan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pemberian yang lebih dulu diminta oleh pegawai negeri penerimanya saja",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penjelasan Pasal 12B mendefinisikan gratifikasi sebagai pemberian dalam arti luas: uang, barang, rabat, komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas penginapan, perjalanan wisata, pengobatan cuma-cuma, dan fasilitas lain, baik di dalam maupun luar negeri, dengan atau tanpa sarana elektronik. Angka Rp10 juta hanya menentukan siapa yang wajib membuktikan.",
+    "difficulty": 1,
+    "source": "UU 31/1999 jo. UU 20/2001 Penjelasan Pasal 12B ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0015",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Seorang pegawai negeri melaporkan penerimaan gratifikasi kepada KPK. Menurut Pasal 12C ayat (3) UU 31/1999 jo. UU 20/2001, KPK wajib menetapkan apakah gratifikasi itu menjadi milik penerima atau milik negara paling lambat...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "7 hari kerja sejak tanggal menerima laporan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "14 hari kerja sejak tanggal menerima laporan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "30 hari kerja sejak tanggal menerima laporan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "30 hari kalender sejak gratifikasi diterima pegawai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "60 hari kerja sejak tanggal menerima laporan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 12C ayat (3): KPK paling lambat 30 hari kerja sejak tanggal menerima laporan wajib menetapkan gratifikasi menjadi milik penerima atau milik negara. Tenggat 30 hari kerja ini berbeda dari tenggat 30 hari kerja bagi penerima untuk melapor (ayat 2), yang dihitung sejak gratifikasi diterima.",
+    "difficulty": 3,
+    "source": "UU 31/1999 jo. UU 20/2001 Pasal 12C ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0016",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Saat Fajar, pejabat pengadaan, sedang dinas luar kota, istrinya menerima kiriman parsel berisi barang elektronik dari vendor yang sedang mengikuti pengadaan di unit Fajar. Fajar baru mengetahuinya setelah pulang. Tindakan yang sesuai dengan ketentuan gratifikasi adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "membiarkannya karena yang menerima adalah istrinya, bukan dirinya sebagai pejabat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "melaporkannya kepada KPK paling lambat 30 hari kerja sejak penerimaan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menyimpannya sampai pengadaan selesai, lalu memutuskan perlu dilaporkan atau tidak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "membagikan isinya kepada rekan satu unit agar tidak dinikmati sendiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "meminta vendor menukar parsel itu dengan uang tunai yang lebih mudah dikembalikan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pemberian dari pihak yang berkepentingan dengan jabatan tetap merupakan gratifikasi bagi pejabat walaupun diterima melalui anggota keluarga. Agar tidak dianggap suap, Fajar wajib melaporkannya kepada KPK paling lambat 30 hari kerja (Pasal 12C). Menunda, membagikan, atau menukar dengan uang tidak menghapus kewajiban itu.",
+    "difficulty": 2,
+    "source": "UU 31/1999 jo. UU 20/2001 Pasal 12B dan Pasal 12C",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0017",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "UU 28/1999 tentang Penyelenggaraan Negara yang Bersih dan Bebas dari Korupsi, Kolusi, dan Nepotisme mewajibkan penyelenggara negara melaporkan dan mengumumkan kekayaannya. Laporan Harta Kekayaan Penyelenggara Negara (LHKPN) disampaikan kepada...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Badan Pemeriksa Keuangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ombudsman Republik Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Badan Pengawasan Keuangan dan Pembangunan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Komisi Pemberantasan Korupsi",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 5 UU 28/1999 mewajibkan penyelenggara negara melaporkan dan mengumumkan kekayaannya sebelum dan setelah menjabat. Sejak UU 30/2002, pendaftaran dan pemeriksaan LHKPN menjadi tugas KPK. BPK dan BPKP memeriksa keuangan negara, PPATK menganalisis transaksi keuangan, Ombudsman mengawasi pelayanan publik.",
+    "difficulty": 1,
+    "source": "UU 28/1999 Pasal 5",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0018",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Pasal 41 UU 31/1999 dan PP 43/2018 mengatur peran serta masyarakat dalam pencegahan dan pemberantasan korupsi. Yang bukan hak masyarakat menurut ketentuan itu adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mencari, memperoleh, dan memberikan informasi adanya dugaan korupsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "memperoleh pelayanan dalam mencari dan memberikan informasi kepada penegak hukum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menyampaikan saran dan pendapat secara bertanggung jawab kepada penegak hukum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menangkap dan menahan sendiri orang yang diduga melakukan korupsi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "memperoleh perlindungan hukum ketika melaksanakan hak-hak tersebut",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 41 ayat (2) UU 31/1999 menyebut hak masyarakat: mencari, memperoleh, dan memberikan informasi; memperoleh pelayanan dari penegak hukum; menyampaikan saran dan pendapat; memperoleh jawaban atas laporannya; dan memperoleh perlindungan hukum. Penangkapan dan penahanan adalah wewenang penegak hukum, bukan masyarakat.",
+    "difficulty": 1,
+    "source": "UU 31/1999 Pasal 41 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0019",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Saat merekap dokumen, Nisa menemukan bukti bahwa rekan satu timnya berulang kali membuat kuitansi fiktif untuk kegiatan yang tidak pernah dilaksanakan. Langkah yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mengunggah foto kuitansi itu ke media sosial agar pimpinan segera bertindak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menyimpan bukti itu dan menunggu sampai ada audit dari luar instansi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "melapor melalui whistleblowing system atau Inspektorat disertai bukti awal",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "meminta rekannya mengembalikan uang diam-diam sehingga tidak perlu dilaporkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menegur rekannya di hadapan seluruh pegawai dalam rapat bulanan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dugaan korupsi dilaporkan lewat saluran resmi (WBS, Inspektorat, atau KPK) dengan bukti awal; pelapor yang beriktikad baik dilindungi. Memviralkan dan mempermalukan bukan jalur resmi, menunggu berarti membiarkan, dan pengembalian uang tidak menghapus pidana (Pasal 4 UU 31/1999 jo. UU 20/2001).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-antikorupsi-0020",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "antikorupsi",
+    "stem": "Sebagai ketua tim, Gilang membagi honor kegiatan sesuai beban kerja yang tercatat, bukan menurut kedekatan, dan menolak permintaan rekan akrabnya untuk mendapat bagian lebih besar. Nilai antikorupsi yang paling menonjol beserta kelompoknya adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "adil, termasuk kelompok sikap",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "adil, termasuk kelompok inti",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "disiplin, termasuk kelompok etos kerja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "peduli, termasuk kelompok sikap",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "mandiri, termasuk kelompok inti",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Membagi hak sesuai porsinya tanpa pilih kasih adalah nilai adil, yang bersama berani dan peduli termasuk kelompok sikap. Disiplin termasuk kelompok inti, sedangkan mandiri termasuk kelompok etos kerja.",
+    "difficulty": 2,
+    "source": "Sembilan nilai antikorupsi KPK",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-kode_etik_asn-0007",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "kode_etik_asn",
+    "stem": "Menurut UU 20/2023 tentang Aparatur Sipil Negara, pegawai ASN terdiri atas...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PNS, PPPK, dan tenaga honorer",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "PNS dan PPPK",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "PNS, PPPK, serta anggota TNI dan Polri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "PNS pusat dan PNS daerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "PNS, calon PNS, dan pegawai kontrak",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 20/2023 menetapkan pegawai ASN terdiri atas PNS dan PPPK. Tenaga honorer bukan jenis pegawai ASN; UU ini justru mengamanatkan penataan pegawai non-ASN. TNI dan Polri diatur dengan undang-undang tersendiri.",
+    "difficulty": 1,
+    "source": "UU 20/2023",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-kode_etik_asn-0008",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "kode_etik_asn",
+    "stem": "Menurut UU 20/2023, pegawai ASN berfungsi sebagai...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pelaksana kebijakan publik, pelayan publik, serta perekat dan pemersatu bangsa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pembentuk undang-undang, pelaksana kebijakan, dan pengawas pemerintahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "perumus kebijakan politik, penggerak partai, dan pengawas pemilihan umum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pelayan publik, penegak hukum, serta pemutus sengketa administrasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pelaksana kebijakan publik, pemeriksa keuangan negara, dan penyidik",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU ASN menetapkan tiga fungsi pegawai ASN: pelaksana kebijakan publik, pelayan publik, serta perekat dan pemersatu bangsa. Membentuk undang-undang adalah wewenang DPR bersama Presiden, sedangkan memeriksa keuangan negara, menyidik, dan memutus sengketa adalah tugas lembaga lain.",
+    "difficulty": 2,
+    "source": "UU 20/2023",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-kode_etik_asn-0009",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "kode_etik_asn",
+    "stem": "Tiga pegawai menunjukkan perilaku berikut. P mengikuti pelatihan untuk meningkatkan keahlian dan berusaha menyelesaikan tugas dengan kualitas terbaik. Q cepat beralih ke aplikasi kerja baru dan mengusulkan cara kerja yang lebih efisien. R menghargai rekan dari latar belakang berbeda dan menjaga suasana kerja tetap kondusif. Pasangan pegawai dan nilai dasar ASN yang tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P: Kompeten; Q: Adaptif; R: Harmonis",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P: Adaptif; Q: Kompeten; R: Kolaboratif",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P: Kompeten; Q: Kolaboratif; R: Loyal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P: Kolaboratif; Q: Adaptif; R: Harmonis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P: Kompeten; Q: Adaptif; R: Loyal",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Meningkatkan kompetensi diri dan memberi hasil kerja terbaik adalah Kompeten. Cepat menyesuaikan diri dengan perubahan dan berinovasi adalah Adaptif. Menghargai setiap orang apa pun latar belakangnya dan membangun lingkungan kerja yang kondusif adalah Harmonis.",
+    "difficulty": 3,
+    "source": "UU 20/2023 Pasal 4",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-kode_etik_asn-0010",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "kode_etik_asn",
+    "stem": "Menjelang pemilihan kepala daerah, seorang PNS bertanya kepada bagian kepegawaian tentang kegiatan yang boleh ia lakukan. Kegiatan yang tidak melanggar ketentuan netralitas adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "memberikan surat dukungan disertai fotokopi KTP kepada bakal calon perseorangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menghadiri kampanye salah satu pasangan calon dengan memakai seragam dinas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menggunakan hak pilihnya di TPS pada hari pemungutan suara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "membagikan kalender bergambar pasangan calon kepada warga di sekitar kantornya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "mengajak bawahannya menghadiri pertemuan tim pemenangan salah satu calon",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "PNS tetap memiliki hak pilih. Yang dilarang adalah memberikan dukungan kepada calon, antara lain melalui surat dukungan dengan fotokopi KTP, ikut kampanye dengan atribut PNS, mengerahkan PNS lain, atau kegiatan yang mengarah pada keberpihakan seperti ajakan dan pemberian barang.",
+    "difficulty": 2,
+    "source": "PP 94/2021 Pasal 5",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-kode_etik_asn-0011",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "kode_etik_asn",
+    "stem": "PP 94/2021 tentang Disiplin PNS membagi hukuman disiplin menjadi ringan, sedang, dan berat. Yang termasuk hukuman disiplin ringan adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pemotongan tunjangan kinerja 25 persen selama 6 bulan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pembebasan dari jabatan menjadi jabatan pelaksana selama 12 bulan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "penurunan jabatan setingkat lebih rendah selama 12 bulan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pemberhentian dengan hormat tidak atas permintaan sendiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pernyataan tidak puas secara tertulis",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hukuman ringan: teguran lisan, teguran tertulis, dan pernyataan tidak puas secara tertulis. Hukuman sedang: pemotongan tunjangan kinerja 25 persen selama 6, 9, atau 12 bulan. Hukuman berat: penurunan jabatan setingkat lebih rendah, pembebasan dari jabatan menjadi jabatan pelaksana (masing-masing 12 bulan), dan pemberhentian dengan hormat tidak atas permintaan sendiri sebagai PNS.",
+    "difficulty": 2,
+    "source": "PP 94/2021 Pasal 8",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-kode_etik_asn-0012",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "kode_etik_asn",
+    "stem": "Seorang kepala bagian setiap hari menyuruh stafnya mengurus keperluan pribadi keluarganya pada jam kerja dan mengancam akan memberi nilai kinerja buruk jika staf itu menolak. Menurut PP 94/2021, perbuatan kepala bagian itu...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dibenarkan, karena staf wajib melaksanakan setiap perintah atasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "melanggar larangan bertindak sewenang-wenang terhadap bawahan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "hanya persoalan etika pribadi yang tidak dapat dijatuhi hukuman disiplin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "termasuk pelanggaran netralitas ASN dalam pemilihan umum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "baru dianggap pelanggaran setelah staf itu mengajukan keberatan tertulis",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "PP 94/2021 melarang PNS bertindak sewenang-wenang terhadap bawahan. Perintah atasan yang wajib ditaati adalah perintah kedinasan, bukan urusan pribadi, dan ancaman nilai kinerja memperberat penyalahgunaan posisi itu. Pelanggaran tetap ada walaupun bawahan belum mengadu.",
+    "difficulty": 2,
+    "source": "PP 94/2021 Pasal 5",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-konflik_kepentingan-0005",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "konflik_kepentingan",
+    "stem": "Menurut UU 30/2014 tentang Administrasi Pemerintahan, konflik kepentingan adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "perselisihan pendapat antarpejabat dalam satu instansi tentang cara melaksanakan tugas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "sengketa kewenangan antara dua badan pemerintahan yang menangani urusan yang sama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kondisi pejabat yang memiliki kepentingan pribadi dalam penggunaan wewenang sehingga dapat memengaruhi netralitas keputusannya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "perbuatan pejabat yang keputusannya terbukti menimbulkan kerugian keuangan negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pertentangan kepentingan antara pemerintah pusat dan pemerintah daerah dalam membuat kebijakan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 30/2014 mendefinisikan konflik kepentingan sebagai kondisi pejabat pemerintahan yang memiliki kepentingan pribadi untuk menguntungkan diri sendiri dan/atau orang lain dalam penggunaan wewenang sehingga dapat memengaruhi netralitas dan kualitas keputusan atau tindakannya. Konflik kepentingan sudah ada sebagai kondisi, tanpa menunggu kerugian.",
+    "difficulty": 1,
+    "source": "UU 30/2014 Pasal 1",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-konflik_kepentingan-0006",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "konflik_kepentingan",
+    "stem": "Berikut beberapa situasi yang dihadapi seorang pejabat penilai proposal hibah. Situasi yang tidak menimbulkan konflik kepentingan adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "salah satu pengusul adalah yayasan yang dipimpin oleh adik kandungnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ia menerima honor bulanan sebagai penasihat salah satu lembaga pengusul",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "suaminya bekerja dan menerima gaji dari salah satu lembaga pengusul",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "ia menilai semua proposal dengan instrumen yang sama dan tidak berhubungan dengan pengusul mana pun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "salah satu lembaga pengusul diajukan atas rekomendasi rekan bisnisnya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 30/2014 menyebut latar konflik kepentingan antara lain kepentingan pribadi atau bisnis, hubungan dengan kerabat dan keluarga, hubungan dengan pihak yang bekerja dan digaji pihak terkait, dan hubungan dengan pihak yang memberi rekomendasi. Hanya situasi D yang bebas dari hubungan tersebut.",
+    "difficulty": 2,
+    "source": "UU 30/2014 Pasal 43",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-konflik_kepentingan-0007",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "konflik_kepentingan",
+    "stem": "Seorang staf pengadaan melapor kepada atasannya bahwa kakak kandungnya adalah direktur salah satu perusahaan peserta tender yang harus ia evaluasi. Tindakan atasan yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "meminta staf tetap mengevaluasi, tetapi memberi nilai rata-rata kepada perusahaan kakaknya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "langsung menggugurkan perusahaan kakaknya agar tidak menimbulkan kecurigaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "membiarkan staf itu tetap mengevaluasi karena ia sudah jujur melaporkan hubungannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menunda seluruh tender sampai staf itu dipindahkan ke instansi lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menugaskan pegawai lain yang tidak berkonflik untuk mengevaluasi tender itu",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pejabat yang berkonflik kepentingan dilarang menetapkan atau melakukan keputusan dan tindakan dalam urusan itu, sehingga atasan perlu mengalihkan tugasnya kepada pegawai lain. Menggugurkan peserta tanpa dasar evaluasi merugikan peserta yang tidak bersalah, sedangkan menunda seluruh tender tidak perlu.",
+    "difficulty": 2,
+    "source": "UU 30/2014 Pasal 42-43",
+    "status": "draft"
+  },
+  {
+    "id": "twk-integritas-konflik_kepentingan-0008",
+    "subtest": "TWK",
+    "group": "integritas",
+    "tag": "konflik_kepentingan",
+    "stem": "Hendro, pegawai bidang perizinan lingkungan, ditawari menjadi penasihat berbayar di sebuah pabrik yang izin lingkungannya sedang ia periksa. Pihak pabrik menjamin pekerjaan itu hanya dilakukan di luar jam kantor. Sikap yang tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menerima, karena dikerjakan di luar jam kantor sehingga tidak mengganggu tugas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menerima, asalkan honornya dilaporkan dalam SPT pajak tahunan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menerima, tetapi meminta rekan seruangan menandatangani hasil pemeriksaannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menolak tawaran itu karena menimbulkan konflik kepentingan dengan tugasnya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menerima dan menjanjikan pemeriksaan yang lebih cepat sebagai balasannya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menerima gaji dari pihak yang sedang diperiksa menimbulkan konflik kepentingan (hubungan dengan pihak yang menggaji), apa pun jam kerjanya. Melaporkan pajak atau meminjam tanda tangan rekan tidak menghilangkan konflik itu, sedangkan menjanjikan imbal balik mengarah pada suap.",
+    "difficulty": 2,
+    "source": "UU 30/2014 Pasal 42-43",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-dasar_hukum-0008",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "dasar_hukum",
+    "stem": "Menurut Pasal 30 ayat (3) UUD 1945, Tentara Nasional Indonesia yang terdiri atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara sebagai alat negara bertugas...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menjaga keamanan dan ketertiban masyarakat serta menegakkan hukum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "melindungi, mengayomi, dan melayani masyarakat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "membina kesadaran bela negara di lingkup pendidikan dan pekerjaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menyelenggarakan pemerintahan daerah dalam keadaan darurat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 30 ayat (3): TNI bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara. Menjaga keamanan dan ketertiban masyarakat, melindungi, mengayomi, melayani masyarakat, dan menegakkan hukum adalah tugas Polri menurut Pasal 30 ayat (4).",
+    "difficulty": 1,
+    "source": "UUD 1945 Pasal 30 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-dasar_hukum-0009",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "dasar_hukum",
+    "stem": "Tawuran antarkampung terjadi berulang kali dan mengganggu ketertiban warga. Menurut Pasal 30 ayat (4) UUD 1945, alat negara yang bertugas menjaga keamanan dan ketertiban masyarakat serta melindungi, mengayomi, melayani masyarakat, dan menegakkan hukum adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tentara Nasional Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Satuan Polisi Pamong Praja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Komponen Cadangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kepolisian Negara Republik Indonesia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Badan Intelijen Negara",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 30 ayat (4) UUD 1945 menyebut Kepolisian Negara Republik Indonesia sebagai alat negara yang menjaga keamanan dan ketertiban masyarakat. TNI diatur dalam ayat (3) dengan tugas pertahanan.",
+    "difficulty": 1,
+    "source": "UUD 1945 Pasal 30 ayat (4)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-dasar_hukum-0010",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "dasar_hukum",
+    "stem": "Menurut UUD 1945, Presiden menyatakan perang, membuat perdamaian, dan perjanjian dengan negara lain...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dengan persetujuan Dewan Perwakilan Rakyat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "atas usul Panglima Tentara Nasional Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "setelah mendapat pertimbangan Mahkamah Konstitusi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "dengan persetujuan Majelis Permusyawaratan Rakyat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "atas rekomendasi Menteri Pertahanan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 11 ayat (1) UUD 1945: Presiden dengan persetujuan DPR menyatakan perang, membuat perdamaian, dan perjanjian dengan negara lain. Pasal 10 menetapkan Presiden memegang kekuasaan tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara.",
+    "difficulty": 2,
+    "source": "UUD 1945 Pasal 11 ayat (1)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-dasar_hukum-0011",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "dasar_hukum",
+    "stem": "Menurut UU 3/2002 tentang Pertahanan Negara, hakikat pertahanan negara adalah segala upaya pertahanan bersifat semesta yang penyelenggaraannya didasarkan pada...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "kekuatan aliansi militer dengan negara-negara sahabat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "jumlah personel dan alat utama sistem senjata yang dimiliki TNI",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "perintah Presiden sebagai pemegang kekuasaan tertinggi angkatan perang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "kemampuan anggaran negara untuk membeli persenjataan modern",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kesadaran atas hak dan kewajiban warga negara serta keyakinan pada kekuatan sendiri",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 2 UU 3/2002: hakikat pertahanan negara adalah segala upaya pertahanan bersifat semesta yang penyelenggaraannya didasarkan pada kesadaran atas hak dan kewajiban warga negara serta keyakinan pada kekuatan sendiri. Sifat semesta berarti tidak bertumpu pada aliansi atau semata-mata pada kekuatan militer.",
+    "difficulty": 2,
+    "source": "UU 3/2002 Pasal 2",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-dasar_hukum-0012",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "dasar_hukum",
+    "stem": "Pasal 3 ayat (2) UU 3/2002 tentang Pertahanan Negara menyatakan bahwa pertahanan negara disusun dengan memperhatikan...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "kondisi geografis Indonesia sebagai negara kepulauan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "jumlah penduduk di setiap provinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kekuatan militer negara tetangga terdekat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "rencana pembangunan jangka menengah nasional",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pembagian wilayah administrasi pemerintahan daerah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 3 ayat (2) UU 3/2002: pertahanan negara disusun dengan memperhatikan kondisi geografis Indonesia sebagai negara kepulauan. Karena itu gelar kekuatan pertahanan disebar ke seluruh wilayah (ciri kewilayahan).",
+    "difficulty": 3,
+    "source": "UU 3/2002 Pasal 3 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-dasar_hukum-0013",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "dasar_hukum",
+    "stem": "Sebuah kementerian menyelenggarakan kegiatan pembinaan kesadaran bela negara bagi seluruh pegawainya. Menurut UU 23/2019, kegiatan itu termasuk pembinaan kesadaran bela negara pada lingkup...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pendidikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "masyarakat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "pekerjaan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "kemiliteran",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pemerintahan daerah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 23/2019 menyelenggarakan pembinaan kesadaran bela negara pada tiga lingkup: pendidikan, masyarakat, dan pekerjaan. Pembinaan bagi pegawai di instansi tempat mereka bekerja termasuk lingkup pekerjaan.",
+    "difficulty": 2,
+    "source": "UU 23/2019 Pasal 7",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-dasar_hukum-0014",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "dasar_hukum",
+    "stem": "Rumusan Pasal 27 ayat (3) tentang upaya pembelaan negara dan rumusan Pasal 30 tentang pertahanan dan keamanan negara yang berlaku sekarang merupakan hasil perubahan UUD 1945...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pertama tahun 1999",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kedua tahun 2000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ketiga tahun 2001",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "keempat tahun 2002",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "melalui Dekret Presiden 5 Juli 1959",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perubahan Kedua UUD 1945 (2000) menambahkan Pasal 27 ayat (3) dan mengubah Bab XII menjadi Pertahanan dan Keamanan Negara dengan Pasal 30 yang terdiri atas lima ayat. Dekret 5 Juli 1959 memberlakukan kembali UUD 1945, bukan mengubahnya.",
+    "difficulty": 3,
+    "source": "UUD 1945 Perubahan Kedua (2000)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-nilai_bela_negara-0008",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "nilai_bela_negara",
+    "stem": "Yosef, ASN kecamatan di daerah perbatasan, melaporkan patok batas negara yang bergeser kepada instansi berwenang dan mengajak warga ikut menjaga kawasan perbatasan. Nilai dasar bela negara yang paling menonjol pada tindakannya adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "cinta tanah air",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "setia pada Pancasila sebagai ideologi negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kemampuan awal bela negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "loyal kepada pimpinan instansi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "setia kepada pemerintah yang sedang berkuasa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menjaga keutuhan wilayah Indonesia, termasuk batas negara, adalah wujud cinta tanah air. Loyal kepada pimpinan dan setia kepada pemerintah yang berkuasa bukan nilai dasar bela negara menurut UU 23/2019.",
+    "difficulty": 1,
+    "source": "UU 23/2019 Pasal 7 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-nilai_bela_negara-0009",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "nilai_bela_negara",
+    "stem": "Dalam sebuah diskusi, seorang peserta berkata, \"Inti bela negara adalah setia kepada pemerintah yang sedang berkuasa.\" Koreksi yang paling tepat berdasarkan nilai dasar bela negara dalam UU 23/2019 adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pernyataan itu benar, karena kesetiaan kepada penguasa adalah nilai dasar bela negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kurang tepat; nilai dasarnya adalah setia pada Pancasila sebagai ideologi negara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kurang tepat; nilai dasarnya adalah setia kepada TNI sebagai komponen utama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pernyataan itu benar, asalkan pemerintah tersebut terpilih melalui pemilihan umum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kurang tepat; bela negara hanya menyangkut kesiapan fisik untuk berperang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kelima nilai dasar bela negara adalah cinta tanah air; sadar berbangsa dan bernegara; setia pada Pancasila sebagai ideologi negara; rela berkorban untuk bangsa dan negara; dan kemampuan awal bela negara. Kesetiaan ditujukan kepada Pancasila, bukan kepada pihak yang sedang berkuasa atau institusi tertentu.",
+    "difficulty": 2,
+    "source": "UU 23/2019 Pasal 7 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-nilai_bela_negara-0010",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "nilai_bela_negara",
+    "stem": "Sebuah instansi rutin mengadakan senam kebugaran, latihan baris-berbaris, dan simulasi evakuasi bencana bagi pegawainya agar mereka sehat, disiplin, dan tangguh. Nilai dasar bela negara yang terutama dibina melalui kegiatan itu adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "cinta tanah air",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "sadar berbangsa dan bernegara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "setia pada Pancasila sebagai ideologi negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "rela berkorban untuk bangsa dan negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kemampuan awal bela negara",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kemampuan awal bela negara mencakup kesehatan jasmani dan rohani, kedisiplinan, keuletan, dan ketangguhan. Kegiatan kebugaran, baris-berbaris, dan simulasi bencana membina kemampuan itu.",
+    "difficulty": 1,
+    "source": "UU 23/2019 Pasal 7 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-nilai_bela_negara-0011",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "nilai_bela_negara",
+    "stem": "Pernyataan yang tepat tentang bela negara bagi ASN adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ASN dikecualikan dari kewajiban bela negara karena sudah mengabdi sebagai pegawai pemerintah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bela negara bagi ASN baru berlaku apabila negara berada dalam keadaan perang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "setiap ASN wajib menjalani wajib militer selama dua tahun setelah diangkat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bekerja profesional, netral, dan menolak korupsi termasuk wujud bela negara nonfisik",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ASN baru dianggap membela negara apabila menjadi anggota Komponen Cadangan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bela negara adalah hak dan kewajiban setiap warga negara (Pasal 27 ayat (3) UUD 1945), termasuk ASN, dan dapat diwujudkan secara nonfisik melalui pengabdian sesuai profesi. Indonesia tidak menerapkan wajib militer bagi ASN, dan Komponen Cadangan bersifat sukarela.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-nilai_bela_negara-0012",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "nilai_bela_negara",
+    "stem": "Di grup percakapan kantor beredar video provokatif yang menyudutkan suku tertentu dan belum jelas kebenarannya. Sebagai wujud bela negara, sikap ASN yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "meneruskan video itu dengan catatan \"belum tentu benar\" agar rekan-rekannya berhati-hati",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "membalas dengan video tandingan yang balik menyudutkan kelompok si penyebar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "keluar dari grup tanpa berkomentar apa pun agar tidak ikut terlibat masalah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menyebarkan nomor telepon pengirim video itu agar diketahui banyak orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "tidak meneruskan, mengingatkan anggota grup, dan melapor ke kanal aduan resmi",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Melawan hoaks dan ujaran yang memecah belah adalah bela negara nonfisik untuk menjaga persatuan. Meneruskan tetap ikut menyebarkan, membalas memperuncing konflik, diam tidak menghentikan penyebaran, dan menyebarkan data pribadi melanggar hukum.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-nilai_bela_negara-0013",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "nilai_bela_negara",
+    "stem": "Seorang pegawai menolak mengikuti upacara peringatan kemerdekaan, menganggap hukum negara tidak perlu dipatuhi selama tidak ketahuan, dan tidak peduli pada hak serta kewajibannya sebagai warga negara. Nilai dasar bela negara yang paling perlu ditumbuhkan pada dirinya adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "berorientasi pelayanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kerja keras",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "loyal kepada atasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "setia kepada pemerintah yang sedang berkuasa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "sadar berbangsa dan bernegara",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sadar berbangsa dan bernegara tampak pada kesadaran akan hak dan kewajiban sebagai warga negara, ketaatan pada hukum, dan partisipasi dalam kehidupan bernegara. Opsi lain adalah nilai dasar ASN, nilai antikorupsi, atau bukan nilai dasar bela negara.",
+    "difficulty": 2,
+    "source": "UU 23/2019 Pasal 7 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-nilai_bela_negara-0014",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "nilai_bela_negara",
+    "stem": "Setelah gempa melanda daerahnya, Rina, ASN dinas pekerjaan umum, menyumbangkan sebagian gajinya dan secara sukarela ikut mendata kerusakan rumah warga pada akhir pekan tanpa honor. Nilai dasar bela negara yang paling menonjol adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "setia pada Pancasila sebagai ideologi negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kemampuan awal bela negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "rela berkorban untuk bangsa dan negara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "sadar berbangsa dan bernegara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "cinta tanah air",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menyumbangkan harta, waktu, dan tenaga untuk kepentingan masyarakat tanpa mengharap imbalan adalah wujud rela berkorban untuk bangsa dan negara.",
+    "difficulty": 2,
+    "source": "UU 23/2019 Pasal 7 ayat (3)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-sishankamrata-0007",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "sishankamrata",
+    "stem": "Sebuah negara asing melancarkan kampanye disinformasi dan serangan siber terhadap jaringan listrik nasional, bersamaan dengan masuknya kapal perangnya ke perairan Indonesia tanpa izin. Menurut UU 23/2019, ancaman tersebut paling tepat digolongkan sebagai...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ancaman militer saja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ancaman nonmiliter saja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ancaman hibrida",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "gangguan keamanan dan ketertiban masyarakat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ancaman ideologi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 23/2019 membagi ancaman menjadi militer, nonmiliter, dan hibrida. Ancaman hibrida adalah perpaduan ancaman militer (pelanggaran wilayah oleh kapal perang) dan nonmiliter (disinformasi dan serangan siber).",
+    "difficulty": 2,
+    "source": "UU 23/2019",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-sishankamrata-0008",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "sishankamrata",
+    "stem": "Sekelompok pemberontak bersenjata yang terorganisasi menyerang pos pengamanan dan menyatakan ingin memisahkan diri dari NKRI. Menurut UU 3/2002, jenis ancaman dan komponen utama yang menghadapinya adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ancaman nonmiliter; lembaga pemerintah di luar bidang pertahanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ancaman militer; Tentara Nasional Indonesia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ancaman nonmiliter; Kepolisian Negara Republik Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "ancaman militer; Komponen Cadangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ancaman hibrida; komponen pendukung",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pemberontakan bersenjata termasuk ancaman militer karena memakai kekuatan bersenjata yang terorganisasi. Dalam menghadapi ancaman militer, UU 3/2002 menempatkan TNI sebagai komponen utama yang didukung komponen cadangan dan komponen pendukung.",
+    "difficulty": 3,
+    "source": "UU 3/2002 Pasal 7 ayat (2)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-sishankamrata-0009",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "sishankamrata",
+    "stem": "Pernyataan yang tepat tentang Komponen Cadangan menurut UU 23/2019 adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Komponen Cadangan hanya beranggotakan mantan prajurit TNI yang sudah pensiun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "setiap warga negara yang berusia 18 tahun wajib menjadi anggota Komponen Cadangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Komponen Cadangan berkedudukan sebagai komponen utama dalam menghadapi ancaman militer",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Komponen Cadangan dibentuk khusus untuk menangani ancaman nonmiliter seperti bencana",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Komponen Cadangan meliputi warga negara, sumber daya alam, sumber daya buatan, dan sarana prasarana nasional",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Komponen Cadangan terdiri atas warga negara, sumber daya alam, sumber daya buatan, serta sarana dan prasarana nasional yang disiapkan untuk memperbesar dan memperkuat komponen utama melalui mobilisasi. Pendaftaran warga bersifat sukarela, dan komponen utama tetap TNI.",
+    "difficulty": 2,
+    "source": "UU 23/2019",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-sishankamrata-0010",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "sishankamrata",
+    "stem": "Pemerintah mendata rumah sakit sipil, jalan, pelabuhan, industri, dan cadangan pangan agar dapat didayagunakan bagi pertahanan bila diperlukan. Kebijakan ini paling mencerminkan ciri sistem pertahanan semesta yang disebut...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "kerakyatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kewilayahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kedaulatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "kesemestaan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "keterpaduan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ciri kesemestaan berarti seluruh sumber daya nasional didayagunakan bagi upaya pertahanan. Kerakyatan berarti pertahanan diabdikan oleh dan untuk seluruh rakyat, sedangkan kewilayahan berarti gelar kekuatan pertahanan menyebar di seluruh wilayah sesuai kondisi geografis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-sishankamrata-0011",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "sishankamrata",
+    "stem": "Perhatikan peristiwa berikut.\n(1) pesawat tempur asing berulang kali memasuki wilayah udara Indonesia tanpa izin\n(2) penyebaran paham yang ingin mengganti Pancasila melalui media sosial\n(3) operasi negara asing yang memadukan sabotase bersenjata dengan manipulasi informasi dan tekanan ekonomi\nPenggolongan ancaman yang tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "(1) militer, (2) nonmiliter, (3) hibrida",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "(1) militer, (2) militer, (3) nonmiliter",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "(1) hibrida, (2) nonmiliter, (3) militer",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "(1) nonmiliter, (2) nonmiliter, (3) hibrida",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "(1) militer, (2) hibrida, (3) hibrida",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pelanggaran wilayah udara oleh pesawat tempur asing adalah ancaman militer. Penyebaran ideologi yang bertentangan dengan Pancasila adalah ancaman nonmiliter di bidang ideologi. Perpaduan sabotase bersenjata dengan manipulasi informasi dan tekanan ekonomi adalah ancaman hibrida.",
+    "difficulty": 3,
+    "source": "UU 3/2002 Pasal 7; UU 23/2019",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bela_negara-sishankamrata-0012",
+    "subtest": "TWK",
+    "group": "bela_negara",
+    "tag": "sishankamrata",
+    "stem": "Empat warga sipil yang bukan mantan prajurit ingin mendaftar Komponen Cadangan: Ani (17 tahun), Budi (24 tahun), Citra (34 tahun), dan Dodi (40 tahun). Berdasarkan syarat usia dalam UU 23/2019, yang memenuhi syarat usia adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Budi dan Citra",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Budi saja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ani dan Budi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Budi, Citra, dan Dodi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "semuanya, karena bela negara tidak dibatasi usia",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 23/2019 mensyaratkan calon anggota Komponen Cadangan dari unsur warga negara berusia paling rendah 18 tahun dan paling tinggi 35 tahun. Ani belum 18 tahun dan Dodi sudah lewat 35 tahun. Batas usia ini hanya untuk Komponen Cadangan, bukan untuk bela negara secara umum.",
+    "difficulty": 2,
+    "source": "UU 23/2019",
+    "status": "draft"
+  }
+]

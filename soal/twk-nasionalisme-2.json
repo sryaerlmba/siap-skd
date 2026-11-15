@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0016",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Organisasi pelajar bumiputra di Negeri Belanda yang berdiri pada 1908 dengan nama Indische Vereeniging, lalu pada 1925 memakai nama berbahasa Indonesia dan dikenal lewat majalahnya, \"Indonesia Merdeka\", adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jong Islamieten Bond",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Perhimpunan Pelajar-Pelajar Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perhimpunan Indonesia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Indische Partij",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Algemeene Studieclub",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Indische Vereeniging didirikan pelajar Hindia di Belanda pada 1908 dan pada 1925 menjadi Perhimpunan Indonesia, dengan tokoh antara lain Mohammad Hatta. Organisasi ini tegas memakai nama Indonesia dan menuntut kemerdekaan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0017",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Pada 1930 Soekarno membacakan pembelaan berjudul \"Indonesia Menggugat\" di pengadilan kolonial di Bandung. Ia diadili karena aktivitasnya memimpin organisasi yang ia dirikan di Bandung pada 4 Juli 1927, yaitu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Partai Nasional Indonesia (PNI)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Partai Indonesia (Partindo)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Partai Indonesia Raya (Parindra)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Partai Sarekat Islam Indonesia (PSII)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Gerakan Rakyat Indonesia (Gerindo)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "PNI didirikan Soekarno dan kawan-kawan di Bandung pada 4 Juli 1927 (semula bernama Perserikatan Nasional Indonesia). Soekarno ditangkap akhir 1929 dan membacakan pleidoi \"Indonesia Menggugat\" di Landraad Bandung pada 1930. Partindo baru berdiri setelah PNI membubarkan diri pada 1931.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0018",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Pada 1913 Soewardi Soerjaningrat menulis risalah \"Als ik een Nederlander was\" (Seandainya Aku Seorang Belanda) yang membuatnya dibuang ke Negeri Belanda. Tulisan tersebut menyindir rencana pemerintah kolonial untuk ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mewajibkan kerja rodi untuk membangun jalan raya baru di sepanjang pesisir Jawa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "membatasi jumlah sekolah yang boleh didirikan bagi anak-anak bumiputra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menghapus pelajaran bahasa Melayu dari sekolah-sekolah pemerintah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menarik pajak tanah baru dari para petani di Pulau Jawa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "merayakan 100 tahun bebasnya Belanda dari Prancis dengan dana rakyat jajahan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pemerintah kolonial berencana merayakan seratus tahun kemerdekaan Belanda dari penjajahan Prancis dan memungut dana dari rakyat Hindia. Soewardi menyindir betapa tidak pantasnya bangsa terjajah diminta membiayai perayaan kemerdekaan penjajahnya; akibatnya Tiga Serangkai dibuang ke Belanda.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0019",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Muhammadiyah (1912) dan Nahdlatul Ulama (1926) berperan besar dalam pendidikan dan kebangkitan umat. Pasangan pendiri dan kota kelahiran kedua organisasi yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Muhammadiyah: K.H. Hasyim Asy'ari, Yogyakarta; NU: K.H. Ahmad Dahlan, Surabaya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Muhammadiyah: K.H. Ahmad Dahlan, Yogyakarta; NU: K.H. Hasyim Asy'ari, Surabaya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Muhammadiyah: K.H. Ahmad Dahlan, Surabaya; NU: K.H. Hasyim Asy'ari, Yogyakarta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Muhammadiyah: H. Samanhudi, Surakarta; NU: K.H. Ahmad Dahlan, Jombang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Muhammadiyah: K.H. Ahmad Dahlan, Yogyakarta; NU: H.O.S. Tjokroaminoto, Surabaya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Muhammadiyah didirikan K.H. Ahmad Dahlan di Yogyakarta pada 18 November 1912. Nahdlatul Ulama didirikan para ulama yang dipimpin K.H. Hasyim Asy'ari di Surabaya pada 31 Januari 1926.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0020",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Gabungan Politik Indonesia (GAPI) yang dibentuk pada 1939 menghimpun sejumlah partai politik agar suara pergerakan lebih kuat. Tuntutan utama GAPI kepada pemerintah kolonial dirumuskan dalam semboyan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "\"Indonesia Merdeka Sekarang Juga\"",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "\"Merdeka atau Mati\"",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "\"Satu Nusa, Satu Bangsa\"",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "\"Indonesia Berparlemen\"",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "\"Asia untuk Bangsa Asia\"",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "GAPI berdiri pada 1939 sebagai federasi partai politik dan menuntut dibentuknya parlemen yang dipilih rakyat, dengan semboyan \"Indonesia Berparlemen\".",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0021",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Pusat Tenaga Rakyat (Putera) yang dibentuk pada masa pendudukan Jepang tahun 1943 dipimpin oleh tokoh-tokoh yang dikenal sebagai Empat Serangkai. Tokoh berikut yang BUKAN anggota Empat Serangkai adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Soekarno",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mohammad Hatta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ki Hajar Dewantara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "K.H. Mas Mansur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sutan Sjahrir",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Empat Serangkai pimpinan Putera terdiri atas Soekarno, Mohammad Hatta, Ki Hajar Dewantara, dan K.H. Mas Mansur. Sutan Sjahrir memilih jalur gerakan bawah tanah dan tidak bekerja sama dengan Jepang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0022",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Organisasi militer bentukan Jepang tahun 1943 ini berbeda dari Heiho karena tersusun sebagai pasukan tersendiri yang komandan batalionnya (daidanco) orang Indonesia. Banyak alumninya, seperti Soedirman, kemudian menjadi pimpinan tentara Republik. Organisasi tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembela Tanah Air (PETA)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Seinendan (Barisan Pemuda)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Keibodan (Barisan Pembantu Polisi)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Barisan Pelopor Jawa Hokokai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Laskar Hizbullah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "PETA dibentuk pada Oktober 1943 sebagai tentara sukarela dengan perwira bangsa Indonesia hingga tingkat batalion. Heiho hanya pembantu prajurit di dalam angkatan perang Jepang. Soedirman adalah daidanco PETA sebelum menjadi Panglima Besar.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0023",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Setiap 22 Desember bangsa Indonesia memperingati Hari Ibu. Tanggal tersebut merujuk pada pembukaan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kongres Pemuda II di Batavia tahun 1928",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kongres Pemuda I di Batavia tahun 1926",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kongres Perempuan Indonesia I di Yogyakarta tahun 1928",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pendirian Poetri Mardika di Batavia tahun 1912",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pendirian Aisyiyah di Yogyakarta tahun 1917",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kongres Perempuan Indonesia I dibuka di Yogyakarta pada 22 Desember 1928, hampir dua bulan setelah Sumpah Pemuda. Tanggal pembukaannya kemudian ditetapkan sebagai Hari Ibu.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0024",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Politik Etis yang dijalankan pemerintah kolonial sejak awal abad ke-20 memuat tiga program: irigasi, emigrasi, dan edukasi. Program yang dampaknya paling besar bagi lahirnya pergerakan nasional adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "irigasi, karena hasil panen naik sehingga rakyat mampu membiayai organisasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "emigrasi, karena perpindahan penduduk mempertemukan suku-suku di luar Jawa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "irigasi dan emigrasi, karena keduanya memperbaiki ekonomi petani bumiputra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "edukasi, karena melahirkan golongan terpelajar yang menggerakkan organisasi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "emigrasi, karena para pekerja kontrak di perkebunan membentuk serikat buruh",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Program edukasi melahirkan golongan terpelajar bumiputra, seperti pelajar STOVIA, yang kemudian mendirikan dan memimpin organisasi pergerakan modern.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0025",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Perlawanan terhadap penjajah sebelum 1908 umumnya dapat dipatahkan, sedangkan perjuangan sesudah 1908 mampu menumbuhkan kesadaran kebangsaan. Ciri perjuangan sesudah 1908 yang membedakannya adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mengandalkan kekuatan senjata dan tokoh karismatik setempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "memakai organisasi modern dengan tujuan yang bersifat nasional",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "dipimpin raja dan bangsawan untuk mempertahankan wilayah kerajaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bersifat kedaerahan sehingga mudah dipecah lewat politik adu domba",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menolak semua bentuk pendidikan Barat karena dianggap alat penjajah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sejak Budi Utomo, perjuangan dijalankan lewat organisasi modern yang dipimpin kaum terpelajar, bertujuan nasional, dan tidak bergantung pada satu tokoh. Pilihan lain adalah ciri perlawanan sebelum 1908 atau tidak sesuai fakta.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0026",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Anggota Perhimpunan Indonesia belajar di Negeri Belanda, tetapi memakai ilmu dan jaringannya untuk memperjuangkan tanah air. Seorang ASN yang sedang tugas belajar di luar negeri dengan biaya negara ditawari pekerjaan tetap bergaji tinggi di sana sebelum studinya selesai. Sikap yang paling mencerminkan teladan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menerima tawaran itu karena bekerja di luar negeri juga mengharumkan nama bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menerima tawaran itu dan berjanji mengganti seluruh biaya studi kepada negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menunda keputusan sampai mendapat tawaran lain yang lebih menguntungkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menyelesaikan studi lalu kembali mengabdi dan menerapkan ilmunya di instansi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menolak tawaran itu tetapi memperpanjang masa studi agar lebih lama di sana",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teladan Perhimpunan Indonesia adalah memakai ilmu yang diperoleh di luar negeri untuk kepentingan bangsa. ASN tugas belajar memenuhi kewajibannya dengan menuntaskan studi lalu kembali mengabdi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0027",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Ki Hajar Dewantara merumuskan semboyan kepemimpinan \"ing ngarsa sung tuladha\". Seorang kepala seksi baru ingin stafnya lebih disiplin menghadiri apel pagi. Langkah yang paling sesuai dengan semboyan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "selalu hadir lebih awal dan mengikuti apel sebagai contoh bagi staf",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "memasang mesin presensi baru dan mengumumkan sanksi bagi yang terlambat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "meminta staf senior mengawasi dan mencatat rekan yang terlambat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "memberi hadiah setiap bulan kepada staf yang tidak pernah terlambat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menegur staf yang terlambat di depan peserta apel agar mereka jera",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "\"Ing ngarsa sung tuladha\" berarti yang di depan memberi teladan. Pemimpin yang ingin stafnya disiplin harus lebih dulu menunjukkan disiplin itu.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0028",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "GAPI menghimpun partai-partai yang berbeda haluan agar tuntutan kepada pemerintah kolonial lebih kuat. Di sebuah kabupaten, dinas kesehatan, dinas sosial, dan dinas pertanian sama-sama punya program penurunan stunting, tetapi sasarannya tumpang tindih. Langkah yang paling sejalan dengan semangat GAPI adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "tiap dinas mempercepat programnya sendiri agar capaiannya paling tinggi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "program diserahkan seluruhnya kepada satu dinas yang anggarannya terbesar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "membentuk forum koordinasi dengan sasaran dan data bersama tanpa menghapus tugas tiap dinas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "tiap dinas membagi wilayah kerja secara terpisah tanpa perlu berbagi data",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menunda seluruh program sampai bupati menerbitkan peraturan baru tentang pembagian tugas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Semangat GAPI adalah bersatu demi tujuan bersama tanpa meleburkan identitas tiap anggota. Forum koordinasi dengan data dan sasaran bersama menyatukan langkah tanpa menghapus tugas pokok tiap dinas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0029",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Melalui tulisan \"Als ik een Nederlander was\", Soewardi Soerjaningrat mengkritik ketidakadilan dengan argumen yang tajam, bukan dengan kekerasan. Seorang ASN menilai salah satu syarat layanan di kantornya terlalu memberatkan warga miskin. Sikap yang paling sejalan dengan teladan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mengunggah keluhan secara anonim di media sosial agar cepat viral",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menyusun kajian tertulis berbasis data dan menyampaikannya kepada pimpinan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "diam saja karena syarat layanan itu sudah ditetapkan oleh pimpinan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "membebaskan warga miskin dari syarat itu atas kebijakan pribadinya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "mengajak warga yang dirugikan berunjuk rasa di depan kantornya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kritik yang bertanggung jawab disampaikan dengan argumen dan data melalui saluran yang sah. ASN tidak boleh diam terhadap ketidakadilan, tetapi juga tidak boleh melanggar aturan atau memprovokasi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-sejarah_pergerakan-0030",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "sejarah_pergerakan",
+    "stem": "Kongres Perempuan Indonesia I tahun 1928 menunjukkan bahwa kaum perempuan ikut memperjuangkan kemajuan bangsa. Dalam rapat penentuan peserta pelatihan kepemimpinan, seorang pejabat mengusulkan mencoret pegawai perempuan yang nilai kinerjanya tertinggi dengan alasan perempuan akan repot mengurus keluarga. Sikap Anda sebagai anggota tim adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menyetujui usul itu karena pejabat tersebut lebih senior dan berpengalaman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menanyakan langsung kepada pegawai tersebut apakah keluarganya mengizinkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "mengusulkan pegawai itu ditunda ke angkatan berikutnya agar tidak ada perdebatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan kursi itu kepada pegawai laki-laki yang nilainya berada di bawahnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menegaskan bahwa seleksi didasarkan pada kinerja, bukan jenis kelamin",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sejak masa pergerakan, perempuan diakui sebagai bagian dari perjuangan bangsa. Seleksi ASN harus berdasarkan sistem merit, yaitu kualifikasi, kompetensi, dan kinerja, tanpa diskriminasi jenis kelamin.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0016",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Setelah Jepang menyerah kepada Sekutu, golongan tua ingin proklamasi dibicarakan dulu dalam rapat PPKI, sedangkan golongan muda menolak. Alasan penolakan golongan muda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "PPKI belum memiliki ketua dan wakil ketua yang sah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "anggota PPKI hanya berasal dari Pulau Jawa dan Sumatra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "PPKI bentukan Jepang sehingga kemerdekaan akan terkesan hadiah Jepang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "rapat PPKI baru dijadwalkan berlangsung pada akhir September 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekutu telah membubarkan PPKI sehari setelah Jepang menyerah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Golongan muda menilai PPKI sebagai badan bentukan Jepang. Bila proklamasi lewat PPKI, kemerdekaan akan dipandang sebagai pemberian Jepang, bukan hasil perjuangan bangsa sendiri.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0017",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Naskah proklamasi tulisan tangan Soekarno mengalami beberapa perubahan saat diketik oleh Sayuti Melik. Perubahan berikut yang benar terjadi adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "\"tempo\" diubah menjadi \"tempoh\"",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "\"Wakil-wakil bangsa Indonesia\" diubah menjadi \"Atas nama bangsa Indonesia\"",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "\"Kami bangsa Indonesia\" diubah menjadi \"Kami rakyat Indonesia\"",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "\"dalam tempo jang sesingkat-singkatnja\" diubah menjadi \"dengan segera\"",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "\"kemerdekaan Indonesia\" diubah menjadi \"kedaulatan Indonesia\"",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada naskah ketikan, \"tempoh\" menjadi \"tempo\", \"Wakil-wakil bangsa Indonesia\" menjadi \"Atas nama bangsa Indonesia\" dengan nama Soekarno-Hatta, dan penulisan tanggal diubah menjadi \"Djakarta, hari 17 boelan 8 tahoen 05\".",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0018",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Naskah proklamasi ketikan ditutup dengan keterangan \"Djakarta, hari 17 boelan 8 tahoen 05\". Angka 05 pada keterangan tersebut menunjuk ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "tahun 2605 menurut kalender Jepang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "tahun 1905 sebagai awal kebangkitan bangsa-bangsa Asia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "tahun 1945 yang ditulis menurut singkatan kalender Hijriah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hari ke-5 bulan Ramadan menurut kalender Hijriah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "nomor urut naskah kelima yang dirumuskan malam itu",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada masa pendudukan, penanggalan resmi memakai tahun kalender Jepang. Tahun 1945 Masehi sama dengan tahun 2605 kalender Jepang, sehingga ditulis '05.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0019",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Setelah dibacakan pada 17 Agustus 1945, berita proklamasi disiarkan ke berbagai daerah dan ke luar negeri antara lain oleh para pegawai bumiputra di kantor berita ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Antara milik Republik di Yogyakarta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Aneta milik Belanda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Reuters perwakilan Inggris di Batavia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Radio Republik Indonesia di Jakarta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Domei milik pemerintah Jepang",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks proklamasi dibawa ke kantor berita Domei, dan pegawai bumiputra di sana menyiarkannya meskipun kemudian dilarang Jepang. RRI baru berdiri pada 11 September 1945.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0020",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Pada 19 Agustus 1945 PPKI membagi wilayah Indonesia menjadi delapan provinsi, lalu ditunjuk gubernur untuk tiap provinsi. Gubernur pertama Provinsi Sulawesi adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Teuku Muhammad Hasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Johannes Latuharhary",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "I Gusti Ketut Pudja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "G.S.S.J. Ratulangi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pangeran Mohammad Noor",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gubernur pertama: Sumatra Teuku Muhammad Hasan, Maluku J. Latuharhary, Sunda Kecil I Gusti Ketut Pudja, Sulawesi G.S.S.J. (Sam) Ratulangi, dan Kalimantan Pangeran Mohammad Noor.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0021",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Komite Nasional Indonesia Pusat (KNIP) yang dibentuk berdasarkan keputusan PPKI semula hanya membantu presiden. KNIP kemudian diserahi kekuasaan legislatif dan ikut menetapkan garis-garis besar haluan negara sebelum MPR dan DPR terbentuk berdasarkan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Maklumat Pemerintah 14 November 1945 tentang perubahan sistem kabinet",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Maklumat Wakil Presiden Nomor X tanggal 16 Oktober 1945",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Maklumat Pemerintah 3 November 1945 tentang pembentukan partai politik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "keputusan sidang PPKI tanggal 22 Agustus 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dekret Presiden tanggal 5 Juli 1959",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Maklumat Wakil Presiden Nomor X tanggal 16 Oktober 1945 memberi KNIP kekuasaan legislatif dan wewenang ikut menetapkan GBHN, sedangkan tugas sehari-hari dijalankan Badan Pekerja KNIP.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0022",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Agresi Militer Belanda I yang dimulai 21 Juli 1947 mendapat reaksi dunia setelah India dan Australia membawa masalah ini ke Perserikatan Bangsa-Bangsa. Tindak lanjut Dewan Keamanan PBB adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menyerukan gencatan senjata dan membentuk Komisi Tiga Negara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengirim pasukan perdamaian PBB untuk mengusir tentara Belanda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "membentuk UNCI untuk memimpin Konferensi Meja Bundar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "mengakui kedaulatan penuh RI atas seluruh bekas Hindia Belanda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menjatuhkan sanksi ekonomi kepada Belanda hingga perang berakhir",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dewan Keamanan PBB menyerukan penghentian tembak-menembak dan membentuk Komisi Tiga Negara (Australia, Belgia, Amerika Serikat) yang kemudian menengahi Perundingan Renville. UNCI baru dibentuk pada 1949.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0023",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Serangan Umum 1 Maret 1949 berhasil menguasai Yogyakarta selama sekitar enam jam. Tujuan utama serangan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "merebut kembali Yogyakarta secara permanen sebagai ibu kota RI",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "membebaskan Soekarno dan Hatta dari tahanan Belanda di Yogyakarta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "membuktikan kepada dunia bahwa RI dan TNI masih ada",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "memaksa Belanda segera menandatangani Perjanjian Renville",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menyambut kedatangan delegasi UNCI ke Yogyakarta",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Belanda menyebarkan propaganda bahwa RI dan TNI sudah tidak ada setelah Agresi Militer II. Serangan Umum 1 Maret membantah propaganda itu dan memperkuat posisi diplomasi RI di forum PBB. Saat itu Soekarno dan Hatta diasingkan di luar Jawa.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0024",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Pada 10 November 1945 pecah pertempuran besar di Surabaya setelah para pejuang menolak ultimatum pasukan Inggris untuk menyerahkan senjata. Ultimatum itu dipicu oleh peristiwa ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dilancarkannya Agresi Militer Belanda I ke Jawa Timur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ditangkapnya Bung Tomo oleh pasukan Inggris di studio radio",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ditolaknya hasil Perundingan Linggarjati oleh pemerintah RI",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "tewasnya Brigjen A.W.S. Mallaby dalam baku tembak di Surabaya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "perintah Jenderal Soedirman menyerbu markas Inggris di Jakarta",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Brigjen Mallaby tewas pada 30 Oktober 1945. Inggris lalu mengeluarkan ultimatum agar pejuang menyerahkan senjata, yang ditolak sehingga pecah pertempuran 10 November, kini diperingati sebagai Hari Pahlawan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0025",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Pada 24 Maret 1946, para pejuang dan warga membakar sebagian Kota Bandung sebelum meninggalkannya, peristiwa yang dikenal sebagai Bandung Lautan Api. Alasan tindakan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menghapus jejak gudang senjata Jepang yang akan diperiksa Sekutu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "agar kota tidak dapat dimanfaatkan Sekutu dan NICA sebagai markas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "membalas pembakaran desa-desa oleh pasukan Belanda di Jawa Barat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "memenuhi isi Perjanjian Linggarjati tentang pengosongan kota",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menandai dimulainya hijrah Divisi Siliwangi ke Jawa Tengah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sekutu mengultimatum pasukan RI agar meninggalkan Kota Bandung. Daripada kota dipakai musuh sebagai markas, pejuang dan warga membakarnya sambil mundur ke selatan. Linggarjati baru dirundingkan November 1946.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0026",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Salah satu akibat Perjanjian Renville bagi Republik adalah TNI harus keluar dari kantong-kantong gerilya di wilayah yang dikuasai Belanda. Akibatnya, pasukan Divisi Siliwangi ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dibubarkan dan anggotanya disalurkan ke kepolisian",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "dilebur ke dalam tentara KNIL di Jawa Barat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bergerak ke Sumatra untuk memperkuat pemerintahan darurat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menyerahkan seluruh senjatanya kepada Komisi Tiga Negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hijrah dari Jawa Barat ke wilayah RI di Jawa Tengah",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Renville menetapkan garis demarkasi (Garis Van Mook), sehingga pasukan TNI di kantong gerilya harus pindah ke wilayah RI. Divisi Siliwangi hijrah dari Jawa Barat ke Jawa Tengah pada awal 1948.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0027",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Perundingan Roem-Roijen ditengahi UNCI dan menghasilkan pernyataan bersama kedua pihak. Salah satu kesediaan pihak Belanda dalam perundingan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mengembalikan pemerintah Republik ke Yogyakarta",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengakui kedaulatan RI atas Irian Barat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menyerahkan kedaulatan paling lambat 1 Januari 1949",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menarik semua pasukannya dari Indonesia dalam sebulan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "membubarkan seluruh negara bagian bentukannya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam Roem-Roijen, Belanda bersedia mengembalikan pemerintah RI ke Yogyakarta dan tidak membentuk negara bagian baru, sedangkan RI menghentikan gerilya dan ikut KMB. Tenggat 1 Januari 1949 berasal dari Linggarjati.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0028",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Dalam sebuah kajian di musala kantor, seorang peserta berpendapat bahwa cinta tanah air tidak ada kaitannya dengan agama sehingga tidak perlu diajarkan. Fakta sejarah yang paling tepat untuk menanggapi pendapat itu secara santun adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sumpah Pemuda 1928 diikrarkan oleh perwakilan organisasi pemuda kedaerahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Muhammadiyah mendirikan sekolah-sekolah modern sejak awal abad ke-20",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "BPUPKI membahas dasar negara pada akhir Mei hingga awal Juni 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Resolusi Jihad NU 22 Oktober 1945 menyerukan kewajiban membela tanah air",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kongres Perempuan Indonesia I digelar di Yogyakarta pada 1928",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Resolusi Jihad yang diserukan K.H. Hasyim Asy'ari dan ulama NU pada 22 Oktober 1945 menyatakan membela tanah air dari penjajah sebagai kewajiban agama, dan menggerakkan rakyat menjelang pertempuran Surabaya. Tanggal itu kini diperingati sebagai Hari Santri.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0029",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Proklamasi kemerdekaan dibacakan secara sederhana di halaman rumah di Jalan Pegangsaan Timur 56, tetapi maknanya sangat besar. Panitia HUT RI di kantor Anda mengusulkan pesta dengan bintang tamu terkenal yang dibiayai iuran wajib cukup besar dari setiap pegawai. Tanggapan yang paling tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mendukung usul itu karena kemeriahan menunjukkan besarnya rasa cinta tanah air",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menolak ikut seluruh rangkaian peringatan karena tidak setuju dengan iurannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "mengusulkan upacara yang khidmat dan kegiatan sederhana sesuai kemampuan bersama",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menyarankan biaya pesta diambil dari sisa anggaran kegiatan kantor lainnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "membayar iuran itu tetapi tidak menghadiri upacara bendera pada pagi harinya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Makna peringatan kemerdekaan terletak pada kekhidmatan dan semangat mengisi kemerdekaan, bukan kemewahan. Usul yang tepat tetap ikut memperingati tanpa membebani pegawai dan tanpa menyalahgunakan anggaran.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-proklamasi_kemerdekaan-0030",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "proklamasi_kemerdekaan",
+    "stem": "Saat Agresi Militer II, Panglima Besar Soedirman tetap memimpin perang gerilya walaupun sedang sakit dan harus ditandu. Seorang ASN ditempatkan di puskesmas pulau terpencil yang peralatannya terbatas. Sikap yang paling mencerminkan teladan Soedirman adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "meminta dipindahkan sebelum peralatan puskesmas dilengkapi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "melayani warga sebaik mungkin sambil mengusulkan kebutuhan alat lewat jalur resmi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "hanya melayani pasien ringan dan merujuk semua pasien lain ke rumah sakit kota",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bekerja seadanya karena kekurangan alat bukan tanggung jawab dirinya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menunggu instruksi tertulis dari dinas sebelum memberikan pelayanan apa pun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teladan Soedirman adalah tetap menjalankan tugas dalam keadaan sulit. ASN tetap melayani dengan sumber daya yang ada sambil memperjuangkan perbaikan melalui jalur resmi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0011",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "UUD 1945 Pasal 35 sampai 36B menetapkan bendera, bahasa, lambang negara, dan lagu kebangsaan. Pasal yang mengamanatkan agar ketentuan lebih lanjut tentang keempat hal itu diatur dengan undang-undang adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasal 36",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasal 36A",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal 36C",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasal 37",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal 32",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 36C berbunyi bahwa ketentuan lebih lanjut mengenai Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan diatur dengan undang-undang. Amanat ini dilaksanakan dengan UU 24/2009.",
+    "difficulty": 2,
+    "source": "UUD 1945 Pasal 36C; UU 24/2009",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0012",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Pasal 35 tentang bendera dan Pasal 36 tentang bahasa sudah ada dalam naskah asli UUD 1945. Adapun ketentuan tentang lambang negara dan lagu kebangsaan (Pasal 36A dan 36B) baru dimasukkan melalui ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Perubahan Kedua UUD 1945 tahun 2000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Perubahan Pertama UUD 1945 tahun 1999",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perubahan Ketiga UUD 1945 tahun 2001",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Perubahan Keempat UUD 1945 tahun 2002",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dekret Presiden 5 Juli 1959",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 36A, 36B, dan 36C ditambahkan pada Perubahan Kedua UUD 1945 yang disahkan MPR pada 18 Agustus 2000.",
+    "difficulty": 3,
+    "source": "UUD 1945 Perubahan Kedua (2000)",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0013",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "UU 24/2009 menetapkan Bendera Negara berbentuk empat persegi panjang dengan lebar dua pertiga dari panjang. Bagian umum kantor akan memesan bendera baru untuk tiang di halaman. Ukuran (lebar x panjang) yang memenuhi ketentuan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "90 cm x 150 cm",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "100 cm x 200 cm",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "150 cm x 200 cm",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "80 cm x 100 cm",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "120 cm x 180 cm",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lebar harus 2/3 panjang: 120/180 = 2/3. Pilihan lain berbanding 3/5, 1/2, 3/4, dan 4/5. Ukuran 120 x 180 cm juga ukuran yang ditetapkan untuk lapangan umum.",
+    "difficulty": 2,
+    "source": "UU 24/2009 Pasal 4",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0014",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Seorang menteri akan menyampaikan pidato resmi dalam sidang sebuah organisasi internasional di luar negeri. Stafnya menyarankan pidato disampaikan langsung dalam bahasa Inggris agar terkesan modern. Menurut UU 24/2009, yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "memakai bahasa Inggris karena forumnya berada di luar negeri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "memakai bahasa tuan rumah sebagai bentuk penghormatan kepada negara itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "memakai bahasa Inggris dengan sisipan salam dalam bahasa Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "memakai bahasa Indonesia, dengan juru bahasa bagi hadirin",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menyerahkan pilihan bahasa sepenuhnya kepada panitia penyelenggara",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 24/2009 mengatur bahwa bahasa Indonesia digunakan dalam pidato resmi Presiden, Wakil Presiden, dan pejabat negara lain, baik di dalam maupun di luar negeri. Kehadiran juru bahasa membuat pesan tetap dipahami peserta forum.",
+    "difficulty": 3,
+    "source": "UU 24/2009 Pasal 28",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0015",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Pada acara pembukaan seminar sebelumnya, beberapa peserta tetap duduk sambil membalas pesan di ponsel saat lagu \"Indonesia Raya\" diperdengarkan. Langkah panitia yang paling tepat untuk acara kali ini adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "meminta pembawa acara mengajak hadirin berdiri tegak dan bersikap hormat sebelum lagu diputar",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menghentikan lagu di tengah jalan bila ada peserta yang masih duduk",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "membiarkannya karena sikap saat lagu diputar adalah urusan pribadi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "mencatat nama peserta yang duduk untuk dilaporkan kepada atasannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "meniadakan lagu kebangsaan agar acara tidak terganggu sikap peserta",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 24/2009 mewajibkan setiap orang yang hadir saat lagu kebangsaan diperdengarkan atau dinyanyikan untuk berdiri tegak dengan sikap hormat. Panitia mencegah pelanggaran dengan mengingatkan hadirin sebelum lagu dimulai.",
+    "difficulty": 1,
+    "source": "UU 24/2009",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0016",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Sebuah dinas pendidikan berencana menghapus pelajaran bahasa daerah dari muatan lokal agar siswa fokus pada bahasa Indonesia dan bahasa Inggris. Ditinjau dari UUD 1945 dan identitas nasional, rencana itu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "tepat, karena bahasa Indonesia satu-satunya bahasa yang disebut dalam UUD 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kurang tepat, karena negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "tepat, karena bahasa daerah berpotensi melemahkan persatuan bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "kurang tepat, karena bahasa daerah sederajat dengan bahasa negara dalam urusan resmi kenegaraan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "tepat, karena penguasaan bahasa asing lebih penting di era globalisasi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 32 ayat (2) UUD 1945 menyatakan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. Bahasa Indonesia tetap bahasa negara untuk urusan resmi, tetapi bahasa daerah bukan ancaman bagi persatuan.",
+    "difficulty": 2,
+    "source": "UUD 1945 Pasal 32 ayat (2) dan Pasal 36",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0017",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Seorang pegawai selalu meremehkan hasil karya rekan dan produk dalam negeri, lalu menganggap apa pun yang berasal dari luar negeri pasti lebih baik tanpa menilai mutunya. Sikap tersebut disebut ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "chauvinisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "etnosentrisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "primordialisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "kosmopolitanisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "xenosentrisme",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Xenosentrisme adalah sikap mengagungkan budaya atau produk asing dan merendahkan milik bangsa sendiri. Chauvinisme justru menganggap bangsa sendiri paling unggul, etnosentrisme mengukur segala hal dengan budaya suku sendiri, dan primordialisme adalah ikatan berlebihan pada asal-usul.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0018",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Arus globalisasi membuat budaya, gaya hidup, dan produk asing mudah masuk melalui media digital. Sikap yang paling tepat untuk menjaga identitas nasional adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menutup diri dari semua budaya asing agar budaya bangsa tetap murni",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengikuti tren budaya asing apa pun agar tidak tertinggal zaman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menganggap budaya daerah sudah usang dan tidak perlu dipelajari lagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menyaring budaya asing dengan nilai Pancasila dan mengambil sisi positifnya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "membatasi pergaulan hanya dengan orang yang berasal dari suku sendiri",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Identitas nasional dijaga dengan sikap selektif: budaya asing yang sesuai dengan Pancasila diambil manfaatnya, sedangkan yang bertentangan ditolak. Menutup diri sama kelirunya dengan menerima semuanya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0019",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Bagian umum akan menata ulang dinding ruang rapat yang dipasangi Lambang Negara Garuda Pancasila serta foto resmi Presiden dan Wakil Presiden. Penataan yang sesuai dengan UU 24/2009 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "foto Presiden di tengah paling tinggi, diapit lambang dan foto Wakil Presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "lambang sejajar dengan kedua foto agar terlihat rapi dan seimbang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "lambang lebih tinggi; kedua foto sejajar di bawahnya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "foto Presiden lebih tinggi daripada foto Wakil Presiden, lambang di bawahnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kedua foto lebih tinggi daripada lambang karena Presiden kepala negara",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 24/2009 mengatur bahwa bila Lambang Negara dipasang bersama gambar resmi Presiden dan/atau Wakil Presiden, kedua gambar itu ditempatkan sejajar dan lebih rendah daripada Lambang Negara.",
+    "difficulty": 2,
+    "source": "UU 24/2009",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-identitas_nasional-0020",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "identitas_nasional",
+    "stem": "Seorang kepala bidang di instansi pemerintah mewajibkan semua rapat internal dan nota dinas memakai bahasa Inggris agar unitnya terkesan berkelas internasional, padahal tidak ada mitra asing yang terlibat. Menurut UU 24/2009, kebijakan itu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "tepat, karena kemampuan bahasa Inggris meningkatkan daya saing seluruh pegawai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "tepat, asalkan seluruh pegawai di unit itu sudah mahir berbahasa Inggris",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kurang tepat, karena rapat internal sebaiknya memakai bahasa daerah setempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "tepat, karena setiap unit kerja berhak menentukan bahasa kerjanya sendiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kurang tepat, karena komunikasi resmi di instansi pemerintah wajib berbahasa Indonesia",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 24/2009 mewajibkan bahasa Indonesia dalam dokumen resmi negara dan dalam komunikasi resmi di lingkungan kerja pemerintah. Kemampuan bahasa asing tetap berguna, tetapi tidak menggantikan bahasa negara.",
+    "difficulty": 1,
+    "source": "UU 24/2009",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0011",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Wawasan nusantara memiliki tiga unsur dasar, yaitu wadah, isi, dan tata laku. Unsur isi berkenaan dengan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "wilayah nusantara beserta batas dan kekayaan alam di dalamnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "aspirasi bangsa serta cita-cita dan tujuan nasional",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "sikap batiniah dan perilaku lahiriah bangsa Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "susunan organisasi negara dan lembaga-lembaga pemerintahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kekuatan pertahanan untuk menjaga keutuhan wilayah negara",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Wadah adalah wilayah nusantara dengan batas, kekayaan, dan organisasi negaranya; isi adalah aspirasi bangsa serta cita-cita dan tujuan nasional; tata laku adalah sikap batiniah dan perilaku lahiriah bangsa.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0012",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Beberapa kabupaten bertetangga telah menandatangani perjanjian pembagian biaya pengelolaan tempat pemrosesan sampah bersama. Ketika biaya operasional naik, ada pihak yang mengusulkan agar salah satu kabupaten mundur karena merasa tidak lagi diuntungkan, tetapi bupatinya memutuskan tetap menjalankan isi perjanjian. Keputusan itu paling mencerminkan asas wawasan nusantara, yaitu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "kepentingan yang sama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "keadilan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "solidaritas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "kerja sama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kesetiaan terhadap kesepakatan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Asas wawasan nusantara meliputi kepentingan yang sama, keadilan, kejujuran, solidaritas, kerja sama, dan kesetiaan terhadap kesepakatan. Tetap menaati perjanjian meskipun keadaan berubah adalah wujud kesetiaan terhadap kesepakatan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0013",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Wawasan nusantara memiliki tujuan ke dalam dan tujuan ke luar. Tujuan ke luar wawasan nusantara adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ikut mewujudkan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menjamin terwujudnya kesatuan segenap aspek kehidupan nasional, baik aspek alamiah maupun aspek sosial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "memperluas pengaruh Indonesia sebagai kekuatan militer terbesar di kawasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menjamin setiap daerah memperoleh hasil pembangunan yang sama besar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menjadikan budaya nasional sebagai acuan budaya negara-negara tetangga",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tujuan ke dalam adalah mewujudkan kesatuan segenap aspek kehidupan nasional, alamiah maupun sosial. Tujuan ke luar adalah ikut mewujudkan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial, sejalan dengan alinea keempat Pembukaan UUD 1945.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0014",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Sebuah peraturan daerah dinyatakan tidak berlaku melalui uji materi di Mahkamah Agung karena bertentangan dengan undang-undang. Prinsip yang ditegakkan lewat putusan itu terutama mencerminkan perwujudan kepulauan nusantara sebagai satu kesatuan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ekonomi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "sosial budaya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "politik",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pertahanan dan keamanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "geografi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perwujudan kepulauan nusantara sebagai satu kesatuan politik mencakup satu kesatuan hukum, yaitu hanya ada satu hukum nasional yang mengabdi pada kepentingan nasional. Peraturan daerah tidak boleh bertentangan dengan peraturan yang lebih tinggi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0015",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Ketahanan nasional adalah kondisi dinamis bangsa yang berisi keuletan dan ketangguhan untuk mengembangkan kekuatan nasional dalam menghadapi ATHG. Kepanjangan ATHG adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "aturan, tekanan, hukuman, dan gugatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ancaman, tuntutan, hasutan, dan godaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "agresi, teror, huru-hara, dan gerilya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "ancaman, tantangan, hambatan, dan gangguan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ancaman, tekanan, hambatan, dan gejolak",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "ATHG adalah ancaman, tantangan, hambatan, dan gangguan, baik dari dalam maupun luar negeri, yang langsung maupun tidak langsung membahayakan integritas, identitas, dan kelangsungan hidup bangsa.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0016",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Indonesia diperkirakan menikmati bonus demografi, yaitu ketika jumlah penduduk usia produktif jauh lebih besar daripada usia nonproduktif. Dalam konsep astagatra ketahanan nasional, kondisi ini paling langsung berkaitan dengan gatra ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ekonomi, yang termasuk trigatra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kependudukan, yang termasuk trigatra",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "sosial budaya, yang termasuk trigatra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "geografi, yang termasuk pancagatra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ideologi, yang termasuk pancagatra",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Astagatra terdiri atas trigatra (aspek alamiah: geografi, kekayaan alam, kependudukan) dan pancagatra (aspek sosial: ideologi, politik, ekonomi, sosial budaya, pertahanan dan keamanan). Bonus demografi adalah kondisi kependudukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0017",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Pemerintah daerah menggelar program pembinaan nilai-nilai Pancasila bagi pelajar dan pemuda untuk menangkal paham yang ingin mengganti dasar negara. Program ini terutama memperkuat ketahanan nasional pada gatra ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "politik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "sosial budaya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kependudukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pertahanan dan keamanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ideologi",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ketahanan pada gatra ideologi adalah keteguhan bangsa memegang Pancasila sebagai dasar negara dan pandangan hidup. Program yang menangkal paham pengganti dasar negara langsung memperkuat gatra ini.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0018",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Deklarasi yang diumumkan Perdana Menteri Djuanda Kartawidjaja pada 13 Desember 1957 kini diperingati setiap tahun sebagai ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hari Nusantara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hari Maritim Nasional",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hari Bela Negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hari Sumpah Pemuda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hari Nelayan Nasional",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tanggal 13 Desember, hari diumumkannya Deklarasi Djuanda yang menjadikan perairan antarpulau bagian wilayah Indonesia, diperingati sebagai Hari Nusantara. Hari Bela Negara jatuh pada 19 Desember.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0019",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Dalam festival budaya di sebuah kota, sanggar yang anggotanya kebanyakan pendatang dari provinsi lain menampilkan tarian khas daerah setempat. Sebagian penonton mencibir karena menurut mereka tarian itu hanya pantas dibawakan putra daerah. Menurut wawasan nusantara, sikap yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mendukung cibiran itu agar keaslian budaya daerah tetap terjaga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "meminta sanggar hanya menampilkan tarian dari daerah asal anggotanya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menyerahkan penilaian sepenuhnya kepada para tokoh adat setempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menghargai sanggar itu karena budaya daerah adalah kekayaan seluruh bangsa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "melarang pendatang mengikuti festival budaya pada tahun berikutnya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam perwujudan kepulauan nusantara sebagai satu kesatuan sosial budaya, budaya daerah adalah kekayaan bersama seluruh bangsa. Mempelajari dan menampilkan budaya daerah lain dengan hormat justru memperkuat persatuan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-nasionalisme-wawasan_nusantara-0020",
+    "subtest": "TWK",
+    "group": "nasionalisme",
+    "tag": "wawasan_nusantara",
+    "stem": "Warga sebuah desa di perbatasan darat melapor kepada camat bahwa salah satu patok batas negara tampak bergeser setelah ada pembukaan lahan. Langkah camat yang paling tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mengerahkan warga untuk memindahkan patok itu kembali ke posisi semula hari itu juga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengunggah foto patok ke media sosial agar mendapat perhatian publik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "mendokumentasikan dan segera melaporkannya kepada instansi pengelola perbatasan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menunggu sampai ada keluhan resmi dari negara tetangga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "membuat patok pengganti sendiri di titik yang dianggap benar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam kesatuan pertahanan dan keamanan, gangguan terhadap satu titik wilayah adalah urusan seluruh bangsa. Batas negara ditetapkan lewat perjanjian dan survei resmi, sehingga perubahan patok harus dilaporkan kepada instansi berwenang, bukan dipindahkan sendiri.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

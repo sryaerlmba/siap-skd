@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0016",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Dalam semboyan Bhinneka Tunggal Ika, kata ika berarti...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "itu",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "satu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "beraneka",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "tetapi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kebenaran",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bhinneka berarti beraneka atau berbeda-beda, tunggal berarti satu, dan ika berarti itu. Secara harfiah semboyan itu berarti berbeda-beda itu satu, yang lazim dimaknai berbeda-beda tetapi tetap satu; kata tetapi tidak ada dalam ungkapan aslinya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0017",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Menara Masjid Kudus dibangun dengan bentuk dan susunan bata yang menyerupai candi Hindu-Jawa, tetapi berfungsi untuk keperluan masjid. Perpaduan budaya yang tidak menghilangkan ciri masing-masing unsur seperti ini disebut...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "asimilasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "amalgamasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "akulturasi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "difusi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "segregasi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Akulturasi adalah perpaduan dua budaya atau lebih tanpa menghilangkan ciri khas unsur aslinya, seperti unsur Hindu-Jawa yang tetap tampak pada menara masjid itu. Asimilasi melahirkan budaya baru yang menghilangkan ciri asal, amalgamasi adalah perkawinan campur, difusi adalah penyebaran unsur budaya, dan segregasi adalah pemisahan kelompok.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0018",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Menurut Peraturan Pemerintah Nomor 66 Tahun 1951 tentang Lambang Negara, semboyan Bhinneka Tunggal Ika di bawah lambang ditulis dengan...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "aksara Jawa dalam bahasa Jawa Kuno",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "huruf Latin dalam bahasa Sanskerta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "aksara Kawi dalam bahasa Jawa Kuno",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "huruf Latin dalam bahasa Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "huruf Latin dalam bahasa Jawa Kuno",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "PP 66/1951 menyebutkan bahwa di bawah lambang tertulis dengan huruf Latin sebuah semboyan dalam bahasa Jawa Kuno yang berbunyi Bhinneka Tunggal Ika. Bahasanya Jawa Kuno, tetapi hurufnya Latin, bukan aksara Jawa atau Kawi.",
+    "difficulty": 3,
+    "source": "PP 66/1951 Pasal 5",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0019",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Menurut UU Nomor 24 Tahun 2009, semboyan Bhinneka Tunggal Ika pada Lambang Negara ditulis di atas...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "perisai yang tergantung di dada Garuda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pita yang dicengkeram oleh Garuda",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "rantai yang menggantung perisai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pita yang dikalungkan di leher Garuda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bidang hitam di tengah perisai",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 46 UU 24/2009 menggambarkan Garuda Pancasila yang kepalanya menoleh lurus ke sebelah kanan, perisai berupa jantung yang digantung dengan rantai pada leher Garuda, dan semboyan Bhinneka Tunggal Ika ditulis di atas pita yang dicengkeram oleh Garuda.",
+    "difficulty": 1,
+    "source": "UU 24/2009 Pasal 46",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0020",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Dalam integrasi nasional, upaya menjembatani perbedaan dan kesenjangan antara pemerintah dan rakyat (elite dan massa) disebut integrasi...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "horizontal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "normatif",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "fungsional",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "vertikal",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "koersif",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Integrasi vertikal menyatukan pemerintah dan rakyat dengan mengurangi kesenjangan di antara keduanya, sedangkan integrasi horizontal menyatukan kelompok masyarakat yang berbeda suku, agama, dan budaya. Normatif, fungsional, dan koersif adalah bentuk integrasi menurut dasar penyatuannya, bukan menurut hubungan elite dan massa.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0021",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Pemahaman yang tepat tentang semboyan Bhinneka Tunggal Ika dalam kehidupan berbangsa adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Budaya daerah perlu dilebur menjadi satu budaya nasional yang seragam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Perbedaan suku, agama, dan budaya diakui dalam ikatan satu bangsa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Setiap kelompok bebas mendahulukan kepentingannya asalkan tidak melanggar hukum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Persatuan tercapai jika kelompok minoritas mengikuti kebiasaan mayoritas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Perbedaan sebaiknya tidak dibicarakan agar tidak menimbulkan konflik",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bhinneka Tunggal Ika tidak menuntut penyeragaman. Keberagaman diakui dan dihormati, sementara persatuan dijaga sebagai satu bangsa. Peleburan paksa, mendahulukan kelompok sendiri, dan menghindari pembicaraan tentang perbedaan bertentangan dengan makna itu.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0022",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Berikut ini yang merupakan faktor pendorong integrasi nasional adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "sikap primordialisme yang berlebihan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kesenjangan pembangunan antardaerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menguatnya sentimen kedaerahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "etnosentrisme di kalangan kelompok masyarakat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "penggunaan bahasa Indonesia sebagai bahasa persatuan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bahasa Indonesia memungkinkan penutur bahasa daerah yang berbeda saling berkomunikasi sehingga mempererat integrasi nasional. Primordialisme berlebihan, kesenjangan antardaerah, sentimen kedaerahan, dan etnosentrisme justru menjadi penghambat integrasi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0023",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Seorang pegawai sering mengatakan bahwa adat daerah asalnya paling benar dan menyebut kebiasaan rekan dari daerah lain sebagai kebiasaan kampungan. Sikap pegawai tersebut termasuk...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "etnosentrisme",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "akulturasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "asimilasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pluralisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "integrasi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Etnosentrisme adalah sikap menilai budaya lain dengan ukuran budaya sendiri dan menganggap budaya sendiri paling baik. Akulturasi dan asimilasi adalah proses percampuran budaya, pluralisme adalah sikap menerima kemajemukan, dan integrasi adalah penyatuan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0024",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Anda ditugasi memilih dua anggota tim proyek dari lima pegawai. Seorang rekan menyarankan agar Anda memilih pegawai yang berasal dari daerah yang sama dengan Anda supaya tim lebih kompak. Sikap yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti saran itu karena kesamaan daerah memudahkan komunikasi tim",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Memilih satu pegawai sedaerah dan satu pegawai dari daerah lain agar terlihat adil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan pilihan kepada rekan tersebut agar Anda tidak dianggap pilih kasih",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Memilih anggota berdasarkan kompetensi dan kebutuhan proyek",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Memilih dua pegawai yang paling lama bekerja agar tidak ada yang tersinggung",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penugasan harus didasarkan pada kompetensi, bukan asal daerah. Membagi kuota menurut daerah tetap memakai asal daerah sebagai dasar, sedangkan menyerahkan pilihan atau memakai masa kerja menghindari tanggung jawab menilai kemampuan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0025",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Panitia kantor menjadwalkan kegiatan wajib di luar kota pada hari yang bertepatan dengan hari raya agama yang dianut dua orang pegawai. Sebagai anggota panitia, sikap Anda yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap pada jadwal semula karena pegawai yang merayakan hanya dua orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Meminta kedua pegawai itu tidak usah ikut karena kegiatan sudah terjadwal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan perubahan jadwal agar semua pegawai dapat ikut tanpa meninggalkan ibadahnya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan kedua pegawai itu merayakan hari rayanya lebih awal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan kedua pegawai itu memutuskan sendiri tanpa membahasnya dalam rapat panitia",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menghormati hak beribadah berarti tidak memaksa pegawai memilih antara kewajiban kantor dan hari rayanya. Jumlah yang sedikit tidak menjadi alasan untuk mengabaikan hak itu, sehingga penyesuaian jadwal adalah sikap yang paling tepat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0026",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Di grup percakapan kantor, seorang rekan mengirim lelucon yang merendahkan suku tertentu, lalu beberapa anggota grup menanggapinya dengan tertawa. Sikap Anda yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut menanggapi dengan tertawa agar suasana grup tetap akrab",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Diam saja karena lelucon itu tidak ditujukan kepada suku Anda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Keluar dari grup tanpa memberi penjelasan kepada siapa pun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mengingatkan rekan itu dengan sopan bahwa candaannya dapat menyinggung",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Menyebarkan tangkapan layar pesan itu ke media sosial agar pengirimnya jera",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lelucon yang merendahkan suku melanggar semangat saling menghormati. Menegur dengan sopan menghentikan perilaku itu tanpa mempermalukan, sedangkan ikut tertawa, diam, atau keluar grup membiarkannya, dan menyebarkan ke media sosial memperluas konflik.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0027",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Seorang warga lanjut usia datang ke loket layanan. Ia hanya lancar berbahasa daerah setempat, sedangkan Anda tidak menguasai bahasa itu. Tindakan yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta warga pulang dan kembali bersama keluarga yang lancar berbahasa Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Meminta bantuan rekan yang menguasai bahasa itu agar warga tetap terlayani",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Melayani warga itu setelah semua pemohon lain selesai dilayani",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Menolak melayani karena layanan resmi harus menggunakan bahasa Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Memberikan formulir dan membiarkan warga mengisinya sendiri sebisanya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perbedaan bahasa tidak boleh menghalangi hak warga atas layanan. Meminta bantuan rekan yang memahami bahasa daerah itu membuat warga terlayani hari itu juga dengan setara, tanpa menyuruhnya pulang, menunda, atau membiarkannya kesulitan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0028",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Menjelang pemilihan ketua RT, sebagian warga menolak seorang calon yang memenuhi syarat dengan alasan ia pendatang dan bukan suku asli setempat. Sikap yang paling sesuai dengan semangat Bhinneka Tunggal Ika adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendukung penolakan itu agar ketua RT benar-benar memahami adat setempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mengusulkan agar calon dari suku setempat diberi nilai tambahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Menilai calon dari kemampuan dan rekam jejaknya, bukan dari sukunya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tidak ikut memilih supaya tidak terlibat dalam perselisihan warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Meminta calon itu mundur demi menjaga ketenangan lingkungan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap warga yang memenuhi syarat memiliki hak yang sama untuk dipilih tanpa memandang suku. Menolak, memberi keistimewaan, atau meminta calon mundur karena sukunya bertentangan dengan persatuan dalam keberagaman.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0029",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Beberapa anggota tim Anda yang berasal dari daerah yang sama sering berdiskusi dalam bahasa daerah ketika rapat tim, sehingga anggota lain tidak dapat mengikuti pembicaraan. Sebagai ketua tim, sikap Anda yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melarang pemakaian bahasa daerah di seluruh lingkungan kantor, termasuk saat istirahat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Membiarkannya karena bahasa daerah juga bagian dari kekayaan budaya bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Meminta anggota lain mempelajari bahasa daerah itu agar dapat mengikuti rapat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Membagi tim menjadi beberapa kelompok menurut bahasa daerah yang dikuasai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Meminta semua anggota memakai bahasa Indonesia dalam rapat",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bahasa Indonesia berfungsi sebagai bahasa persatuan dan bahasa komunikasi resmi di lingkungan kerja, sehingga dalam rapat semua anggota dapat ikut berdiskusi. Bahasa daerah tetap dihargai dan boleh dipakai dalam percakapan tidak resmi, jadi melarangnya di seluruh kantor juga berlebihan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-bhinneka_tunggal_ika-0030",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "bhinneka_tunggal_ika",
+    "stem": "Anda menyiapkan konsumsi rapat koordinasi yang dihadiri peserta dari berbagai agama, termasuk peserta yang tidak makan daging karena keyakinannya. Pilihan yang paling tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyediakan menu halal beserta pilihan tanpa daging",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Menyediakan menu kesukaan sebagian besar peserta karena anggaran terbatas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Meminta peserta yang berpantangan membawa makanan sendiri dari rumah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Menyediakan menu berbahan daging saja karena peserta bebas memilih untuk tidak makan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Menanyakan pantangan makanan setiap peserta secara terbuka di depan forum rapat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menyediakan menu yang dapat dimakan semua peserta adalah wujud toleransi dalam hal sederhana. Pilihan lain mengutamakan mayoritas, membebani peserta yang berpantangan, atau membuat mereka canggung di depan forum.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0009",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Menurut EYD Edisi V, huruf miring dipakai untuk menuliskan...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "judul lagu yang disebut di dalam kalimat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "nama instansi pemerintah dalam surat dinas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kata serapan yang ejaannya sudah disesuaikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "nama surat kabar yang dikutip dalam tulisan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "singkatan nama lembaga negara",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Huruf miring dipakai untuk judul buku, judul film, judul album lagu, dan nama media massa seperti surat kabar atau majalah yang dikutip dalam tulisan, serta untuk kata atau ungkapan bahasa daerah dan asing. Judul lagu, sajak, atau artikel yang dipakai dalam kalimat diapit tanda petik, bukan dimiringkan.",
+    "difficulty": 3,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0010",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Kalimat yang penggunaan tanda bacanya tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelatihan itu membahas: etika, disiplin, dan integritas.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kami datang tepat waktu, tetapi; kantor sudah tutup.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pegawai yang terlambat, harus melapor kepada atasan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Ia lahir di Medan; pada tanggal 3 Maret 1990.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rapat pagi dihadiri pegawai bagian umum; rapat siang dihadiri pegawai bagian keuangan.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Titik koma dapat dipakai untuk memisahkan dua kalimat setara dalam satu kalimat majemuk tanpa kata penghubung. Titik dua tidak dipakai bila perincian menjadi pelengkap kalimat, koma tidak dipakai di antara subjek dan predikat, dan titik koma tidak dipakai sesudah tetapi atau sebelum keterangan.",
+    "difficulty": 2,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0011",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Penggunaan tanda hubung yang tepat terdapat pada kalimat...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pameran itu diikuti perajin se Indonesia.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ia meraih juara ke-2 dalam lomba pidato.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kantor itu berdiri pada tahun 1980an.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Anak anak itu berlatih tari di sanggar.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekolah itu menerima siswa-baru setiap Juli.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tanda hubung dipakai untuk merangkai ke- dengan angka (ke-2), se- dengan kata berhuruf awal kapital (se-Indonesia), angka dengan -an (1980-an), dan unsur kata ulang (anak-anak). Frasa siswa baru tidak memakai tanda hubung.",
+    "difficulty": 2,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0012",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Penulisan angka dan bilangan yang tepat terdapat pada kalimat...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "25 pegawai mengikuti pelatihan itu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Biaya pendaftaran sebesar Rp. 50.000,00.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Dua puluh lima pegawai mengikuti pelatihan itu.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Panitia menyiapkan 2 ratus kursi untuk tamu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Gedung itu dibangun pada abad ke 20.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bilangan di awal kalimat ditulis dengan huruf. Lambang Rp ditulis tanpa titik dan tanpa spasi (Rp50.000,00), bilangan yang dapat ditulis dengan satu atau dua kata ditulis dengan huruf (dua ratus), dan bilangan tingkat memakai tanda hubung (abad ke-20).",
+    "difficulty": 1,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0013",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Penulisan singkatan dan akronim yang tepat terdapat pada kalimat...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ia ditilang polisi karena tidak membawa SIM.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rapat itu membahas persiapan PEMILU tahun depan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ia sedang mengurus K.T.P. di kantor kecamatan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Peserta membawa pena, buku, dsb ke ruang ujian.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pelajari materi pada hlm 25 buku itu.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Singkatan dari huruf awal kata yang bukan nama diri ditulis kapital tanpa titik (SIM, KTP), sedangkan akronim yang bukan nama diri ditulis huruf kecil (tilang, pemilu). Singkatan umum tiga huruf atau lebih diberi satu titik: dsb. dan hlm.",
+    "difficulty": 2,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0014",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Penulisan judul karangan yang sesuai dengan EYD Edisi V adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Peran Pemuda Dalam Menjaga Persatuan Bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Peran pemuda dalam menjaga persatuan bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Peran Pemuda dalam menjaga Persatuan Bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Peran Pemuda Dalam Menjaga persatuan Bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Peran Pemuda dalam Menjaga Persatuan Bangsa",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam judul, huruf pertama setiap kata ditulis kapital, kecuali kata tugas seperti di, ke, dari, dan, yang, serta dalam yang tidak terletak di awal judul.",
+    "difficulty": 1,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0015",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Penulisan gabungan kata yang tepat terdapat pada kalimat...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pegawai itu memakai kaca mata baru.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Setiap Jumat pagi pegawai berolah raga bersama.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Setiap pegawai harus bertanggung jawab atas tugasnya.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kepala bidang menggaris bawahi pentingnya ketepatan waktu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Panitia mengikut sertakan warga dalam lomba.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gabungan kata yang hanya mendapat awalan tetap ditulis terpisah (bertanggung jawab). Gabungan yang mendapat awalan dan akhiran sekaligus ditulis serangkai (menggarisbawahi, mengikutsertakan), sedangkan kacamata dan olahraga sudah padu sehingga selalu serangkai.",
+    "difficulty": 2,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-ejaan-0016",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "ejaan",
+    "stem": "Penulisan kata depan yang tepat terdapat pada kalimat...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hanya dua orang di antara peserta itu yang lulus.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Bantuan itu diserahkan ke pada kepala desa.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Lebih baik berangkat pagi dari pada terlambat.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Para peserta duduk disamping panggung.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Silakan datang ke mari besok pagi.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kata depan di dalam di antara dan di samping ditulis terpisah. Sebaliknya, kepada, daripada, dan kemari sudah dianggap padu sehingga ditulis serangkai.",
+    "difficulty": 2,
+    "source": "EYD Edisi V",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kata_baku-0008",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kata_baku",
+    "stem": "Kalimat yang seluruh katanya baku adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Aktifitas warga terganggu karena jalan rusak.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kwalitas layanan di loket itu terus membaik.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Petugas memeriksa obyek pajak di desa itu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Silakan isi kuesioner kepuasan layanan ini.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pemohon diminta menunggu jadual wawancara.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Silakan dan kuesioner adalah bentuk baku. Bentuk baku kata pada kalimat lain adalah aktivitas, kualitas, objek, dan jadwal.",
+    "difficulty": 1,
+    "source": "KBBI",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kata_baku-0009",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kata_baku",
+    "stem": "Kata baku yang tepat untuk melengkapi kalimat \"Struktur organisasi itu disusun secara ... agar alur tanggung jawab jelas.\" adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "hirarkis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "hierarkis",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "hirarkhis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hierarkhis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "herarkis",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bentuk baku menurut KBBI adalah hierarki, dengan bentuk adjektiva hierarkis. Bentuk hirarki dan variasi ejaan lainnya tidak baku.",
+    "difficulty": 2,
+    "source": "KBBI",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kata_baku-0010",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kata_baku",
+    "stem": "Kata tidak baku dalam kalimat \"Ruang arsip yang lembab dapat merusak dokumen dan sertifikat tanah.\" adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "arsip",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "lembab",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "merusak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "sertifikat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "dokumen",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bentuk baku menurut KBBI adalah lembap. Arsip, merusak, sertifikat, dan dokumen sudah baku.",
+    "difficulty": 2,
+    "source": "KBBI",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kata_baku-0011",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kata_baku",
+    "stem": "Pasangan kata dengan susunan \"tidak baku - baku\" yang benar adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "napas - nafas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kongkrit - kongkret",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "zaman - jaman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "teoritis - teoretis",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "survey - survai",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bentuk baku menurut KBBI adalah teoretis, napas, konkret, zaman, dan survei. Pasangan napas - nafas dan zaman - jaman terbalik, sedangkan kongkret dan survai bukan bentuk baku.",
+    "difficulty": 3,
+    "source": "KBBI",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kata_baku-0012",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kata_baku",
+    "stem": "Kata turunan berikut yang ditulis dalam bentuk baku adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "efektifitas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kreatifitas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "sensitifitas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "aktifitas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "produktivitas",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kata berakhiran -if yang mendapat -itas berubah menjadi -ivitas, sehingga bentuk bakunya produktivitas, efektivitas, kreativitas, sensitivitas, dan aktivitas.",
+    "difficulty": 2,
+    "source": "KBBI",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kata_baku-0013",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kata_baku",
+    "stem": "Perbaikan yang tepat untuk kata tidak baku dalam kalimat \"Prosentase kehadiran pegawai di kantor propinsi meningkat bulan ini.\" adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "persentase, provinsi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "persentase, propinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "prosentase, provinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "presentase, provinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "persentasi, provinsi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bentuk baku menurut KBBI adalah persentase dan provinsi. Prosentase, presentase, dan persentasi bukan bentuk baku untuk makna bagian per seratus, dan propinsi tidak baku.",
+    "difficulty": 3,
+    "source": "KBBI",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kata_baku-0014",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kata_baku",
+    "stem": "Kata berikut yang merupakan bentuk baku adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "cabe",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "nomer",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kuantitas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "musium",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "tehnik",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kuantitas adalah bentuk baku. Bentuk baku kata lainnya adalah cabai, nomor, museum, dan teknik.",
+    "difficulty": 1,
+    "source": "KBBI",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kalimat_efektif-0006",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kalimat_efektif",
+    "stem": "Kalimat yang memiliki subjek dan predikat secara lengkap adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pegawai yang datang paling awal setiap hari itu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Laporan yang sudah diperiksa kepala bagian kemarin sore.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pegawai yang datang paling awal itu membuka loket.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bagi pemohon yang berkasnya belum lengkap.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Ketika petugas sedang memeriksa berkas para pemohon.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat efektif harus sepadan, yaitu memiliki subjek dan predikat yang jelas. Pegawai yang datang paling awal itu adalah subjek dan membuka adalah predikat. Pilihan lain hanya frasa atau anak kalimat tanpa induk kalimat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kalimat_efektif-0007",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kalimat_efektif",
+    "stem": "Kalimat \"Kegiatan itu sangat penting sekali demi untuk meningkatkan mutu layanan.\" tidak efektif. Perbaikan yang tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kegiatan itu penting sekali demi untuk meningkatkan mutu layanan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kegiatan itu sangat penting sekali untuk meningkatkan mutu layanan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kegiatan itu sangat penting demi untuk meningkatkan mutu layanan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kegiatan itu amat sangat penting untuk meningkatkan mutu layanan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kegiatan itu sangat penting untuk meningkatkan mutu layanan.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sangat dan sekali bermakna sama sehingga cukup dipakai salah satu, begitu pula demi dan untuk. Amat sangat juga boros karena kedua kata itu bermakna sama.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kalimat_efektif-0008",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kalimat_efektif",
+    "stem": "Kalimat yang penggunaan kata penghubungnya tepat adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Baik pegawai baru maupun pegawai lama wajib mengikuti pelatihan itu.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Perbedaan antara pegawai tetap dengan pegawai kontrak dijelaskan dalam aturan itu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tujuan daripada kegiatan ini adalah meningkatkan keterampilan pegawai.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Gedung di mana pelatihan diadakan terletak di pusat kota.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Meskipun hujan deras, tetapi apel pagi tetap dilaksanakan.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangan baik ... maupun sudah tepat. Antara dipasangkan dengan dan, bukan dengan; daripada dipakai untuk perbandingan sehingga tidak tepat dalam tujuan daripada; di mana bukan kata penghubung relatif (cukup tempat pelatihan diadakan); meskipun tidak dipasangkan dengan tetapi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kalimat_efektif-0009",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kalimat_efektif",
+    "stem": "Kalimat berikut yang logis adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Gedung yang terbakar habis itu masih berdiri utuh hingga kini.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Karena antrean selalu panjang, kantor itu menambah petugas loket.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Karena hujan turun sangat deras, jalan di depan kantor kering.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kegiatan itu batal karena seluruh peserta hadir tepat waktu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Meskipun berkasnya lengkap, permohonan itu disetujui.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hubungan sebab dan akibat antara antrean panjang dan penambahan petugas masuk akal. Kalimat lain bertentangan isinya atau memakai kata penghubung yang tidak sesuai dengan hubungan makna: meskipun menuntut pertentangan, padahal berkas lengkap memang wajar disetujui.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-kalimat_efektif-0010",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "kalimat_efektif",
+    "stem": "Kalimat yang unsur-unsurnya sejajar adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pegawai itu tidak hanya rajin, tetapi juga kejujurannya patut dicontoh.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tugasnya adalah mengetik surat dan pengarsipan dokumen.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ia pandai berbicara di depan umum dan penulisan laporan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pegawai itu tidak hanya rajin, tetapi juga jujur.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kantor itu dikenal karena pelayanannya cepat dan keramahan petugasnya.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Unsur yang dihubungkan harus sejenis bentuknya. Rajin dan jujur sama-sama adjektiva, sedangkan pilihan lain menyejajarkan adjektiva dengan klausa, verba dengan nomina (mengetik dan pengarsipan, berbicara dan penulisan), atau klausa dengan frasa nomina.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-paragraf-0006",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "paragraf",
+    "stem": "(1) Sampah yang terkumpul kemudian ditimbang dan dicatat dalam buku tabungan setiap warga. (2) Hasil penjualan sampah itu menjadi saldo yang dapat diambil warga menjelang hari raya. (3) Bank sampah di sebuah kelurahan dibuka setiap Sabtu pagi di balai warga. (4) Pada hari itu, warga datang membawa sampah plastik dan kertas yang sudah dipilah. (5) Setelah terkumpul banyak, sampah tersebut dijual kepada pengepul.\n\nUrutan kalimat yang membentuk paragraf padu adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "(3), (4), (1), (5), (2)",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "(3), (1), (4), (5), (2)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "(4), (3), (1), (2), (5)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "(3), (4), (5), (2), (1)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "(1), (3), (4), (5), (2)",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat (3) memperkenalkan bank sampah dan jadwalnya, kalimat (4) merujuk pada hari itu, kalimat (1) menjelaskan penimbangan sampah yang terkumpul, kalimat (5) menjelaskan penjualan, dan kalimat (2) membahas hasil penjualan tersebut.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-paragraf-0007",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "paragraf",
+    "stem": "(1) Bahasa daerah merupakan kekayaan budaya yang perlu dilestarikan. (2) Banyak cerita rakyat, peribahasa, dan pengetahuan lokal hanya diwariskan melalui bahasa daerah. (3) Jika bahasa itu tidak lagi dituturkan, pengetahuan tersebut ikut hilang. (4) Jadi, pelestarian bahasa daerah penting untuk menjaga kekayaan budaya bangsa.\n\nBerdasarkan letak kalimat utamanya, paragraf tersebut termasuk paragraf...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "deduktif",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "induktif",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ineratif",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "naratif",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "campuran",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gagasan utama dinyatakan pada kalimat (1) dan ditegaskan kembali pada kalimat (4) yang diawali kata jadi, sehingga kalimat utama terletak di awal dan akhir paragraf (campuran). Naratif adalah jenis paragraf menurut isi, bukan menurut letak kalimat utama.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-paragraf-0008",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "paragraf",
+    "stem": "(1) Pemerintah desa membuka pelatihan menjahit gratis dengan kuota 40 peserta. (2) Pendaftaran dibuka selama dua minggu di kantor desa. (3) ..., hingga hari terakhir pendaftaran hanya dua belas warga yang mendaftar. (4) Panitia menduga informasi pelatihan itu belum tersebar luas.\n\nKata penghubung yang tepat untuk melengkapi kalimat (3) adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Oleh karena itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Akan tetapi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Selain itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Dengan demikian",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Misalnya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat (3) berisi hal yang bertentangan dengan harapan pada kalimat (1) dan (2): kuota 40 peserta, tetapi pendaftar hanya dua belas. Hubungan pertentangan antarkalimat ditandai akan tetapi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-paragraf-0009",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "paragraf",
+    "stem": "(1) .... (2) Petugas dapat memeriksa data pemohon langsung melalui sistem tanpa menunggu berkas fisik. (3) Antrean di loket berkurang karena berkas sudah diunggah sebelum pemohon datang. (4) Pemohon pun dapat memantau status permohonannya kapan saja.\n\nKalimat utama yang tepat untuk melengkapi kalimat (1) adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Petugas loket harus menguasai penggunaan komputer.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Antrean panjang di loket sering membuat pemohon kesal.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Layanan perizinan daring masih menghadapi banyak kendala.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Layanan perizinan daring memberi manfaat bagi petugas dan pemohon.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pemohon wajib mengunggah berkas sebelum datang ke kantor.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat (2) sampai (4) merinci manfaat layanan daring bagi petugas dan pemohon, sehingga kalimat utamanya harus mencakup gagasan itu. Pilihan lain terlalu sempit, hanya berupa rincian, atau bertentangan dengan isi kalimat penjelas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-paragraf-0010",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "paragraf",
+    "stem": "(1) Pada 2023, rata-rata pengunjung sebuah perpustakaan daerah sekitar 150 orang per minggu. (2) Awal 2024, perpustakaan itu mulai buka pada hari Sabtu dan Minggu serta menambah ruang baca anak. (3) Sejak perubahan itu, rata-rata pengunjung naik menjadi sekitar 400 orang per minggu. (4) Lebih dari separuh pengunjung datang pada akhir pekan, sebagian besar bersama anak-anak.\n\nSimpulan yang sesuai dengan isi paragraf tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga di daerah itu hanya membaca buku pada akhir pekan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jumlah pengunjung pada hari kerja turun sejak awal 2024",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pengunjung bertambah setelah ada layanan akhir pekan dan ruang baca anak",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Ruang baca anak menjadi satu-satunya penyebab naiknya pengunjung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Perpustakaan itu kini menjadi perpustakaan paling ramai di provinsinya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Paragraf menyebut kenaikan pengunjung setelah perpustakaan buka pada akhir pekan dan menambah ruang baca anak. Data hari kerja tidak cukup untuk menyimpulkan penurunan, dan pilihan lain menggeneralisasi berlebihan atau menyebut hal yang tidak ada dalam paragraf.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

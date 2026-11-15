@@ -1,0 +1,3962 @@
+[
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0041",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 35% dari 240\nQ = 240% dari 35\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = 2Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 0,35 × 240 = 84 dan Q = 2,4 × 35 = 84. Persen a dari b sama dengan persen b dari a, jadi P = Q.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0042",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 5/6 − 1/4\nQ = 0,58\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P − Q = 0,01",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 10/12 − 3/12 = 7/12 = 0,5833... Karena 0,5833... > 0,58, maka P > Q (selisihnya hanya 1/300, bukan 0,01).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0043",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 3/4 dari 2/3\nQ = 0,55\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q − P = 0,1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 3/4 × 2/3 = 1/2 = 0,5, sedangkan Q = 0,55. Jadi P < Q dengan selisih 0,05.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0044",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = √0,49\nQ = (0,7)²\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P − Q = 0,3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 0,7 dan Q = 0,49. Jadi P > Q dengan selisih 0,21.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0045",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 4³\nQ = 3⁴\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q − P = 7",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 64 dan Q = 81, jadi P < Q dengan selisih 17.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0046",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "x dan y adalah bilangan real dengan x = 3y.\nP = x − y\nQ = y\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = 2Q",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 3y − y = 2y = 2Q untuk setiap y. Jika y = 1, P = 2 > Q = 1; jika y = −3, P = −6 < Q = −3. Urutan berubah, tetapi P = 2Q selalu berlaku.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0047",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "a dan b adalah dua bilangan bulat positif yang berbeda dengan a × b = 24.\nP = a\nQ = b\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 2",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangan (a, b) bisa (3, 8) sehingga P < Q, atau (8, 3) sehingga P > Q. Relasi P = Q + 2 hanya berlaku untuk (6, 4). Hubungan tidak dapat ditentukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0048",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = (√2)⁶\nQ = ∛512\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 2",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = (√2)⁶ = 2³ = 8 dan Q = ∛512 = 8 karena 8³ = 512. Jadi P = Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0049",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Jumlah penduduk sebuah desa 2.000 orang.\nP = jumlah penduduk jika bertambah 10% per tahun selama 2 tahun, masing-masing dihitung dari jumlah tahun sebelumnya\nQ = jumlah penduduk jika bertambah 20% sekaligus\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P − Q = 40",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 2.000 × 1,1 × 1,1 = 2.420 dan Q = 2.000 × 1,2 = 2.400. Jadi P > Q dengan selisih 20 orang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0050",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "x adalah bilangan real.\nP = x² + 1\nQ = 2x\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = 2Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P − Q = x² − 2x + 1 = (x − 1)² ≥ 0. Untuk x = 1, P = Q = 2; untuk x = 3, P = 10 > Q = 6. Karena P bisa lebih besar atau sama dengan Q, hubungannya tidak dapat ditentukan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0051",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 0,25 × 0,4\nQ = 0,25 ÷ 0,4\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q = 6P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 0,1 dan Q = 25/40 = 0,625. Jadi P < Q (Q = 6,25P, bukan 6P).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0052",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "2a + b = 11 dan a − b = 1\nP = a²\nQ = b² + 7\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 7",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menjumlahkan kedua persamaan: 3a = 12, jadi a = 4 dan b = 3. P = 16 dan Q = 9 + 7 = 16. Jadi P = Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0053",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "t adalah bilangan real.\nP = t³\nQ = t\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q³",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = t³ = Q³ untuk setiap t. Jika t = 2, P = 8 > Q = 2; jika t = 1/2, P = 1/8 < Q = 1/2. Urutan berubah, tetapi P = Q³ selalu berlaku.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0054",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "3x − 7 = 2x + 5\nP = x/3\nQ = √x\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "x = 12, sehingga P = 4 dan Q = √12 ≈ 3,46. Karena 4 = √16 > √12, P > Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0055",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "y adalah bilangan real negatif.\nP = y³\nQ = y²\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = 2Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Untuk y < 0, y³ negatif dan y² positif. Jadi P < Q untuk semua y negatif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0056",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Mobil A melaju dengan kecepatan tetap 60 km/jam dan mobil B dengan kecepatan tetap 80 km/jam. Lama perjalanan kedua mobil tidak diketahui.\nP = jarak yang ditempuh mobil A\nQ = jarak yang ditempuh mobil B\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "4P = 3Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika keduanya berjalan 1 jam, P = 60 < Q = 80; jika mobil A berjalan 2 jam dan mobil B 1 jam, P = 120 > Q = 80. Relasi 4P = 3Q hanya berlaku bila lama perjalanannya sama. Hubungan tidak dapat ditentukan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0057",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "a : b = 2 : 5 dengan b ≠ 0.\nP = 5a\nQ = 2b\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "2P = 5Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dari a : b = 2 : 5 diperoleh 5a = 2b untuk semua nilai b, jadi P = Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0058",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "p adalah bilangan real.\nP = p/4\nQ = p/12\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = 3Q",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 3p/12 = 3Q untuk setiap p. Jika p = 12, P = 3 > Q = 1; jika p = −12, P = −3 < Q = −1. Urutan berubah, tetapi P = 3Q selalu berlaku.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0059",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = volume kubus dengan panjang rusuk 6 cm\nQ = volume balok berukuran 4 cm × 5 cm × 10 cm\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 6 cm³",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 6³ = 216 cm³ dan Q = 200 cm³. Jadi P > Q dengan selisih 16 cm³.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0060",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "|x − 1| = 3\nP = x\nQ = 1\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "x − 1 = 3 atau x − 1 = −3, jadi x = 4 atau x = −2. Untuk x = 4, P > Q; untuk x = −2, P < Q. Hubungan tidak dapat ditentukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0061",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 3⁻²\nQ = 2⁻³\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q = 2P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 1/9 dan Q = 1/8. Karena 1/9 < 1/8, P < Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0062",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Jumlah dua sudut dalam sebuah segitiga adalah 100°.\nP = besar sudut ketiga segitiga tersebut\nQ = 80°\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P + Q = 180°",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah sudut segitiga 180°, jadi sudut ketiga = 180° − 100° = 80°. P = Q.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0063",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "m adalah bilangan real.\nP = |m|\nQ = m\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P² = Q²",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika m ≥ 0, P = Q; jika m < 0, misalnya m = −3, P = 3 > Q = −3. Urutan tidak tetap, tetapi |m|² = m² sehingga P² = Q² selalu berlaku.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0064",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Sebuah segitiga sama kaki memiliki dua sisi dengan panjang 4 cm dan 9 cm.\nP = keliling segitiga tersebut\nQ = 21 cm\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 2",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika kakinya 4 cm, sisinya 4, 4, 9 dan 4 + 4 < 9 sehingga bukan segitiga. Jadi kakinya 9 cm: keliling = 9 + 9 + 4 = 22 cm. P > Q dengan selisih 1 cm.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0065",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Harga 3 pensil dan 2 buku tulis adalah Rp19.000.\nP = harga 1 pensil\nQ = harga 1 buku tulis\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P + Q = Rp8.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Satu persamaan dengan dua variabel tidak memberi nilai tunggal. Pensil Rp3.000 dan buku Rp5.000 memberi P < Q; pensil Rp5.000 dan buku Rp2.000 memberi P > Q. Hubungan tidak dapat ditentukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0066",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = besar sudut terkecil antara jarum jam dan jarum menit pada pukul 03.00\nQ = besar sudut terkecil antara jarum jam dan jarum menit pada pukul 02.30\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q = P + 30°",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pukul 03.00 sudutnya 90°. Pukul 02.30 jarum jam berada di 2,5 × 30° = 75° dan jarum menit di 180°, sudutnya 105°. P < Q dengan selisih 15°.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0067",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "k adalah bilangan real.\nP = 4k + 8\nQ = k + 2\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = 4Q",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 4(k + 2) = 4Q. Jika k = 0, P = 8 > Q = 2; jika k = −5, P = −12 < Q = −3. Urutan berubah, tetapi P = 4Q selalu berlaku.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0068",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = waktu untuk menempuh 150 km dengan kecepatan tetap 60 km/jam\nQ = waktu untuk menempuh 100 km dengan kecepatan tetap 40 km/jam\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 30 menit",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 150 ÷ 60 = 2,5 jam dan Q = 100 ÷ 40 = 2,5 jam. Jadi P = Q.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0069",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "x adalah bilangan real.\nP = (x + 1)(x − 1)\nQ = x² − 2\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q − 1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = x² − 1 = (x² − 2) + 1 = Q + 1 untuk setiap x. Jadi P selalu lebih besar 1 dari Q, P > Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0070",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Di kelas A, 60% siswanya perempuan. Di kelas B, 50% siswanya perempuan. Banyak siswa di kedua kelas tidak diketahui.\nP = banyak siswa perempuan di kelas A\nQ = banyak siswa perempuan di kelas B\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = 1,2Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika kedua kelas berisi 30 siswa, P = 18 > Q = 15; jika kelas A 20 siswa dan kelas B 40 siswa, P = 12 < Q = 20. Relasi P = 1,2Q hanya berlaku bila banyak siswanya sama. Hubungan tidak dapat ditentukan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0071",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Rata-rata 5 bilangan adalah 12. Kemudian bilangan 18 ditambahkan ke kelompok tersebut.\nP = rata-rata 6 bilangan sekarang\nQ = 13,5\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q − P = 1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah awal 5 × 12 = 60. Rata-rata baru = (60 + 18) ÷ 6 = 13. P < Q dengan selisih 0,5.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0072",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "b adalah bilangan real.\nP = 4ᵇ\nQ = 2ᵇ\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q²",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "4ᵇ = (2²)ᵇ = (2ᵇ)², jadi P = Q² selalu berlaku. Jika b = 1, P = 4 > Q = 2; jika b = −1, P = 1/4 < Q = 1/2. Urutan tidak tetap.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0073",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = jumlah besar sudut dalam segi delapan\nQ = 6 × 180°\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 180°",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah sudut dalam segi-n adalah (n − 2) × 180°. Untuk n = 8, P = 6 × 180° = 1.080° = Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0074",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Modal sebesar Rp1.000.000 disimpan dengan bunga tunggal.\nP = bunga dengan suku bunga 5% per tahun selama 4 tahun\nQ = bunga dengan suku bunga 8% per tahun selama 3 tahun\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q − P = Rp20.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 1.000.000 × 5% × 4 = Rp200.000 dan Q = 1.000.000 × 8% × 3 = Rp240.000. P < Q dengan selisih Rp40.000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0075",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Sebuah segitiga memiliki keliling 30 cm.\nP = panjang sisi terpanjang segitiga tersebut\nQ = 12 cm\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 1 cm",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sisi terpanjang minimal 10 cm (segitiga sama sisi) dan kurang dari 15 cm. Segitiga 10, 10, 10 memberi P < Q, segitiga 8, 9, 13 memberi P > Q. Hubungan tidak dapat ditentukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0076",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Harga gula naik dari Rp16.000 menjadi Rp18.000 per kg.\nP = persentase kenaikan harga gula\nQ = 12,5%\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 2%",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kenaikan Rp2.000 dari harga awal Rp16.000 = 2.000/16.000 × 100% = 12,5%. Jadi P = Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0077",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Pada garis bilangan, titik A terletak pada x dan titik B terletak pada −x, dengan x bilangan real.\nP = koordinat titik A\nQ = koordinat titik B\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = −Q",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = x dan Q = −x, jadi P = −Q selalu berlaku. Jika x = 2, P > Q; jika x = −3, P < Q. Urutan tidak tetap.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0078",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "a dan b adalah bilangan bulat dengan a > b > 0.\nP = a/b\nQ = a − b\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Untuk a = 3, b = 2: P = 1,5 > Q = 1. Untuk a = 10, b = 5: P = 2 < Q = 5. Relasi P = Q + 1 hanya berlaku pada kasus tertentu seperti a = 2, b = 1. Hubungan tidak dapat ditentukan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0079",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "a adalah bilangan real.\nP = a² − 9\nQ = a − 3\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = (a + 3)Q",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "a² − 9 = (a + 3)(a − 3), jadi P = (a + 3)Q selalu berlaku. Jika a = −5, P = 16 > Q = −8; jika a = 0, P = −9 < Q = −3. Urutan tidak tetap.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0080",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 1/(√2 − 1)\nQ = 2,4\nHubungan yang tepat antara P dan Q adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hubungan P dan Q tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q + 0,1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rasionalkan: 1/(√2 − 1) × (√2 + 1)/(√2 + 1) = √2 + 1 ≈ 2,414. Jadi P > Q, dengan selisih sekitar 0,014.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0051",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Seorang kurir paket menempuh jarak 54 km dalam waktu 1 jam 30 menit. Kecepatan rata-rata kurir tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "0,6 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "27 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "36 km/jam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "54 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "81 km/jam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "1 jam 30 menit = 1,5 jam. Kecepatan = 54 ÷ 1,5 = 36 km/jam.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0052",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Dua pelari mulai berlari bersamaan dari titik yang sama dan searah mengelilingi lintasan sepanjang 300 m. Kecepatan pelari pertama 5 m/detik dan pelari kedua 3 m/detik. Pelari pertama akan menyusul pelari kedua untuk pertama kalinya setelah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "37,5 detik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "60 detik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "75 detik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "100 detik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "150 detik",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Karena searah, pelari pertama harus unggul satu putaran (300 m) dengan selisih kecepatan 5 − 3 = 2 m/detik. Waktu = 300 ÷ 2 = 150 detik.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0053",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah perahu nelayan berangkat dari dermaga pukul 06.15 dengan kecepatan tetap 20 km/jam. Pukul 06.45 kapal patroli berangkat dari dermaga yang sama dan melalui jalur yang sama dengan kecepatan tetap 30 km/jam. Kapal patroli menyusul perahu nelayan pada pukul ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "06.57",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "07.05",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "07.15",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "07.45",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "08.45",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Saat kapal patroli berangkat, perahu sudah menempuh 20 × 0,5 = 10 km. Selisih kecepatan 10 km/jam, jadi waktu menyusul 10 ÷ 10 = 1 jam setelah 06.45, yaitu pukul 07.45.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0054",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah ambulans menempuh 90 km pertama dengan kecepatan rata-rata 45 km/jam, lalu 90 km berikutnya dengan kecepatan rata-rata 90 km/jam. Kecepatan rata-rata ambulans untuk seluruh perjalanan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "45 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "60 km/jam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "67,5 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "90 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "135 km/jam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Waktu tempuh 90 ÷ 45 = 2 jam dan 90 ÷ 90 = 1 jam. Kecepatan rata-rata = total jarak ÷ total waktu = 180 ÷ 3 = 60 km/jam, bukan rata-rata dari kedua kecepatan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0055",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah kereta api sepanjang 150 m melaju dengan kecepatan tetap dan melewati sebuah tiang sinyal dalam waktu 6 detik. Kecepatan kereta tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1,5 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "9 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "15 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "25 km/jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "90 km/jam",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Untuk melewati tiang, kereta menempuh panjangnya sendiri: 150 ÷ 6 = 25 m/detik. 25 m/detik × 3,6 = 90 km/jam.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0056",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Bu Lina bersepeda dari rumah ke kantor yang berjarak 18 km dengan kecepatan rata-rata 12 km/jam. Jika ia berangkat pukul 06.40, ia tiba di kantor pukul ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "07.40",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "07.55",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "08.10",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "08.30",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "08.40",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Waktu tempuh = 18 ÷ 12 = 1,5 jam = 1 jam 30 menit. 06.40 + 1.30 = 08.10.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0057",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Mesin cetak A dapat menyelesaikan pencetakan 600 lembar formulir dalam 30 menit, sedangkan mesin cetak B menyelesaikan pekerjaan yang sama dalam 60 menit. Jika kedua mesin dipakai bersamaan, pencetakan 600 lembar formulir tersebut selesai dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "20 menit",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "30 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "45 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "60 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "90 menit",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam 1 menit, A menyelesaikan 1/30 dan B 1/60 pekerjaan. Bersama: 1/30 + 1/60 = 3/60 = 1/20, jadi selesai dalam 20 menit.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0058",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Pak Rudi dapat menyelesaikan sebuah pekerjaan sendirian dalam 8 hari. Jika bekerja bersama Pak Sigit, pekerjaan itu selesai dalam 6 hari. Jika Pak Sigit bekerja sendirian, pekerjaan itu selesai dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "7 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "14 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "24 hari",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "48 hari",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bagian Pak Sigit per hari = 1/6 − 1/8 = 4/24 − 3/24 = 1/24. Jadi Pak Sigit sendirian memerlukan 24 hari.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0059",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Andi dapat menyelesaikan pembuatan sebuah lemari sendirian dalam 12 hari, sedangkan Budi sendirian dalam 18 hari. Mereka bekerja bersama selama 3 hari, kemudian Andi berhenti dan Budi menyelesaikan sisanya sendirian. Lemari itu selesai dalam waktu ... sejak awal pengerjaan.",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "7,2 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "10,2 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "10,5 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "13,5 hari",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "21 hari",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam 3 hari mereka menyelesaikan 3 × (1/12 + 1/18) = 3 × 5/36 = 5/12 bagian. Sisa 7/12 dikerjakan Budi selama 7/12 × 18 = 10,5 hari. Total 3 + 10,5 = 13,5 hari.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0060",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Toren air berkapasitas 1.800 liter dalam keadaan kosong. Toren itu diisi pompa dengan debit 45 liter/menit, sementara pada saat yang sama airnya terus dipakai sebanyak 15 liter/menit. Toren akan penuh dalam waktu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "30 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "40 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "60 menit",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "120 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "160 menit",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pertambahan bersih = 45 − 15 = 30 liter/menit. Waktu = 1.800 ÷ 30 = 60 menit.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0061",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Untuk menata ulang arsip kantor, Rina memerlukan 10 jam, Sari 15 jam, dan Tika 30 jam jika masing-masing bekerja sendirian. Jika ketiganya bekerja bersama, penataan arsip selesai dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "5 jam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "6 jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "7 jam 30 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "10 jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "55 jam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bagian per jam: 1/10 + 1/15 + 1/30 = 3/30 + 2/30 + 1/30 = 6/30 = 1/5. Jadi selesai dalam 5 jam.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0062",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebanyak 20 liter larutan garam berkadar 10% dipanaskan sehingga sebagian airnya menguap dan kadar garamnya menjadi 25%. Volume larutan sekarang adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "8 liter",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "12 liter",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "15 liter",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "18 liter",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "50 liter",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Banyak garam tetap: 10% × 20 = 2 liter. Volume akhir = 2 ÷ 25% = 8 liter.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0063",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Pedagang mencampur 6 kg kacang tanah seharga Rp25.000 per kg dengan kacang mete seharga Rp40.000 per kg. Agar harga campurannya Rp30.000 per kg, banyak kacang mete yang harus dicampurkan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3 kg",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4,5 kg",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "6 kg",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "9 kg",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "12 kg",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misal kacang mete x kg: 6 × 25.000 + 40.000x = 30.000(6 + x), sehingga 150.000 + 40.000x = 180.000 + 30.000x dan x = 3 kg.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0064",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Campuran A berisi susu dan air dengan perbandingan 3 : 1, sedangkan campuran B berisi susu dan air dengan perbandingan 1 : 1. Agar diperoleh campuran baru dengan perbandingan susu dan air 2 : 1, campuran A dan campuran B harus dicampur dengan perbandingan volume ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2 : 1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1 : 1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1 : 2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "3 : 2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3 : 1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kadar susu A = 3/4, B = 1/2, target 2/3. Perbandingan A : B = (2/3 − 1/2) : (3/4 − 2/3) = 1/6 : 1/12 = 2 : 1.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0065",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Minuman dibuat dari sirup dan air dengan perbandingan 1 : 4. Jika akan dibuat 2,5 liter minuman, banyak sirup yang diperlukan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "500 mL",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "625 mL",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1.250 mL",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2.000 mL",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "2.500 mL",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sirup = 1/(1 + 4) × 2.500 mL = 500 mL.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0066",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah perhiasan seberat 20 gram mengandung emas dengan kadar 75%. Perhiasan itu dilebur bersama 5 gram emas murni. Kadar emas hasil leburan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "60%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "75%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "80%",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "87,5%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "100%",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Emas murni dalam perhiasan = 75% × 20 = 15 gram. Setelah ditambah 5 gram: 20 gram emas dalam 25 gram leburan, kadarnya 20/25 = 80%.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0067",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Seorang pedagang membeli 1 lusin gelas seharga Rp90.000 dan menjual semuanya dengan harga Rp9.000 per buah. Persentase keuntungan pedagang tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1,5%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "10%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "16,7%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "18%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "20%",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hasil penjualan 12 × 9.000 = Rp108.000, untung Rp18.000. Persentase untung = 18.000/90.000 × 100% = 20% (dihitung dari harga beli).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0068",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah rak buku dijual seharga Rp276.000 dan pedagang memperoleh untung 15% dari harga beli. Harga beli rak buku tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp36.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp234.600",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp240.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp261.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp317.400",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Harga jual = 115% × harga beli, jadi harga beli = 276.000 ÷ 1,15 = Rp240.000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0069",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Harga label sebuah kompor adalah Rp500.000. Toko memberi diskon 30%, lalu mengenakan pajak 10% dari harga setelah diskon. Harga yang harus dibayar pembeli adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp300.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp315.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp350.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp385.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp400.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setelah diskon: 500.000 × 70% = Rp350.000. Ditambah pajak 10%: 350.000 × 1,1 = Rp385.000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0070",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Seorang pedagang memasang harga label 40% di atas harga beli. Saat dijual, ia memberi diskon 25% dari harga label. Dihitung dari harga beli, pedagang tersebut ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "untung 5%",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "untung 15%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "untung 30%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "untung 65%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "rugi 5%",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misal harga beli 100. Harga label 140, setelah diskon 25% menjadi 140 × 0,75 = 105. Jadi pedagang untung 5%.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0071",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah toko mengadakan promo \"beli 5 gratis 1\" untuk minuman seharga Rp12.000 per botol, berlaku kelipatan. Rudi ingin membawa pulang tepat 20 botol. Uang minimal yang harus ia bayar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp180.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp192.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp200.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp204.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp240.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap 5 botol yang dibayar mendapat 1 gratis. Membayar 15 botol memberi 18 botol, kurang 2 botol yang harus dibayar tanpa bonus. Total dibayar 17 botol × 12.000 = Rp204.000 (17 botol yang dibayar memberi 3 bonus, tepat 20 botol).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0072",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Setelah mendapat diskon 25%, harga sebuah jaket menjadi Rp150.000. Harga jaket sebelum diskon adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp37.500",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp112.500",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp175.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp187.500",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp200.000",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rp150.000 adalah 75% dari harga awal. Harga awal = 150.000 ÷ 0,75 = Rp200.000.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0073",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Seorang pedagang menjual sebuah kipas angin seharga Rp68.000 dan menderita rugi 15% dari harga beli. Agar memperoleh untung 10% dari harga beli, kipas angin itu seharusnya dijual dengan harga ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp74.800",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp78.200",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp80.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp85.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp88.000",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rp68.000 = 85% harga beli, jadi harga beli = 68.000 ÷ 0,85 = Rp80.000. Harga jual untung 10% = 80.000 × 1,1 = Rp88.000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0074",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Usia seorang ibu sekarang 4 kali usia anaknya. Empat belas tahun yang akan datang, usia ibu menjadi 2 kali usia anaknya. Usia ibu sekarang adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "28 tahun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "35 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "42 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "56 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "63 tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misal usia anak a. 4a + 14 = 2(a + 14), sehingga 2a = 14 dan a = 7. Usia ibu = 4 × 7 = 28 tahun.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0075",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Jumlah usia tiga bersaudara adalah 42 tahun. Selisih usia anak pertama dengan anak kedua dan selisih usia anak kedua dengan anak ketiga masing-masing 3 tahun. Usia anak bungsu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "11 tahun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "13 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "14 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "17 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "21 tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Usia mereka (x − 3), x, (x + 3) dengan jumlah 3x = 42, jadi x = 14. Usia bungsu = 14 − 3 = 11 tahun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0076",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Perbandingan usia Fajar dan Gita sekarang 4 : 5. Enam tahun yang lalu perbandingan usia mereka 3 : 4. Usia Gita sekarang adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "18 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "24 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "30 tahun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "36 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "54 tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Usia sekarang 4k dan 5k. (4k − 6) : (5k − 6) = 3 : 4 memberi 16k − 24 = 15k − 18, jadi k = 6. Usia Gita = 5 × 6 = 30 tahun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0077",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Lima tahun yang lalu jumlah usia seorang ayah dan kedua anaknya adalah 70 tahun. Sekarang usia ayah sama dengan jumlah usia kedua anaknya ditambah 25 tahun. Usia ayah sekarang adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "30 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "35 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "47,5 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "50 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "55 tahun",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ketiganya masing-masing bertambah 5 tahun, jadi jumlah usia sekarang 70 + 15 = 85. Jika jumlah usia anak s, maka (s + 25) + s = 85, s = 30, dan usia ayah = 55 tahun.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0078",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Usia kakak sekarang 2 kali usia adiknya, dan selisih usia mereka 7 tahun. Jumlah usia kakak dan adik 5 tahun yang akan datang adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "19 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "21 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "26 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "31 tahun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "36 tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "2x − x = 7, jadi adik 7 tahun dan kakak 14 tahun. Lima tahun lagi: 12 + 19 = 31 tahun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0079",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Untuk membuat 3 porsi kue diperlukan 240 gram tepung. Untuk membuat 8 porsi kue yang sama diperlukan tepung sebanyak ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "90 gram",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "640 gram",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "720 gram",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "880 gram",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "1.920 gram",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Satu porsi memerlukan 240 ÷ 3 = 80 gram. Delapan porsi memerlukan 8 × 80 = 640 gram.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0080",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Empat mesin jahit dapat menyelesaikan 360 seragam dalam 6 hari. Dengan kecepatan setiap mesin yang sama, 5 mesin jahit akan menyelesaikan 600 seragam dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "4,8 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "7,5 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "8 hari",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "10 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "12,5 hari",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Satu mesin menyelesaikan 360 ÷ (4 × 6) = 15 seragam per hari. Lima mesin: 75 seragam per hari, jadi 600 ÷ 75 = 8 hari.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0081",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah bus pariwisata dengan kecepatan rata-rata 60 km/jam menempuh perjalanan antarkota dalam 5 jam. Jika kecepatan rata-ratanya 75 km/jam, perjalanan yang sama ditempuh dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3 jam 45 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "4 jam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "4 jam 45 menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "5 jam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "6 jam 15 menit",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jarak = 60 × 5 = 300 km (perbandingan berbalik nilai). Waktu = 300 ÷ 75 = 4 jam.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0082",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Roda gigi A yang memiliki 40 gigi bersinggungan dengan roda gigi B yang memiliki 16 gigi. Jika roda gigi A berputar 30 kali, roda gigi B berputar sebanyak ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "12 kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "54 kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "56 kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "70 kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "75 kali",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Banyak gigi yang lewat sama: 40 × 30 = 1.200 gigi. Roda B berputar 1.200 ÷ 16 = 75 kali (berbalik nilai dengan banyak gigi).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0083",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Harga 3,5 kg daging sapi adalah Rp455.000. Harga 2 kg daging sapi yang sama adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp227.500",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp260.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp390.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp796.250",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp910.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Harga per kg = 455.000 ÷ 3,5 = Rp130.000. Harga 2 kg = Rp260.000.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0084",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah pekerjaan selesai dalam 15 hari jika dikerjakan 8 jam per hari. Jika pekerjaan yang sama dikerjakan 6 jam per hari oleh orang yang sama, pekerjaan itu selesai dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "11,25 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "15 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "17 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "20 hari",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "120 hari",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Total jam kerja = 15 × 8 = 120 jam. Dengan 6 jam per hari: 120 ÷ 6 = 20 hari.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0085",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Uang sebesar Rp1.750.000 dibagikan kepada Ana, Bayu, dan Citra. Perbandingan bagian Ana dan Bayu 2 : 3, sedangkan perbandingan bagian Bayu dan Citra 4 : 5. Bagian Citra adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp400.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp600.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp750.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp875.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp1.000.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Samakan bagian Bayu: 2 : 3 = 8 : 12 dan 4 : 5 = 12 : 15, jadi Ana : Bayu : Citra = 8 : 12 : 15 (jumlah 35). Bagian Citra = 15/35 × 1.750.000 = Rp750.000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0086",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Dari 40 peserta rapat, 25 orang menyukai teh, 22 orang menyukai kopi, dan 5 orang tidak menyukai keduanya. Banyak peserta yang menyukai teh dan kopi adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "3 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "5 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "7 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "10 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "12 orang",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Peserta yang menyukai minimal satu = 40 − 5 = 35. Yang menyukai keduanya = 25 + 22 − 35 = 12 orang.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0087",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Dari 200 warga sebuah RW, 120 orang memiliki sepeda motor, 60 orang memiliki mobil, dan 30 orang memiliki keduanya. Persentase warga yang tidak memiliki sepeda motor maupun mobil adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "10%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "25%",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "40%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "50%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "75%",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Warga yang memiliki minimal satu = 120 + 60 − 30 = 150. Yang tidak memiliki keduanya = 50 orang = 50/200 = 25%.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0088",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Dari 60 siswa, 30 siswa mengikuti basket, 25 siswa voli, dan 20 siswa futsal. Sebanyak 10 siswa mengikuti basket dan voli, 8 siswa basket dan futsal, 6 siswa voli dan futsal (masing-masing sudah termasuk yang mengikuti ketiganya), dan 3 siswa mengikuti ketiga kegiatan. Banyak siswa yang mengikuti tepat satu kegiatan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "15 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "27 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "36 siswa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "51 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "54 siswa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hanya basket = 30 − 7 − 5 − 3 = 15, hanya voli = 25 − 7 − 3 − 3 = 12, hanya futsal = 20 − 5 − 3 − 3 = 9 (7, 5, 3 adalah irisan berdua tanpa yang ikut ketiganya). Tepat satu kegiatan = 15 + 12 + 9 = 36 siswa.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0089",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Di sebuah kelas berisi 36 siswa, banyak siswa yang menyukai matematika 2 kali banyak siswa yang menyukai bahasa Inggris. Sebanyak 6 siswa menyukai keduanya dan 3 siswa tidak menyukai keduanya. Banyak siswa yang hanya menyukai matematika adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "7 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "13 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "16 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "20 siswa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "26 siswa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misal penyuka bahasa Inggris x, matematika 2x. 2x + x − 6 = 36 − 3, jadi 3x = 39 dan x = 13. Hanya matematika = 26 − 6 = 20 siswa.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0090",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah kotak berisi 4 bola merah, 5 bola biru, dan 3 bola hijau. Satu bola diambil secara acak. Peluang terambil bola yang bukan biru adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1/4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1/3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "5/12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "7/12",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3/4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bola bukan biru = 4 + 3 = 7 dari 12 bola. Peluangnya 7/12.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0091",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Dua keping uang logam dan sebuah dadu dilempar bersamaan satu kali. Peluang muncul dua sisi angka pada uang logam dan mata dadu bilangan prima adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1/12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "1/8",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "1/6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "1/4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3/4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Peluang dua angka = 1/4. Mata dadu prima adalah 2, 3, 5, peluangnya 3/6 = 1/2. Karena saling bebas, peluangnya 1/4 × 1/2 = 1/8.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0092",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Peluang seorang atlet panahan mengenai sasaran dalam satu kali tembakan adalah 0,8. Jika ia menembak dua kali dan setiap tembakan saling bebas, peluang ia mengenai sasaran paling sedikit satu kali adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "0,16",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "0,32",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "0,64",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "0,8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "0,96",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Peluang meleset dua kali = 0,2 × 0,2 = 0,04. Peluang paling sedikit satu kali kena = 1 − 0,04 = 0,96.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0093",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Dari 3 calon pria dan 2 calon wanita akan dipilih secara acak seorang ketua dan seorang sekretaris (orang yang berbeda). Peluang ketua yang terpilih pria dan sekretaris yang terpilih wanita adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1/10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "6/25",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "3/10",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2/5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "3/5",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Banyak susunan ketua-sekretaris = 5 × 4 = 20. Susunan ketua pria dan sekretaris wanita = 3 × 2 = 6. Peluangnya 6/20 = 3/10.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0094",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sebuah dadu dilempar sebanyak 180 kali. Frekuensi harapan muncul mata dadu kelipatan 3 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "30 kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "60 kali",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "90 kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "120 kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "360 kali",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Mata dadu kelipatan 3 adalah 3 dan 6, peluangnya 2/6 = 1/3. Frekuensi harapan = 1/3 × 180 = 60 kali.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0095",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Pak Hasan menabung Rp4.000.000 di bank dengan bunga tunggal 9% per tahun. Besar bunga yang diterima Pak Hasan setelah 8 bulan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp30.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp240.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp360.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp2.880.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp4.240.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bunga = 4.000.000 × 9% × 8/12 = Rp240.000.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0096",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Bu Wati meminjam Rp5.000.000 di koperasi dengan bunga tunggal 1,5% per bulan. Pinjaman dilunasi sekaligus setelah 8 bulan. Jumlah uang yang harus dikembalikan Bu Wati adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp600.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp700.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp5.075.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp5.400.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp5.600.000",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bunga 8 bulan = 5.000.000 × 1,5% × 8 = Rp600.000. Jumlah yang dikembalikan = Rp5.600.000.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0097",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Sejumlah uang ditabung dengan bunga tunggal 8% per tahun. Setelah 1,5 tahun, tabungan itu menjadi Rp4.480.000. Besar tabungan awal adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp3.942.400",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp4.000.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp4.121.600",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp4.480.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp5.017.600",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bunga 1,5 tahun = 8% × 1,5 = 12%, jadi tabungan akhir = 112% tabungan awal. Tabungan awal = 4.480.000 ÷ 1,12 = Rp4.000.000.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0098",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Tabungan Rp3.000.000 dengan bunga tunggal menjadi Rp3.360.000 setelah 2 tahun. Dengan suku bunga yang sama, tabungan itu akan menjadi Rp3.900.000 setelah ... sejak awal menabung.",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1,5 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "2,5 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "3 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "5 tahun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "7 tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bunga per tahun = (3.360.000 − 3.000.000) ÷ 2 = Rp180.000. Bunga yang diperlukan Rp900.000, jadi waktunya 900.000 ÷ 180.000 = 5 tahun.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0099",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Rata-rata nilai 30 siswa kelas A adalah 72 dan rata-rata nilai siswa kelas B adalah 80. Jika rata-rata gabungan kedua kelas 75, banyak siswa kelas B adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "10 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "18 siswa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "30 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "48 siswa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "50 siswa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "30 × 72 + 80n = 75(30 + n), sehingga 2.160 + 80n = 2.250 + 75n dan 5n = 90. Jadi n = 18 siswa.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-soal_cerita-0100",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "soal_cerita",
+    "stem": "Rata-rata gaji 8 pegawai sebuah kantor adalah Rp4.500.000. Setelah 2 pegawai baru bergabung, rata-rata gaji 10 pegawai menjadi Rp4.400.000. Rata-rata gaji kedua pegawai baru tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp4.000.000",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rp4.300.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rp4.400.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rp4.450.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rp8.000.000",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah gaji awal 8 × 4.500.000 = Rp36.000.000, jumlah akhir 10 × 4.400.000 = Rp44.000.000. Gaji dua pegawai baru Rp8.000.000, rata-ratanya Rp4.000.000.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

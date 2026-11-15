@@ -58,6 +58,6 @@ class FigureParserTest {
             for (j in 0 until opts.length()) assertNotNull(q.getString("id"), Figure.parse(opts.getJSONObject(j).getString("text")))
             n++
         }
-        assertEquals(70, n)
+        assertEquals(140, n)
     }
 }

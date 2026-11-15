@@ -1,0 +1,3082 @@
+[
+  {
+    "id": "tiu-figural-analogi_gambar-0026",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n##.\n..o\n...\nGambar 2:\n#..\n#..\n.o.\nGambar 3:\no#.\n..x\n.x.\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".x.\nx.#\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..o\nx.#\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".#o\nx..\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o..\n#.x\n.x.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o#.\n..x\n.x.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar 2 adalah cermin Gambar 1 terhadap diagonal kiri atas-kanan bawah: baris atas menjadi kolom kiri, baris tengah menjadi kolom tengah, baris bawah menjadi kolom kanan. Cerminkan Gambar 3 terhadap diagonal yang sama. Jawabannya D. Pengecoh: A dicerminkan terhadap diagonal kanan atas-kiri bawah, diagonalnya salah; B diputar 90 derajat searah jarum jam, bukan dicerminkan; C dicerminkan kiri-kanan; E tidak diubah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0027",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\no.x\n.x.\n#.o\nGambar 2:\nx.o\n.o.\n#.x\nGambar 3:\nx#.\no..\n.xo\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "x#.\no..\n.xo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o#.\no..\n.oo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x#.\nx..\n.xx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o#.\nx..\n.ox",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#x.\no..\n.#o",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Posisi tidak berubah; setiap lingkaran (o) menjadi silang (x) dan setiap silang menjadi lingkaran, sedangkan kotak hitam (#) tetap. Tukar o dan x pada Gambar 3 di tempatnya. Jawabannya D. Pengecoh: A tidak ada yang ditukar; B hanya x yang diganti o, o lama tidak menjadi x; C hanya o yang diganti x, x lama tidak menjadi o; E yang ditukar # dan x, bukan o dan x.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0028",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n#o.\n#..\n..x\nGambar 2:\n.#o\n.#.\nx..\nGambar 3:\no.#\n.x.\n#..\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".#o\nx..\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#o.\n..x\n.#.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "#..\no.#\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "#.o\n.x.\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o.#\n.x.\n#..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap elemen bergeser satu kolom ke kanan; elemen di kolom paling kanan pindah ke kolom paling kiri pada baris yang sama. Geser Gambar 3 dengan cara yang sama. Jawabannya B. Pengecoh: A elemen digeser ke kiri, arahnya terbalik; C elemen digeser satu baris ke bawah, bukan ke kanan; D dicerminkan kiri-kanan, bukan digeser; E tidak digeser.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0029",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n...\n#x.\n..o\nGambar 2:\n#x.\n..o\n...\nGambar 3:\no..\n...\n.##\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".##\no..\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".##\n...\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "..o\n...\n##.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.##\no..",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o..\n...\n.##",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap baris naik satu tingkat: baris tengah menjadi baris atas, baris bawah menjadi baris tengah, dan baris atas pindah ke bawah. Geser baris Gambar 3 dengan cara yang sama. Jawabannya D. Pengecoh: A baris digeser ke bawah, arahnya terbalik; B dicerminkan atas-bawah, bukan digeser; C elemen digeser ke kiri, bukan ke atas; E tidak digeser.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0030",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n#.o\n.#.\nx..\nGambar 2:\no.o\n.o.\nx..\nGambar 3:\no#.\n..#\n#x.\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#o.\n..o\nox.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ox.\n..x\nxx.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o..\n...\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o#.\n..#\n#x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "oo.\n..o\nox.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap kotak hitam (#) berganti menjadi lingkaran (o) di tempatnya; lingkaran dan silang yang sudah ada tetap. Ganti semua # pada Gambar 3 menjadi o. Jawabannya E. Pengecoh: A # dan o ditukar, padahal lingkaran yang sudah ada tidak berubah; B # diganti x, bukan o; C # dihapus, bukan diganti; D tidak diubah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0031",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=layang-layang; isi=abu; rotasi=0\nGambar 2: bentuk=layang-layang; isi=abu; rotasi=45\nGambar 3: bentuk=trapesium; isi=abu; rotasi=90\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=trapesium; isi=abu; rotasi=45",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=trapesium; isi=abu; rotasi=180",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=trapesium; isi=abu; rotasi=90",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=trapesium; isi=abu; rotasi=135",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=layang-layang; isi=abu; rotasi=135",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bangun diputar 45 derajat searah jarum jam (rotasi 0 menjadi 45), warna isi tetap. Trapesium dengan rotasi 90 diputar 45 derajat lagi menjadi rotasi 135. Jawabannya D. Pengecoh: A diputar 45 derajat berlawanan arah jarum jam; B diputar 90 derajat, dua kali lipat; C tidak diputar; E sudah diputar tetapi bangunnya diganti layang-layang.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0032",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=segilima; ukuran=kecil; garis=0\nGambar 2: bentuk=segilima; ukuran=besar; garis=2\nGambar 3: bentuk=lingkaran; ukuran=kecil; garis=3\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=lingkaran; ukuran=besar; garis=5",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=lingkaran; ukuran=besar; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; ukuran=sedang; garis=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; ukuran=kecil; garis=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=lingkaran; ukuran=besar; garis=2",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan sekaligus: ukuran kecil menjadi besar dan bertambah dua garis (0 menjadi 2). Lingkaran kecil dengan 3 garis menjadi lingkaran besar dengan 5 garis. Jawabannya A. Pengecoh: B ukuran sudah diubah tetapi garis belum ditambah; C ukuran hanya naik satu tingkat; D garis sudah ditambah tetapi ukuran tetap kecil; E jumlah garis disalin dari Gambar 2.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0033",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=belah ketupat; isi=abu; garis=3\nGambar 2: bentuk=belah ketupat; isi=hitam; garis=2\nGambar 3: bentuk=layang-layang; isi=abu; garis=5\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=layang-layang; isi=abu; garis=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=layang-layang; isi=hitam; garis=4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=layang-layang; isi=hitam; garis=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=layang-layang; isi=hitam; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=layang-layang; isi=putih; garis=4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Isi abu berubah menjadi hitam dan jumlah garis berkurang satu (3 menjadi 2); bentuk tetap. Layang-layang abu dengan 5 garis menjadi layang-layang hitam dengan 4 garis. Jawabannya B. Pengecoh: A garis sudah dikurangi tetapi isi belum diubah; C isi sudah diubah tetapi garis belum dikurangi; D garis dikurangi dua; E isi diubah menjadi putih, bukan hitam.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0034",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n#..\n.xo\n...\nGambar 2:\n.#.\n.x.\n..o\nGambar 3:\n..x\n.#.\no..\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "o..\n.#.\n..x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".x.\n.#.\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x..\n.#.\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "..x\n.#.\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\no#x\n...",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap elemen di tepi bergeser satu sel searah jarum jam mengelilingi pusat (seperti diputar 45 derajat), sedangkan elemen di pusat diam. Pada Gambar 3, x di kanan atas turun ke kanan tengah dan o di kiri bawah naik ke kiri tengah. Jawabannya E. Pengecoh: A elemen bergeser dua sel, sama dengan diputar 90 derajat; B elemen bergeser berlawanan arah jarum jam; C dicerminkan kiri-kanan; D tidak digeser.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0035",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n#o.\nx..\n...\nGambar 2:\n...\n..o\n.x#\nGambar 3:\no.#\n.x.\n..x\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "o..\n.x.\n#.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#.x\n.x.\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x.#\n.x.\n..o",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x..\n.x.\n#.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o.#\n.x.\n..x",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar 2 adalah cermin Gambar 1 terhadap diagonal kanan atas-kiri bawah: sel pada diagonal itu tetap, sel kiri atas bertukar dengan kanan bawah, tengah atas dengan kanan tengah, dan kiri tengah dengan tengah bawah. Cerminkan Gambar 3 terhadap diagonal yang sama. Jawabannya C. Pengecoh: A dicerminkan terhadap diagonal kiri atas-kanan bawah, diagonalnya salah; B diputar 90 derajat berlawanan arah jarum jam; D diputar 180 derajat; E tidak diubah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0036",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n/.o\n...\n#.\\\nGambar 2:\n\\.#\n...\no./\nGambar 3:\n#/.\n..\\\n.o.\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".o.\n/..\n.\\#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".o.\n\\..\n./#",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".o.\n../\n#\\.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".\\#\n/..\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..#\no.\\\n./.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar 1 diputar 180 derajat menjadi Gambar 2. Pada putaran 180 derajat garis miring tetap miring ke arah yang sama (garis / tetap /, garis \\ tetap \\); hanya letaknya yang pindah ke seberang pusat. Putar Gambar 3 sejauh 180 derajat. Jawabannya B. Pengecoh: A letaknya benar tetapi arah garis miring ikut dibalik; C dicerminkan atas-bawah; D dicerminkan kiri-kanan; E diputar 90 derajat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0037",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n^#.\n..o\n...\nGambar 2:\n.#^\no..\n...\nGambar 3:\no.^\n.#.\n^..\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "^..\n.#.\no.^",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..^\n.#.\n^.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "^.o\n.#.\n..^",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "^o.\n..#\n.^.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o.^\n.#.\n^..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar 2 adalah cermin kiri-kanan Gambar 1: kolom kiri dan kolom kanan bertukar, kolom tengah tetap. Segitiga tetap tegak karena bentuknya simetris kiri-kanan. Cerminkan Gambar 3 dengan cara yang sama. Jawabannya C. Pengecoh: A letaknya dicerminkan atas-bawah; B letaknya diputar 180 derajat; D digeser satu kolom ke kanan; E tidak diubah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0038",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\no..\n.x#\n...\nGambar 2:\n...\nx..\n.o#\nGambar 3:\nx#.\n...\n.oo\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".oo\nx#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o#.\n...\n.xx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".xx\no#.\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.xx\no#.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".xx\n...\no#.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: setiap baris turun satu tingkat (baris bawah pindah ke atas) dan isi o dan x ditukar. Geser baris Gambar 3 ke bawah, lalu tukar o dengan x. Jawabannya C. Pengecoh: A baris sudah digeser tetapi o dan x belum ditukar; B o dan x sudah ditukar tetapi baris belum digeser; D baris digeser ke atas, arahnya terbalik; E dicerminkan atas-bawah, bukan digeser.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0039",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\no#.\n..x\n..o\nGambar 2:\n...\n..x\n.#.\nGambar 3:\n#.o\no..\n.x#\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".x#\no..\n#.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#..\n...\n.x#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "..#\n...\n#x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".x.\no..\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".x#\n...\n#..",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: grid dicerminkan atas-bawah (baris atas dan baris bawah bertukar) dan semua lingkaran dihapus. Cerminkan Gambar 3 lalu hapus lingkarannya. Jawabannya E. Pengecoh: A sudah dicerminkan tetapi lingkaran belum dihapus; B lingkaran sudah dihapus tetapi belum dicerminkan; C dicerminkan kiri-kanan, sumbunya salah; D yang dihapus kotak hitam, bukan lingkaran.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0040",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=trapesium; rotasi=0; panah=kanan-atas\nGambar 2: bentuk=trapesium; rotasi=180; panah=kanan-bawah\nGambar 3: bentuk=layang-layang; rotasi=45; panah=atas\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=layang-layang; rotasi=135; panah=bawah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=layang-layang; rotasi=225; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=layang-layang; rotasi=315; panah=atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=layang-layang; rotasi=45; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=layang-layang; rotasi=135; panah=atas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar 2 adalah cermin atas-bawah Gambar 1: trapesium terbalik dan panah kanan-atas menjadi kanan-bawah. Putaran 180 derajat juga membalik trapesium, tetapi panahnya akan menjadi kiri-bawah, jadi aturannya pencerminan. Cerminkan Gambar 3 terhadap sumbu horizontal: layang-layang yang condong ke kanan atas (rotasi 45) menjadi condong ke kanan bawah (rotasi 135) dan panah atas menjadi bawah. Jawabannya A. Pengecoh: B diputar 180 derajat, bukan dicerminkan; C dicerminkan kiri-kanan, sumbunya salah; D hanya panah yang dicerminkan; E hanya layang-layang yang dicerminkan, panah tetap.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0041",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=segitiga; isi=putih; titik=3\nGambar 2: bentuk=segilima; isi=hitam; titik=3\nGambar 3: bentuk=persegi; isi=hitam; titik=1\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; isi=putih; titik=1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; isi=hitam; titik=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segilima; isi=putih; titik=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segidelapan; isi=putih; titik=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; isi=putih; titik=3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: jumlah sisi bertambah dua (segitiga menjadi segilima) dan warna isi dibalik (putih menjadi hitam); jumlah titik tetap. Persegi hitam dengan 1 titik menjadi segienam putih dengan 1 titik. Jawabannya A. Pengecoh: B sisi sudah ditambah tetapi isi belum dibalik; C sisi hanya ditambah satu; D jumlah sisi dikali dua; E jumlah titik disalin dari Gambar 1, padahal titik Gambar 3 tetap.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0042",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=lingkaran; isi=hitam; panah=atas\nGambar 2: bentuk=lingkaran; isi=hitam; panah=kanan-bawah\nGambar 3: bentuk=segienam; isi=putih; panah=kiri-bawah\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; isi=putih; panah=atas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; isi=putih; panah=kanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; isi=putih; panah=kiri-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; isi=putih; panah=kanan-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; isi=putih; panah=kiri-bawah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Panah diputar 135 derajat searah jarum jam (atas menjadi kanan-bawah); bentuk dan isi tetap. Panah kiri-bawah diputar 135 derajat searah jarum jam menjadi atas. Jawabannya A. Pengecoh: B panah diputar 135 derajat berlawanan arah jarum jam; C panah hanya diputar 90 derajat; D panah diputar 180 derajat; E panah tidak diputar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0043",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=segilima; rotasi=0; panah=kanan\nGambar 2: bentuk=segilima; rotasi=180; panah=kiri\nGambar 3: bentuk=segilima; rotasi=90; panah=kiri-atas\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segilima; rotasi=270; panah=kanan-bawah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segilima; rotasi=270; panah=kiri-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segilima; rotasi=90; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segilima; rotasi=180; panah=kanan-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; rotasi=270; panah=kanan-atas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Seluruh gambar diputar 180 derajat: segilima yang puncaknya di atas menjadi puncak di bawah dan panah kanan menjadi kiri. Cermin atas-bawah juga membalik segilima, tetapi panah kanan akan tetap kanan, jadi aturannya putaran 180 derajat. Pada Gambar 3 segilima yang puncaknya di kanan (rotasi 90) menjadi puncak di kiri (rotasi 270) dan panah kiri-atas menjadi kanan-bawah. Jawabannya A. Pengecoh: B segilima sudah diputar tetapi panah tetap; C panah sudah diputar tetapi segilima tetap; D diputar 90 derajat, bukan 180 derajat; E dicerminkan kiri-kanan, bukan diputar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0044",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=persegi; titik=5; garis=0\nGambar 2: bentuk=persegi; titik=3; garis=2\nGambar 3: bentuk=segienam; titik=4; garis=1\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; titik=2; garis=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; titik=2; garis=3",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; titik=4; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; titik=3; garis=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; titik=1; garis=4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua titik hilang dan dua garis bertambah (5 titik tanpa garis menjadi 3 titik dan 2 garis); bentuk tetap. Segienam dengan 4 titik dan 1 garis menjadi 2 titik dan 3 garis. Jawabannya B. Pengecoh: A titik sudah dikurangi tetapi garis belum ditambah; C garis sudah ditambah tetapi titik belum dikurangi; D jumlah titik dan garis disalin dari Gambar 2; E titik dan garis berubah tiga, bukan dua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0045",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=layang-layang; rotasi=180; ukuran=kecil\nGambar 2: bentuk=layang-layang; rotasi=135; ukuran=sedang\nGambar 3: bentuk=segitiga; rotasi=0; ukuran=kecil\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; rotasi=45; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; rotasi=315; ukuran=kecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; rotasi=270; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; rotasi=315; ukuran=sedang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; rotasi=315; ukuran=besar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: bangun diputar 45 derajat berlawanan arah jarum jam (rotasi 180 menjadi 135) dan ukurannya naik satu tingkat (kecil menjadi sedang). Segitiga tegak (rotasi 0) diputar 45 derajat berlawanan arah menjadi rotasi 315 dengan ukuran sedang. Jawabannya D. Pengecoh: A diputar searah jarum jam, arahnya terbalik; B sudah diputar tetapi ukuran belum naik; C diputar 90 derajat, bukan 45 derajat; E ukuran naik dua tingkat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0046",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n#x.\n..o\no..\nGambar 2:\n.ox\n#..\n.#.\nGambar 3:\n.#x\no..\n..#\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "x.#\n.o.\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "x.o\n.#.\no..",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".ox\n#..\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "ox.\n..#\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "xo.\n..#\no..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: setiap elemen bergeser satu kolom ke kanan (elemen di kolom paling kanan pindah ke kolom paling kiri) dan isi # dan o ditukar; x hanya ikut bergeser. Terapkan keduanya pada Gambar 3. Jawabannya B. Pengecoh: A sudah digeser tetapi # dan o belum ditukar; C # dan o sudah ditukar tetapi belum digeser; D digeser ke kiri, arahnya terbalik; E dicerminkan kiri-kanan, bukan digeser.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0047",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n#..\n##.\n.#.\nGambar 2:\n..#\n#..\n###\nGambar 3:\n##.\n..#\n#..\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#.#\n#..\n.#.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..#\n##.\n.##",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".#.\n.##\n#.#",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "#.#\n##.\n.#.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".#.\n##.\n#.#",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: grid dicerminkan terhadap diagonal kiri atas-kanan bawah (baris atas menjadi kolom kiri, dan seterusnya), lalu setiap sel dibalik: kotak hitam menjadi kosong dan sel kosong menjadi kotak hitam. Terapkan keduanya pada Gambar 3. Jawabannya C. Pengecoh: A sudah dicerminkan tetapi sel belum dibalik; B sel sudah dibalik tetapi belum dicerminkan; D dicerminkan terhadap diagonal kanan atas-kiri bawah, diagonalnya salah; E diputar 90 derajat, bukan dicerminkan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0048",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\nx..\n.o#\n...\nGambar 2:\n.#.\n.o.\n..#\nGambar 3:\n.x.\n#o.\n..x\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#.x\n.o.\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".#.\n#o.\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "#..\n.o#\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".#.\n.o#\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#.#\n.o.\n.#.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: setiap elemen di tepi bergeser satu sel searah jarum jam (lingkaran di pusat diam) dan setiap silang berubah menjadi kotak hitam. Terapkan keduanya pada Gambar 3. Jawabannya E. Pengecoh: A sudah digeser tetapi silang belum diganti; B silang sudah diganti tetapi belum digeser; C digeser berlawanan arah jarum jam; D digeser dua sel, bukan satu.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0049",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[grid] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1:\n/#.\n..o\n...\nGambar 2:\n..\\\n...\n.o.\nGambar 3:\n/.#\no..\n.\\.\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".o\\\n/..\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".o/\n\\..\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".o\\\n/..\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n../\n\\o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "/..\no..\n.\\.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua perubahan: grid diputar 90 derajat searah jarum jam (garis miring ikut berputar sehingga / menjadi \\ dan \\ menjadi /) dan semua kotak hitam dihapus. Terapkan keduanya pada Gambar 3. Jawabannya C. Pengecoh: A sudah diputar tetapi kotak hitam belum dihapus; B letaknya sudah benar tetapi arah garis miring tidak ikut berubah; D diputar berlawanan arah jarum jam; E kotak hitam sudah dihapus tetapi grid belum diputar.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-analogi_gambar-0050",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "analogi_gambar",
+    "stem": "[bentuk] Gambar 1 : Gambar 2 = Gambar 3 : ?\nGambar 1: bentuk=segienam; isi=putih; panah=kanan-atas\nGambar 2: bentuk=segilima; isi=hitam; panah=kiri-atas\nGambar 3: bentuk=segidelapan; isi=hitam; panah=kiri-bawah\nGambar pengganti tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitujuh; isi=putih; panah=kiri-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitujuh; isi=hitam; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; isi=putih; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitujuh; isi=putih; panah=kiri-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitujuh; isi=putih; panah=kanan-bawah",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tiga perubahan sekaligus: jumlah sisi berkurang satu (segienam menjadi segilima), warna isi dibalik (putih menjadi hitam), dan panah diputar 90 derajat berlawanan arah jarum jam (kanan-atas menjadi kiri-atas). Segidelapan hitam dengan panah kiri-bawah menjadi segitujuh putih dengan panah kanan-bawah. Jawabannya E. Pengecoh: A panah tidak diputar; B isi tidak dibalik; C jumlah sisi berkurang dua; D panah diputar searah jarum jam.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0021",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid berisi tiga elemen campuran yang letaknya tampak acak. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#.o\n...\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".#.\n...\nx.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o..\n..#\nx..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "..x\no..\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o..\n.#.\n.x.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar A, B, C, dan D sel pusat selalu kosong; semua elemen berada di tepi grid. Pada E sel pusat terisi kotak hitam. Jenis dan letak elemen lain sengaja dibuat beragam sebagai pengecoh. Jawabannya E.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0022",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun dengan sebuah panah di dalamnya. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; isi=hitam; panah=kanan-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segilima; isi=putih; panah=bawah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; isi=putih; panah=kiri-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=abu; panah=kiri-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; isi=hitam; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar A, C, D, dan E panah menunjuk arah miring (diagonal), sedangkan panah pada B menunjuk lurus ke bawah. Bentuk dan warna isi beragam sehingga bukan aturannya. Jawabannya B.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0023",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid memuat kotak hitam, lingkaran, dan silang di sudut-sudutnya. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#.o\n...\nx.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o.x\n.o.\n#.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o.#\n..x\nx..",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x.#\n#o.\no.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#o#\n..x\no.o",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar A, B, D, dan E keempat pojok grid terisi elemen. Pada C pojok kanan bawah kosong, jadi hanya tiga pojok yang terisi. Jenis elemen di pojok tidak berpola. Jawabannya C.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0024",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun dengan warna isi dan jumlah titik berbeda-beda. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segilima; isi=hitam; titik=1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; isi=abu; titik=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; isi=abu; titik=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; isi=abu; titik=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=belah ketupat; isi=abu; titik=4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar B, C, D, dan E berisi warna abu-abu, sedangkan A berisi hitam. Bentuk dan jumlah titik semuanya berbeda sehingga bukan aturannya. Jawabannya A.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0025",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid berisi beberapa simbol yang jenisnya bercampur. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#..\n..o\n.x.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#..\n.o#\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x..\n.x.\no.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o.o\n#..\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".x.\nx..\n.#.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar B, C, D, dan E masing-masing hanya memakai dua jenis simbol, sedangkan A memakai tiga jenis (#, o, dan x). Jumlah dan letak simbol beragam sehingga bukan aturannya. Jawabannya A.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0026",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid memuat silang (x) di antara elemen lain. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "x.#\n...\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "x.x\n...\n.ox",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".x.\no.x\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x..\n..#\n#.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..x\nx..\n.#.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, C, D, dan E masing-masing memuat tepat dua silang, sedangkan B memuat tiga silang. Banyaknya kotak hitam dan lingkaran berbeda-beda sebagai pengecoh. Jawabannya B.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0027",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid berisi kotak hitam dan lingkaran yang tersusun miring. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#o.\no..\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#o.\n...\no..",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "##.\n#..\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "#..\n..#\n.#.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#.o\n...\no..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, C, D, dan E simetris terhadap diagonal kiri atas-kanan bawah: jika dilipat pada diagonal itu, setiap elemen bertemu pasangannya (baris atas sama dengan kolom kiri, dan seterusnya). Pada B lingkaran di tengah atas tidak punya pasangan di kiri tengah. Jawabannya B.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0028",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid berisi kotak hitam (#) dan lingkaran (o) dalam jumlah berbeda. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#..\n..o\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o.#\n.#.\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "#o.\n.#.\n..#",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "#.o\no#.\no.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".#.\no..\n.#o",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar A, B, D, dan E banyaknya kotak hitam selalu sama dengan banyaknya lingkaran (1 dan 1, 2 dan 2, 3 dan 3, 2 dan 2). Pada C ada 3 kotak hitam tetapi hanya 1 lingkaran. Jawabannya C.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0029",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun dengan isi dan jumlah titik beragam. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; isi=putih; titik=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; isi=hitam; titik=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segidelapan; isi=putih; titik=5",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segilima; isi=putih; titik=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; isi=abu; titik=8",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, B, D, dan E berisi titik dalam jumlah genap (2, 4, 6, atau 8), sedangkan C berisi 5 titik, ganjil. Bentuk dan warna isi tidak berpola. Jawabannya C.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0030",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun berisi garis-garis sejajar. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; isi=abu; garis=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segilima; isi=putih; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; isi=hitam; garis=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segidelapan; isi=putih; garis=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; isi=hitam; garis=2",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar A, B, C, dan D jumlah garis selalu dua lebih sedikit dari jumlah sisi bangunnya (persegi 2, segilima 3, segienam 4, segidelapan 6). Segitiga seharusnya berisi 1 garis, tetapi E berisi 2 garis. Jawabannya E.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0031",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima susunan kotak hitam dan lingkaran yang bentuknya mirip. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "##.\n#..\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".##\n..#\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o..\n..#\n.##",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "##.\n#..\n.o.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..o\n#..\n##.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, B, C, dan E adalah satu pola yang sama dalam empat posisi putar: siku tiga kotak hitam dengan lingkaran di pojok yang berseberangan dengan sudut siku. Pada D lingkaran berada di tepi tengah, bukan di pojok seberang sudut siku, jadi polanya tidak bisa didapat dengan memutar maupun mencerminkan. Jumlah kotak dan lingkaran sama di semua gambar. Jawabannya D.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0032",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun, masing-masing memuat titik dan garis sejajar. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; titik=3; garis=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; titik=2; garis=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; titik=1; garis=0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segilima; titik=4; garis=2",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; titik=6; garis=5",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar A, B, C, dan E jumlah titik selalu satu lebih banyak dari jumlah garis (3 dan 2, 2 dan 1, 1 dan 0, 6 dan 5). Pada D ada 4 titik dan 2 garis, selisihnya dua. Bentuk luar tidak berpengaruh. Jawabannya D.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0033",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid berisi elemen di pojok, tepi, atau pusat. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "o..\n.#x\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o.#\n...\nx..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "#..\n.o.\nx..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x.o\n.#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..o\n.x.\n..#",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar B, C, D, dan E keempat sel tepi tengah (tengah atas, kiri tengah, kanan tengah, tengah bawah) selalu kosong; elemen hanya berada di pojok atau pusat. Pada A silang menempati kanan tengah. Jawabannya A.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0034",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid berisi pola yang tampak simetris. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#.o\n...\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".o.\n..o\nx..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x#.\n#.#\n.#x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o..\n..#\n.#o",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "x.#\n...\n#.x",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, B, C, dan E simetris terhadap diagonal kanan atas-kiri bawah: sel kiri atas berpasangan dengan kanan bawah, tengah atas dengan kanan tengah, dan kiri tengah dengan tengah bawah. Pada D kotak hitam di kanan tengah tidak punya pasangan di tengah atas. Jawabannya D.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0035",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun berisi titik dan garis dalam jumlah beragam. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; isi=putih; titik=2; garis=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segilima; isi=hitam; titik=6; garis=2",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; isi=hitam; titik=6; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; isi=putih; titik=4; garis=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=lingkaran; isi=abu; titik=8; garis=4",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada gambar A, C, D, dan E jumlah titik selalu dua kali jumlah garis (2 dan 1, 6 dan 3, 4 dan 2, 8 dan 4). Pada B ada 6 titik dan 2 garis, tiga kali lipat. Jawabannya B.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0036",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima grid berisi garis miring dan elemen lain yang tersusun berpasangan. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "/.#\n...\n\\.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "./.\no.o\n.\\.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "#.\\\n.o.\n#./",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "/..\n.#.\n/..",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "\\o.\n...\n/o.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, B, C, dan E simetris atas-bawah: baris atas adalah bayangan cermin baris bawah, dan pada pencerminan atas-bawah garis / berpasangan dengan \\. Pada D kedua garis miring sama-sama /, jadi baris bawahnya bukan bayangan cermin baris atas. Jawabannya D.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0037",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima pola grid yang semuanya tampak teratur. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "x.x\n.#.\nx.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#o#\no.o\n#o#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x.x\n.o.\nx.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o#o\n#.#\no#o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#.o\n...\no.#",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, B, C, dan D tetap sama jika diputar 90 derajat (keempat pojok sejenis dan keempat tepi tengah sejenis). E hanya tetap sama jika diputar 180 derajat; diputar 90 derajat, kotak hitam dan lingkaran bertukar tempat. Jawabannya E.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0038",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun dengan isi dan jumlah titik berbeda. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segidelapan; isi=putih; titik=6",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; isi=hitam; titik=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=persegi; isi=putih; titik=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; isi=hitam; titik=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; isi=putih; titik=5",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Isi ditentukan oleh jumlah titik: bangun dengan titik genap berisi hitam dan bangun dengan titik ganjil berisi putih, seperti pada gambar B, C, D, dan E. A berisi 6 titik (genap) tetapi berwarna putih. Bentuk bangun tidak berpengaruh. Jawabannya A.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0039",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[grid] Lima susunan garis miring, kotak hitam, dan lingkaran yang tampak serupa. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "/#.\n..o\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..\\\n..#\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".o.\n#..\n/..",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".#\\\no..\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\no..\n.#/",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Gambar A, B, D, dan E adalah satu pola yang sama yang diputar atau dicerminkan; pada putaran 90 derajat dan pada pencerminan, garis / ikut berubah menjadi \\. Pada C letak kotak dan lingkaran memang sesuai putaran 90 derajat, tetapi garis miringnya tidak ikut berubah, jadi pola itu tidak bisa didapat dengan memutar atau mencerminkan. Jawabannya C.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-ketidaksamaan-0040",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "ketidaksamaan",
+    "stem": "[bentuk] Lima bangun berwarna dengan panah di dalamnya. Empat gambar mengikuti satu aturan yang sama dan satu gambar tidak. Gambar yang berbeda adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; isi=hitam; panah=kanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segilima; isi=putih; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; isi=putih; panah=kanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=hitam; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segidelapan; isi=abu; panah=bawah",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Arah panah ditentukan oleh jumlah sisi: bangun bersisi genap berpanah kanan dan bangun bersisi ganjil berpanah bawah, seperti pada gambar A, B, C, dan D. E bersisi 8 (genap) tetapi panahnya ke bawah. Warna isi tidak berpola. Jawabannya E.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0026",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n#..\no..\nx..\nGambar 2:\n.#.\n.o.\n.x.\nGambar 3:\n..#\n..o\n..x\nGambar 4:\n#..\no..\nx..\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "..#\n..o\n..x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#..\no..\nx..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".x.\n.o.\n.#.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".#.\n.o.\n.x.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\n#ox\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Satu kolom berisi #, o, dan x (dari atas ke bawah) bergeser satu kolom ke kanan setiap langkah; setelah kolom paling kanan ia kembali ke kolom paling kiri. Gambar 4 berada di kolom kiri, jadi Gambar 5 berada di kolom tengah dengan urutan yang sama. Jawabannya D. Pengecoh: A kolom bergeser ke kiri, arahnya terbalik; B kolom tidak bergeser dari Gambar 4; C urutan simbol di dalam kolom terbalik; E kolom diputar menjadi baris.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0027",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n...\n.#.\n..^\nGambar 2:\n...\n.#^\n...\nGambar 3:\n..^\n.#.\n...\nGambar 4:\n.^.\n.#.\n...\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "..^\n.#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n^#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".^.\n.#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "^..\n.#.\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "^..\n...\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Segitiga bergeser satu sel berlawanan arah jarum jam di tepi grid (kanan bawah, kanan tengah, kanan atas, tengah atas), sedangkan kotak hitam di pusat diam. Langkah berikutnya segitiga berada di kiri atas. Jawabannya D. Pengecoh: A segitiga bergerak searah jarum jam, arahnya terbalik; B segitiga melompat dua sel; C segitiga tidak bergerak dari Gambar 4; E kotak hitam di pusat hilang.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0028",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n...\n...\nx..\nGambar 2:\n...\n...\nxx.\nGambar 3:\n...\n...\nxxx\nGambar 4:\n...\n..x\nxxx\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\nx.x\nxxx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n..x\nxxx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "..x\n..x\nxxx",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.xx\nxxx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".xx\n..x\nxxx",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Silang bertambah satu setiap langkah, berderet di tepi grid berlawanan arah jarum jam mulai dari kiri bawah: kiri bawah, tengah bawah, kanan bawah, lalu kanan tengah. Silang kelima menempati kanan atas. Jawabannya C. Pengecoh: A silang baru diletakkan di kiri tengah, arahnya terbalik; B tidak ada silang yang ditambahkan; D silang baru diletakkan di pusat; E ditambah dua silang sekaligus.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0029",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\nox.\n.#.\n...\nGambar 2:\n.ox\n.#.\n...\nGambar 3:\n..o\n.#x\n...\nGambar 4:\n...\n.#o\n..x\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n.#.\n.xo",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n.#.\nxo.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\n.#.\n.ox",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.#o\n..x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..o\n.#x\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Silang dan lingkaran berdampingan bergeser satu sel searah jarum jam di tepi grid setiap langkah, dengan silang di depan dan lingkaran di belakangnya; kotak hitam di pusat diam. Gambar 4 menempati kanan tengah (o) dan kanan bawah (x), jadi Gambar 5 menempati kanan bawah (o) dan tengah bawah (x). Jawabannya A. Pengecoh: B pasangan bergeser dua sel; C urutan o dan x tertukar; D pasangan tidak bergeser dari Gambar 4; E pasangan bergerak mundur.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0030",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=layang-layang; isi=hitam; rotasi=0\nGambar 2: bentuk=layang-layang; isi=hitam; rotasi=45\nGambar 3: bentuk=layang-layang; isi=hitam; rotasi=90\nGambar 4: bentuk=layang-layang; isi=hitam; rotasi=135\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=180",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=225",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=135",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=90",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=layang-layang; isi=putih; rotasi=180",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Layang-layang berputar 45 derajat searah jarum jam setiap langkah: rotasi 0, 45, 90, 135, lalu 180, sehingga Gambar 5 adalah Gambar 1 yang terbalik. Isi tetap hitam. Jawabannya A. Pengecoh: B diputar 90 derajat, bukan 45 derajat; C tidak diputar dari Gambar 4; D diputar mundur; E isi ikut berubah padahal tetap hitam.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0031",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segienam; isi=hitam; ukuran=besar; garis=5\nGambar 2: bentuk=segienam; isi=hitam; ukuran=besar; garis=4\nGambar 3: bentuk=segienam; isi=hitam; ukuran=besar; garis=3\nGambar 4: bentuk=segienam; isi=hitam; ukuran=besar; garis=2\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; isi=hitam; ukuran=besar; garis=1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; isi=hitam; ukuran=besar; garis=0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; isi=hitam; ukuran=besar; garis=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; isi=hitam; ukuran=besar; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; isi=putih; ukuran=besar; garis=1",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah garis berkurang satu setiap langkah: 5, 4, 3, 2, lalu 1. Bentuk, isi, dan ukuran tetap. Jawabannya A. Pengecoh: B garis berkurang dua; C garis tidak berkurang dari Gambar 4; D garis bertambah, arahnya terbalik; E isi ikut berubah padahal tetap hitam.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0032",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segitujuh; isi=putih; titik=3\nGambar 2: bentuk=segitujuh; isi=abu; titik=3\nGambar 3: bentuk=segitujuh; isi=hitam; titik=3\nGambar 4: bentuk=segitujuh; isi=putih; titik=3\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitujuh; isi=hitam; titik=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitujuh; isi=putih; titik=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitujuh; isi=abu; titik=3",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitujuh; isi=abu; titik=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segidelapan; isi=abu; titik=3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Isi bergilir putih, abu, hitam, lalu kembali ke putih (berulang setiap tiga langkah). Setelah putih datang abu. Bentuk dan jumlah titik tetap. Jawabannya C. Pengecoh: A urutan warna dibalik; B isi tidak berganti dari Gambar 4; D jumlah titik ikut bertambah padahal tetap; E bentuk berubah menjadi segidelapan padahal tetap.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0033",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n#o.\n..x\n...\nGambar 2:\n..o\n..#\n.x.\nGambar 3:\n...\nx..\n.o#\nGambar 4:\n.x.\n#..\no..\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "o#.\n..x\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".x.\no..\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "#o.\n..x\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\nx..\n.o#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".x.\n#..\no..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap langkah grid diputar 90 derajat searah jarum jam dan isi # dan o ditukar, sedangkan silang hanya ikut berputar. Terapkan kedua perubahan itu pada Gambar 4. Jawabannya C. Pengecoh: A sudah diputar tetapi # dan o belum ditukar; B # dan o sudah ditukar tetapi grid belum diputar; D diputar berlawanan arah jarum jam; E tidak diubah dari Gambar 4.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0034",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\nx..\n.o.\n.^.\nGambar 2:\n..x\n.o.\n..^\nGambar 3:\n...\n.o^\n..x\nGambar 4:\n..^\n.o.\nx..\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".^.\nxo.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "x..\n.o^\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x.^\n.o.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x^.\n.o.\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".^.\n.o.\nx..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dengan penomoran tepi grid 1-8 searah jarum jam mulai kiri atas (1 kiri atas, 2 tengah atas, 3 kanan atas, 4 kanan tengah, 5 kanan bawah, 6 tengah bawah, 7 kiri bawah, 8 kiri tengah), silang maju 2 sel searah jarum jam (1, 3, 5, 7, lalu kembali ke 1), segitiga mundur 1 sel (6, 5, 4, 3, lalu 2), dan lingkaran di pusat diam. Jawabannya D. Pengecoh: A silang hanya maju satu sel; B segitiga bergerak searah jarum jam; C segitiga tidak bergerak dari Gambar 4; E silang tidak bergerak dari Gambar 4.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0035",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n#..\n...\n...\nGambar 2:\n.##\n...\n...\nGambar 3:\n..#\n..#\n..#\nGambar 4:\n...\n..#\n###\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n#.#\n###",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n#..\n###",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "##.\n#..\n##.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "##.\n#..\n###",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#..\n#..\n###",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Deret kotak hitam di tepi grid bertambah panjang satu kotak dan bergeser satu sel searah jarum jam setiap langkah: 1, 2, 3, 4, lalu 5 kotak. Ujung belakang deret maju satu sel, ujung depannya maju dua sel. Gambar 5 terdiri atas lima kotak dari kanan bawah sampai kiri atas. Jawabannya E. Pengecoh: A deret bertambah panjang tetapi tidak bergeser; B deret bergeser tetapi tidak bertambah panjang; C deret bergeser dua sel; D deret bertambah dua kotak.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0036",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n#..\n..o\n...\nGambar 2:\n...\n.#.\n..o\nGambar 3:\n...\n...\n.o#\nGambar 4:\n#..\n...\no..\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\no..\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\no#.\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\n.#.\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o..\n.#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#..\no..\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kotak hitam bergerak menyusuri diagonal kiri atas-kanan bawah satu sel setiap langkah dan kembali ke kiri atas setelah sampai di kanan bawah. Lingkaran bergeser satu sel searah jarum jam di tepi grid (kanan tengah, kanan bawah, tengah bawah, kiri bawah). Gambar 5: kotak di pusat, lingkaran di kiri tengah. Jawabannya B. Pengecoh: A kotak bergerak mundur; C lingkaran bergerak berlawanan arah jarum jam; D lingkaran maju dua sel; E kotak tidak bergerak dari Gambar 4.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0037",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n#..\n..o\nx#.\nGambar 2:\nx.#\n#..\n.o.\nGambar 3:\n#.x\n..#\n.o.\nGambar 4:\n..#\no..\n.#x\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".o.\n#..\nx.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".#x\no..\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "..#\no..\n.#x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "#.x\n..#\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#..\n..o\nx#.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua aturan dipakai bergantian: langkah pertama dan ketiga memutar grid 90 derajat searah jarum jam, langkah kedua dan keempat mencerminkan grid kiri-kanan. Gambar 4 ke Gambar 5 adalah langkah keempat, jadi cerminkan Gambar 4 kiri-kanan. Jawabannya E. Pengecoh: A diputar lagi, padahal langkah keempat adalah pencerminan; B dicerminkan atas-bawah, sumbunya salah; C tidak diubah dari Gambar 4; D diputar berlawanan arah jarum jam.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0038",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\nooo\n.xo\n.oo\nGambar 2:\n.oo\n..o\n.oo\nGambar 3:\n..o\n.xo\n.oo\nGambar 4:\n...\n..o\n.oo\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n.xo\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n...\n.oo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\n.x.\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.xo\n.oo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\n.x.\n.oo",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Deret lingkaran di tepi grid berkurang satu setiap langkah, dan yang hilang selalu lingkaran paling belakang (kiri atas, lalu tengah atas, lalu kanan atas, lalu kanan tengah). Silang di pusat muncul dan hilang bergantian. Gambar 5: tersisa lingkaran di kanan bawah dan tengah bawah, dan silang muncul lagi. Jawabannya E. Pengecoh: A lingkaran yang hilang diambil dari ujung yang salah; B silang di pusat tidak muncul kembali; C dua lingkaran hilang sekaligus; D tidak ada lingkaran yang hilang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0039",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segitiga; titik=8\nGambar 2: bentuk=persegi; titik=6\nGambar 3: bentuk=segilima; titik=4\nGambar 4: bentuk=segienam; titik=2\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitujuh; titik=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; titik=0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitujuh; titik=0",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segidelapan; titik=0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitujuh; titik=2",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah sisi bertambah satu (3, 4, 5, 6, lalu 7: segitujuh) dan jumlah titik berkurang dua (8, 6, 4, 2, lalu 0, tanpa titik). Jawabannya C. Pengecoh: A titik hanya berkurang satu; B bentuk tidak berubah dari Gambar 4; D jumlah sisi bertambah dua; E jumlah titik tidak berkurang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0040",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segitiga; isi=hitam; rotasi=0\nGambar 2: bentuk=segitiga; isi=abu; rotasi=315\nGambar 3: bentuk=segitiga; isi=hitam; rotasi=270\nGambar 4: bentuk=segitiga; isi=abu; rotasi=225\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; isi=hitam; rotasi=180",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; isi=hitam; rotasi=270",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; isi=hitam; rotasi=225",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=hitam; rotasi=135",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; isi=abu; rotasi=180",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Segitiga berputar 45 derajat berlawanan arah jarum jam setiap langkah (rotasi 0, 315, 270, 225, lalu 180) dan isinya berselang-seling hitam dan abu. Langkah kelima: segitiga hitam dengan rotasi 180. Jawabannya A. Pengecoh: B segitiga diputar searah jarum jam; C segitiga tidak diputar dari Gambar 4; D segitiga diputar 90 derajat, bukan 45 derajat; E isi tidak berselang-seling.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0041",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segidelapan; isi=abu; titik=2; panah=kiri\nGambar 2: bentuk=segidelapan; isi=abu; titik=4; panah=bawah\nGambar 3: bentuk=segidelapan; isi=abu; titik=6; panah=kanan\nGambar 4: bentuk=segidelapan; isi=abu; titik=8; panah=atas\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segidelapan; isi=abu; titik=10; panah=kanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segidelapan; isi=abu; titik=9; panah=kiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segidelapan; isi=abu; titik=8; panah=kiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segidelapan; isi=abu; titik=10; panah=kiri",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segidelapan; isi=abu; titik=10; panah=atas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah titik bertambah dua (2, 4, 6, 8, lalu 10) dan panah berputar 90 derajat berlawanan arah jarum jam (kiri, bawah, kanan, atas, lalu kiri). Jawabannya D. Pengecoh: A panah diputar searah jarum jam; B titik hanya bertambah satu; C jumlah titik tidak bertambah; E panah tidak diputar dari Gambar 4.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0042",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segitiga; panah=kiri; ukuran=besar\nGambar 2: bentuk=segitiga; panah=kanan; ukuran=sedang\nGambar 3: bentuk=segitiga; panah=kiri; ukuran=kecil\nGambar 4: bentuk=segitiga; panah=kanan; ukuran=besar\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; panah=kiri; ukuran=kecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; panah=kiri; ukuran=besar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; panah=kanan; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; panah=atas; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; panah=kiri; ukuran=sedang",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Panah berganti arah kiri dan kanan secara bergantian, sedangkan ukuran bergilir besar, sedang, kecil, lalu kembali besar (berulang setiap tiga langkah). Gambar 4 besar dengan panah kanan, jadi Gambar 5 sedang dengan panah kiri. Jawabannya E. Pengecoh: A urutan ukuran dibalik; B ukuran tidak berganti dari Gambar 4; C panah tidak berganti arah; D panah diputar 90 derajat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0043",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=trapesium; rotasi=0; titik=1\nGambar 2: bentuk=trapesium; rotasi=90; titik=2\nGambar 3: bentuk=trapesium; rotasi=180; titik=4\nGambar 4: bentuk=trapesium; rotasi=270; titik=8\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=trapesium; rotasi=0; titik=12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=trapesium; rotasi=0; titik=16",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=trapesium; rotasi=270; titik=16",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=trapesium; rotasi=180; titik=16",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=trapesium; rotasi=0; titik=8",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah titik selalu dua kali lipat (1, 2, 4, 8, lalu 16) dan trapesium berputar 90 derajat searah jarum jam (rotasi 0, 90, 180, 270, lalu kembali 0). Jawabannya B. Pengecoh: A titik ditambah empat, bukan dikali dua; C trapesium tidak diputar dari Gambar 4; D trapesium diputar mundur; E jumlah titik tidak berubah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0044",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segidelapan; isi=putih; garis=7\nGambar 2: bentuk=segitujuh; isi=putih; garis=6\nGambar 3: bentuk=segienam; isi=putih; garis=5\nGambar 4: bentuk=segilima; isi=putih; garis=4\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; isi=putih; garis=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; isi=putih; garis=3",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; isi=putih; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=persegi; isi=putih; garis=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; isi=putih; garis=3",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah sisi berkurang satu setiap langkah (segidelapan, segitujuh, segienam, segilima, lalu persegi) dan jumlah garis selalu satu kurang dari jumlah sisi (7, 6, 5, 4, lalu 3). Isi tetap putih. Jawabannya B. Pengecoh: A jumlah garis tidak berkurang; C jumlah sisi berkurang dua; D jumlah garis berkurang dua; E bentuk tidak berubah dari Gambar 4.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0045",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=belah ketupat; rotasi=0; panah=kanan\nGambar 2: bentuk=belah ketupat; rotasi=45; panah=kanan-atas\nGambar 3: bentuk=belah ketupat; rotasi=90; panah=atas\nGambar 4: bentuk=belah ketupat; rotasi=135; panah=kiri-atas\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=belah ketupat; rotasi=225; panah=kiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=belah ketupat; rotasi=180; panah=kiri",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=belah ketupat; rotasi=135; panah=kiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=belah ketupat; rotasi=180; panah=kiri-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=belah ketupat; rotasi=180; panah=atas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Belah ketupat berputar 45 derajat searah jarum jam (rotasi 0, 45, 90, 135, lalu 180, yang tampak tegak lagi seperti Gambar 1), sedangkan panah berputar 45 derajat berlawanan arah jarum jam (kanan, kanan-atas, atas, kiri-atas, lalu kiri). Jawabannya B. Pengecoh: A belah ketupat diputar 90 derajat; C belah ketupat tidak diputar dari Gambar 4; D panah tidak diputar dari Gambar 4; E panah diputar searah jarum jam.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0046",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\no..\n.#.\n...\nGambar 2:\n...\no.#\n...\nGambar 3:\n...\n#..\n.o.\nGambar 4:\n..o\n.#.\n...\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n..#\no..",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\no.#\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".o.\n..#\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.#.\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\n#..\no..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dengan penomoran tepi grid 1-8 searah jarum jam mulai kiri atas (1 kiri atas, 2 tengah atas, 3 kanan atas, 4 kanan tengah, 5 kanan bawah, 6 tengah bawah, 7 kiri bawah, 8 kiri tengah), lingkaran bergerak berlawanan arah jarum jam dengan langkah yang bertambah: mundur 1, 2, 3, lalu 4 sel (posisi 1, 8, 6, 3, lalu 7). Kotak hitam di baris tengah bergeser satu kolom ke kanan setiap langkah dan kembali ke kolom kiri setelah kolom kanan (tengah, kanan, kiri, tengah, lalu kanan). Jawabannya A. Pengecoh: B langkah lingkaran dianggap tetap 3 sel; C lingkaran hanya mundur satu sel; D kotak tidak bergeser dari Gambar 4; E kotak bergeser ke kiri.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0047",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\no.x\n.#.\n..o\nGambar 2:\n.x.\n.#o\n.x.\nGambar 3:\n..o\n.#.\no.x\nGambar 4:\n...\nx#x\n.o.\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "x..\n.#.\no.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\no#o\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "..o\n.#.\no.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o..\n.#.\nx.o",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".o.\nx#.\n.o.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap langkah semua elemen di tepi bergeser satu sel searah jarum jam (kotak di pusat diam) dan lingkaran serta silang bertukar isi. Terapkan kedua perubahan itu pada Gambar 4. Jawabannya D. Pengecoh: A sudah digeser tetapi o dan x belum ditukar; B o dan x sudah ditukar tetapi belum digeser; C digeser berlawanan arah jarum jam; E digeser dua sel, bukan satu.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0048",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[grid] Lanjutkan barisan gambar berikut.\nGambar 1:\n#..\n...\n.o.\nGambar 2:\no..\n...\n..#\nGambar 3:\n..#\n..o\n...\nGambar 4:\n#..\n...\no..\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".o#\n...\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o..\n...\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".o.\n...\n..#",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\no..\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#o.\n...\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dengan penomoran tepi grid 1-8 searah jarum jam mulai kiri atas (1 kiri atas, 2 tengah atas, 3 kanan atas, 4 kanan tengah, 5 kanan bawah, 6 tengah bawah, 7 kiri bawah, 8 kiri tengah), kotak hitam berpindah di antara tiga pojok dengan urutan yang berulang setiap tiga langkah (kiri atas, kanan bawah, kanan atas, lalu kembali ke kiri atas), sehingga pada Gambar 5 kotak berada di kanan bawah seperti Gambar 2. Lingkaran maju 3 sel searah jarum jam (6, 1, 4, 7, lalu 2). Jawabannya C. Pengecoh: A kotak pindah ke kanan atas, padahal urutan posisinya berulang setiap tiga langkah; B lingkaran maju dua sel; D lingkaran maju satu sel; E kotak tidak berpindah dari Gambar 4.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0049",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=segitiga; isi=abu; titik=1\nGambar 2: bentuk=persegi; isi=abu; titik=2\nGambar 3: bentuk=segitiga; isi=abu; titik=3\nGambar 4: bentuk=persegi; isi=abu; titik=5\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; isi=abu; titik=7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; isi=abu; titik=8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; isi=abu; titik=10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=abu; titik=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; isi=abu; titik=8",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah titik mengikuti pola: setiap suku adalah jumlah dua suku sebelumnya (1, 2, 3 = 1 + 2, 5 = 2 + 3, lalu 8 = 3 + 5). Bentuk berselang-seling segitiga dan persegi, jadi langkah kelima segitiga. Jawabannya E. Pengecoh: A selisih titik dianggap tetap 2; B bentuk tidak berselang-seling; C jumlah titik dikali dua; D jumlah titik tidak berubah dari Gambar 4.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-serial-0050",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "serial",
+    "stem": "[bentuk] Lanjutkan barisan gambar berikut.\nGambar 1: bentuk=trapesium; isi=hitam; rotasi=0\nGambar 2: bentuk=trapesium; isi=putih; rotasi=45\nGambar 3: bentuk=trapesium; isi=hitam; rotasi=135\nGambar 4: bentuk=trapesium; isi=putih; rotasi=270\nGambar 5 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=trapesium; isi=hitam; rotasi=45",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=trapesium; isi=hitam; rotasi=90",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=trapesium; isi=hitam; rotasi=0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=trapesium; isi=hitam; rotasi=270",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=trapesium; isi=putih; rotasi=90",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Trapesium berputar searah jarum jam dengan sudut yang bertambah 45 derajat setiap langkah: 45, 90, 135, lalu 180 derajat (rotasi 0, 45, 135, 270, lalu 270 + 180 = 450, yaitu 90). Isi berselang-seling hitam dan putih, jadi langkah kelima hitam. Jawabannya B. Pengecoh: A tambahan putaran dianggap tetap 135 derajat; C trapesium hanya diputar 90 derajat; D trapesium tidak diputar dari Gambar 4; E isi tidak berselang-seling.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "twk-pilar_negara-pancasila-0061",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pancasila ditetapkan secara resmi sebagai dasar negara, bersamaan dengan pengesahan Undang-Undang Dasar negara, pada tanggal ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Juni 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "22 Juni 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "17 Agustus 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "18 Agustus 1945",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "5 Juli 1959",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada 18 Agustus 1945 PPKI mengesahkan UUD 1945 yang Pembukaannya memuat rumusan Pancasila, sehingga sejak saat itu Pancasila sah sebagai dasar negara. 1 Juni 1945 adalah pidato Soekarno (Hari Lahir Pancasila), 22 Juni 1945 lahirnya Piagam Jakarta, 17 Agustus 1945 Proklamasi, dan 5 Juli 1959 Dekrit Presiden.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0062",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Panitia Sembilan yang merumuskan rancangan pembukaan hukum dasar dan menghasilkan Piagam Jakarta diketuai oleh ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Drs. Mohammad Hatta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ir. Soekarno",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mr. Muhammad Yamin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mr. Achmad Soebardjo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "dr. Radjiman Wedyodiningrat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Panitia Sembilan diketuai Soekarno. Hatta, Yamin, dan Soebardjo adalah anggotanya, sedangkan dr. Radjiman Wedyodiningrat adalah ketua BPUPKI dan tidak termasuk Panitia Sembilan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0063",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Piagam Jakarta dirumuskan oleh Panitia Sembilan pada waktu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "sebelum Sidang I BPUPKI dimulai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "selama Sidang I BPUPKI berlangsung, sesudah pidato Soekarno",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "masa reses antara Sidang I dan Sidang II BPUPKI",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "setelah Sidang II BPUPKI berakhir",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "sidang pertama PPKI",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sidang I BPUPKI berlangsung 29 Mei-1 Juni 1945 dan Sidang II 10-17 Juli 1945. Piagam Jakarta ditandatangani 22 Juni 1945, yaitu pada masa reses di antara kedua sidang itu, lalu diterima sebagai rancangan pembukaan dalam Sidang II.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0064",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Rumusan sila pertama dalam Piagam Jakarta berbunyi ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketuhanan Yang Maha Esa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ketuhanan yang berkebudayaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Peri Ketuhanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Ketuhanan Yang Maha Esa, dengan menjunjung kemanusiaan yang adil dan beradab bagi semua pemeluknya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sila pertama Piagam Jakarta berbunyi \"Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya\". Rumusan \"Ketuhanan Yang Maha Esa\" baru ditetapkan PPKI pada 18 Agustus 1945, sedangkan \"Ketuhanan yang berkebudayaan\" berasal dari pidato Soekarno 1 Juni 1945.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0065",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pada 18 Agustus 1945, tujuh kata dalam sila pertama Piagam Jakarta dihapus. Pertimbangan utama penghapusan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menyesuaikan dengan rumusan dasar negara dalam Konstitusi RIS",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menjaga persatuan bangsa setelah ada keberatan dari wakil Indonesia bagian timur",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "melaksanakan hasil pemungutan suara dalam Sidang II BPUPKI",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "mengembalikan rumusan ke usulan dasar negara Mr. Soepomo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "memenuhi syarat pengakuan kedaulatan dari pemerintah Belanda",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tujuh kata dihapus demi persatuan bangsa, karena ada keberatan dari kalangan Indonesia bagian timur yang tidak beragama Islam. Konstitusi RIS (1949) dan pengakuan kedaulatan (1949) terjadi jauh sesudahnya, sedangkan penghapusan itu tidak diputuskan lewat pemungutan suara BPUPKI.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0066",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pada pagi hari 18 Agustus 1945, sebelum sidang PPKI dimulai, tokoh yang mengajak beberapa tokoh Islam berembuk sehingga mereka menyetujui penghapusan tujuh kata Piagam Jakarta adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ir. Soekarno",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mr. Muhammad Yamin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mr. Soepomo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Drs. Mohammad Hatta",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Mr. Achmad Soebardjo",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Mohammad Hatta menerima keberatan dari wakil Indonesia bagian timur, lalu pada pagi 18 Agustus 1945 berembuk dengan tokoh-tokoh Islam, antara lain Ki Bagus Hadikusumo dan Kasman Singodimedjo, hingga tercapai kesepakatan menghapus tujuh kata demi persatuan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0067",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Sidang kedua BPUPKI yang berlangsung pada 10-17 Juli 1945 terutama membahas ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "penyusunan naskah proklamasi kemerdekaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pemilihan presiden dan wakil presiden",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "rancangan undang-undang dasar beserta pembukaannya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pembentukan Komite Nasional Indonesia Pusat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pembentukan Panitia Persiapan Kemerdekaan Indonesia",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sidang II BPUPKI membahas rancangan undang-undang dasar, termasuk menerima Piagam Jakarta sebagai rancangan pembukaannya. Pemilihan presiden dan pembentukan Komite Nasional dilakukan PPKI pada 18 Agustus 1945, sedangkan naskah proklamasi disusun pada malam 16-17 Agustus 1945.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0068",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dalam pidato 1 Juni 1945, Soekarno menawarkan agar lima dasar yang diusulkannya dapat diperas menjadi Trisila, yaitu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "kebangsaan, kemanusiaan, dan keadilan sosial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "persatuan, kekeluargaan, dan musyawarah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "nasionalisme, agama, dan komunisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "sosio-nasionalisme, sosio-demokrasi, dan ketuhanan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ketuhanan yang berkebudayaan, kemanusiaan yang beradab, dan gotong royong",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Soekarno memeras lima dasarnya menjadi Trisila: sosio-nasionalisme (kebangsaan dan perikemanusiaan), sosio-demokrasi (mufakat dan kesejahteraan sosial), dan ketuhanan. Trisila kemudian dapat diperas lagi menjadi Ekasila, yaitu gotong royong. Nasionalisme, agama, dan komunisme adalah gagasan Nasakom yang muncul kemudian.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0069",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Urutan lima dasar yang diusulkan Soekarno dalam pidato 1 Juni 1945 diawali dengan prinsip ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketuhanan yang berkebudayaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kebangsaan Indonesia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Internasionalisme atau perikemanusiaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mufakat atau demokrasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kesejahteraan sosial",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Usulan Soekarno berurutan: Kebangsaan Indonesia, Internasionalisme atau perikemanusiaan, Mufakat atau demokrasi, Kesejahteraan sosial, dan Ketuhanan yang berkebudayaan. Ketuhanan berada di urutan terakhir dalam usulan itu, berbeda dengan rumusan resmi yang menempatkannya sebagai sila pertama.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0070",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dalam pidatonya di BPUPKI, Soekarno menyebut bahwa yang diminta ketua sidang adalah philosophische grondslag bagi Indonesia merdeka. Istilah tersebut berarti ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "undang-undang dasar tertulis yang mengatur lembaga-lembaga negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk pemerintahan republik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "dasar filsafat tempat negara didirikan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "batas wilayah negara merdeka",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "program kerja pemerintah pertama",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Philosophische grondslag berarti dasar filsafat, yaitu fundamen atau pikiran terdalam yang di atasnya negara didirikan. Soekarno menjawab permintaan ketua BPUPKI itu dengan mengusulkan Pancasila. Undang-undang dasar, bentuk pemerintahan, dan wilayah adalah pokok bahasan lain.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0071",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pernyataan yang tepat mengenai rumusan Pancasila dalam Pembukaan UUD 1945 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kata \"Pancasila\" tertulis pada alinea pertama bersama pernyataan kemerdekaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kelima silanya tersebar dari alinea pertama sampai alinea keempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rumusannya sama persis dengan usulan Soekarno pada 1 Juni 1945",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rumusannya baru dimasukkan melalui perubahan UUD tahun 1999-2002",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kata \"Pancasila\" tidak tertulis, tetapi kelima silanya tercantum di alinea keempat",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pembukaan UUD 1945 tidak memuat kata \"Pancasila\". Kelima sila tercantum dalam alinea keempat setelah frasa \"dengan berdasar kepada\". Rumusan itu berbeda dari usulan Soekarno dan sudah ada sejak pengesahan 18 Agustus 1945; Pembukaan tidak diubah dalam perubahan UUD 1999-2002.",
+    "difficulty": 3,
+    "source": "Pembukaan UUD 1945 alinea 4",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0072",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pernyataan bahwa kemerdekaan Indonesia tercapai \"atas berkat rahmat Allah Yang Maha Kuasa\" tercantum dalam Pembukaan UUD 1945 alinea ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pertama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kedua",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ketiga",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "keempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pertama dan keempat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Alinea ketiga berbunyi \"Atas berkat rahmat Allah Yang Maha Kuasa dan dengan didorongkan oleh keinginan luhur ...\". Kalimat ini menunjukkan pengakuan bangsa bahwa kemerdekaan juga merupakan anugerah Tuhan, sejalan dengan nilai Ketuhanan. Alinea keempat memuat tujuan negara dan dasar negara.",
+    "difficulty": 2,
+    "source": "Pembukaan UUD 1945 alinea 3",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0073",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dalam melakukan perubahan UUD 1945 pada 1999-2002, MPR membuat kesepakatan dasar mengenai Pembukaan, yaitu ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "tidak mengubah Pembukaan UUD 1945",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengubah alinea keempat agar memuat kata Pancasila",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "memindahkan Pembukaan ke dalam bagian Penjelasan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "mengganti Pembukaan dengan Mukadimah UUDS 1950",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menambah alinea kelima tentang hak asasi manusia",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Salah satu kesepakatan dasar MPR adalah tidak mengubah Pembukaan UUD 1945, karena Pembukaan memuat dasar negara Pancasila, tujuan negara, dan cita-cita kemerdekaan. Yang diubah hanya pasal-pasal, sedangkan Penjelasan ditiadakan dan isinya yang normatif dimasukkan ke pasal.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0074",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Tata urutan dan rumusan penulisan, pembacaan, serta pengucapan Pancasila yang sah, yaitu sesuai rumusan dalam Pembukaan UUD 1945, ditegaskan melalui ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Keputusan Presiden Nomor 24 Tahun 2016",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "TAP MPR II/MPR/1978",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Instruksi Presiden Nomor 12 Tahun 1968",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Dekrit Presiden 5 Juli 1959",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Undang-Undang Nomor 24 Tahun 2009",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Instruksi Presiden Nomor 12 Tahun 1968 menegaskan bahwa rumusan Pancasila yang benar adalah yang tercantum dalam Pembukaan UUD 1945, untuk mengakhiri beragamnya rumusan yang beredar. Keppres 24/2016 mengatur Hari Lahir Pancasila, TAP II/1978 mengatur P4, dan UU 24/2009 mengatur lambang negara.",
+    "difficulty": 3,
+    "source": "Inpres Nomor 12 Tahun 1968",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0075",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dekrit Presiden 5 Juli 1959, selain memberlakukan kembali UUD 1945, juga memuat pernyataan bahwa Piagam Jakarta tertanggal 22 Juni 1945 ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menggantikan Pembukaan UUD 1945 sebagai dasar negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "dinyatakan tidak berlaku lagi sejak saat itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "harus disahkan ulang oleh Konstituante",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menjiwai UUD 1945 dan merupakan rangkaian kesatuan dengannya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "berlaku sebagai undang-undang dasar sementara",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Konsiderans Dekrit 5 Juli 1959 menyatakan bahwa Piagam Jakarta menjiwai UUD 1945 dan merupakan suatu rangkaian kesatuan dengan konstitusi tersebut. Dekrit tidak mengganti Pembukaan; rumusan Pancasila yang berlaku tetap rumusan dalam Pembukaan UUD 1945. Konstituante justru dibubarkan melalui dekrit itu.",
+    "difficulty": 3,
+    "source": "Dekrit Presiden 5 Juli 1959",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0076",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Peringatan atas tetap tegaknya Pancasila sebagai dasar negara setelah peristiwa Gerakan 30 September 1965 dilaksanakan setiap tanggal ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "1 Juni",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "18 Agustus",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "30 September",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "28 Oktober",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "1 Oktober",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hari Kesaktian Pancasila diperingati setiap 1 Oktober. Tanggal 30 September adalah malam terjadinya peristiwa G30S, 1 Juni adalah Hari Lahir Pancasila, 18 Agustus pengesahan UUD 1945, dan 28 Oktober Hari Sumpah Pemuda.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0077",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Ketika DPR dan Presiden menyusun undang-undang, isi undang-undang itu tidak boleh bertentangan dengan nilai-nilai Pancasila. Hal ini paling tepat menunjukkan kedudukan Pancasila sebagai ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dasar negara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pandangan hidup bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kepribadian bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "perjanjian luhur bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "jiwa bangsa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sebagai dasar negara, Pancasila menjadi landasan penyelenggaraan negara, termasuk pembentukan peraturan perundang-undangan. Pandangan hidup, kepribadian, dan jiwa bangsa berkaitan dengan sikap dan perilaku masyarakat, sedangkan perjanjian luhur menunjuk pada kesepakatan para pendiri bangsa.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0078",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pak Darmo, seorang petani, menjadikan Pancasila sebagai pedoman sehari-hari: tekun beribadah, menolong tetangga yang kesusahan, dan bermusyawarah dalam urusan kampung. Pemaknaan Pak Darmo paling sesuai dengan kedudukan Pancasila sebagai ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dasar penyusunan peraturan daerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "norma fundamental negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "sumber tertib hukum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pandangan hidup bangsa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "dasar penyelenggaraan pemerintahan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pancasila sebagai pandangan hidup menjadi petunjuk sikap dan perilaku setiap warga dalam kehidupan sehari-hari. Pilihan lain menggambarkan kedudukan Pancasila sebagai dasar negara dan sumber hukum, yang berkaitan dengan penyelenggaraan negara, bukan perilaku pribadi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0079",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Nilai gotong royong dan musyawarah dalam Pancasila tidak diambil dari luar, melainkan digali dari kebiasaan yang telah lama hidup dalam masyarakat Indonesia. Ciri ideologi terbuka ini disebut dimensi ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "idealisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "realitas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "fleksibilitas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "instrumental",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "yuridis",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dimensi realitas berarti nilai ideologi bersumber dari nilai yang nyata hidup dalam masyarakat. Dimensi idealisme menyangkut cita-cita yang hendak dicapai, dan dimensi fleksibilitas menyangkut kemampuan menyerap perkembangan baru. Instrumental adalah tingkatan nilai, bukan dimensi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0080",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pancasila dapat menerima gagasan baru, seperti pemanfaatan teknologi digital untuk pelayanan publik dan musyawarah daring, tanpa kehilangan jati dirinya. Hal ini menunjukkan dimensi ideologi terbuka yang disebut ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "realitas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "idealisme",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "historis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "fleksibilitas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "absolut",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dimensi fleksibilitas berarti ideologi mampu menyesuaikan diri dan menyerap pemikiran baru yang relevan tanpa mengubah nilai dasarnya. Realitas menyangkut sumber nilai dari masyarakat, idealisme menyangkut cita-cita, sedangkan sifat absolut justru ciri ideologi tertutup.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0081",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang ketua RW menyelesaikan perselisihan batas pekarangan antara dua warganya melalui musyawarah kekeluargaan. Dilihat dari tingkatan nilai dalam ideologi Pancasila, tindakan nyata tersebut termasuk nilai ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dasar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "instrumental",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ideal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "fundamental",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "praksis",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Nilai praksis adalah wujud nyata pelaksanaan Pancasila dalam perilaku sehari-hari, seperti menyelesaikan sengketa dengan musyawarah. Nilai dasar adalah kelima sila yang tetap, sedangkan nilai instrumental adalah penjabarannya dalam UUD, undang-undang, dan kebijakan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0082",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dalam Pancasila sebagai ideologi terbuka, nilai yang bersifat tetap, tidak berubah, dan terkandung dalam kelima sila disebut nilai ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dasar",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "instrumental",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "praksis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "operasional",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "teknis",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Nilai dasar adalah nilai yang terkandung dalam kelima sila dan bersifat tetap. Nilai instrumental (UUD, undang-undang, kebijakan) dan nilai praksis (perilaku nyata) dapat menyesuaikan dengan perkembangan zaman.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0083",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Keterbukaan Pancasila sebagai ideologi memiliki batas. Salah satunya adalah larangan menyebarkan ajaran komunisme/Marxisme-Leninisme yang ditetapkan dalam ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "TAP MPRS XX/MPRS/1966",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "TAP MPR II/MPR/1978",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "TAP MPR XVIII/MPR/1998",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Undang-Undang Nomor 12 Tahun 2011",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "TAP MPRS XXV/MPRS/1966",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "TAP MPRS XXV/MPRS/1966 membubarkan PKI dan melarang penyebaran ajaran komunisme/Marxisme-Leninisme; ketetapan ini masih berlaku. TAP MPRS XX/MPRS/1966 mengatur sumber tertib hukum, TAP II/1978 mengatur P4, dan TAP XVIII/1998 mencabut P4.",
+    "difficulty": 2,
+    "source": "TAP MPRS XXV/MPRS/1966",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0084",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pedoman Penghayatan dan Pengamalan Pancasila (P4) dikenal juga dengan sebutan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ekaprasetia Pancakarsa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tri Prasetya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sapta Marga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Panca Prasetya Korps Pegawai Republik Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dasasila Bandung",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "TAP MPR II/MPR/1978 tentang P4 menyebut pedoman itu Ekaprasetia Pancakarsa. Sapta Marga adalah pedoman prajurit TNI, Panca Prasetya Korpri adalah ikrar pegawai negeri, dan Dasasila Bandung adalah hasil Konferensi Asia Afrika 1955.",
+    "difficulty": 2,
+    "source": "TAP MPR II/MPR/1978",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0085",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Sila-sila Pancasila bersifat hierarkis-piramidal. Berdasarkan sifat tersebut, sila keempat ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menjiwai sila pertama sampai ketiga dan dijiwai sila kelima",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "dijiwai sila pertama, kedua, dan ketiga, serta menjiwai sila kelima",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "berdiri sendiri dan tidak terkait dengan sila lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hanya dijiwai oleh sila pertama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menjiwai seluruh sila yang lain",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam susunan hierarkis-piramidal, sila yang lebih awal menjiwai sila sesudahnya. Jadi sila keempat dijiwai sila pertama, kedua, dan ketiga, lalu menjiwai sila kelima. Sila yang menjiwai seluruh sila lain adalah sila pertama.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0086",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pasal 2 UU Nomor 12 Tahun 2011 menyatakan Pancasila sebagai sumber segala sumber hukum negara. Konsekuensi yang paling tepat dari ketentuan ini adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pancasila dapat langsung dipakai menjatuhkan pidana tanpa undang-undang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pancasila ditempatkan di bawah UUD 1945 dalam hierarki peraturan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Setiap materi muatan peraturan tidak boleh bertentangan dengan nilai Pancasila",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hanya undang-undang yang wajib sesuai Pancasila, peraturan daerah tidak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pancasila dapat diubah melalui undang-undang biasa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sebagai sumber segala sumber hukum, Pancasila menjadi dasar filosofis sehingga setiap peraturan, dari UUD sampai peraturan daerah, tidak boleh bertentangan dengan nilainya. Pancasila tidak termasuk jenis peraturan dalam hierarki, tidak dapat diubah dengan undang-undang, dan tidak menggantikan asas legalitas dalam hukum pidana.",
+    "difficulty": 2,
+    "source": "UU 12/2011 Pasal 2",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0087",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pada perisai Garuda Pancasila, sila Ketuhanan Yang Maha Esa dilambangkan dengan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "kepala banteng di bagian kanan atas perisai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pohon beringin di bagian kiri atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "rantai di bagian kiri bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "padi dan kapas di bagian kanan bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bintang bersudut lima di bagian tengah",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menurut UU 24/2009, sila pertama dilambangkan dengan cahaya berbentuk bintang bersudut lima di bagian tengah perisai. Kepala banteng melambangkan sila keempat, beringin sila ketiga, rantai sila kedua, dan padi-kapas sila kelima.",
+    "difficulty": 1,
+    "source": "UU 24/2009 Pasal 48",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0088",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Lambang padi dan kapas pada perisai Garuda Pancasila melambangkan sila ... dan terletak di bagian ... perisai.",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "kelima; kiri bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kelima; kanan bawah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kedua; kanan bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "ketiga; kiri atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "keempat; kanan atas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Padi dan kapas melambangkan sila Keadilan Sosial bagi Seluruh Rakyat Indonesia dan terletak di bagian kanan bawah perisai. Bagian kiri bawah ditempati rantai (sila kedua).",
+    "difficulty": 2,
+    "source": "UU 24/2009 Pasal 48",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0089",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Garis hitam tebal yang melintang di tengah perisai Garuda Pancasila melambangkan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "batas wilayah Indonesia bagian barat dan timur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "masa penjajahan yang pernah dilalui bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "garis khatulistiwa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "laut yang menyatukan pulau-pulau Nusantara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kesatuan kelima sila Pancasila",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "UU 24/2009 menyebut garis hitam tebal di tengah perisai melukiskan garis khatulistiwa, karena wilayah Indonesia dilalui garis tersebut.",
+    "difficulty": 2,
+    "source": "UU 24/2009 Pasal 48",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0090",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Menurut UU Nomor 24 Tahun 2009, kepala Garuda pada Lambang Negara Garuda Pancasila digambarkan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menoleh lurus ke sebelah kanan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menoleh ke sebelah kiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "menghadap lurus ke depan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menunduk ke arah perisai di dadanya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menengadah ke atas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasal 46 UU 24/2009 menyatakan Lambang Negara berbentuk Garuda Pancasila yang kepalanya menoleh lurus ke sebelah kanan, dengan perisai yang digantung pada leher dan pita bertuliskan Bhinneka Tunggal Ika yang dicengkeram kaki Garuda.",
+    "difficulty": 2,
+    "source": "UU 24/2009 Pasal 46",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0091",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Frasa \"dalam permusyawaratan/perwakilan\" pada sila keempat paling tepat dimaknai bahwa ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "keputusan negara cukup ditetapkan oleh kepala negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "rakyat menjalankan kedaulatannya melalui musyawarah dan lembaga perwakilan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "setiap keputusan harus diambil melalui pemungutan suara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "hanya wakil rakyat yang berhak menyampaikan pendapat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "musyawarah hanya berlaku dalam urusan adat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sila keempat menegaskan kedaulatan berada di tangan rakyat yang dijalankan melalui musyawarah dan lembaga perwakilan. Pemungutan suara bukan keharusan, melainkan jalan terakhir bila mufakat tidak tercapai, dan rakyat tetap berhak menyampaikan pendapat secara langsung.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0092",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Makna sila Persatuan Indonesia yang paling tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "penyeragaman adat dan bahasa daerah agar tidak ada perbedaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "persatuan yang dipimpin oleh suku dengan jumlah penduduk terbesar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "kerja sama antarnegara di kawasan Asia Tenggara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "persatuan bangsa yang tetap menghargai keragaman suku, agama, dan budaya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kesetiaan kepada daerah asal di atas kepentingan nasional",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Persatuan Indonesia adalah persatuan dalam keberagaman sesuai semboyan Bhinneka Tunggal Ika, bukan penyeragaman dan bukan dominasi kelompok tertentu. Kerja sama antarnegara dan kesetiaan pada daerah di atas bangsa tidak menggambarkan makna sila ketiga.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0093",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Butir berikut termasuk pengamalan sila kedua, kecuali ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengembangkan sikap tenggang rasa dan tepa selira terhadap sesama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak semena-mena terhadap orang lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Gemar melakukan kegiatan kemanusiaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Berani membela kebenaran dan keadilan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rela berkorban untuk kepentingan bangsa dan negara",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rela berkorban untuk kepentingan bangsa dan negara adalah butir sila ketiga. Tenggang rasa, tidak semena-mena, gemar kegiatan kemanusiaan, dan berani membela kebenaran dan keadilan termasuk butir sila kedua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0094",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Butir berikut termasuk pengamalan sila keempat, kecuali ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Suka bekerja keras",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak memaksakan kehendak kepada orang lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mengutamakan musyawarah dalam mengambil keputusan untuk kepentingan bersama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Musyawarah dilakukan dengan akal sehat dan sesuai hati nurani yang luhur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Musyawarah untuk mencapai mufakat diliputi semangat kekeluargaan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Suka bekerja keras adalah butir sila kelima. Keempat butir lainnya berkaitan dengan musyawarah dan sikap dalam pengambilan keputusan bersama, yang merupakan inti sila keempat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0095",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Butir pengamalan \"tidak menggunakan hak milik untuk usaha-usaha yang bersifat pemerasan terhadap orang lain\" termasuk sila ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketuhanan Yang Maha Esa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kemanusiaan yang Adil dan Beradab",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Persatuan Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Butir tentang penggunaan hak milik, baik larangan pemerasan, pemborosan, maupun merugikan kepentingan umum, termasuk sila kelima yang mengatur keadilan dalam kehidupan sosial dan ekonomi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0096",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Sekelompok mahasiswa rutin mengadakan donor darah setiap tiga bulan dan mengajak warga di sekitar kampus untuk ikut serta. Kegiatan tersebut paling sesuai dengan butir pengamalan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengutamakan musyawarah dalam mengambil keputusan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Gemar melakukan kegiatan kemanusiaan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mengembangkan rasa bangga bertanah air Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tidak menggunakan hak milik untuk pemborosan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Menghormati kebebasan menjalankan ibadah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Donor darah adalah kegiatan kemanusiaan untuk menolong sesama tanpa memandang siapa penerimanya, sesuai butir sila kedua. Pilihan lain berasal dari sila keempat, ketiga, kelima, dan pertama yang tidak berkaitan langsung dengan kegiatan itu.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0097",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Anggota Panitia Sembilan dipilih agar mewakili dua golongan yang berbeda pandangan tentang dasar negara, yaitu golongan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "tua dan golongan muda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jawa dan golongan luar Jawa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "sipil dan golongan militer",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "kebangsaan dan golongan Islam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kooperatif dan golongan nonkooperatif",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Panitia Sembilan disusun seimbang antara golongan kebangsaan (antara lain Soekarno, Hatta, Yamin) dan golongan Islam (antara lain Agus Salim, Wachid Hasjim, Abikoesno). Istilah golongan tua dan muda dikenal pada peristiwa Rengasdengklok menjelang proklamasi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0098",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dalam rumusan 45 butir pengamalan Pancasila, butir \"memelihara ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial\" termasuk pengamalan sila ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "pertama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "kedua",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ketiga",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "keempat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kelima",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Butir tersebut tercantum di bawah sila ketiga, sejalan dengan rasa kebangsaan yang ikut bertanggung jawab atas perdamaian dunia. Sila kedua memiliki butir yang berdekatan, yaitu hormat-menghormati dan bekerja sama dengan bangsa lain, tetapi butir ketertiban dunia ditempatkan pada sila ketiga.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0099",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Masjid dan gereja di sebuah kelurahan letaknya bersebelahan. Ketika hari raya kedua agama jatuh pada pekan yang sama, pengurus keduanya menyepakati pembagian lahan parkir dan jam kegiatan agar umat masing-masing dapat beribadah dengan tenang. Ditinjau dari tujuannya, kesepakatan tersebut paling mencerminkan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila kelima, karena hasil usaha dibagi rata kepada kedua pengurus",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila kedua, karena memberi pertolongan kepada korban bencana",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila keempat, karena keputusan diambil melalui pemungutan suara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila ketiga, karena menempatkan kepentingan negara di atas golongan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila pertama, karena membina kerukunan umat beragama dalam beribadah",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tujuan kesepakatan itu adalah menjamin setiap umat dapat beribadah dengan tenang dan membina kerukunan antarumat beragama, yang merupakan butir sila pertama. Kesepakatan memang dicapai dengan berunding, tetapi bukan pemungutan suara, dan yang ditanyakan adalah tujuannya. Tidak ada unsur bencana, pembagian hasil usaha, atau kepentingan negara dalam kasus ini.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0100",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Apel pagi di sebuah kantor yang pegawainya menganut agama berbeda-beda selalu ditutup dengan doa. Cara memimpin doa yang paling sesuai dengan nilai Pancasila adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Doa dipimpin menurut tata cara agama mayoritas dan semua pegawai wajib mengikutinya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pemimpin apel mengajak peserta berdoa menurut agama dan kepercayaannya masing-masing",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Doa ditiadakan sama sekali agar tidak ada pegawai yang merasa tersinggung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pegawai yang agamanya berbeda diminta keluar dari barisan selama doa berlangsung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Doa dipimpin bergiliran dan semua wajib memakai tata cara agama petugas hari itu",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Mengajak setiap peserta berdoa menurut agama dan kepercayaannya masing-masing menghormati kebebasan beragama tanpa memaksakan tata cara agama tertentu (sila pertama). Mewajibkan satu tata cara bersifat memaksa, mengeluarkan pegawai dari barisan bersifat diskriminatif, dan meniadakan doa mengabaikan nilai ketuhanan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0101",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Petugas pendaftaran sebuah puskesmas mendahulukan pasien yang berpakaian rapi dan tampak berada, sementara seorang pasien lansia berpakaian lusuh yang datang lebih dulu dibiarkan menunggu. Sikap petugas tersebut paling bertentangan dengan butir ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak memaksakan agama dan kepercayaan kepada orang lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mengembangkan rasa cinta kepada tanah air dan bangsa Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mengutamakan musyawarah dalam mengambil keputusan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mengakui persamaan derajat tanpa membedakan kedudukan sosial",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak bersifat boros dan tidak bergaya hidup mewah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Petugas membeda-bedakan pasien berdasarkan penampilan dan status sosial, sehingga melanggar butir sila kedua tentang persamaan derajat manusia. Tidak ada unsur pemaksaan agama (sila pertama), cinta tanah air (sila ketiga), musyawarah (sila keempat), atau gaya hidup mewah (sila kelima) dalam kasus ini.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0102",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang jurnalis memberitakan kasus kekerasan terhadap anak. Ia menyamarkan nama, wajah, dan alamat korban agar anak tersebut tidak menanggung malu dan stigma di kemudian hari. Sikap jurnalis tersebut paling mencerminkan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila kedua, karena menjunjung martabat dan hak korban sebagai manusia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila pertama, karena berita itu ditulis setelah ia beribadah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila ketiga, karena berita itu disiarkan ke seluruh wilayah Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila keempat, karena judul berita dipilih melalui rapat redaksi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila kelima, karena ia memberi bantuan uang kepada keluarga korban",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Melindungi identitas korban berarti menghormati martabat dan hak anak sebagai manusia, inti sila kedua. Alasan pada pilihan lain tidak terdapat dalam kasus: tidak disebut soal ibadah, cakupan siaran, rapat redaksi, atau bantuan uang.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0103",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Saat wabah penyakit menular, sekelompok warga menghadang ambulans dan menolak pemakaman jenazah seorang pasien di pemakaman umum desanya, padahal petugas telah menjalankan protokol kesehatan. Penilaian yang paling tepat berdasarkan Pancasila adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dapat dibenarkan, karena keselamatan warga desa lebih utama daripada jenazah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sejalan dengan sila keempat, karena penolakan itu merupakan kehendak bersama warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sejalan dengan sila ketiga, karena warga bersatu menolak ancaman dari luar desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bertentangan dengan sila kedua, karena mengabaikan martabat manusia untuk dimakamkan secara layak",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Bukan persoalan Pancasila, karena hanya menyangkut aturan kesehatan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap manusia, termasuk jenazah, berhak diperlakukan secara layak; menolak pemakaman yang sudah sesuai protokol bertentangan dengan sila kedua. Kehendak bersama tidak membenarkan pelanggaran martabat manusia, dan kekompakan menolak sesama warga bangsa bukan wujud persatuan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0104",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Doni senang bermain gitar dengan pengeras suara pada malam hari. Setelah tahu tetangganya baru pulang dari rumah sakit dan perlu banyak istirahat, ia mengecilkan suara dan berhenti bermain sebelum larut malam. Sikap Doni paling sesuai dengan butir ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rela berkorban untuk kepentingan bangsa dan negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Menghormati setiap keputusan hasil musyawarah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Suka melakukan kegiatan untuk kemajuan yang merata",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mengembangkan sikap tenggang rasa dan tepa selira",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Percaya dan takwa kepada Tuhan Yang Maha Esa",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Doni menahan kesenangannya karena memahami keadaan tetangganya; itulah tenggang rasa dan tepa selira, butir sila kedua. Pengorbanan untuk bangsa (sila ketiga), keputusan musyawarah (sila keempat), kemajuan merata (sila kelima), dan ketakwaan (sila pertama) tidak menjadi inti kasus ini.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0105",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang atlet bulu tangkis berprestasi ditawari pindah kewarganegaraan oleh negara lain dengan gaji dan fasilitas latihan yang jauh lebih baik. Ia menolak dan memilih tetap membela tim Indonesia. Sikap atlet tersebut paling sesuai dengan butir ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengembangkan rasa kebanggaan berkebangsaan dan bertanah air Indonesia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mengembangkan sikap hormat-menghormati dan bekerja sama dengan bangsa lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Menjaga keseimbangan antara hak dan kewajiban",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Memberikan kepercayaan kepada wakil-wakil yang dipercayai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Membina kerukunan hidup antarumat beragama",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menolak keuntungan pribadi demi tetap menjadi bagian dari bangsa Indonesia menunjukkan rasa bangga berkebangsaan dan bertanah air Indonesia, butir sila ketiga. Butir lain berasal dari sila kedua, kelima, keempat, dan pertama yang tidak menjadi inti keputusan atlet tersebut.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0106",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Panitia festival di sebuah kota yang penduduknya beragam menampilkan tarian, kuliner, dan musik dari berbagai daerah, tidak hanya dari suku mayoritas, serta melibatkan sanggar dari semua komunitas. Kegiatan tersebut paling sejalan dengan butir ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak memaksakan kehendak kepada orang lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak bersifat boros dan tidak bergaya hidup mewah dalam menyelenggarakan acara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Berani membela kebenaran dan keadilan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Percaya dan takwa kepada Tuhan Yang Maha Esa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Mengembangkan persatuan Indonesia atas dasar Bhinneka Tunggal Ika",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menampilkan budaya semua kelompok dalam satu acara memperkuat persatuan dengan menghargai keragaman, sesuai butir sila ketiga tentang Bhinneka Tunggal Ika. Butir lain (sila keempat, kelima, kedua, dan pertama) tidak terkait langsung dengan tujuan festival.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0107",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pertandingan sepak bola antara dua klub daerah sering diwarnai saling ejek antarsuporter yang berujung bentrokan. Menjelang laga berikutnya, para pemimpin kelompok suporter kedua klub mengadakan nonton bareng dan kampanye bersama \"lawan di lapangan, saudara di luar lapangan\". Langkah tersebut paling mencerminkan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila pertama, karena kampanye itu dilakukan di rumah ibadah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila ketiga, karena memupuk persaudaraan dan mencegah perpecahan antarkelompok",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila keempat, karena hasil pertandingan ditentukan melalui musyawarah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila kelima, karena keuntungan penjualan tiket dibagi rata",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila kedua, karena suporter memberi santunan kepada korban bentrokan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kampanye bersama itu bertujuan meredam permusuhan dan menumbuhkan rasa persaudaraan sebagai satu bangsa, inti sila ketiga. Alasan pada pilihan lain tidak terdapat dalam kasus.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0108",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang ketua kelas menetapkan tujuan karyawisata sesuai keinginannya sendiri tanpa menanyakan pendapat teman-temannya, dengan alasan ia paling tahu tempat yang bagus. Sikap tersebut paling bertentangan dengan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila keempat, karena memaksakan kehendak dan mengabaikan musyawarah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila pertama, karena tidak menghormati kebebasan beribadah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila kedua, karena melakukan kekerasan fisik kepada teman-teman sekelasnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila ketiga, karena memisahkan diri dari wilayah negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila kelima, karena merusak hasil karya orang lain",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Keputusan yang menyangkut kepentingan bersama seharusnya diambil melalui musyawarah, dan tidak boleh memaksakan kehendak kepada orang lain, sesuai sila keempat. Alasan pada pilihan lain tidak ada dalam kasus.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0109",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dalam musyawarah desa tentang penggunaan dana desa, kepala desa sengaja mempersilakan kelompok perempuan, pemuda, dan warga penyandang disabilitas menyampaikan usulan, karena selama ini rapat hanya didominasi tokoh-tokoh tertentu. Langkah kepala desa tersebut paling tepat dinilai sebagai pengamalan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila kedua, karena kepala desa memberi bantuan langsung kepada penyandang disabilitas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila ketiga, karena musyawarah hanya diikuti warga dari satu suku",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila keempat, karena setiap warga memiliki kedudukan dan hak yang sama dalam keputusan bersama",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila pertama, karena musyawarah selalu diawali dengan doa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila kelima, karena dana desa dibagikan tunai secara merata",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dalam sila keempat, setiap warga negara mempunyai kedudukan, hak, dan kewajiban yang sama, termasuk hak ikut menentukan keputusan bersama. Langkah kepala desa membuka ruang suara bagi kelompok yang jarang didengar dalam musyawarah. Bantuan langsung, suku tunggal, doa, dan pembagian tunai tidak terdapat dalam kasus.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0110",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Dalam rapat pengurus sebuah koperasi, semua peserta sepakat membuat nota fiktif untuk menutup selisih kas, dengan alasan keputusan itu sudah diambil secara mufakat. Dilihat dari sila keempat, keputusan tersebut keliru karena ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "keputusan musyawarah harus dapat dipertanggungjawabkan secara moral dan menjunjung kebenaran",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "rapat koperasi tidak termasuk musyawarah yang diatur Pancasila",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "keputusan seharusnya diserahkan sepenuhnya kepada ketua koperasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "nota fiktif hanya boleh dibuat jika jumlahnya kecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "mufakat hanya sah jika diambil melalui pemungutan suara",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Butir sila keempat menyatakan keputusan musyawarah harus dapat dipertanggungjawabkan secara moral kepada Tuhan Yang Maha Esa serta menjunjung tinggi kebenaran dan keadilan. Mufakat tidak membenarkan kecurangan. Mufakat justru diutamakan daripada pemungutan suara, dan musyawarah di koperasi tetap terikat nilai Pancasila.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0111",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Selama masa reses, seorang anggota DPRD mengunjungi daerah pemilihannya, mencatat keluhan warga tentang jalan rusak dan layanan air bersih, lalu memperjuangkannya dalam rapat pembahasan anggaran. Tindakan tersebut paling mencerminkan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila pertama, karena kunjungan dilakukan ke rumah-rumah ibadah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila kedua, karena ia mengobati warga yang sedang sakit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila ketiga, karena ia hanya memperjuangkan warga sesukunya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila keempat, karena wakil rakyat menyalurkan aspirasi rakyat yang diwakilinya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila kelima, karena ia membagikan gajinya kepada warga",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Inti tindakan itu adalah wakil rakyat menyerap dan memperjuangkan aspirasi rakyat di lembaga perwakilan, pelaksanaan kerakyatan melalui perwakilan (sila keempat). Alasan pada pilihan lain tidak terdapat dalam kasus, dan memperjuangkan warga sesuku saja justru bertentangan dengan persatuan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0112",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang pedagang di pasar mengakali timbangannya sehingga berat barang yang diterima pembeli selalu kurang dari yang dibayar. Perbuatan tersebut paling bertentangan dengan butir ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengembangkan persatuan atas dasar Bhinneka Tunggal Ika",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mengutamakan musyawarah dalam mengambil keputusan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Bersikap adil terhadap sesama",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Membina kerukunan antarumat beragama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Gemar melakukan kegiatan kemanusiaan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Mengurangi timbangan berarti mengambil hak pembeli secara curang; ini melanggar butir sila kelima, bersikap adil terhadap sesama. Butir lain (sila ketiga, keempat, pertama, dan kedua) tidak menyangkut kecurangan dalam jual beli.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0113",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pak Rudi, pengusaha mebel yang sukses, melatih para pemuda di desanya membuat kerajinan kayu, lalu meminjamkan peralatan dan modal awal agar mereka dapat membuka usaha sendiri. Sikap Pak Rudi paling tepat mencerminkan butir ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Memajukan pergaulan demi persatuan dan kesatuan bangsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Menghormati setiap keputusan hasil musyawarah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Percaya dan takwa kepada Tuhan Yang Maha Esa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak semena-mena terhadap orang lain",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bantuan Pak Rudi bertujuan membuat para pemuda mandiri secara ekonomi, sesuai butir sila kelima: suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri. Butir lain (sila kedua, ketiga, keempat, dan pertama) tidak menggambarkan pemberdayaan ekonomi tersebut.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0114",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Pemilik sebuah lahan membangun gedung yang menutup saluran air di atas tanahnya sendiri, sehingga permukiman di sekitarnya kerap kebanjiran. Ia berdalih tanah itu sah miliknya. Penilaian yang paling tepat berdasarkan Pancasila adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dibenarkan, karena pemilik tanah bebas memanfaatkan hak miliknya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak sejalan dengan sila kelima, karena hak milik tidak boleh merugikan kepentingan umum",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tidak sejalan dengan sila pertama, karena gedung itu tidak dipakai untuk ibadah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sejalan dengan sila ketiga, karena pembangunan gedung memajukan daerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hanya bertentangan dengan sila keempat jika warga sekitar tidak diajak rapat sebelum gedung dibangun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Butir sila kelima menyatakan hak milik tidak boleh digunakan untuk hal yang bertentangan dengan atau merugikan kepentingan umum. Kepemilikan yang sah tidak membenarkan tindakan yang menimbulkan banjir bagi warga sekitar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0115",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Petani di sebuah dusun bergiliran membantu menanam dan memanen padi di sawah tetangganya tanpa upah, dan tradisi itu dijalankan dalam suasana kekeluargaan. Kebiasaan tersebut paling sesuai dengan butir ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan kepercayaan kepada wakil-wakil yang dipercayai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mengembangkan rasa bangga bertanah air Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mengembangkan sikap kekeluargaan dan kegotongroyongan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tidak memaksakan agama kepada orang lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Berani membela kebenaran dan keadilan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bekerja bersama secara bergiliran tanpa upah dalam suasana kekeluargaan adalah wujud butir sila kelima: mengembangkan perbuatan luhur yang mencerminkan sikap dan suasana kekeluargaan dan kegotongroyongan. Butir lain (sila keempat, ketiga, pertama, dan kedua) tidak sesuai dengan kebiasaan tersebut.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0116",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang mahasiswa dari keluarga mampu memalsukan surat keterangan tidak mampu agar memperoleh beasiswa yang diperuntukkan bagi mahasiswa dari keluarga miskin. Perbuatan tersebut paling bertentangan dengan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila pertama, karena tidak menghormati kebebasan beribadah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila kedua, karena menganiaya mahasiswa lain secara fisik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila ketiga, karena memecah belah kesatuan wilayah negara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila keempat, karena beasiswa harus ditentukan melalui pemungutan suara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila kelima, karena merampas hak warga yang benar-benar membutuhkan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Beasiswa bagi mahasiswa miskin adalah sarana pemerataan; memalsukan dokumen untuk memperolehnya merampas hak orang yang berhak dan merusak keadilan sosial (sila kelima). Alasan pada pilihan lain tidak terdapat dalam kasus.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0117",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang karyawan selalu menuntut tunjangan dan hak cutinya dipenuhi tepat waktu, tetapi sering datang terlambat dan menunda pekerjaan yang menjadi tanggung jawabnya. Butir pengamalan Pancasila yang paling perlu ia perbaiki adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membina kerukunan hidup antarumat beragama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Menjaga keseimbangan antara hak dan kewajiban",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mengembangkan persatuan atas dasar Bhinneka Tunggal Ika",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Memberikan kepercayaan kepada wakil-wakil yang dipercayai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Mengembangkan sikap hormat-menghormati dengan bangsa lain",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Karyawan itu menuntut haknya tetapi melalaikan kewajibannya, sehingga butir sila kelima yang perlu diperbaiki adalah menjaga keseimbangan antara hak dan kewajiban. Butir lain berasal dari sila pertama, ketiga, keempat, dan kedua yang tidak menjadi persoalan dalam kasus.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0118",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Perhatikan perilaku berikut.\n(1) Memakai perangkat lunak berlisensi resmi untuk menghargai karya pembuatnya.\n(2) Mengutamakan musyawarah ketika menentukan jadwal ronda.\n(3) Bekerja keras menyelesaikan tugas tanpa menunggu diawasi.\n(4) Bangga mengenakan batik dalam acara internasional.\n(5) Tidak menertawakan teman yang memiliki keterbatasan fisik.\nPerilaku yang mencerminkan sila kelima ditunjukkan oleh nomor ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "(1) dan (4)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "(2) dan (3)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "(3) dan (5)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "(2) dan (4)",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "(1) dan (3)",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Menghargai hasil karya orang lain (1) dan suka bekerja keras (3) adalah butir sila kelima. Perilaku (2) mencerminkan sila keempat, (4) sila ketiga, dan (5) sila kedua.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0119",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Seorang kepala desa hanya memasukkan warga yang dulu memilihnya dalam pemilihan kepala desa ke daftar penerima bantuan sosial, sementara warga miskin lain yang memenuhi syarat dicoret. Perbuatan tersebut paling bertentangan dengan ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sila pertama, karena bantuan tidak disalurkan melalui rumah ibadah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sila kedua, karena bantuan sosial seharusnya hanya diberikan saat terjadi bencana alam besar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sila kelima, karena bantuan tidak dibagi secara adil sesuai kebutuhan dan syarat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sila keempat, karena pemilihan kepala desa harus dilakukan secara aklamasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sila ketiga, karena bantuan diberikan kepada warga dari berbagai suku",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bantuan sosial harus disalurkan secara adil kepada warga yang memenuhi syarat; menjadikannya imbalan dukungan politik melanggar sila kelima. Alasan pada pilihan lain keliru: bantuan sosial tidak hanya untuk bencana, tidak wajib lewat rumah ibadah, pemilihan tidak harus aklamasi, dan memberi bantuan lintas suku bukan pelanggaran.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-pilar_negara-pancasila-0120",
+    "subtest": "TWK",
+    "group": "pilar_negara",
+    "tag": "pancasila",
+    "stem": "Untuk mempercepat pembangunan jalan yang akan digunakan masyarakat luas, pemerintah daerah membongkar rumah warga di jalur proyek tanpa sosialisasi, tanpa musyawarah, dan tanpa ganti kerugian yang layak. Penilaian yang paling tepat berdasarkan Pancasila adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak sesuai, karena kepentingan umum tetap harus ditempuh dengan musyawarah dan ganti rugi layak",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sesuai, karena warga yang menolak berarti tidak cinta tanah air",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tidak sesuai, karena pemerintah daerah tidak berwenang membangun jalan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sesuai, asalkan pembongkaran dilakukan pada hari kerja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sesuai, karena kepentingan umum selalu boleh mengorbankan hak warga",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pembangunan untuk kepentingan umum sejalan dengan keadilan sosial, tetapi pelaksanaannya harus menghormati hak warga, melalui musyawarah (sila keempat) dan ganti kerugian yang layak (sila kedua dan kelima). Kepentingan umum tidak membenarkan penggusuran sewenang-wenang, dan pemerintah daerah memang berwenang membangun jalan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

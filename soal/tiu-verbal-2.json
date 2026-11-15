@@ -1,0 +1,4622 @@
+[
+  {
+    "id": "tiu-verbal-analogi-0036",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "GERGAJI : MEMOTONG = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bor : melubangi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kayu : tukang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Paku : palu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Meja : kayu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tukang : bengkel",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi alat - fungsi: gergaji dipakai untuk memotong, bor dipakai untuk melubangi. Paku : palu adalah dua alat yang dipakai bersama, meja : kayu adalah produk - bahan, dan tukang : bengkel adalah pelaku - tempat kerja.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0037",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "JARUM : MESIN JAHIT = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Benang : kain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pilot : helikopter",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Baling-baling : helikopter",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hanggar : pesawat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Bensin : mesin",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi bagian - keseluruhan: jarum adalah komponen mesin jahit, baling-baling adalah komponen helikopter. Pilot : helikopter adalah pelaku - kendaraan, hanggar : pesawat tempat - benda, dan bensin : mesin bahan bakar - pemakainya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0038",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "LETUSAN GUNUNG : HUJAN ABU = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Abu vulkanik : masker penutup hidung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kawah : gunung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pemadam : api",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Asap : cerobong",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Korsleting listrik : kebakaran",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi sebab - akibat: letusan gunung menyebabkan hujan abu, korsleting listrik menyebabkan kebakaran. Abu vulkanik : masker adalah bahaya - pelindung, kawah : gunung bagian - keseluruhan, pemadam : api alat - sasaran.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0039",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "PUSTAKAWAN : PERPUSTAKAAN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Apoteker : apotek",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Penulis : buku",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kurator : lukisan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kasir : uang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hakim : palu",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi profesi - tempat kerja: pustakawan bekerja di perpustakaan, apoteker bekerja di apotek. Penulis : buku adalah profesi - hasil, kurator : lukisan dan kasir : uang profesi - benda yang diurus, hakim : palu profesi - alat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0040",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "BERJALAN : BERLARI = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Berlari kencang : berhenti",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Berenang : menyelam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Duduk : berdiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Berbisik : berteriak",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Berjalan : trotoar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi tingkat intensitas: berlari adalah cara bergerak dengan kaki yang lebih cepat daripada berjalan, berteriak adalah cara berbicara yang lebih keras daripada berbisik. Berlari : berhenti adalah bergerak - diam, berenang : menyelam dua kegiatan yang berbeda, duduk : berdiri perubahan posisi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0041",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "KAPAS : BENANG = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Benang : penjahit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasir silika : kaca",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Gelas : air",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kain : gunting",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kaca : bening",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi bahan - produk: kapas dipintal menjadi benang, pasir silika dilebur menjadi kaca. Benang : penjahit adalah bahan - pemakai, gelas : air wadah - isi, kain : gunting bahan - alat, kaca : bening benda - sifat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0042",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "JURU MASAK : WAJAN : DAPUR = ... : ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Guru : murid : sekolah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pelukis : kanvas : lukisan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Penata rambut : gunting : salon",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Petugas pemadam : selang : api",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Montir : bengkel : obeng",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pola profesi - alat - tempat kerja: juru masak memakai wajan di dapur, penata rambut memakai gunting di salon. Guru : murid : sekolah memakai sasaran, bukan alat; pelukis : kanvas : lukisan berakhir pada hasil; petugas pemadam : selang : api berakhir pada sasaran; montir : bengkel : obeng urutannya tertukar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0043",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "SEMENTARA : PERMANEN = ABSTRAK : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Teoretis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Khayal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Samar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rumit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Konkret",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi antonim: lawan kata sementara adalah permanen, lawan kata abstrak adalah konkret. Khayal dan samar justru dekat maknanya dengan abstrak, sedangkan teoretis dan rumit hanya berkaitan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0044",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "TEMARAM : REDUP = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Terang : gelap",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Lugas : terus terang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Lampu : cahaya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Redup : padam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Bulan purnama : malam hari",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi sinonim: temaram bermakna sama dengan redup, lugas bermakna sama dengan terus terang. Terang : gelap adalah antonim, lampu : cahaya sumber - hasil, redup : padam tingkatan intensitas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0045",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "ANEMOMETER : KECEPATAN ANGIN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kincir : angin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Timbangan : pasar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Teropong : bintang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Barometer : tekanan udara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Meteran : penjahit",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi alat ukur - besaran: anemometer mengukur kecepatan angin, barometer mengukur tekanan udara. Teropong hanya dipakai mengamati bintang, bukan mengukur besaran; timbangan : pasar adalah alat - tempat, meteran : penjahit alat - pemakai.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0046",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "UNTA : GURUN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Gurun : kaktus",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kuda : pelana",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ikan : sisik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Penguin : Antarktika",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sapi perah : rumput gajah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi hewan - habitat: unta hidup di gurun, penguin hidup di Antarktika. Gurun : kaktus urutannya terbalik (tempat - penghuni), kuda : pelana hewan - perlengkapan, ikan : sisik hewan - bagian tubuh, sapi : rumput hewan - makanan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0047",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "PENENUN : KAIN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Penjahit : jarum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Besi : parang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tukang kebun : taman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Penerjemah : kamus",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pandai besi : parang",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi profesi - hasil kerja: penenun menghasilkan kain, pandai besi menghasilkan parang. Penjahit : jarum dan penerjemah : kamus adalah profesi - alat, besi : parang bahan - produk, tukang kebun : taman profesi - tempat kerja.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0048",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "AIR : DEHIDRASI = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kalsium : pengeroposan tulang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Garam : hipertensi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Gula : energi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Obat : penyakit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Susu : kalsium",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi kekurangan - akibat: kekurangan air menyebabkan dehidrasi, kekurangan kalsium menyebabkan pengeroposan tulang. Garam : hipertensi adalah kelebihan - akibat, gula : energi zat - hasil, susu : kalsium sumber - kandungan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0049",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "MERKURIUS : PLANET = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Planet : tata surya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ikan : laut",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Matahari : panas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hiu : ikan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Bumi : bulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi jenis - golongan: Merkurius adalah salah satu planet, hiu adalah salah satu ikan. Planet : tata surya adalah bagian - sistem, ikan : laut hewan - habitat, bumi : bulan planet - satelitnya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0050",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "BERLATIH : TERAMPIL = MEMBACA : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Buku",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Berwawasan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perpustakaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Huruf",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Penulis",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi kegiatan - hasil: berlatih membuat orang terampil, membaca membuat orang berwawasan. Buku adalah objek bacaan, perpustakaan tempat membaca, huruf unsur bacaan, penulis pembuat bacaan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0051",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "KLAUSUL : KONTRAK = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Notaris : akta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Undang-undang : DPR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pasal : ayat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kontrak kerja : perjanjian kerja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pasal : undang-undang",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi bagian - keseluruhan: klausul adalah bagian dari kontrak, pasal adalah bagian dari undang-undang. Pasal : ayat urutannya terbalik karena ayat yang menjadi bagian pasal; undang-undang : DPR adalah produk - pembuat, kontrak : perjanjian sinonim.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0052",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "SIPIR : LEMBAGA PEMASYARAKATAN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Narapidana : penjara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pramusaji : restoran",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Koki : resep",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pelayan : nampan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Restoran : menu",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi profesi - tempat kerja: sipir bekerja di lembaga pemasyarakatan, pramusaji bekerja di restoran. Narapidana menghuni penjara, bukan bekerja di sana; koki : resep adalah profesi - pedoman, pelayan : nampan profesi - alat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0053",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "HANGAT : PANAS = SEJUK : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Segar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Angin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hangat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dingin",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi tingkat intensitas: panas adalah tingkat yang lebih kuat daripada hangat, dingin adalah tingkat yang lebih kuat daripada sejuk. Hangat justru arah suhu yang berlawanan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0054",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "KELURAHAN : KECAMATAN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Camat : kecamatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Desa : kepala desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kabupaten : provinsi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kecamatan : kelurahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "RT : warga",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi tingkatan wilayah: kelurahan berada satu tingkat di bawah kecamatan, kabupaten berada satu tingkat di bawah provinsi. Kecamatan : kelurahan urutannya terbalik, camat : kecamatan adalah pejabat - wilayah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0055",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "JANGKA : MEMBUAT LINGKARAN = BUSUR DERAJAT : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Penggaris",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mengukur sudut",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Menghitung luas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Geometri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Membuat lingkaran",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi alat - fungsi: jangka dipakai untuk membuat lingkaran, busur derajat dipakai untuk mengukur sudut. Penggaris adalah alat lain, geometri bidang ilmunya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0056",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "BENIH : TUNAS : POHON = ... : ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anak ayam : telur : ayam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Akar : batang : daun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sawah : padi : beras",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bayi : dewasa : anak-anak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Telur : anak ayam : ayam",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pola urutan tahap pertumbuhan dari awal sampai dewasa: benih, tunas, pohon sejajar dengan telur, anak ayam, ayam. Anak ayam : telur : ayam serta bayi : dewasa : anak-anak urutannya salah; akar : batang : daun adalah bagian tumbuhan, bukan tahap.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0057",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "MERPATI PUTIH : PERDAMAIAN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Burung : sayap",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Bunga : taman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Gedung pengadilan : hakim",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Timbangan : keadilan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rantai : besi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi simbol - makna: merpati putih melambangkan perdamaian, timbangan melambangkan keadilan. Pengadilan : hakim adalah tempat - profesi, rantai : besi benda - bahan, burung : sayap keseluruhan - bagian.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0058",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "SINGKONG : TAPIOKA = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kelapa : santan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tapioka : singkong",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pisang : kulit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Padi : sawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jagung : kuning",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi bahan - produk olahan: singkong diolah menjadi tapioka, kelapa diolah menjadi santan. Tapioka : singkong urutannya terbalik, pisang : kulit keseluruhan - bagian, padi : sawah tanaman - tempat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0059",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "PENYIAR : MIKROFON = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kuas : cat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Penyanyi : panggung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pelukis : kuas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Radio : siaran",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Penulis : novel",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi profesi - alat kerja: penyiar bekerja dengan mikrofon, pelukis bekerja dengan kuas. Penyanyi : panggung adalah profesi - tempat, penulis : novel profesi - hasil, kuas : cat alat - bahan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0060",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "... : GAGAL PANEN = ... : KEMACETAN",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Serangan hama - kecelakaan lalu lintas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Petani - polisi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sawah - jalan raya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pupuk - kendaraan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Panen raya - jalan tol",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi sebab - akibat: serangan hama menyebabkan gagal panen, kecelakaan lalu lintas menyebabkan kemacetan. Pasangan lain hanya menyebut pelaku, tempat, atau sarana yang terkait, bukan penyebabnya.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0061",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "EKSPLISIT : IMPLISIT = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Implisit : tersirat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Konkret : nyata",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Inklusif : eksklusif",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Eksternal : dari luar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Eksplisit : tegas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi antonim: eksplisit (tersurat) berlawanan dengan implisit (tersirat), inklusif (terbuka bagi semua) berlawanan dengan eksklusif (terbatas). Keempat pasangan lain adalah sinonim, jadi hubungannya mirip tetapi arahnya berbeda.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0062",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "LEBAH : KOLONI = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Lebah : madu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pulau : kepulauan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Laut : pulau",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pulau : pantai berpasir",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sarang : lebah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi anggota - kumpulan sejenis: banyak lebah membentuk koloni, banyak pulau membentuk kepulauan. Lebah : madu adalah hewan - hasil, pulau : pantai keseluruhan - bagian, sarang : lebah tempat - penghuni.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0063",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "KARET : LENTUR = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Lentur : kaku",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Karet : ban",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Besi : karat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kayu : pohon",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kaca : rapuh",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi benda - sifat khas: karet bersifat lentur, kaca bersifat rapuh (mudah pecah). Lentur : kaku adalah antonim, karet : ban bahan - produk, besi : karat benda - hasil perubahannya, kayu : pohon bahan - asalnya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0064",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "LAKSANA : SEPERTI = KENDATI : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Karena",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sehingga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Meskipun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bahkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Apabila",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi sinonim: laksana bermakna sama dengan seperti, kendati bermakna sama dengan meskipun (hubungan pertentangan). Karena, sehingga, bahkan, dan apabila menyatakan sebab, akibat, penguatan, dan syarat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0065",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "LUP : MEMPERBESAR = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kacamata : mata",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mikrofon : penyanyi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Suara : telinga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pengeras suara : menguatkan bunyi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Lensa : kaca",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi alat - fungsi: lup dipakai untuk memperbesar bayangan benda, pengeras suara dipakai untuk menguatkan bunyi. Kacamata : mata adalah alat - bagian tubuh, mikrofon : penyanyi alat - pemakai, lensa : kaca benda - bahan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0066",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "AUDITOR : MEMERIKSA = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mediator : mendamaikan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Penyidik : tersangka",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Notulis : rapat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bendahara : uang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Juru bicara : kantor pemerintah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi pelaku - tindakan utama: tugas auditor adalah memeriksa, tugas mediator adalah mendamaikan. Pasangan lain menyebut objek, acara, atau tempat kerja, bukan tindakan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0067",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "SENTIMETER : METER : KILOMETER = ... : ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Miligram : gram : kilogram",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Gram : ons : miligram",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Detik : jam : menit",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Liter : meter : gram",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Mililiter : kilogram : liter",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pola satuan besaran yang sama, berurutan dari kecil ke besar: sentimeter, meter, kilometer sejajar dengan miligram, gram, kilogram. Pasangan waktu dan massa lain urutannya acak, sedangkan dua pilihan lain mencampur besaran.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0068",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "PROLOG : EPILOG = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bab : buku",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Prolog : pendahuluan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kata pengantar : daftar isi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pembukaan : penutup",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sinopsis : novel",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi bagian awal - bagian akhir: prolog membuka cerita dan epilog menutupnya, seperti pembukaan dan penutup. Prolog : pendahuluan adalah sinonim, kata pengantar : daftar isi sama-sama bagian awal buku.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0069",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "OBENG : SEKRUP = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Palu : tukang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kunci pas : mur",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Obeng : memutar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Paku : kayu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekrup : besi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi alat - benda yang dikerjakannya: obeng dipakai memutar sekrup, kunci pas dipakai memutar mur. Obeng : memutar adalah alat - fungsi, palu : tukang alat - pemakai, sekrup : besi benda - bahan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analogi-0070",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analogi",
+    "stem": "AKSELERASI : PERCEPATAN = ... : ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Akselerasi : perlambatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Inovasi : penemu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Restorasi : pemulihan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Restorasi : restoran",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Evakuasi : bencana",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relasi sinonim kata serapan dengan padanannya: akselerasi berarti percepatan, restorasi berarti pemulihan. Akselerasi : perlambatan adalah antonim, restorasi : restoran hanya mirip bunyi, evakuasi : bencana tindakan - penyebab.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0036",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua petugas pemadam kebakaran di kota itu mahir berenang.\nSebagian relawan banjir adalah petugas pemadam kebakaran di kota itu.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua relawan banjir mahir berenang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian relawan banjir mahir berenang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua yang mahir berenang adalah petugas pemadam kebakaran",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sebagian relawan banjir tidak mahir berenang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Relawan banjir yang menjadi petugas pemadam pasti mahir berenang, jadi sebagian relawan banjir mahir berenang. Relawan lainnya tidak diketahui, sehingga 'semua' maupun 'sebagian tidak' tidak bisa dipastikan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0037",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Tidak ada buku referensi yang boleh dipinjam pulang.\nSemua kamus di perpustakaan sekolah itu adalah buku referensi.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian kamus di perpustakaan itu boleh dipinjam pulang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua buku referensi adalah kamus",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua buku yang tidak boleh dipinjam pulang adalah kamus",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada kamus di perpustakaan itu yang boleh dipinjam pulang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kamus termasuk buku referensi, dan tidak ada buku referensi yang boleh dipinjam pulang, maka tidak ada kamus yang boleh dipinjam pulang. Pernyataan 'semua buku referensi adalah kamus' membalik arah premis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0038",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua pegawai yang lembur mendapat uang makan.\nSebagian staf honorer tidak lembur.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian staf honorer tidak mendapat uang makan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua staf honorer mendapat uang makan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada staf honorer yang mendapat uang makan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua pegawai yang mendapat uang makan pasti lembur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Premis hanya menjamin uang makan bagi yang lembur. Staf honorer yang tidak lembur bisa mendapat atau tidak mendapat uang makan, dan staf honorer lain tidak diketahui, sehingga hubungan staf honorer dengan uang makan tidak dapat dipastikan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0039",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika gerbang tol otomatis rusak, petugas membuka gardu manual.\nPagi ini petugas tidak membuka gardu manual.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pagi ini gerbang tol otomatis rusak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pagi ini gerbang tol otomatis tidak rusak",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pagi ini petugas tol sedang libur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pengendara membayar tol secara tunai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Modus tollens: jika p maka q, dan tidak q, maka tidak p. Gardu manual tidak dibuka, jadi gerbang tol otomatis tidak rusak.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0040",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Setiap pegawai yang membawa kendaraan pribadi wajib parkir di Gedung B.\nPak Yanto membawa kendaraan pribadi hari ini.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pak Yanto wajib parkir di Gedung B",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pak Yanto tidak wajib parkir di Gedung B",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua yang parkir di Gedung B membawa kendaraan pribadi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pak Yanto parkir di halaman depan kantor",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pak Yanto termasuk pegawai yang membawa kendaraan pribadi, dan semua pegawai seperti itu wajib parkir di Gedung B. Pernyataan 'semua yang parkir di Gedung B membawa kendaraan pribadi' membalik arah premis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0041",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika harga pupuk naik, biaya produksi padi meningkat.\nJika biaya produksi padi meningkat, harga gabah naik.\nJika harga gabah naik, pemerintah melakukan operasi pasar.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika pemerintah melakukan operasi pasar, harga pupuk naik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jika harga pupuk tidak naik, harga gabah tidak naik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Jika harga pupuk naik, pemerintah melakukan operasi pasar",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Harga pupuk naik dan pemerintah melakukan operasi pasar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Silogisme hipotetik berantai: p maka q, q maka r, r maka s, sehingga p maka s. Membalik arah (s maka p) atau menyangkal anteseden (tidak p maka tidak r) tidak sah, dan premis tidak menyatakan harga pupuk benar-benar naik.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0042",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Hasil seleksi diumumkan melalui situs resmi, papan pengumuman, atau surat elektronik.\nHasil seleksi tidak diumumkan melalui papan pengumuman.\nHasil seleksi juga tidak diumumkan melalui surat elektronik.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hasil seleksi diumumkan melalui papan pengumuman dan situs resmi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pengumuman hasil seleksi ditunda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hasil seleksi diumumkan melalui media sosial",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hasil seleksi diumumkan melalui situs resmi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Silogisme disjungtif: dari tiga kemungkinan, dua sudah disangkal, jadi tinggal situs resmi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0043",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika jembatan desa diperbaiki, warga dapat ke pasar dengan mobil.\nSekarang warga dapat ke pasar dengan mobil.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jembatan desa sudah diperbaiki",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jembatan desa belum diperbaiki",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga tidak lagi ke pasar dengan sepeda motor",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Jika jembatan desa tidak diperbaiki, warga tidak dapat ke pasar dengan mobil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Premis kedua membenarkan akibat (q), bukan sebab (p). Warga bisa ke pasar dengan mobil karena sebab lain, jadi tidak dapat disimpulkan apakah jembatan sudah diperbaiki. Pernyataan 'jika tidak diperbaiki, tidak dapat' adalah invers yang tidak setara dengan premis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0044",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua kendaraan yang lolos uji emisi mendapat stiker hijau.\nMobil dinas camat tidak lolos uji emisi.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mobil dinas camat tidak mendapat stiker hijau",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Mobil dinas camat mendapat stiker hijau",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua kendaraan yang mendapat stiker hijau lolos uji emisi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mobil dinas camat wajib menjalani uji ulang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Premis hanya menyebut kendaraan yang lolos uji. Untuk kendaraan yang tidak lolos, premis tidak berkata apa pun tentang stiker hijau, jadi menyimpulkan 'tidak mendapat stiker' berarti menyangkal anteseden.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0045",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua anggota tim SAR menguasai teknik tali-temali.\nSebagian anggota tim SAR adalah perempuan.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua perempuan menguasai teknik tali-temali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua yang menguasai teknik tali-temali adalah anggota tim SAR",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian perempuan menguasai teknik tali-temali",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sebagian anggota tim SAR tidak menguasai teknik tali-temali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Anggota tim SAR yang perempuan pasti menguasai tali-temali, jadi sebagian perempuan menguasai teknik tali-temali. Perempuan di luar tim SAR tidak diketahui, sehingga 'semua perempuan' tidak sah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0046",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Tidak ada pegawai kontrak yang berhak atas tunjangan pensiun.\nSebagian pegawai di unit layanan adalah pegawai kontrak.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak ada pegawai di unit layanan yang berhak atas tunjangan pensiun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian pegawai di unit layanan tidak berhak atas tunjangan pensiun",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian pegawai di unit layanan berhak atas tunjangan pensiun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua pegawai di unit layanan adalah pegawai kontrak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pegawai unit layanan yang berstatus kontrak tidak berhak atas tunjangan pensiun, jadi sebagian pegawai unit layanan tidak berhak. Pegawai unit layanan yang bukan kontrak tidak diketahui statusnya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0047",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Pengunjung yang membawa hewan peliharaan tidak boleh masuk taman kota.\nRaka boleh masuk taman kota.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Raka membawa hewan peliharaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua yang boleh masuk taman kota membawa hewan peliharaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Raka tidak membawa hewan peliharaan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Raka adalah petugas taman kota",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika Raka membawa hewan peliharaan, ia tidak boleh masuk. Karena Raka boleh masuk, ia pasti tidak membawa hewan peliharaan (modus tollens).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0048",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Lampu indikator server menyala hijau jika dan hanya jika semua sistem berjalan normal.\nSaat ini lampu indikator server tidak menyala hijau.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua sistem berjalan normal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ada sistem yang tidak berjalan normal",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Lampu indikator server menyala merah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Server sedang dimatikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Biimplikasi: lampu hijau setara dengan semua sistem normal. Lampu tidak hijau berarti tidak benar semua sistem normal, yaitu ada sistem yang tidak berjalan normal. Warna lain atau server mati tidak disebut di premis.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0049",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika anggaran dinas cukup, dinas membeli ambulans baru.\nJika ada hibah dari provinsi, dinas juga membeli ambulans baru.\nTahun ini dinas tidak membeli ambulans baru.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anggaran dinas tidak cukup dan tidak ada hibah dari provinsi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Anggaran dinas tidak cukup, tetapi ada hibah dari provinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Anggaran dinas cukup atau ada hibah dari provinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Dinas menyewa ambulans dari rumah sakit swasta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Modus tollens dipakai dua kali: tidak membeli ambulans berarti anggaran tidak cukup, dan juga berarti tidak ada hibah. Keduanya harus benar bersamaan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0050",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Sebagian peserta lomba kebersihan kampung tidak mendapat hadiah.\nSemua peserta lomba kebersihan kampung adalah warga RW 05.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua warga RW 05 tidak mendapat hadiah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian warga RW 05 mendapat hadiah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua warga RW 05 adalah peserta lomba kebersihan kampung",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sebagian warga RW 05 tidak mendapat hadiah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Peserta yang tidak mendapat hadiah adalah warga RW 05, jadi sebagian warga RW 05 tidak mendapat hadiah. Tidak diketahui apakah ada peserta yang mendapat hadiah, dan warga RW 05 belum tentu semuanya peserta.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0051",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Sebagian penerima bantuan bedah rumah adalah lansia.\nSemua penerima bantuan bedah rumah adalah warga Desa Sukamulya.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian warga Desa Sukamulya adalah lansia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua warga Desa Sukamulya adalah lansia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua lansia adalah penerima bantuan bedah rumah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada lansia yang menerima bantuan bedah rumah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penerima bantuan yang lansia juga warga Desa Sukamulya, jadi sebagian warga Desa Sukamulya adalah lansia. Premis tidak berbicara tentang seluruh warga atau seluruh lansia.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0052",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Andi mendaftar melalui jalur afirmasi atau jalur umum.\nJika mendaftar melalui jalur afirmasi, Andi wajib melampirkan surat keterangan.\nAndi tidak melampirkan surat keterangan.\nJika mendaftar melalui jalur umum, Andi mengikuti SKD di kota domisili.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Andi mendaftar melalui jalur afirmasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Andi mendaftar melalui jalur afirmasi dan jalur umum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Andi mengikuti SKD di kota domisili",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Andi tidak mengikuti SKD di kota domisili",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tidak melampirkan surat keterangan berarti Andi tidak memakai jalur afirmasi (modus tollens). Dari pilihan 'afirmasi atau umum', tersisa jalur umum (disjungtif), lalu modus ponens: Andi mengikuti SKD di kota domisili.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0053",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika jalan utama ditutup, bus sekolah lewat jalan lingkar.\nJika ada pawai, bus sekolah juga lewat jalan lingkar.\nHari ini bus sekolah lewat jalan lingkar.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hari ini jalan utama ditutup",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hari ini ada pawai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hari ini jalan utama ditutup dan ada pawai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hari ini jalan utama tidak ditutup dan tidak ada pawai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kedua premis bersyarat hanya membenarkan akibat. Bus lewat jalan lingkar bisa karena jalan utama ditutup, karena pawai, keduanya, atau sebab lain, jadi tidak ada yang dapat dipastikan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0054",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika suatu kegiatan menggunakan dana APBD, kegiatan itu wajib dilaporkan.\nJika suatu kegiatan wajib dilaporkan, bendahara menyimpan bukti pengeluarannya.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika suatu kegiatan tidak menggunakan dana APBD, bendahara tidak menyimpan bukti pengeluarannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jika bendahara tidak menyimpan bukti pengeluaran suatu kegiatan, kegiatan itu tidak menggunakan dana APBD",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Jika bendahara menyimpan bukti pengeluaran suatu kegiatan, kegiatan itu menggunakan dana APBD",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Ada kegiatan berdana APBD yang tidak wajib dilaporkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rantai p maka q maka r menghasilkan p maka r, yang setara dengan kontraposisinya: tidak r maka tidak p. Invers (tidak p maka tidak r) dan konvers (r maka p) tidak setara.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0055",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua pegawai yang bekerja dari rumah wajib mengisi presensi daring.\nTidak ada petugas loket yang wajib mengisi presensi daring.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian petugas loket bekerja dari rumah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua pegawai yang mengisi presensi daring bekerja dari rumah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada petugas loket yang bekerja dari rumah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sebagian pegawai yang bekerja dari rumah adalah petugas loket",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Petugas loket yang bekerja dari rumah pasti wajib mengisi presensi daring, padahal tidak ada petugas loket yang wajib. Jadi tidak ada petugas loket yang bekerja dari rumah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0056",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Tidak ada penerima bansos yang berstatus ASN.\nSebagian anggota koperasi desa berstatus ASN.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak ada anggota koperasi desa yang menerima bansos",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian anggota koperasi desa bukan penerima bansos",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian anggota koperasi desa menerima bansos",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua ASN adalah anggota koperasi desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Anggota koperasi yang berstatus ASN pasti bukan penerima bansos, jadi sebagian anggota koperasi desa bukan penerima bansos. Anggota yang bukan ASN tidak diketahui.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0057",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Tidak benar bahwa semua kepala sekolah di kecamatan itu sudah mengikuti pelatihan kurikulum baru.\nSemua peserta pelatihan kurikulum baru menerima modul ajar.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian kepala sekolah di kecamatan itu belum mengikuti pelatihan kurikulum baru",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada kepala sekolah di kecamatan itu yang sudah mengikuti pelatihan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian kepala sekolah di kecamatan itu tidak menerima modul ajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua kepala sekolah di kecamatan itu menerima modul ajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ingkaran 'semua sudah' adalah 'sebagian belum'. Kepala sekolah yang belum ikut pelatihan bisa saja tetap menerima modul dari jalur lain, jadi soal modul ajar tidak dapat dipastikan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0058",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika hujan deras turun dan tanggul jebol, permukiman di bantaran sungai tergenang.\nMalam ini hujan deras turun, tetapi tanggul tidak jebol.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Permukiman di bantaran sungai tergenang malam ini",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Permukiman di bantaran sungai tidak tergenang malam ini",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga bantaran sungai mengungsi malam ini",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tanggul akan jebol besok",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Syarat 'hujan deras dan tanggul jebol' tidak terpenuhi karena tanggul tidak jebol. Menyimpulkan 'tidak tergenang' berarti menyangkal anteseden, padahal genangan bisa terjadi karena sebab lain. Jadi tidak dapat ditarik kesimpulan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0059",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Tepat satu di antara Dika dan Eva menjadi pembawa acara.\nJika Dika menjadi pembawa acara, Fani menjadi operator.\nFani tidak menjadi operator.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dika menjadi pembawa acara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Dika dan Eva sama-sama menjadi pembawa acara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Eva menjadi operator",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Eva menjadi pembawa acara",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Fani tidak menjadi operator, jadi Dika bukan pembawa acara (modus tollens). Karena tepat satu dari keduanya menjadi pembawa acara, Eva-lah pembawa acaranya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0060",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua sekolah adiwiyata di kota itu memiliki bank sampah.\nSemua sekolah yang memiliki bank sampah bekerja sama dengan dinas lingkungan hidup.\nSD Harapan tidak bekerja sama dengan dinas lingkungan hidup.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "SD Harapan memiliki bank sampah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "SD Harapan adalah sekolah adiwiyata di kota itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua sekolah yang bekerja sama dengan dinas lingkungan hidup adalah sekolah adiwiyata",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "SD Harapan bukan sekolah adiwiyata di kota itu",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Rantai: adiwiyata, maka punya bank sampah, maka bekerja sama dengan dinas. SD Harapan tidak bekerja sama, jadi tidak punya bank sampah, jadi bukan sekolah adiwiyata di kota itu.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0061",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Tidak ada pegawai yang sedang cuti mengikuti apel pagi.\nTidak ada staf bagian umum yang sedang cuti.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian staf bagian umum mengikuti apel pagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua staf bagian umum mengikuti apel pagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian staf bagian umum tidak mengikuti apel pagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua pegawai yang tidak cuti mengikuti apel pagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kedua premis berbentuk negatif. Premis hanya menyebut bahwa yang cuti tidak ikut apel; pegawai yang tidak cuti bisa ikut atau tidak ikut apel. Jadi hubungan staf bagian umum dengan apel pagi tidak dapat dipastikan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0062",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika status gunung itu naik menjadi Siaga, warga dalam radius 5 km diungsikan.\nJika warga dalam radius 5 km diungsikan, sekolah di kawasan itu diliburkan.\nHari ini status gunung itu naik menjadi Siaga.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekolah di kawasan itu diliburkan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekolah di kawasan itu tetap masuk",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga dalam radius 5 km tidak diungsikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Status gunung itu turun menjadi Waspada",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Modus ponens dua kali: status Siaga, maka warga diungsikan, maka sekolah diliburkan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0063",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Tidak ada obat keras yang dijual bebas.\nSemua produk di rak depan minimarket itu dijual bebas.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian produk di rak depan minimarket itu adalah obat keras",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua produk yang dijual bebas ada di rak depan minimarket itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian obat keras dijual di rak depan minimarket itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada produk di rak depan minimarket itu yang termasuk obat keras",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Semua produk rak depan dijual bebas, sedangkan obat keras tidak ada yang dijual bebas. Jadi tidak ada produk rak depan yang termasuk obat keras.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0064",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Panitia menerbitkan nomor peserta untuk setiap pelamar yang berkasnya lengkap.\nPanitia tidak menerbitkan nomor peserta untuk Lukas.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Berkas Lukas lengkap",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Lukas mendaftar setelah batas waktu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua pelamar yang mendapat nomor peserta berkasnya lengkap",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Berkas Lukas tidak lengkap",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Berkas lengkap selalu mendapat nomor peserta. Lukas tidak mendapat nomor, jadi berkasnya tidak lengkap (modus tollens). Alasan lain seperti terlambat tidak disebut di premis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0065",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Jika Pak Bambang dipromosikan, ia pindah ke kantor provinsi.\nJika Pak Bambang tidak dipromosikan, ia mengikuti tugas belajar.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pak Bambang pindah ke kantor provinsi dan mengikuti tugas belajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pak Bambang pindah ke kantor provinsi atau mengikuti tugas belajar",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pak Bambang mengikuti tugas belajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pak Bambang dipromosikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dilema konstruktif: Pak Bambang pasti dipromosikan atau tidak. Kemungkinan pertama berujung pindah ke kantor provinsi, kemungkinan kedua berujung tugas belajar, jadi paling sedikit salah satunya terjadi. Tidak diketahui yang mana.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0066",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Seorang pegawai dapat mengajukan kenaikan pangkat hanya jika nilai SKP-nya baik.\nNilai SKP Bu Wulan tidak baik.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bu Wulan dapat mengajukan kenaikan pangkat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Bu Wulan wajib mengulang penilaian SKP",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Bu Wulan tidak dapat mengajukan kenaikan pangkat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Nilai SKP Bu Wulan akan membaik tahun depan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "'p hanya jika q' berarti jika p maka q, sehingga nilai SKP baik adalah syarat perlu. Syarat itu tidak terpenuhi, jadi Bu Wulan tidak dapat mengajukan kenaikan pangkat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0067",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Dana desa dapat dicairkan hanya jika laporan pertanggungjawaban tahun lalu sudah diterima.\nLaporan pertanggungjawaban tahun lalu Desa Cikadu sudah diterima.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dana desa Cikadu dapat dicairkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Dana desa Cikadu tidak dapat dicairkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Laporan tahun ini Desa Cikadu sudah diterima",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Desa Cikadu menerima dana tambahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "'Hanya jika' menyatakan syarat perlu, bukan syarat cukup. Laporan yang sudah diterima belum menjamin dana dicairkan, tetapi juga tidak menghalanginya, jadi tidak dapat ditarik kesimpulan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0068",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua anggota paskibraka kabupaten adalah siswa SMA.\nTidak ada siswa SMA yang berusia di atas 20 tahun.\nSebagian pendaftar seleksi paskibraka berusia di atas 20 tahun.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian pendaftar seleksi paskibraka bukan anggota paskibraka kabupaten",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada pendaftar seleksi paskibraka yang menjadi anggota paskibraka kabupaten",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian anggota paskibraka kabupaten berusia di atas 20 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua pendaftar seleksi paskibraka adalah siswa SMA",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Anggota paskibraka adalah siswa SMA, dan siswa SMA tidak ada yang berusia di atas 20 tahun, jadi tidak ada anggota paskibraka berusia di atas 20 tahun. Pendaftar yang berusia di atas 20 tahun pasti bukan anggota, sehingga sebagian pendaftar bukan anggota. Pendaftar lainnya tidak diketahui.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0069",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Semua desa di Kecamatan Lembahsari berada di Kabupaten Tirtamaya.\nSemua desa di Kabupaten Tirtamaya menerima program internet desa.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua desa penerima program internet desa berada di Kecamatan Lembahsari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian desa di Kecamatan Lembahsari tidak menerima program internet desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua desa di Kecamatan Lembahsari menerima program internet desa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Desa di luar Kabupaten Tirtamaya tidak menerima program internet desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Silogisme rantai: semua A adalah B dan semua B adalah C, maka semua A adalah C. Desa di luar kabupaten tidak dibicarakan premis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-silogisme-0070",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "silogisme",
+    "stem": "Sebagian pengunjung pameran buku adalah pelajar.\nTidak ada panitia pameran buku yang menjadi pengunjung pameran itu.\nKesimpulan yang tepat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian pelajar bukan panitia pameran buku",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada panitia pameran buku yang berstatus pelajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian panitia pameran buku adalah pelajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua pelajar adalah pengunjung pameran buku",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditarik kesimpulan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pelajar yang menjadi pengunjung pasti bukan panitia, karena tidak ada panitia yang menjadi pengunjung. Jadi sebagian pelajar bukan panitia. Panitia yang berstatus pelajar mungkin ada atau tidak ada, sehingga dua pernyataan tentang panitia tidak dapat dipastikan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0036",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima pegawai, yaitu Fadil, Hesa, Ilham, Jasmin, dan Kirana, menyerahkan berkas usulan kenaikan pangkat secara bergiliran pada urutan 1 sampai 5. Ilham menyerahkan pada urutan keempat. Kirana menyerahkan tepat sebelum Fadil. Hesa menyerahkan sebelum Kirana. Jasmin bukan yang pertama menyerahkan.\nSiapa yang menyerahkan berkas pada urutan kelima?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Fadil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hesa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Jasmin",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Ilham",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kirana",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangan Kirana-Fadil butuh dua urutan berurutan di luar urutan 4, yaitu 1-2 atau 2-3. Hesa harus sebelum Kirana, jadi Kirana 2, Fadil 3, Hesa 1. Sisa urutan 5 untuk Jasmin (sesuai syarat Jasmin bukan pertama).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0037",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam regu pramuka, yaitu Elang, Rajawali, Merpati, Kenari, Nuri, dan Camar, memperoleh peringkat 1 sampai 6 dalam lomba kemah tanpa ada peringkat yang sama (peringkat 1 terbaik). Regu Camar meraih peringkat 3. Regu Elang berperingkat lebih baik daripada Regu Merpati dan Regu Nuri. Regu Rajawali berperingkat tepat satu tingkat di bawah Regu Nuri. Regu Kenari tidak berada di peringkat 6.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Regu Kenari meraih peringkat 2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Regu Elang berperingkat lebih baik daripada Regu Camar",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Regu Nuri meraih peringkat 4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Regu Merpati meraih peringkat 6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Regu Rajawali berperingkat lebih baik daripada Regu Merpati",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangan Nuri-Rajawali hanya bisa di 4-5 atau 5-6 (Nuri harus di bawah Elang, dan peringkat 3 milik Camar). Akibatnya Elang selalu berada di peringkat 1 atau 2, jadi selalu lebih baik daripada Camar. Pernyataan lain hanya benar pada sebagian susunan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0038",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam peserta rapat, yaitu Arga, Bening, Cakra, Dara, Elok, dan Fikar, duduk mengelilingi meja bundar dengan enam kursi berjarak sama dan semuanya menghadap ke tengah meja. Arga berhadapan dengan Dara. Cakra duduk tepat di sebelah kiri Arga. Fikar berhadapan dengan Cakra. Elok tidak bersebelahan dengan Cakra.\nSiapa yang duduk tepat di sebelah kanan Dara?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bening",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Arga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Cakra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Elok",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Fikar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Nomori kursi 1-6 searah jarum jam dengan Arga di kursi 1 dan Dara di kursi 4. Bagi orang yang menghadap ke tengah, kiri adalah kursi searah jarum jam, jadi Cakra di kursi 2 dan Fikar di kursi 5. Elok tidak boleh di kursi 3 (sebelah Cakra), jadi Elok di kursi 6 dan Bening di kursi 3, tepat di kanan Dara.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0039",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam pegawai, yaitu Gani, Hilmi, Intan, Jelita, Krisna, dan Laksmi, berdiri berjajar dalam satu baris untuk foto bersama pada posisi 1 sampai 6. Gani berdiri di posisi 3. Intan berdiri di salah satu ujung. Jelita berdiri tepat di sebelah Hilmi pada posisi bernomor lebih besar. Krisna dan Laksmi tidak berdiri bersebelahan. Laksmi tidak berdiri di ujung.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Laksmi berdiri di posisi 2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hilmi berdiri di posisi 5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Krisna berdiri di posisi 6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Intan berdiri di posisi 1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jelita berdiri bersebelahan dengan Gani",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangan Hilmi-Jelita bisa di 1-2, 4-5, atau 5-6. Jika di 1-2, Intan di 6 dan Krisna-Laksmi terpaksa bersebelahan di 4-5. Jika di 4-5 dan Intan di 6, Krisna-Laksmi terpaksa bersebelahan di 1-2. Jika di 5-6, posisi 6 sudah terisi. Jadi Intan selalu di posisi 1.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0040",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Tim inspektorat mengaudit lima dinas, yaitu Dinas Pangan, Dinas Koperasi, Dinas Perikanan, Dinas Arsip, dan Dinas Perpustakaan, pada hari Senin sampai Jumat, satu dinas per hari. Dinas Perikanan diaudit pada hari Senin. Dinas Arsip diaudit tepat sehari sebelum Dinas Perpustakaan. Dinas Koperasi tidak diaudit pada hari Jumat. Dinas Pangan diaudit sebelum Dinas Arsip.\nDinas Perpustakaan diaudit pada hari ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Senin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Selasa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rabu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kamis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jumat",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Arsip-Perpustakaan butuh dua hari berurutan setelah Senin. Jika Arsip hari Selasa, Pangan tidak punya hari sebelumnya; jika Arsip hari Rabu, Pangan hari Selasa dan Koperasi terpaksa hari Jumat. Jadi Arsip hari Kamis dan Perpustakaan hari Jumat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0041",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam pegawai, yaitu Qonita, Rendra, Salsa, Taufik, Umay, dan Vero, dibagi ke dalam Tim Hijau dan Tim Biru yang masing-masing beranggotakan tiga orang. Rendra dan Taufik berada dalam tim yang sama. Salsa tidak satu tim dengan Rendra. Umay berada di Tim Biru. Vero tidak satu tim dengan Umay. Jika Qonita berada di Tim Hijau, Vero berada di Tim Biru.\nAnggota Tim Hijau adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rendra, Taufik, dan Qonita",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Qonita, Salsa, dan Umay",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Rendra, Taufik, dan Vero",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Rendra, Salsa, dan Vero",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Taufik, Umay, dan Vero",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Vero tidak satu tim dengan Umay, jadi Vero di Tim Hijau. Akibatnya Qonita tidak boleh di Tim Hijau, sehingga Qonita di Tim Biru bersama Umay. Rendra-Taufik tidak muat di Tim Biru, jadi keduanya di Tim Hijau bersama Vero; Salsa di Tim Biru.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0042",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Empat pegawai, yaitu Kemal, Lusi, Miko, dan Nadya, berangkat ke kantor dengan moda yang berbeda (bus, kereta, motor, sepeda) dan bekerja di divisi yang berbeda (Humas, Keuangan, TI, Hukum). Kemal tidak naik bus dan tidak naik kereta. Pegawai yang naik sepeda bekerja di divisi Humas. Lusi bekerja di divisi Keuangan. Nadya naik kereta. Miko tidak bekerja di divisi Humas maupun TI. Lusi tidak naik motor.\nPegawai yang naik motor bekerja di divisi ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Humas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Keuangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "TI",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hukum",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lusi di Keuangan sehingga tidak naik sepeda, dan ia juga tidak naik motor maupun kereta, jadi Lusi naik bus. Miko tidak di Humas sehingga tidak naik sepeda, jadi Miko naik motor dan Kemal naik sepeda (Humas). Miko bukan Humas, TI, atau Keuangan, jadi Miko di Hukum.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0043",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Delapan peserta rapat koordinasi, yaitu Rafi, Sekar, Tegar, Ulya, Vino, Wira, Yasmin, dan Zidan, duduk mengelilingi meja bundar dengan delapan kursi berjarak sama dan semuanya menghadap ke tengah meja. Rafi berhadapan dengan Ulya. Sekar duduk tepat di sebelah kanan Rafi. Tegar duduk tepat di sebelah kiri Ulya. Vino berhadapan dengan Sekar. Yasmin berhadapan dengan Zidan.\nSiapa yang duduk tepat di sebelah kiri Rafi?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Wira",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Yasmin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Zidan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tegar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Nomori kursi 1-8 searah jarum jam: Rafi 1, Ulya 5, Sekar 8 (kanan Rafi), Tegar 6 (kiri Ulya), Vino 4 (berhadapan dengan Sekar). Kursi kosong tinggal 2, 3, 7; satu-satunya pasangan berhadapan di antaranya adalah 3 dan 7 untuk Yasmin dan Zidan, sehingga Wira di kursi 2, tepat di kiri Rafi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0044",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam pejabat, yaitu Hamid, Indri, Jefri, Kania, Lingga, dan Malik, duduk di dua baris kursi yang saling berhadapan dalam rapat dengar pendapat. Baris Utara berisi kursi U1, U2, U3 dan Baris Selatan berisi kursi S1, S2, S3, berurutan dari barat ke timur; U1 berhadapan dengan S1, U2 dengan S2, dan U3 dengan S3. Bersebelahan berarti duduk berdampingan pada baris yang sama. Hamid duduk di U1. Kania berhadapan dengan Jefri, dan Jefri duduk di Baris Utara. Indri duduk di Baris Selatan dan bersebelahan dengan Malik. Lingga tidak berhadapan dengan Hamid.\nSiapa yang duduk di kursi U2?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Indri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Lingga",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Jefri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Malik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kania",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika Jefri di U2, Kania di S2 dan pasangan Indri-Malik tidak dapat bersebelahan di Baris Selatan. Jadi Jefri di U3 dan Kania di S3. Indri-Malik menempati S1-S2, sehingga U2 tersisa untuk Lingga (Lingga memang tidak boleh di S1).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0045",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Dari enam pegawai, yaitu Nando, Olivia, Pandu, Rara, Satria, dan Tasya, akan dipilih tepat tiga orang untuk tim verifikasi data bantuan sosial. Jika Nando dipilih, Olivia juga dipilih. Pandu dan Rara tidak boleh dipilih bersamaan. Satria dipilih hanya jika Tasya tidak dipilih. Paling sedikit satu dari Pandu dan Tasya dipilih.\nSusunan tim yang memenuhi semua syarat adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Nando, Pandu, dan Rara",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Nando, Olivia, dan Tasya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Nando, Satria, dan Tasya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Olivia, Rara, dan Satria",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pandu, Satria, dan Tasya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Cek tiap susunan: Nando-Pandu-Rara melanggar larangan Pandu dan Rara; Nando-Satria-Tasya tidak memuat Olivia dan memuat Satria bersama Tasya; Olivia-Rara-Satria tidak memuat Pandu maupun Tasya; Pandu-Satria-Tasya memuat Satria bersama Tasya. Hanya Nando, Olivia, dan Tasya yang lolos semua syarat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0046",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Petugas distribusi mengunjungi enam desa, yaitu Sindang, Talaga, Wanareja, Bojong, Kertajaya, dan Lebaksari, satu per satu secara berurutan. Bojong dikunjungi sebelum Talaga. Wanareja dikunjungi tepat setelah Sindang. Kertajaya dikunjungi ketiga. Lebaksari tidak dikunjungi pertama.\nJika Talaga dikunjungi kelima, desa yang dikunjungi terakhir adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Lebaksari",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sindang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Wanareja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bojong",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kertajaya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dengan Kertajaya ketiga dan Talaga kelima, urutan kosong tinggal 1, 2, 4, 6. Sindang-Wanareja harus berurutan, jadi menempati 1-2. Bojong harus sebelum Talaga sehingga di urutan 4, dan Lebaksari di urutan terakhir.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0047",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima keluarga, yaitu Keluarga Ahmad, Budiman, Chandra, Darsono, dan Effendi, tinggal di rumah susun lima lantai, satu keluarga per lantai (lantai 1 paling bawah). Keluarga Budiman tinggal di atas Keluarga Effendi, tetapi di bawah Keluarga Chandra. Keluarga Ahmad tidak tinggal di lantai 1. Keluarga Darsono tinggal tepat satu lantai di atas Keluarga Ahmad. Keluarga Chandra tidak tinggal di lantai 5.\nKeluarga yang tinggal di lantai 4 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Budiman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Chandra",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Ahmad",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Darsono",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Effendi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Chandra di lantai 3 atau 4. Jika Chandra di lantai 4, tidak ada dua lantai berurutan yang tersisa untuk Ahmad-Darsono. Jadi Chandra di lantai 3, Effendi 1, Budiman 2, Ahmad 4, dan Darsono 5.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0048",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Salah satu dari empat pegawai, yaitu Wahyu, Yanti, Zainal, dan Asri, memenangkan undian hadiah pada acara HUT KORPRI. Wahyu berkata, 'Bukan saya pemenangnya.' Yanti berkata, 'Zainal pemenangnya.' Zainal berkata, 'Asri pemenangnya.' Asri berkata, 'Zainal berbohong.' Ternyata hanya satu orang yang berkata benar.\nSiapa pemenang undian tersebut?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Wahyu",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Yanti",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Zainal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Asri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ucapan Zainal dan Asri saling bertentangan, jadi tepat satu dari keduanya benar. Karena hanya satu yang benar, ucapan Wahyu dan Yanti harus salah. Wahyu salah berarti Wahyu-lah pemenangnya; cek: Yanti salah, Zainal salah, Asri benar, tepat satu benar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0049",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam materi pelatihan, yaitu Etika, Anggaran, Arsip Digital, Komunikasi, Pengadaan, dan Statistik, dijadwalkan selama tiga hari (Senin, Selasa, Rabu) dengan dua sesi per hari, yaitu sesi pagi dan sesi siang; satu materi per sesi. Etika dijadwalkan Senin pagi. Anggaran dan Pengadaan dijadwalkan pada hari yang sama, dengan Anggaran lebih dulu. Statistik dijadwalkan pada sesi siang, tetapi tidak pada hari Senin. Arsip Digital dijadwalkan pada sesi pagi. Komunikasi tidak dijadwalkan pada hari Rabu.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Arsip Digital dijadwalkan Selasa pagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Komunikasi dijadwalkan Senin siang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Statistik dijadwalkan Rabu siang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Anggaran dijadwalkan Selasa pagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pengadaan dijadwalkan Rabu siang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Anggaran-Pengadaan menempati satu hari penuh, Selasa atau Rabu. Pada kedua kemungkinan, Statistik dan Arsip Digital mengisi dua sesi di hari yang lain, sehingga Senin siang hanya bisa diisi Komunikasi (Komunikasi tidak boleh hari Rabu).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0050",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Empat petugas, yaitu Fira, Galuh, Haris, dan Ines, masing-masing menangani satu program berbeda (Stunting, Sanitasi, Literasi, UMKM) di satu kelurahan berbeda (Kenanga, Melati, Mawar, Anggrek). Fira menangani program Literasi. Haris menangani program Stunting. Program UMKM dijalankan di Kelurahan Mawar. Galuh tidak bertugas di Kelurahan Mawar maupun Kenanga. Program Stunting tidak dijalankan di Kelurahan Melati. Fira tidak bertugas di Kelurahan Anggrek.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Haris bertugas di Kelurahan Anggrek",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Fira bertugas di Kelurahan Kenanga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Galuh bertugas di Kelurahan Melati",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Program Sanitasi dijalankan di Kelurahan Anggrek",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Ines bertugas di Kelurahan Mawar",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Program UMKM ada di Mawar, sedangkan Galuh tidak di Mawar, jadi Galuh bukan pemegang UMKM. Program yang tersisa untuk Galuh dan Ines adalah Sanitasi dan UMKM, sehingga Ines memegang UMKM di Mawar. Letak Fira, Galuh, dan Haris masih punya dua kemungkinan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0051",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima atlet dayung, yaitu Bagas, Cinta, Dodi, Elsa, dan Fajri, memiliki tinggi badan yang berbeda-beda. Bagas lebih tinggi daripada Cinta, tetapi lebih pendek daripada Dodi. Elsa lebih pendek daripada Cinta. Fajri lebih tinggi daripada Elsa, tetapi lebih pendek daripada Bagas.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Cinta adalah atlet tertinggi ketiga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Fajri lebih tinggi daripada Cinta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Bagas adalah atlet paling tinggi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Cinta lebih pendek daripada Elsa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Elsa adalah atlet paling pendek",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Urutan dari yang tertinggi: Dodi, Bagas, lalu Cinta dan Fajri (urutan keduanya tidak diketahui), dan Elsa paling pendek karena lebih pendek daripada Cinta maupun Fajri.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0052",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima perwakilan desa, yaitu Ratih, Sandi, Teddy, Vira, dan Yogi, duduk mengelilingi meja bundar dengan lima kursi berjarak sama dan semuanya menghadap ke tengah meja. Sandi duduk tepat di sebelah kanan Ratih. Teddy tidak bersebelahan dengan Ratih. Vira duduk tepat di sebelah kiri Teddy.\nSiapa yang duduk tepat di sebelah kiri Ratih?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sandi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Teddy",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Vira",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Yogi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Nomori kursi 1-5 searah jarum jam dengan Ratih di kursi 1; kanan Ratih adalah kursi 5 (Sandi). Teddy tidak bersebelahan dengan Ratih, jadi di kursi 3 atau 4. Vira di kiri Teddy (kursi berikutnya searah jarum jam), sehingga hanya Teddy 3 dan Vira 4 yang mungkin. Kursi 2, kiri Ratih, untuk Yogi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0053",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Tujuh pegawai, yaitu Arya, Bilqis, Ciko, Dinda, Eza, Febi, dan Gibran, berangkat dinas dengan tiga mobil. Mobil A berisi tiga orang, sedangkan Mobil B dan Mobil C masing-masing berisi dua orang. Arya dan Bilqis berada di mobil yang sama. Ciko naik Mobil C. Febi naik Mobil A. Gibran tidak satu mobil dengan Ciko. Eza tidak naik Mobil A.\nPernyataan berikut yang pasti salah adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Eza naik Mobil C",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Gibran naik Mobil A",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Dinda satu mobil dengan Ciko",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Arya naik Mobil A dan Eza naik Mobil B",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Arya naik Mobil B dan Dinda naik Mobil C",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika Arya-Bilqis di Mobil B, sisa kursi adalah satu di Mobil C dan dua di Mobil A. Gibran tidak boleh di C dan Eza tidak boleh di A, jadi Eza di C serta Dinda dan Gibran di A. Dinda tidak mungkin di Mobil C pada kasus ini. Pernyataan lain terjadi pada paling sedikit satu susunan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0054",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Tujuh narasumber webinar, yaitu Anjani, Banyu, Cempaka, Danang, Erlin, Fauzan, dan Gendis, tampil bergiliran pada urutan 1 sampai 7. Danang tampil keempat. Erlin tampil terakhir. Banyu tampil sebelum Anjani dan sebelum Gendis. Cempaka tampil tepat setelah Gendis. Fauzan tidak tampil pertama.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Cempaka tampil keenam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Anjani tampil kelima",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Banyu tampil pertama",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Gendis tampil kedua",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Fauzan tampil ketiga",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Urutan 1 tidak bisa diisi Fauzan (dilarang), Anjani, Gendis, atau Cempaka (ketiganya harus setelah Banyu), jadi Banyu tampil pertama. Posisi Gendis-Cempaka bisa 2-3 atau 5-6, sehingga pernyataan lain belum pasti.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0055",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Bagian perencanaan menjadwalkan empat kegiatan, yaitu Musrenbang, Bimtek, Rakor, dan Monev, pada bulan Januari sampai Juni, paling banyak satu kegiatan per bulan, sehingga ada dua bulan tanpa kegiatan. Rakor dilaksanakan pada bulan Maret. Monev dilaksanakan tepat dua bulan setelah Bimtek. Musrenbang dilaksanakan sebelum Rakor. Tidak ada kegiatan pada bulan Januari.\nSelain Januari, bulan yang tidak memiliki kegiatan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Februari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Maret",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "April",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mei",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Juni",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Musrenbang harus sebelum Maret tetapi bukan Januari, jadi Februari. Bimtek-Monev berjarak dua bulan pada April sampai Juni, yaitu April dan Juni. Bulan yang kosong selain Januari adalah Mei.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0056",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Dari tujuh pegawai, yaitu Laila, Mahes, Novi, Prima, Qais, Rosi, dan Sakti, akan dipilih tepat empat orang untuk tim inspeksi lapangan. Sakti pasti dipilih. Laila dan Mahes tidak boleh dipilih bersamaan. Jika Novi dipilih, Prima juga dipilih. Qais dipilih jika dan hanya jika Rosi dipilih. Jika Laila dipilih, Sakti tidak dipilih.\nJika Mahes tidak dipilih, pernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Novi dipilih",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Laila dipilih",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Prima dipilih",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Qais tidak dipilih",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Novi dan Prima dipilih",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sakti dipilih, jadi Laila tidak dipilih. Tanpa Mahes, tiga anggota lain diambil dari Novi, Prima, Qais, Rosi. Qais dan Rosi harus berpasangan, dan Novi tidak boleh tanpa Prima, sehingga satu-satunya susunan adalah Sakti, Qais, Rosi, dan Prima.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0057",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima kendaraan dinas, yaitu ambulans, mobil pemadam, truk sampah, bus sekolah, dan mobil derek, diparkir berderet di slot 1 sampai 5. Ambulans diparkir di salah satu ujung. Mobil pemadam diparkir tepat di sebelah ambulans. Truk sampah tidak diparkir di ujung dan tidak bersebelahan dengan mobil pemadam. Mobil derek diparkir di slot bernomor lebih kecil daripada bus sekolah.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ambulans diparkir di slot 1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Bus sekolah diparkir di slot 5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Truk sampah diparkir bersebelahan dengan mobil derek",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mobil pemadam diparkir di slot 2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Bus sekolah diparkir bersebelahan dengan ambulans",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ada dua susunan: ambulans, pemadam, derek, truk, bus (slot 1-5), atau derek, truk, bus, pemadam, ambulans. Pada keduanya truk sampah bersebelahan dengan mobil derek, sedangkan pernyataan lain hanya benar pada satu susunan atau tidak pernah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0058",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima posyandu, yaitu Melur, Dahlia, Teratai, Kamboja, dan Seruni, memiliki jumlah balita terdaftar yang berbeda-beda. Posyandu Dahlia memiliki lebih banyak balita daripada Teratai. Posyandu Melur memiliki lebih sedikit balita daripada Kamboja, tetapi lebih banyak daripada Dahlia. Posyandu Seruni memiliki lebih banyak balita daripada Teratai, tetapi lebih sedikit daripada Dahlia.\nPosyandu dengan jumlah balita terbanyak ketiga adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Melur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Teratai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kamboja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Seruni",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dahlia",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Urutan dari yang terbanyak: Kamboja, Melur, Dahlia, Seruni, Teratai. Terbanyak ketiga adalah Dahlia.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0059",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam anggota panitia, yaitu Bagja, Cantika, Dharma, Eriska, Faisal, dan Hasna, duduk mengelilingi meja bundar dengan enam kursi berjarak sama dan semuanya menghadap ke tengah meja. Bagja berhadapan dengan Eriska. Cantika bersebelahan dengan Bagja. Faisal duduk tepat di sebelah kanan Eriska. Dharma tidak bersebelahan dengan Cantika.\nPernyataan berikut yang pasti salah adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Dharma bersebelahan dengan Eriska",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Cantika duduk tepat di sebelah kiri Bagja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hasna berhadapan dengan Cantika",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hasna bersebelahan dengan Faisal",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dharma berhadapan dengan Faisal",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Nomori kursi 1-6 searah jarum jam: Bagja 1, Eriska 4, Faisal 3 (kanan Eriska). Tetangga Faisal adalah kursi 2 dan 4; kursi 4 milik Eriska, dan kursi 2 selalu ditempati Cantika atau Dharma, bukan Hasna. Jadi Hasna tidak mungkin bersebelahan dengan Faisal. Pernyataan lain terjadi pada paling sedikit satu susunan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0060",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima bus antarkota berangkat dari terminal pada pukul 06.00, 07.00, 08.00, 09.00, dan 10.00 dengan tujuan berbeda: Bandung, Cirebon, Garut, Tasikmalaya, dan Sukabumi. Bus ke Cirebon berangkat pukul 08.00. Bus ke Garut berangkat sebelum bus ke Bandung. Bus ke Sukabumi berangkat tepat satu jam setelah bus ke Tasikmalaya. Bus ke Bandung tidak berangkat paling akhir.\nBus ke Tasikmalaya berangkat pukul ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "06.00",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "07.00",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "08.00",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "09.00",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "10.00",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tasikmalaya-Sukabumi butuh dua jam berurutan: 06.00-07.00 atau 09.00-10.00. Jika 06.00-07.00, Garut dan Bandung menempati 09.00 dan 10.00 sehingga Bandung paling akhir, padahal dilarang. Jadi Tasikmalaya pukul 09.00.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0061",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Empat pegawai, yaitu Ilyas, Kezia, Marwan, dan Nayla, masing-masing mengikuti satu diklat berbeda (Kepemimpinan, Keuangan Daerah, Pengadaan, Kearsipan) di kota yang berbeda (Bogor, Bandung, Yogyakarta, Makassar). Ilyas mengikuti diklat di Bandung. Diklat Pengadaan diselenggarakan di Makassar. Kezia tidak mengikuti diklat Kepemimpinan maupun Kearsipan. Marwan mengikuti diklat Kearsipan. Nayla tidak mengikuti diklat di Yogyakarta. Diklat Kepemimpinan tidak diselenggarakan di Bogor.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ilyas mengikuti diklat Kepemimpinan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kezia mengikuti diklat di Makassar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Nayla mengikuti diklat Pengadaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Marwan mengikuti diklat di Yogyakarta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Diklat Keuangan Daerah diselenggarakan di Bogor",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ilyas di Bandung sehingga bukan Pengadaan (Makassar) dan bukan Kearsipan (milik Marwan). Jika Kezia ikut Pengadaan, Nayla harus di Bogor sehingga bukan Kepemimpinan, jadi Ilyas ikut Kepemimpinan. Jika Kezia ikut Keuangan Daerah, Ilyas tidak bisa Pengadaan sehingga juga ikut Kepemimpinan. Kota Kezia dan Marwan masih bisa berubah.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0062",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam desa, yaitu Cikole, Dawuan, Gempol, Jatisari, Karangsari, dan Pasirjaya, dibagi ke Tim Monitoring 1, 2, dan 3, masing-masing dua desa. Cikole dan Dawuan tidak berada dalam tim yang sama, dan nomor tim Cikole lebih kecil daripada nomor tim Dawuan. Gempol berada di Tim 2. Jatisari berada dalam tim yang sama dengan Karangsari. Pasirjaya tidak berada di Tim 1.\nDesa yang satu tim dengan Pasirjaya adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Cikole",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Gempol",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Jatisari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Karangsari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Dawuan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jatisari-Karangsari mengisi satu tim penuh, yaitu Tim 1 atau Tim 3. Jika di Tim 3, Pasirjaya harus di Tim 2 dan Cikole-Dawuan terpaksa satu tim di Tim 1. Jadi Jatisari-Karangsari di Tim 1, Cikole di Tim 2 bersama Gempol, dan Dawuan di Tim 3 bersama Pasirjaya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0063",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima kotak arsip bertuliskan tahun 2019, 2020, 2021, 2022, dan 2023 ditumpuk menjadi satu tumpukan (posisi 1 paling bawah, posisi 5 paling atas). Kotak 2019 berada di posisi 2. Kotak 2021 berada tepat di atas kotak 2019. Kotak 2023 tidak berada di posisi paling atas maupun paling bawah. Kotak 2020 berada di bawah kotak 2022.\nKotak yang berada di posisi paling atas adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2019",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "2020",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "2021",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2022",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "2023",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kotak 2019 di posisi 2 dan 2021 di posisi 3. Kotak 2023 tidak di ujung, jadi di posisi 4. Posisi 1 dan 5 untuk 2020 dan 2022, dengan 2020 di bawah, sehingga 2022 paling atas.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0064",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima keluarga, yaitu Sutisna, Taufan, Ujang, Yusron, dan Zulkifli, tinggal di lima rumah berderet bernomor 1 sampai 5. Setiap rumah dicat dengan warna berbeda: hijau, kuning, biru, putih, dan merah. Taufan tinggal di rumah nomor 1. Rumah nomor 3 berwarna merah. Rumah hijau berada tepat di sebelah rumah putih dengan nomor lebih kecil. Zulkifli tinggal di rumah putih. Ujang tinggal di rumah biru. Sutisna tidak tinggal di rumah kuning. Yusron tidak tinggal di rumah merah.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Rumah Taufan berwarna kuning",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sutisna tinggal di rumah berwarna merah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Yusron tinggal di rumah hijau",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Ujang tinggal di rumah nomor 2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Zulkifli tinggal di rumah nomor 5",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pasangan hijau-putih ada di nomor 1-2 atau 4-5. Rumah merah (nomor 3) tidak dihuni Taufan, Zulkifli (putih), Ujang (biru), atau Yusron (dilarang), jadi pada setiap kemungkinan rumah merah dihuni Sutisna. Susunan rumah lain masih punya beberapa kemungkinan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0065",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Seorang bidan mengunjungi enam posyandu, yaitu Alamanda, Bougenville, Cendana, Gardenia, Edelweis, dan Flamboyan, pada hari Senin sampai Sabtu, satu posyandu per hari. Cendana dikunjungi sebelum Alamanda. Edelweis dikunjungi hari Rabu. Flamboyan dikunjungi tepat sehari setelah Bougenville. Gardenia tidak dikunjungi pada hari Senin maupun Sabtu.\nJika Bougenville dikunjungi hari Senin, Alamanda dikunjungi pada hari ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Selasa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rabu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kamis",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Jumat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sabtu",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Bougenville Senin, Flamboyan Selasa, Edelweis Rabu. Kamis sampai Sabtu untuk Alamanda, Cendana, dan Gardenia. Sabtu tidak boleh Gardenia dan tidak boleh Cendana (Cendana harus sebelum Alamanda), jadi Alamanda hari Sabtu.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0066",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Kunci gudang disimpan di salah satu dari empat laci bernomor 1 sampai 4. Pada setiap laci tertempel catatan. Catatan laci 1: 'Kunci ada di laci 2 atau laci 3.' Catatan laci 2: 'Kunci tidak ada di laci 1.' Catatan laci 3: 'Kunci ada di laci 4.' Catatan laci 4: 'Kunci tidak ada di laci 2.' Hanya satu catatan yang benar.\nKunci gudang berada di ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Laci 1",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Laci 2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Laci 3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Laci 4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Uji tiap laci. Kunci di laci 2 atau 3 membuat catatan 1 dan 2 benar; kunci di laci 4 membuat catatan 2 dan 3 benar. Kunci di laci 1 membuat hanya catatan 4 yang benar, sesuai syarat.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0067",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Lima perenang, yaitu Abel, Bonar, Cecil, Dafa, dan Edo, menempati lintasan 1 sampai 5, satu perenang per lintasan. Bonar berada di lintasan 1. Edo berada di lintasan bernomor genap. Dafa tidak berada di lintasan paling tepi. Abel bersebelahan dengan Cecil. Cecil tidak bersebelahan dengan Dafa.\nPerenang yang berada di lintasan 4 adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Abel",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Cecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Dafa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Edo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika Edo di lintasan 4, sisa lintasan 2, 3, 5 tidak memberi tempat bersebelahan bagi Abel-Cecil tanpa melanggar syarat lain. Jadi Edo di lintasan 2, Dafa di 3 (bukan tepi), Abel-Cecil di 4-5, dan Cecil harus di 5 agar tidak bersebelahan dengan Dafa. Lintasan 4 untuk Abel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0068",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Seorang auditor melakukan perjalanan dinas ke enam kota, yaitu Kendari, Mataram, Palu, Sorong, Tarakan, dan Bengkulu, masing-masing satu kali secara berurutan. Palu dikunjungi tepat dua urutan setelah Mataram. Bengkulu dikunjungi pertama atau terakhir. Sorong dikunjungi setelah Palu. Tarakan dikunjungi sebelum Mataram. Kendari tidak dikunjungi kedua.\nPernyataan yang pasti benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sorong dikunjungi terakhir",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kendari dikunjungi tepat setelah Mataram",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tarakan dikunjungi kedua",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Palu dikunjungi kelima",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Bengkulu dikunjungi pertama",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ada dua susunan: Bengkulu, Tarakan, Mataram, Kendari, Palu, Sorong; atau Tarakan, Mataram, Kendari, Palu, Sorong, Bengkulu. Satu-satunya kota di antara Mataram dan Palu adalah Kendari, karena Tarakan harus sebelum Mataram dan Sorong setelah Palu.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0069",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Delapan kepala bidang, yaitu Aji, Bonita, Cahaya, Daniel, Eka, Firman, Gema, dan Hening, duduk mengelilingi meja bundar dengan delapan kursi berjarak sama dan semuanya menghadap ke tengah meja. Aji berhadapan dengan Eka. Bonita duduk tepat di sebelah kanan Aji. Daniel bersebelahan dengan Eka. Hening berhadapan dengan Daniel. Cahaya berhadapan dengan Gema.\nSiapa yang duduk berhadapan dengan Firman?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Aji",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Bonita",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Cahaya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Gema",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hening",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Nomori kursi 1-8 searah jarum jam: Aji 1, Eka 5, Bonita 8 (kanan Aji). Daniel di kursi 4 atau 6; jika di 4, Hening harus di kursi 8 yang sudah terisi, jadi Daniel 6 dan Hening 2. Kursi tersisa 3, 4, 7; pasangan berhadapan untuk Cahaya-Gema adalah 3 dan 7, sehingga Firman di kursi 4, berhadapan dengan Bonita.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-analitis-0070",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "analitis",
+    "stem": "Enam petugas, yaitu Irawan, Juli, Kamila, Mirna, Nabil, dan Oktavia, dibagi ke sif pagi, sif siang, dan sif malam, masing-masing dua orang. Irawan dan Juli tidak bertugas pada sif yang sama. Kamila bertugas pada sif malam. Mirna bertugas pada sif yang sama dengan Nabil. Oktavia tidak bertugas pada sif pagi.\nJika Irawan bertugas pada sif malam, petugas sif pagi adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Juli dan Oktavia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Juli dan Mirna",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Mirna dan Nabil",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Nabil dan Oktavia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Juli dan Nabil",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sif malam terisi Irawan dan Kamila. Oktavia tidak boleh pagi, jadi Oktavia di sif siang. Pasangan Mirna-Nabil hanya muat di sif pagi, sehingga Juli di sif siang bersama Oktavia.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]
