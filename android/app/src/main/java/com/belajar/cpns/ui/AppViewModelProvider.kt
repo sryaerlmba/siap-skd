@@ -6,6 +6,8 @@ import androidx.lifecycle.viewmodel.CreationExtras
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.belajar.cpns.SiapSkdApp
+import com.belajar.cpns.ui.belajar.BelajarViewModel
+import com.belajar.cpns.ui.belajar.LessonViewModel
 import com.belajar.cpns.ui.home.HomeViewModel
 import com.belajar.cpns.ui.latihan.LatihanViewModel
 import com.belajar.cpns.ui.materi.MateriDetailViewModel
@@ -29,6 +31,8 @@ object AppViewModelProvider {
         initializer { MateriViewModel(c().materials, c().sessions, c().preferences) }
         initializer { MateriDetailViewModel(c().materials, c().questions, c().sessions, c().preferences, createSavedStateHandle()) }
         initializer { ProgresViewModel(c().questions, c().sessions, c().preferences) }
+        initializer { BelajarViewModel(c().questions, c().sessions, c().preferences, c().materials) }
+        initializer { LessonViewModel(c().questions, c().sessions, c().preferences, createSavedStateHandle()) }
     }
 }
 

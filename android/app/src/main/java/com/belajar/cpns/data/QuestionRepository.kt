@@ -9,6 +9,7 @@ import com.belajar.cpns.data.db.TagCount
 import com.belajar.cpns.data.model.Question
 import com.belajar.cpns.data.model.ScoringConfig
 import com.belajar.cpns.data.model.Subtest
+import com.belajar.cpns.domain.QuestionRef
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -56,6 +57,9 @@ class QuestionRepository(private val assets: AssetManager, private val db: SkdDa
         if (tags.isEmpty()) emptyList() else db.questions().byTags(tags).map { it.toModel() }
 
     suspend fun tagCounts(): List<TagCount> = db.questions().tagCounts()
+
+    suspend fun outline(): List<QuestionRef> =
+        db.questions().outline().map { QuestionRef(it.id, Subtest.from(it.subtest), it.group, it.tag, it.difficulty) }
 
     private fun Question.toEntity() = QuestionEntity(
         id = id,

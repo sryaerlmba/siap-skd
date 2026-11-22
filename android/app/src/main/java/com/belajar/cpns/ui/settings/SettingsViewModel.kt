@@ -33,6 +33,6 @@ class SettingsViewModel(
     fun setUserName(v: String) = preferences.setUserName(v)
 
     fun clearProgress(onDone: () -> Unit) {
-        viewModelScope.launch { sessions.clearProgress(); onDone() }
+        viewModelScope.launch { sessions.clearProgress(); preferences.clearLearning(); onDone() }
     }
 }

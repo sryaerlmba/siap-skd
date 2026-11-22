@@ -60,7 +60,7 @@ data class ScoringConfig(
     fun passingGrade(category: ApplicantCategory): PassingGrade = categories.getValue(category)
 }
 
-enum class SessionType { TRYOUT, DAILY, PRACTICE }
+enum class SessionType { TRYOUT, DAILY, PRACTICE, LESSON }
 
 object SessionStatus {
     const val RUNNING = "RUNNING"

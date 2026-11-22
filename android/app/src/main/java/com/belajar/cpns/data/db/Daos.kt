@@ -30,9 +30,15 @@ interface QuestionDao {
 
     @Query("SELECT subtest, `group`, tag, COUNT(*) AS total FROM questions GROUP BY subtest, `group`, tag")
     suspend fun tagCounts(): List<TagCount>
+
+    /** Ringkasan semua soal (tanpa isi) untuk menyusun jalur belajar. */
+    @Query("SELECT id, subtest, `group`, tag, difficulty FROM questions")
+    suspend fun outline(): List<QuestionOutline>
 }
 
 data class TagCount(val subtest: String, val `group`: String, val tag: String, val total: Int)
+
+data class QuestionOutline(val id: String, val subtest: String, val `group`: String, val tag: String, val difficulty: Int)
 
 @Dao
 interface SessionDao {
@@ -57,6 +63,10 @@ interface SessionDao {
     @Query("SELECT finishedAt FROM sessions WHERE status = 'FINISHED' AND type IN ('DAILY','TRYOUT') AND finishedAt IS NOT NULL ORDER BY finishedAt DESC")
     fun activityTimestamps(): Flow<List<Long>>
 
+    /** Hari aktif untuk streak: kuis harian, tryout, dan pelajaran di jalur belajar. */
+    @Query("SELECT finishedAt FROM sessions WHERE status = 'FINISHED' AND type IN ('DAILY','TRYOUT','LESSON') AND finishedAt IS NOT NULL ORDER BY finishedAt DESC")
+    fun streakTimestamps(): Flow<List<Long>>
+
     @Query("SELECT COUNT(*) FROM sessions WHERE status = 'FINISHED' AND type = :type")
     fun finishedCount(type: String): Flow<Int>
 
@@ -66,6 +76,9 @@ interface SessionDao {
 
     @Query("DELETE FROM sessions")
     suspend fun deleteAll()
+
+    @Query("DELETE FROM sessions WHERE id = :id")
+    suspend fun delete(id: Long)
 }
 
 @Dao
@@ -81,6 +94,9 @@ interface AnswerDao {
 
     @Query("DELETE FROM answers")
     suspend fun deleteAll()
+
+    @Query("DELETE FROM answers WHERE sessionId = :sessionId")
+    suspend fun deleteBySession(sessionId: Long)
 }
 
 @Dao

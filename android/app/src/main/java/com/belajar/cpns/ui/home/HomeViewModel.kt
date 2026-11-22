@@ -58,7 +58,9 @@ class HomeViewModel(
     private data class Prefs(val category: ApplicantCategory, val examDate: Long, val name: String)
     private val prefs = combine(preferences.category, preferences.examDate, preferences.userName) { c, d, n -> Prefs(c, d, n) }
     private data class Activity(val streak: Int, val doneToday: Boolean, val due: Int)
-    private val activity = combine(sessions.activityTimestamps(), sessions.dueReviewCount()) { ts, due -> Activity(Streak.compute(ts), Streak.doneToday(ts), due) }
+    private val activity = combine(sessions.streakTimestamps(), sessions.activityTimestamps(), sessions.dueReviewCount()) { streakTs, ts, due ->
+        Activity(Streak.compute(streakTs), Streak.doneToday(ts), due)
+    }
     private val recs = combine(sessions.tagStats(), pages) { stats, p -> recommend(stats, p) }
 
     val uiState: StateFlow<HomeUiState> = combine(

@@ -7,6 +7,7 @@ import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.outlined.BarChart
 import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Quiz
+import androidx.compose.material.icons.outlined.Route
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -29,6 +30,8 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.belajar.cpns.data.prefs.AppPreferences
+import com.belajar.cpns.ui.belajar.BelajarScreen
+import com.belajar.cpns.ui.belajar.LessonScreen
 import com.belajar.cpns.ui.home.HomeScreen
 import com.belajar.cpns.ui.latihan.LatihanScreen
 import com.belajar.cpns.ui.materi.MateriDetailScreen
@@ -45,6 +48,7 @@ import com.belajar.cpns.ui.tryout.TryoutScreen
 object Routes {
     const val ONBOARDING = "onboarding"
     const val HOME = "home"
+    const val BELAJAR = "belajar"
     const val LATIHAN = "latihan"
     const val MATERI = "materi"
     const val PROGRES = "progres"
@@ -54,18 +58,21 @@ object Routes {
     const val REVIEW = "review/{sessionId}/{index}"
     const val QUIZ = "quiz/{sessionId}"
     const val MATERI_DETAIL = "materi/{pageId}"
+    const val LESSON = "lesson/{tag}/{index}"
 
     fun tryout(sessionId: Long) = "tryout/$sessionId"
     fun result(sessionId: Long) = "result/$sessionId"
     fun review(sessionId: Long, index: Int = 0) = "review/$sessionId/$index"
     fun quiz(sessionId: Long) = "quiz/$sessionId"
     fun materi(pageId: String) = "materi/$pageId"
+    fun lesson(tag: String, index: Int) = "lesson/$tag/$index"
 }
 
 private data class BottomItem(val route: String, val label: String, val icon: ImageVector)
 
 private val bottomItems = listOf(
     BottomItem(Routes.HOME, "Beranda", Icons.Default.Home),
+    BottomItem(Routes.BELAJAR, "Belajar", Icons.Outlined.Route),
     BottomItem(Routes.LATIHAN, "Latihan", Icons.Outlined.Quiz),
     BottomItem(Routes.MATERI, "Materi", Icons.Outlined.MenuBook),
     BottomItem(Routes.PROGRES, "Progres", Icons.Outlined.BarChart)
@@ -98,6 +105,25 @@ fun SiapSkdNavGraph(preferences: AppPreferences) {
                     onOpenProgres = { navController.navigate(Routes.PROGRES) { launchSingleTop = true } },
                     onOpenLatihan = { navController.navigate(Routes.LATIHAN) { launchSingleTop = true } },
                     onOpenMateri = { id -> navController.navigate(Routes.materi(id)) }
+                )
+            }
+            composable(Routes.BELAJAR) {
+                BelajarScreen(
+                    onStartLesson = { tag, index -> navController.navigate(Routes.lesson(tag, index)) },
+                    onOpenMateri = { id -> navController.navigate(Routes.materi(id)) }
+                )
+            }
+            composable(
+                Routes.LESSON,
+                arguments = listOf(navArgument("tag") { type = NavType.StringType }, navArgument("index") { type = NavType.IntType })
+            ) { entry ->
+                val tag = entry.arguments?.getString("tag").orEmpty()
+                val index = entry.arguments?.getInt("index") ?: 0
+                LessonScreen(
+                    onExit = { navController.popBackStack() },
+                    onRestart = {
+                        navController.navigate(Routes.lesson(tag, index)) { popUpTo(Routes.LESSON) { inclusive = true } }
+                    }
                 )
             }
             composable(Routes.LATIHAN) { LatihanScreen(onStartQuiz = { id -> navController.navigate(Routes.quiz(id)) }) }

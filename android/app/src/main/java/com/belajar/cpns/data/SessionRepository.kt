@@ -105,8 +105,17 @@ class SessionRepository(private val db: SkdDatabase, private val questions: Ques
         return result
     }
 
-    /** Streak: jumlah hari berturut-turut (sampai hari ini atau kemarin) dengan kuis harian atau tryout selesai. */
+    /** Waktu selesai kuis harian dan tryout; dipakai untuk "kuis hari ini sudah dikerjakan". */
     fun activityTimestamps(): Flow<List<Long>> = db.sessions().activityTimestamps()
+
+    /** Streak: hari berturut-turut dengan kuis harian, tryout, atau pelajaran jalur belajar selesai. */
+    fun streakTimestamps(): Flow<List<Long>> = db.sessions().streakTimestamps()
+
+    /** Pelajaran yang ditinggalkan di tengah jalan dibuang, supaya statistik tidak mencatat soal yang belum dijawab. */
+    suspend fun abandonSession(sessionId: Long) {
+        db.answers().deleteBySession(sessionId)
+        db.sessions().delete(sessionId)
+    }
 
     suspend fun meta(key: String): String? = db.meta().get(key)
     suspend fun setMeta(key: String, value: String) = db.meta().set(com.belajar.cpns.data.db.MetaEntity(key, value))

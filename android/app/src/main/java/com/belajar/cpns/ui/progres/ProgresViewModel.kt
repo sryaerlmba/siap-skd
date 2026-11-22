@@ -51,7 +51,7 @@ class ProgresViewModel(
         sessions.tryoutResults(),
         sessions.finishedSessions(),
         sessions.tagStats(),
-        sessions.activityTimestamps(),
+        sessions.streakTimestamps(),
         combine(preferences.category, preferences.examDate) { c, d -> c to d }
     ) { tryouts, sess, stats, ts, (cat, date) ->
         ProgresUiState(

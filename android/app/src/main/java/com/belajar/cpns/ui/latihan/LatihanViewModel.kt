@@ -54,12 +54,12 @@ class LatihanViewModel(
         combine(tagCounts, sessions.tagStats()) { counts, stats -> rows(counts, stats) },
         combine(selectedSubtest, selected, count, starting) { st, sel, c, s -> Triple(st, sel, c) to s },
         sessions.dueReviewCount(),
-        sessions.activityTimestamps(),
+        combine(sessions.streakTimestamps(), sessions.activityTimestamps()) { s, a -> s to a },
         dailyRunning
-    ) { rows, (sel, starting), due, ts, running ->
+    ) { rows, (sel, starting), due, (streakTs, ts), running ->
         LatihanUiState(
             tags = rows, selectedSubtest = sel.first, selected = sel.second, count = sel.third,
-            dueCount = due, streak = Streak.compute(ts), dailyDoneToday = Streak.doneTodayDaily(ts),
+            dueCount = due, streak = Streak.compute(streakTs), dailyDoneToday = Streak.doneTodayDaily(ts),
             dailyRunningId = running, starting = starting
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), LatihanUiState())

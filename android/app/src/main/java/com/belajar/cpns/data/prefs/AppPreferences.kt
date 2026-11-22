@@ -50,6 +50,36 @@ class AppPreferences(context: Context) {
         prefs.edit().putStringSet(KEY_READ_PAGES, next).apply(); _readPages.value = next
     }
 
+    /** Pelajaran jalur belajar yang sudah selesai, id "tag:indeks" (lihat LearningPath.lessonId). */
+    private val _lessonsDone = MutableStateFlow(prefs.getStringSet(KEY_LESSONS_DONE, emptySet()) ?: emptySet())
+    val lessonsDone: StateFlow<Set<String>> = _lessonsDone.asStateFlow()
+
+    private val _xpTotal = MutableStateFlow(prefs.getInt(KEY_XP_TOTAL, 0))
+    val xpTotal: StateFlow<Int> = _xpTotal.asStateFlow()
+
+    /** XP hari ini; tersimpan bersama tanggalnya (epoch day) dan kembali ke 0 saat hari berganti. */
+    private val _xpToday = MutableStateFlow(xpFor(java.time.LocalDate.now().toEpochDay()))
+    val xpToday: StateFlow<Int> = _xpToday.asStateFlow()
+
+    private fun xpFor(day: Long): Int = if (prefs.getLong(KEY_XP_DAY, -1L) == day) prefs.getInt(KEY_XP_TODAY, 0) else 0
+
+    fun completeLesson(lessonId: String?, xp: Int) {
+        val day = java.time.LocalDate.now().toEpochDay()
+        val today = xpFor(day) + xp
+        val done = if (lessonId != null) _lessonsDone.value + lessonId else _lessonsDone.value
+        prefs.edit()
+            .putStringSet(KEY_LESSONS_DONE, done)
+            .putInt(KEY_XP_TOTAL, _xpTotal.value + xp)
+            .putLong(KEY_XP_DAY, day).putInt(KEY_XP_TODAY, today)
+            .apply()
+        _lessonsDone.value = done; _xpTotal.value += xp; _xpToday.value = today
+    }
+
+    fun clearLearning() {
+        prefs.edit().remove(KEY_LESSONS_DONE).remove(KEY_XP_TOTAL).remove(KEY_XP_DAY).remove(KEY_XP_TODAY).apply()
+        _lessonsDone.value = emptySet(); _xpTotal.value = 0; _xpToday.value = 0
+    }
+
     fun setCategory(value: ApplicantCategory) {
         prefs.edit().putString(KEY_CATEGORY, value.name).apply(); _category.value = value
     }
@@ -83,6 +113,10 @@ class AppPreferences(context: Context) {
         private const val KEY_NAME = "user_name"
         private const val KEY_READ_PAGES = "read_pages"
         private const val KEY_READ_FONT_SCALE = "read_font_scale"
+        private const val KEY_LESSONS_DONE = "lessons_done"
+        private const val KEY_XP_TOTAL = "xp_total"
+        private const val KEY_XP_DAY = "xp_day"
+        private const val KEY_XP_TODAY = "xp_today"
         const val MIN_FONT_SCALE = 0.8f
         const val MAX_FONT_SCALE = 1.8f
     }
