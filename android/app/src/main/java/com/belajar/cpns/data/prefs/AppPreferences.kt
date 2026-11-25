@@ -29,6 +29,14 @@ class AppPreferences(context: Context) {
     private val _dailyTimer = MutableStateFlow(prefs.getBoolean(KEY_DAILY_TIMER, true))
     val dailyTimer: StateFlow<Boolean> = _dailyTimer.asStateFlow()
 
+    /** Efek suara setelah menjawab soal dan saat sesi selesai. */
+    private val _soundOn = MutableStateFlow(prefs.getBoolean(KEY_SOUND, true))
+    val soundOn: StateFlow<Boolean> = _soundOn.asStateFlow()
+
+    fun setSoundOn(value: Boolean) {
+        prefs.edit().putBoolean(KEY_SOUND, value).apply(); _soundOn.value = value
+    }
+
     private val _userName = MutableStateFlow(prefs.getString(KEY_NAME, "") ?: "")
     val userName: StateFlow<String> = _userName.asStateFlow()
 
@@ -114,6 +122,7 @@ class AppPreferences(context: Context) {
         private const val KEY_READ_PAGES = "read_pages"
         private const val KEY_READ_FONT_SCALE = "read_font_scale"
         private const val KEY_LESSONS_DONE = "lessons_done"
+        private const val KEY_SOUND = "sound_on"
         private const val KEY_XP_TOTAL = "xp_total"
         private const val KEY_XP_DAY = "xp_day"
         private const val KEY_XP_TODAY = "xp_today"

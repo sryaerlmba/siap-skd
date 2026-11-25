@@ -30,6 +30,7 @@ class SettingsViewModel(
     fun setExamDate(millis: Long) = preferences.setExamDate(millis)
     fun setExtendedTime(v: Boolean) = preferences.setExtendedTime(v)
     fun setDailyTimer(v: Boolean) = preferences.setDailyTimer(v)
+    fun setSoundOn(v: Boolean) = preferences.setSoundOn(v)
     fun setUserName(v: String) = preferences.setUserName(v)
 
     fun clearProgress(onDone: () -> Unit) {

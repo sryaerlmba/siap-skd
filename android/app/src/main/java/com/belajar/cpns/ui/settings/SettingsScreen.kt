@@ -63,6 +63,7 @@ fun SettingsScreen(onBack: () -> Unit, viewModel: SettingsViewModel = viewModel(
     val examDate by viewModel.preferences.examDate.collectAsStateWithLifecycle()
     val extended by viewModel.preferences.extendedTime.collectAsStateWithLifecycle()
     val dailyTimer by viewModel.preferences.dailyTimer.collectAsStateWithLifecycle()
+    val soundOn by viewModel.preferences.soundOn.collectAsStateWithLifecycle()
     val userName by viewModel.preferences.userName.collectAsStateWithLifecycle()
     val bankInfo by viewModel.bankInfo.collectAsStateWithLifecycle()
 
@@ -102,6 +103,8 @@ fun SettingsScreen(onBack: () -> Unit, viewModel: SettingsViewModel = viewModel(
             SectionLabel("Belajar", Modifier.padding(start = 4.dp, bottom = 8.dp))
             Panel(padding = 0) {
                 SettingRow("Nama panggilan", "Dipakai di sapaan beranda", userName.ifBlank { "Belum diisi" }) { showName = true }
+                HorizontalDivider(color = Line)
+                ToggleRow("Efek suara", "Bunyi setelah menjawab dan saat sesi selesai", soundOn) { viewModel.setSoundOn(it) }
                 HorizontalDivider(color = Line)
                 ToggleRow("Timer 60 detik di kuis harian", "Latihan tempo; tryout tetap 100 menit", dailyTimer) { viewModel.setDailyTimer(it) }
                 HorizontalDivider(color = Line)

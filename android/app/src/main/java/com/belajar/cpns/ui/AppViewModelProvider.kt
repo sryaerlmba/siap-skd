@@ -13,7 +13,6 @@ import com.belajar.cpns.ui.latihan.LatihanViewModel
 import com.belajar.cpns.ui.materi.MateriDetailViewModel
 import com.belajar.cpns.ui.materi.MateriViewModel
 import com.belajar.cpns.ui.progres.ProgresViewModel
-import com.belajar.cpns.ui.quiz.QuizViewModel
 import com.belajar.cpns.ui.result.ResultViewModel
 import com.belajar.cpns.ui.review.ReviewViewModel
 import com.belajar.cpns.ui.settings.SettingsViewModel
@@ -26,13 +25,12 @@ object AppViewModelProvider {
         initializer { ResultViewModel(c().questions, c().sessions, createSavedStateHandle()) }
         initializer { ReviewViewModel(c().sessions, createSavedStateHandle()) }
         initializer { SettingsViewModel(c().questions, c().sessions, c().preferences) }
-        initializer { QuizViewModel(c().sessions, c().preferences, createSavedStateHandle()) }
         initializer { LatihanViewModel(c().questions, c().sessions, c().preferences) }
         initializer { MateriViewModel(c().materials, c().sessions, c().preferences) }
         initializer { MateriDetailViewModel(c().materials, c().questions, c().sessions, c().preferences, createSavedStateHandle()) }
         initializer { ProgresViewModel(c().questions, c().sessions, c().preferences) }
         initializer { BelajarViewModel(c().questions, c().sessions, c().preferences, c().materials) }
-        initializer { LessonViewModel(c().questions, c().sessions, c().preferences, createSavedStateHandle()) }
+        initializer { LessonViewModel(c().questions, c().sessions, c().preferences, c().sounds, createSavedStateHandle()) }
     }
 }
 

@@ -98,11 +98,13 @@ private val WarnText = Color(0xFF8A5606)
 @Composable
 fun LessonScreen(
     onExit: () -> Unit,
-    onRestart: () -> Unit,
+    onRestart: (() -> Unit)?,
     viewModel: LessonViewModel = viewModel(factory = AppViewModelProvider.Factory)
 ) {
     val s by viewModel.ui.collectAsStateWithLifecycle()
-    BackHandler { if (s.summary != null || s.empty) onExit() else viewModel.requestExit() }
+    // Kuis dan latihan tersimpan otomatis, jadi langsung keluar; pelajaran jalur minta konfirmasi dulu.
+    val close = { if (s.summary != null || s.empty) onExit() else if (s.resumable) viewModel.exit(onExit) else viewModel.requestExit() }
+    BackHandler { close() }
 
     when {
         s.loading -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
@@ -112,7 +114,7 @@ fun LessonScreen(
             BigButton("KEMBALI", Primary, onClick = onExit)
         }
         s.summary != null -> LessonDone(s, onContinue = onExit, onRestart = onRestart)
-        else -> LessonBody(s, viewModel)
+        else -> LessonBody(s, viewModel, onClose = close)
     }
 
     if (s.confirmExit) {
@@ -127,9 +129,9 @@ fun LessonScreen(
 }
 
 @Composable
-private fun LessonBody(s: LessonUiState, vm: LessonViewModel) {
+private fun LessonBody(s: LessonUiState, vm: LessonViewModel, onClose: () -> Unit) {
     val e = s.exercise ?: return
-    val accent = s.subtest.color()
+    val accent = e.question.subtest.color()
     val haptics = LocalHapticFeedback.current
     val scroll = rememberScrollState()
     LaunchedEffect(e, s.isRetry) { scroll.scrollTo(0) }
@@ -138,7 +140,7 @@ private fun LessonBody(s: LessonUiState, vm: LessonViewModel) {
     }
 
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface).statusBarsPadding()) {
-        TopBar(s, accent, onClose = vm::requestExit)
+        TopBar(s, accent, onClose = onClose)
         Column(Modifier.weight(1f).verticalScroll(scroll).padding(horizontal = 20.dp, vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(prompt(e), style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.ExtraBold, color = darker(accent), modifier = Modifier.weight(1f))
@@ -191,7 +193,13 @@ private fun TopBar(s: LessonUiState, accent: Color, onClose: () -> Unit) {
             Box(Modifier.fillMaxWidth(progress.coerceIn(0f, 1f)).fillMaxHeight().clip(RoundedCornerShape(6.dp)).background(accent))
         }
         Spacer(Modifier.width(10.dp))
-        Row(Modifier.width(40.dp), verticalAlignment = Alignment.CenterVertically) {
+        if (s.perQuestionSec > 0 && !s.checked) {
+            val low = s.secondsLeft <= 10
+            Box(
+                Modifier.clip(RoundedCornerShape(999.dp)).background(if (low) FailTint else WarnTint).padding(horizontal = 9.dp, vertical = 4.dp)
+                    .semantics { contentDescription = "Sisa waktu ${s.secondsLeft} detik" }
+            ) { MonoText("0:%02d".format(s.secondsLeft), size = 13, color = if (low) FailText else WarnText) }
+        } else Row(Modifier.width(40.dp), verticalAlignment = Alignment.CenterVertically) {
             if (s.combo >= 2) {
                 Icon(Icons.Default.LocalFireDepartment, contentDescription = "${s.combo} benar berturut-turut", tint = Warn, modifier = Modifier.size(16.dp))
                 Spacer(Modifier.width(2.dp))
@@ -404,6 +412,7 @@ private fun Feedback(s: LessonUiState, e: Exercise, onNext: () -> Unit) {
         else -> Triple(FailTint, FailText, Fail)
     }
     val title = when {
+        s.timedOut -> "Waktu habis"
         partial -> "Cukup baik"
         o.correct && tkp -> "Tepat!"
         o.correct -> "Benar!"
@@ -422,6 +431,7 @@ private fun Feedback(s: LessonUiState, e: Exercise, onNext: () -> Unit) {
                     partial -> "Skor ${o.score}. Respons skor 5 ditandai hijau."
                     tkp && !o.correct -> "Skor ${o.score}. Respons terbaik ditandai hijau."
                     !o.correct && e is Exercise.TypeAnswer -> "Jawaban tepat: ${e.answer.display}"
+                    s.timedOut && e is Exercise.Choice -> "Jawaban yang tepat ditandai hijau."
                     !o.correct && e is Exercise.TrueFalse && q.group != "figural" -> "Jawaban tepat: ${key.text}"
                     !o.correct && e is Exercise.TrueFalse -> "Jawaban yang ditawarkan ${if (e.shownIsKey) "memang tepat" else "bukan jawaban yang tepat"}."
                     else -> null
@@ -460,7 +470,7 @@ private fun BigButton(text: String, color: Color, enabled: Boolean = true, onCli
 // ---------- Selesai ----------
 
 @Composable
-private fun LessonDone(s: LessonUiState, onContinue: () -> Unit, onRestart: () -> Unit) {
+private fun LessonDone(s: LessonUiState, onContinue: () -> Unit, onRestart: (() -> Unit)?) {
     val sum = s.summary ?: return
     val accent = s.subtest.color()
     Column(
@@ -475,13 +485,25 @@ private fun LessonDone(s: LessonUiState, onContinue: () -> Unit, onRestart: () -
                 }
             }
             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text(if (sum.accuracy == 100) "Sempurna!" else "Pelajaran selesai!", style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center)
+                Text(sum.title, style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center)
                 Text(sum.subtitle, style = MaterialTheme.typography.bodyMedium, color = Muted, textAlign = TextAlign.Center)
             }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 StatTile("XP", "+${sum.xp}", Primary, Color(0xFF234AB8), Modifier.weight(1f))
                 StatTile("TEPAT", "${sum.accuracy}%", PassButton, PassText, Modifier.weight(1f))
                 StatTile("WAKTU", formatClock(sum.seconds), Warn, WarnText, Modifier.weight(1f))
+            }
+            if (sum.breakdown.isNotEmpty()) {
+                Column(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).border(1.dp, Line, RoundedCornerShape(14.dp)).padding(horizontal = 14.dp, vertical = 6.dp)
+                ) {
+                    sum.breakdown.forEach { line ->
+                        Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text(line.subtest.label, style = MaterialTheme.typography.titleSmall, color = line.subtest.color(), modifier = Modifier.weight(1f))
+                            Text(line.text, style = MaterialTheme.typography.bodyMedium)
+                        }
+                    }
+                }
             }
             InfoRow(Icons.Default.LocalFireDepartment, Warn, WarnTint, if (sum.streak > 0) "Streak ${sum.streak} hari. Satu pelajaran sehari sudah cukup menjaganya." else "Selesaikan satu pelajaran tiap hari untuk membangun streak.")
             if (sum.repeated > 0) {
@@ -490,8 +512,10 @@ private fun LessonDone(s: LessonUiState, onContinue: () -> Unit, onRestart: () -
         }
         Column(Modifier.padding(top = 12.dp, bottom = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             BigButton("LANJUT", accent, onClick = onContinue)
-            TextButton(onClick = onRestart, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
-                Text("Ulangi pelajaran ini", style = MaterialTheme.typography.titleSmall, color = darker(accent))
+            if (onRestart != null) {
+                TextButton(onClick = onRestart, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+                    Text("Ulangi pelajaran ini", style = MaterialTheme.typography.titleSmall, color = darker(accent))
+                }
             }
         }
     }

@@ -38,7 +38,6 @@ import com.belajar.cpns.ui.materi.MateriDetailScreen
 import com.belajar.cpns.ui.materi.MateriScreen
 import com.belajar.cpns.ui.onboarding.OnboardingScreen
 import com.belajar.cpns.ui.progres.ProgresScreen
-import com.belajar.cpns.ui.quiz.QuizScreen
 import com.belajar.cpns.ui.result.ResultScreen
 import com.belajar.cpns.ui.review.ReviewScreen
 import com.belajar.cpns.ui.settings.SettingsScreen
@@ -134,7 +133,8 @@ fun SiapSkdNavGraph(preferences: AppPreferences) {
                 MateriDetailScreen(onBack = { navController.popBackStack() }, onStartQuiz = { id -> navController.navigate(Routes.quiz(id)) })
             }
             composable(Routes.QUIZ, arguments = listOf(navArgument("sessionId") { type = NavType.LongType })) {
-                QuizScreen(onExit = { navController.popBackStack() })
+                // Kuis harian, latihan per materi, dan pengulangan memakai pemutar soal yang sama dengan pelajaran.
+                LessonScreen(onExit = { navController.popBackStack() }, onRestart = null)
             }
             composable(Routes.TRYOUT, arguments = listOf(navArgument("sessionId") { type = NavType.LongType })) {
                 TryoutScreen(
