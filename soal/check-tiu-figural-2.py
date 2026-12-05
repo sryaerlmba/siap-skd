@@ -985,6 +985,8 @@ def main():
     self_test()
     path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("tiu-figural-2.json")
     data = json.loads(path.read_text(encoding="utf-8"))
+    # Soal ketidaksamaan dipindah ke arsip-2024 (tidak diujikan sejak KepmenPANRB 674/2026); tetap ikut dicek dari sana.
+    data += [q for q in json.loads((path.parent / "arsip-2024" / "tiu-ketidaksamaan.json").read_text(encoding="utf-8")) if int(q["id"][-4:]) >= 21]
     errors, per_tag, per_note = [], Counter(), Counter()
     ids = [q.get("id") for q in data]
     extra = set(RULES) - set(ids)

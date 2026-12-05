@@ -1,0 +1,1982 @@
+[
+  {
+    "id": "tkp-tik-tik-0151",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda pranata komputer yang lima tahun lalu membangun aplikasi persuratan internal kantor. Pemerintah daerah kini mewajibkan semua perangkat daerah beralih ke aplikasi persuratan umum SPBE. Rekan-rekan yang sudah nyaman dengan aplikasi buatan Anda meminta Anda mengusulkan agar kantor tetap memakai aplikasi lama. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengusulkan kepada pimpinan agar kantor dikecualikan, disertai perbandingan rinci yang menunjukkan aplikasi buatan Anda lebih cepat dan lebih cocok dengan kebutuhan unit.",
+        "score": 2,
+        "rationale": "Lewat jalur resmi, tetapi pada dasarnya menolak perubahan karena keterikatan pada karya sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Meminta masa transisi panjang agar kedua aplikasi dipakai bersamaan sampai semua rekan siap.",
+        "score": 3,
+        "rationale": "Tidak menolak, tetapi memperlambat integrasi dan membuat data tercatat di dua tempat."
+      },
+      {
+        "key": "C",
+        "text": "Diam-diam tetap menjalankan aplikasi lama untuk surat internal karena rekan lebih menyukainya.",
+        "score": 1,
+        "rationale": "Melanggar kebijakan dan memecah arsip persuratan ke sistem yang tidak resmi."
+      },
+      {
+        "key": "D",
+        "text": "Mendukung peralihan, membantu pemindahan data, dan mengusulkan fitur yang belum ada.",
+        "score": 5,
+        "rationale": "Melepas karya sendiri demi sistem bersama, sambil memastikan data dan kebutuhan unit tidak hilang."
+      },
+      {
+        "key": "E",
+        "text": "Mengikuti kebijakan dan memberi tahu rekan bahwa peralihan itu wajib, tanpa terlibat dalam proses pemindahannya.",
+        "score": 4,
+        "rationale": "Patuh dan adaptif, tetapi tidak memakai keahlian Anda untuk memperlancar peralihan."
+      }
+    ],
+    "explanation": "SPBE (Perpres 95/2018) mendorong aplikasi umum yang dipakai bersama agar data pemerintah terpadu. Nilai yang dinilai: Adaptif (melepas kenyamanan, termasuk karya sendiri), Kolaboratif (membantu pemindahan data), dan Loyal pada kebijakan instansi, dengan masukan disampaikan lewat jalur resmi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0152",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda petugas loket mal pelayanan publik. Sejak pekan ini semua permohonan wajib diinput ke aplikasi layanan terpadu yang baru. Seorang warga mengajukan izin reklame insidental, tetapi jenis izin itu belum tersedia di menu aplikasi baru. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menginput permohonan memakai menu izin reklame tetap karena syaratnya mirip, lalu menulis di kolom keterangan bahwa izinnya sebenarnya insidental agar petugas verifikasi paham.",
+        "score": 2,
+        "rationale": "Tampak solutif, tetapi memasukkan data ke kategori yang salah sehingga izin dan retribusinya bisa keliru."
+      },
+      {
+        "key": "B",
+        "text": "Memproses izin itu lewat aplikasi lama yang aksesnya masih Anda simpan, tanpa memberi tahu siapa pun.",
+        "score": 1,
+        "rationale": "Memakai sistem yang sudah tidak berlaku secara diam-diam sehingga data tidak tercatat di sistem resmi."
+      },
+      {
+        "key": "C",
+        "text": "Bertanya ke meja bantuan cara input yang sah, memberi warga tanda terima, dan melaporkan menu yang kurang.",
+        "score": 5,
+        "rationale": "Warga tetap terlayani, data tetap benar, dan kekurangan sistem baru dilaporkan agar diperbaiki."
+      },
+      {
+        "key": "D",
+        "text": "Menerima berkas dengan tanda terima manual dan berjanji mengabari warga setelah atasan memutuskan cara memprosesnya.",
+        "score": 4,
+        "rationale": "Warga tidak ditolak, tetapi belum mencari jalan keluar dan belum melaporkan kekurangan menu."
+      },
+      {
+        "key": "E",
+        "text": "Meminta warga datang lagi minggu depan karena menu itu mungkin sudah ditambahkan.",
+        "score": 3,
+        "rationale": "Tidak salah prosedur, tetapi menunda layanan tanpa kepastian."
+      }
+    ],
+    "explanation": "Masa transisi ke sistem baru menuntut petugas tetap melayani tanpa merusak keakuratan data. Nilai yang dinilai: Berorientasi Pelayanan (warga tidak ditolak), Akuntabel (data tidak dimasukkan ke kategori yang salah), dan Adaptif (kendala dilaporkan agar sistem membaik).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0153",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda anggota tim migrasi data kependudukan ke sistem baru yang mulai dipakai besok. Saat mencocokkan sampel, Anda menemukan sekitar 2% nama yang mengandung tanda petik atau huruf berdiakritik berubah menjadi karakter acak. Vendor menyarankan peluncuran tetap berjalan dan perbaikannya menyusul. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti saran vendor karena 2% tergolong kecil dan peluncuran sudah diumumkan.",
+        "score": 2,
+        "rationale": "Mengabaikan dampak bagi ribuan warga yang dokumennya bisa salah cetak."
+      },
+      {
+        "key": "B",
+        "text": "Tidak mencantumkan temuan itu dalam laporan uji agar peluncuran tidak tertunda dan tim tidak disalahkan pimpinan.",
+        "score": 1,
+        "rationale": "Menyembunyikan hasil uji adalah ketidakjujuran yang merugikan warga."
+      },
+      {
+        "key": "C",
+        "text": "Hari ini melaporkan temuan beserta contohnya kepada ketua tim dan mengusulkan data diperbaiki sebelum dipakai.",
+        "score": 5,
+        "rationale": "Risiko disampaikan dengan bukti kepada pengambil keputusan sebelum warga dirugikan."
+      },
+      {
+        "key": "D",
+        "text": "Menyetujui saran vendor, tetapi meminta jadwal perbaikan tertulis dan daftar lengkap data terdampak agar petugas loket bisa mengecek manual setiap nama yang bermasalah saat melayani.",
+        "score": 4,
+        "rationale": "Ada pengaman, tetapi peluncuran tetap berjalan dengan data yang diketahui rusak."
+      },
+      {
+        "key": "E",
+        "text": "Memperbaiki sendiri nama rusak yang ada di sampel, lalu melanjutkan pencocokan sesuai jadwal.",
+        "score": 3,
+        "rationale": "Bertanggung jawab atas sampel, tetapi data rusak di luar sampel tetap tidak tertangani."
+      }
+    ],
+    "explanation": "Data kependudukan menjadi dasar banyak layanan, jadi kesalahan kecil berdampak besar. Nilai yang dinilai: Akuntabel (cermat dan jujur melaporkan hasil uji), Berorientasi Pelayanan (mencegah dokumen warga salah), dan keberanian menyampaikan risiko kepada pengambil keputusan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0154",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Instansi Anda mewajibkan koordinasi kerja memakai aplikasi pesan instan milik pemerintah yang terenkripsi, menggantikan grup WhatsApp. Anda koordinator tim lapangan. Sebagian anggota enggan pindah karena 'semua orang sudah di WhatsApp' dan aplikasi baru terasa asing. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuat grup di aplikasi baru, membantu anggota memasangnya, dan memberi tugas hanya di sana.",
+        "score": 5,
+        "rationale": "Memimpin peralihan secara nyata sambil membantu anggota yang belum terbiasa."
+      },
+      {
+        "key": "B",
+        "text": "Membuat grup di aplikasi baru dan mengumumkannya, tetapi tetap mengirim tugas penting di kedua aplikasi sampai semua anggota benar-benar pindah dan terbiasa memakainya.",
+        "score": 4,
+        "rationale": "Peralihan berjalan, tetapi informasi kerja masih mengalir di kanal yang tidak aman."
+      },
+      {
+        "key": "C",
+        "text": "Mengusulkan kepada atasan agar tim lapangan dikecualikan dari kewajiban itu karena aplikasi baru merepotkan.",
+        "score": 2,
+        "rationale": "Menolak perubahan dengan alasan kenyamanan."
+      },
+      {
+        "key": "D",
+        "text": "Tetap memakai grup WhatsApp untuk koordinasi dan meminta anggota tim mengabaikan aplikasi baru itu.",
+        "score": 1,
+        "rationale": "Melanggar kebijakan keamanan informasi dan mengajak orang lain ikut melanggar."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu bagian TI mengadakan pelatihan resmi lebih dulu sebelum memindahkan grup tim ke aplikasi baru.",
+        "score": 3,
+        "rationale": "Tidak menolak, tetapi pasif padahal aplikasinya sudah wajib."
+      }
+    ],
+    "explanation": "Aplikasi pesan resmi dipakai agar informasi kerja tetap berada di kanal yang aman. Nilai yang dinilai: Adaptif (menerima perubahan), Kompeten (membantu orang lain belajar), dan Loyal (taat pada kebijakan keamanan informasi instansi).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0155",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda ditunjuk sebagai penguji aplikasi perizinan baru dari sisi pengguna. Baru separuh skenario yang sempat diuji, tetapi vendor dan kepala bidang meminta Anda menandatangani berita acara 'uji pengguna selesai, aplikasi layak' hari ini agar termin pembayaran bisa diproses. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menandatangani berita acara yang memuat hasil apa adanya, yaitu skenario yang sudah lulus dan yang belum diuji, disertai jadwal penyelesaian pengujian sisanya.",
+        "score": 5,
+        "rationale": "Tetap kooperatif terhadap proses, tetapi dokumen yang ditandatangani sesuai fakta."
+      },
+      {
+        "key": "B",
+        "text": "Menunda jawaban dan meminta pendapat inspektorat lebih dulu tentang boleh tidaknya menandatangani.",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi melompati dialog dengan atasan untuk hal yang bisa diselesaikan sendiri."
+      },
+      {
+        "key": "C",
+        "text": "Menandatangani sesuai permintaan dan menghapus catatan temuan kecil agar berita acara tampak bersih.",
+        "score": 1,
+        "rationale": "Memalsukan hasil uji yang menjadi dasar pembayaran uang negara."
+      },
+      {
+        "key": "D",
+        "text": "Menolak menandatangani sampai seluruh skenario selesai diuji, lalu meminta tambahan waktu.",
+        "score": 4,
+        "rationale": "Jujur, tetapi tidak menawarkan cara mendokumentasikan kemajuan yang sudah ada."
+      },
+      {
+        "key": "E",
+        "text": "Menandatangani karena separuh skenario berjalan lancar, sehingga sisanya mungkin juga aman.",
+        "score": 2,
+        "rationale": "Menyatakan aplikasi layak berdasarkan dugaan, bukan hasil uji."
+      }
+    ],
+    "explanation": "Uji pengguna menentukan apakah aplikasi layak dipakai warga dan apakah vendor berhak dibayar. Nilai yang dinilai: Akuntabel (dokumen sesuai fakta), integritas dalam pengadaan TIK, dan Kolaboratif (tetap mencari jalan agar proses berlanjut secara jujur).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0156",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda satu-satunya pegawai di bidang Anda yang mengikuti pelatihan aplikasi tata kelola anggaran yang baru. Bulan depan semua rekan harus memakainya, tetapi tidak ada jadwal pelatihan lanjutan untuk mereka. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membagikan file materi pelatihan ke grup bidang dan mempersilakan rekan bertanya.",
+        "score": 4,
+        "rationale": "Berbagi, tetapi menyerahkan proses belajar sepenuhnya kepada rekan."
+      },
+      {
+        "key": "B",
+        "text": "Menyimpan materi untuk diri sendiri karena keahlian itu bisa menjadi nilai tambah Anda saat penilaian kinerja.",
+        "score": 1,
+        "rationale": "Mengutamakan kepentingan pribadi di atas kesiapan organisasi."
+      },
+      {
+        "key": "C",
+        "text": "Menyusun panduan singkat dan mengadakan sesi praktik bersama rekan sebelum aplikasi wajib dipakai.",
+        "score": 5,
+        "rationale": "Menularkan pengetahuan secara terencana sehingga seluruh bidang siap."
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan kepada atasan agar penyelenggara mengadakan pelatihan serupa untuk rekan-rekan lain di bidang.",
+        "score": 3,
+        "rationale": "Usulan wajar, tetapi menunda kesiapan padahal Anda sudah punya bekalnya."
+      },
+      {
+        "key": "E",
+        "text": "Menunggu sampai aplikasi wajib dipakai, lalu membantu rekan satu per satu bila mereka benar-benar kesulitan dan sempat meminta waktu Anda.",
+        "score": 2,
+        "rationale": "Reaktif dan membiarkan rekan menghadapi tenggat tanpa persiapan."
+      }
+    ],
+    "explanation": "Adaptasi teknologi di instansi berhasil bila pengetahuan menyebar, bukan disimpan satu orang. Nilai yang dinilai: Kompeten (membantu orang lain belajar), Kolaboratif, dan Adaptif (proaktif menyiapkan perubahan).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0157",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Selama sepuluh tahun tugas utama Anda mengetik ulang data permohonan dari formulir kertas. Kini warga mengisi formulir daring yang langsung masuk ke sistem, sehingga tugas itu hampir hilang. Atasan menawarkan Anda beralih menjadi verifikator data daring, pekerjaan yang belum pernah Anda lakukan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak tawaran itu dan menyarankan warga di loket tetap mengisi formulir kertas supaya pekerjaan mengetik ulang Anda tetap ada.",
+        "score": 1,
+        "rationale": "Menghambat layanan digital demi mempertahankan pekerjaan sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Meminta dipindahkan ke unit lain yang masih memakai formulir kertas agar tetap mengerjakan tugas yang dikuasai.",
+        "score": 2,
+        "rationale": "Menghindari perubahan alih-alih mengembangkan diri."
+      },
+      {
+        "key": "C",
+        "text": "Menerima tawaran itu dan belajar sambil langsung bekerja, bertanya kepada rekan bila menemui kasus sulit.",
+        "score": 4,
+        "rationale": "Adaptif, tetapi tanpa persiapan yang terencana sehingga risiko salah verifikasi lebih besar."
+      },
+      {
+        "key": "D",
+        "text": "Menerima tawaran itu, mempelajari panduan verifikasi, dan meminta pendampingan di awal.",
+        "score": 5,
+        "rationale": "Menerima perubahan peran dan belajar secara terarah."
+      },
+      {
+        "key": "E",
+        "text": "Meminta waktu beberapa bulan untuk menyelesaikan sisa formulir kertas lebih dulu sebelum memutuskan.",
+        "score": 3,
+        "rationale": "Tidak menolak, tetapi menunda adaptasi."
+      }
+    ],
+    "explanation": "Otomatisasi mengubah jenis pekerjaan, bukan menghapus peran ASN yang mau belajar. Nilai yang dinilai: Adaptif (cepat menyesuaikan diri), Kompeten (meningkatkan kompetensi diri), dan Berorientasi Pelayanan (tidak menghambat layanan yang lebih mudah bagi warga).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0158",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda meminta aplikasi AI membuatkan rumus dan makro untuk menggabungkan data bantuan dari 12 desa. Hasilnya langsung berjalan, tetapi Anda belum paham cara kerjanya. Data itu akan dipakai untuk menetapkan penerima bantuan bulan ini. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta rekan yang paham makro memeriksa rumus dan hasilnya lebih dulu sebelum dipakai untuk data asli.",
+        "score": 4,
+        "rationale": "Ada pemeriksaan, tetapi Anda sendiri belum memahami alat yang Anda pakai."
+      },
+      {
+        "key": "B",
+        "text": "Tidak memakai makro itu sama sekali dan kembali menggabungkan data dari 12 desa secara manual seperti biasa agar tidak ada risiko kesalahan.",
+        "score": 3,
+        "rationale": "Aman, tetapi meninggalkan alat bantu yang bisa diperiksa dan dipakai dengan benar."
+      },
+      {
+        "key": "C",
+        "text": "Memakainya pada data asli dan mencatat bahwa hasilnya dihitung oleh AI, sehingga kesalahan bukan tanggung jawab Anda.",
+        "score": 1,
+        "rationale": "Melempar tanggung jawab kepada alat, padahal keputusan tetap atas nama Anda."
+      },
+      {
+        "key": "D",
+        "text": "Langsung memakainya pada data asli karena makro itu berjalan tanpa pesan galat.",
+        "score": 2,
+        "rationale": "Berjalan tanpa galat tidak berarti hasilnya benar, padahal menyangkut hak warga."
+      },
+      {
+        "key": "E",
+        "text": "Menguji makro pada salinan data, mencocokkan sebagian hasil secara manual, dan mempelajari langkahnya.",
+        "score": 5,
+        "rationale": "Memanfaatkan AI sambil memastikan hasilnya benar dan dipahami."
+      }
+    ],
+    "explanation": "AI boleh membantu membuat rumus, tetapi tanggung jawab atas hasil tetap pada pegawai. Nilai yang dinilai: Akuntabel (cermat menguji sebelum dipakai), Kompeten (memahami alat yang dipakai), dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0159",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Rekan senior Anda sering salah memasukkan angka di aplikasi pelaporan yang baru. Belakangan Anda tahu ia kesulitan membaca huruf kecil di layar, tetapi malu mengakuinya dan memilih bekerja diam-diam. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membiarkannya karena laporan itu urusan masing-masing.",
+        "score": 1,
+        "rationale": "Tidak peduli pada rekan dan pada keakuratan laporan instansi."
+      },
+      {
+        "key": "B",
+        "text": "Menunjukkan cara memperbesar tampilan layar secara pribadi, tanpa membahas kesalahan sebelumnya.",
+        "score": 4,
+        "rationale": "Mengatasi penyebab, tetapi data yang sudah salah dibiarkan."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan kepada atasan bahwa rekan itu tidak mampu memakai aplikasi baru.",
+        "score": 2,
+        "rationale": "Melompati bantuan yang mudah dan berpotensi mempermalukan rekan."
+      },
+      {
+        "key": "D",
+        "text": "Menawarkan bantuan secara pribadi, menunjukkan cara memperbesar tampilan layar dan huruf di aplikasi, lalu mengajaknya memeriksa ulang data yang sudah telanjur diinput.",
+        "score": 5,
+        "rationale": "Membantu tanpa mempermalukan, mengatasi akar masalah, dan memperbaiki data yang keliru."
+      },
+      {
+        "key": "E",
+        "text": "Diam-diam memperbaiki angka yang salah setiap kali Anda menemukannya.",
+        "score": 3,
+        "rationale": "Laporan terselamatkan, tetapi masalahnya terus berulang."
+      }
+    ],
+    "explanation": "Rekan senior sering bukan menolak teknologi, tetapi terkendala hal sederhana yang malu diakui. Nilai yang dinilai: Harmonis (membantu tanpa mempermalukan), Kompeten (membantu orang lain belajar), dan Akuntabel (data diperbaiki).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0160",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda staf bagian aset. Rekan senior di bagian Anda akan pensiun tiga bulan lagi. Riwayat lokasi dan kondisi ratusan barang milik daerah selama ini hanya ia catat di buku tulis pribadinya, sementara aplikasi inventaris yang tersedia nyaris kosong. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta izin memotret seluruh halaman buku itu dan menyimpan hasilnya di folder bersama milik unit.",
+        "score": 4,
+        "rationale": "Catatan terselamatkan, tetapi belum menjadi data yang bisa dicari dan dipakai."
+      },
+      {
+        "key": "B",
+        "text": "Mengajak rekan senior memindahkan catatannya ke aplikasi sambil mencocokkan kondisi barang.",
+        "score": 5,
+        "rationale": "Pengetahuan senior terselamatkan ke sistem resmi dan sekaligus diverifikasi."
+      },
+      {
+        "key": "C",
+        "text": "Meminta rekan senior meninggalkan buku catatannya di kantor saat ia pensiun agar bisa dibuka siapa saja.",
+        "score": 3,
+        "rationale": "Data tidak hilang, tetapi tetap tersimpan di kertas dan bergantung pada tulisan tangan."
+      },
+      {
+        "key": "D",
+        "text": "Mendata ulang semua barang dari awal setelah rekan itu pensiun agar datanya benar-benar baru dan seragam.",
+        "score": 2,
+        "rationale": "Membuang riwayat yang berharga dan memboroskan waktu."
+      },
+      {
+        "key": "E",
+        "text": "Menyalin catatan buku itu ke aplikasi sekaligus mengisi kolom kondisi barang yang kosong dengan perkiraan Anda sendiri agar data di aplikasi tampak lengkap.",
+        "score": 1,
+        "rationale": "Mengarang data barang milik negara demi tampilan."
+      }
+    ],
+    "explanation": "Peralihan ke sistem digital juga berarti memindahkan pengetahuan yang selama ini hanya dipegang perorangan. Nilai yang dinilai: Kolaboratif (bekerja bersama senior), Akuntabel (barang milik negara tercatat benar), dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0161",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Kepala bidang Anda melarang staf memakai aplikasi AI generatif untuk pekerjaan apa pun karena khawatir data bocor. Anda yakin AI bisa mempercepat penyusunan bahan sosialisasi yang isinya informasi publik. Instansi belum punya pedoman pemakaian AI. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mematuhi larangan dan menunggu instansi menerbitkan pedoman resmi tentang AI.",
+        "score": 4,
+        "rationale": "Patuh, tetapi tidak ikut mendorong perbaikan."
+      },
+      {
+        "key": "B",
+        "text": "Tetap bekerja manual sambil mengeluhkan larangan itu kepada rekan.",
+        "score": 3,
+        "rationale": "Patuh secara tindakan, tetapi menimbulkan suasana kerja yang kurang kondusif."
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan larangan dan memakai AI di kantor untuk semua dokumen.",
+        "score": 1,
+        "rationale": "Melanggar perintah yang sah dan membuka risiko kebocoran yang dikhawatirkan."
+      },
+      {
+        "key": "D",
+        "text": "Memakai AI di rumah dengan akun pribadi untuk bahan yang isinya informasi publik, lalu menyerahkan hasilnya kepada atasan seolah-olah disusun manual.",
+        "score": 2,
+        "rationale": "Data memang publik, tetapi melanggar arahan dan tidak jujur kepada atasan."
+      },
+      {
+        "key": "E",
+        "text": "Mematuhi larangan sambil mengusulkan uji coba terbatas dengan aturan jelas, misalnya hanya untuk informasi publik dan hasil wajib diperiksa.",
+        "score": 5,
+        "rationale": "Taat pada atasan sekaligus mendorong inovasi lewat jalur yang sah."
+      }
+    ],
+    "explanation": "Adaptasi teknologi tidak berarti melawan arahan pimpinan. Nilai yang dinilai: Loyal (patuh pada perintah yang sah), Adaptif (mengusulkan inovasi lewat jalur resmi), dan Akuntabel (jujur tentang cara kerja).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0162",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Instansi Anda menyediakan asisten AI internal yang datanya tersimpan di server pemerintah. Hasilnya menurut Anda kurang bagus dibanding aplikasi AI publik yang Anda pakai dengan langganan pribadi. Anda perlu menganalisis notulen rapat internal yang belum boleh dipublikasikan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai AI publik langganan Anda untuk seluruh isi notulen karena hasilnya jauh lebih baik dan biaya langganannya Anda tanggung sendiri, bukan dari anggaran kantor.",
+        "score": 1,
+        "rationale": "Membocorkan informasi internal ke layanan pihak luar demi kenyamanan."
+      },
+      {
+        "key": "B",
+        "text": "Memakai asisten AI internal dan menyempurnakan sendiri hasilnya.",
+        "score": 4,
+        "rationale": "Aman dan bertanggung jawab, tetapi tidak membantu memperbaiki alat yang dipakai bersama."
+      },
+      {
+        "key": "C",
+        "text": "Memakai AI publik setelah menghapus nama-nama peserta rapat, karena isi pembahasannya dianggap tidak terlalu sensitif.",
+        "score": 2,
+        "rationale": "Isi pembahasan yang belum boleh dipublikasikan tetap keluar dari kendali instansi."
+      },
+      {
+        "key": "D",
+        "text": "Memakai asisten AI internal, menyempurnakan hasilnya sendiri, dan memberi masukan kepada pengelolanya.",
+        "score": 5,
+        "rationale": "Data tetap di sistem resmi, hasil tetap baik, dan layanan internal ikut diperbaiki."
+      },
+      {
+        "key": "E",
+        "text": "Tidak memakai AI sama sekali dan menganalisis seluruh notulen secara manual walaupun memakan waktu lebih lama.",
+        "score": 3,
+        "rationale": "Aman, tetapi mengabaikan alat resmi yang sudah disediakan."
+      }
+    ],
+    "explanation": "Alat AI resmi disediakan agar data internal tidak keluar dari kendali instansi. Nilai yang dinilai: Loyal (menjaga rahasia jabatan), Akuntabel, dan Adaptif (memakai alat resmi sekaligus ikut memperbaikinya).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0163",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda menyusun kajian singkat tentang layanan kesehatan lansia dengan bantuan AI generatif. AI memberikan delapan rujukan jurnal lengkap dengan judul dan tahun. Saat dicek, tiga di antaranya tidak dapat ditemukan di mana pun. Kajian harus diserahkan lusa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan kajian dengan catatan bahwa sebagian rujukan belum sempat diperiksa.",
+        "score": 3,
+        "rationale": "Jujur, tetapi menyerahkan pekerjaan yang belum layak."
+      },
+      {
+        "key": "B",
+        "text": "Memeriksa semua rujukan, mengganti yang fiktif dengan sumber asli yang sudah dibaca, dan menyebut bantuan AI.",
+        "score": 5,
+        "rationale": "Sumber benar-benar diperiksa dan pemakaian AI disampaikan secara terbuka."
+      },
+      {
+        "key": "C",
+        "text": "Meminta AI membuat ulang daftar rujukan sampai semuanya terdengar meyakinkan.",
+        "score": 2,
+        "rationale": "Mengulang sumber masalah tanpa memeriksa kebenarannya."
+      },
+      {
+        "key": "D",
+        "text": "Menghapus tiga rujukan fiktif beserta kalimat yang bersandar padanya, lalu menyerahkan kajian dengan lima rujukan sisanya walaupun isinya belum Anda baca sendiri.",
+        "score": 4,
+        "rationale": "Membuang yang jelas palsu, tetapi sisa rujukan belum diverifikasi isinya."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan kedelapan rujukan itu apa adanya karena pembaca kajian jarang memeriksa daftar pustaka satu per satu.",
+        "score": 1,
+        "rationale": "Sengaja mencantumkan sumber palsu dalam dokumen resmi."
+      }
+    ],
+    "explanation": "AI generatif bisa mengarang rujukan yang terlihat nyata. Nilai yang dinilai: Akuntabel (jujur dan cermat), etika penulisan (mencantumkan sumber yang benar dan terbuka tentang pemakaian AI), serta Kompeten.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0164",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda membuat poster kampanye pariwisata untuk akun resmi dinas memakai aplikasi pembuat gambar AI. Rekan menyarankan perintah 'buat dengan gaya ilustrator X', seniman lokal yang karyanya sangat dikenal di daerah Anda, agar poster langsung menarik perhatian. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai gaya itu tanpa keterangan karena gambar buatan AI dianggap bebas dipakai.",
+        "score": 1,
+        "rationale": "Mengabaikan hak dan reputasi seniman serta menyesatkan publik."
+      },
+      {
+        "key": "B",
+        "text": "Memakai gaya seniman itu hanya untuk draf internal, lalu meminta pendapat atasan sebelum poster diterbitkan agar keputusan akhir soal pemakaian gaya itu ada pada pimpinan.",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi menunda sikap atas persoalan etika yang sudah jelas."
+      },
+      {
+        "key": "C",
+        "text": "Tidak meniru gaya seniman tertentu, menyusun arahan gambar sendiri, dan mencantumkan bahwa gambar dibuat dengan bantuan AI.",
+        "score": 5,
+        "rationale": "Memanfaatkan AI tanpa menumpang karya orang lain dan tetap terbuka kepada publik."
+      },
+      {
+        "key": "D",
+        "text": "Memakai gaya seniman itu dan mencantumkan namanya sebagai bentuk penghargaan.",
+        "score": 2,
+        "rationale": "Mencantumkan nama tanpa izin justru memberi kesan seniman itu mendukung atau terlibat."
+      },
+      {
+        "key": "E",
+        "text": "Membatalkan pemakaian AI dan memakai foto destinasi koleksi dinas yang hak pakainya jelas.",
+        "score": 4,
+        "rationale": "Etis dan aman, tetapi meninggalkan alat yang bisa dipakai secara benar."
+      }
+    ],
+    "explanation": "Pemakaian AI di akun resmi harus menghormati karya orang lain dan terbuka kepada publik. Nilai yang dinilai: etika hak kekayaan intelektual, Loyal (menjaga nama baik instansi), dan Adaptif (memakai alat baru secara bijak).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0165",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Aplikasi rapat daring resmi instansi kini otomatis mengirim ringkasan buatan AI ke semua peserta setelah rapat. Sebagai notulis, Anda membaca ringkasan rapat koordinasi tadi dan mendapati AI menulis tenggat laporan 'tanggal 5', padahal yang disepakati 'tanggal 15'. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim ralat kepada semua peserta dan memastikan notulen resmi memuat tanggal yang benar.",
+        "score": 4,
+        "rationale": "Kesalahan diluruskan, tetapi sumber kesalahannya tidak dilaporkan."
+      },
+      {
+        "key": "B",
+        "text": "Menunggu ada peserta yang bertanya, lalu menjelaskan tanggal yang benar kepadanya.",
+        "score": 3,
+        "rationale": "Reaktif dan membiarkan sebagian peserta bekerja dengan informasi salah."
+      },
+      {
+        "key": "C",
+        "text": "Segera mengirim ralat tenggat kepada semua peserta rapat, menerbitkan notulen resmi dengan tanggal yang benar, dan melaporkan kesalahan fitur ringkasan itu ke pengelola aplikasi.",
+        "score": 5,
+        "rationale": "Informasi keliru diluruskan, catatan resmi benar, dan alatnya ikut diperbaiki."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena tenggat yang lebih awal membuat laporan masuk lebih cepat.",
+        "score": 2,
+        "rationale": "Sengaja membiarkan informasi keliru tentang keputusan rapat."
+      },
+      {
+        "key": "E",
+        "text": "Menyalin ringkasan AI itu apa adanya sebagai notulen resmi.",
+        "score": 1,
+        "rationale": "Memasukkan kesalahan ke dokumen resmi tanpa pemeriksaan."
+      }
+    ],
+    "explanation": "Ringkasan otomatis membantu, tetapi notulis tetap bertanggung jawab atas catatan resmi. Nilai yang dinilai: Akuntabel (cermat), Kolaboratif (meluruskan informasi bagi semua peserta), dan Adaptif (memberi masukan agar fitur baru membaik).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0166",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Unit Anda menerima 1.800 lamaran untuk 20 posisi tenaga pendamping desa. Atasan meminta Anda menyiapkan aplikasi AI yang otomatis menolak lamaran yang dinilai 'kurang cocok' agar panitia cukup membaca 100 berkas teratas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjalankan AI sesuai perintah, lalu diam-diam menambahkan beberapa nama kenalan ke daftar 100 berkas teratas.",
+        "score": 1,
+        "rationale": "Menyalahgunakan proses otomatis untuk nepotisme."
+      },
+      {
+        "key": "B",
+        "text": "Menjalankan perintah itu dan membiarkan AI menentukan sendiri arti 'cocok'.",
+        "score": 2,
+        "rationale": "Seleksi menjadi tidak transparan dan bisa diskriminatif tanpa ada yang tahu."
+      },
+      {
+        "key": "C",
+        "text": "Memakai AI hanya untuk cek syarat terukur, menguji hasilnya pada sampel, dan menyerahkan keputusan ke panitia.",
+        "score": 5,
+        "rationale": "Efisien, dapat diuji, dan keputusan atas nasib pelamar tetap di tangan manusia."
+      },
+      {
+        "key": "D",
+        "text": "Menolak memakai AI sama sekali dan mengusulkan jumlah anggota panitia ditambah agar semua berkas dibaca manusia.",
+        "score": 3,
+        "rationale": "Adil, tetapi mengabaikan cara aman memakai teknologi untuk pekerjaan besar."
+      },
+      {
+        "key": "E",
+        "text": "Memakai AI untuk menyusun peringkat seluruh berkas, tetapi meminta panitia tetap membaca sebagian berkas yang ditolak sebelum hasilnya diumumkan agar ada pemeriksaan pembanding.",
+        "score": 4,
+        "rationale": "Ada pengawasan manusia, tetapi kriteria peringkat AI belum jelas dan belum diuji."
+      }
+    ],
+    "explanation": "AI dalam seleksi harus adil, transparan, dan diawasi manusia. Nilai yang dinilai: Akuntabel (keputusan dapat dipertanggungjawabkan), Harmonis (tidak diskriminatif), dan Adaptif (memanfaatkan teknologi untuk pekerjaan besar secara aman).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0167",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Seorang warga datang ke loket dinas sosial. Ia ingin tahu data pribadi apa saja tentang dirinya yang tersimpan di aplikasi bantuan sosial, karena nomor ponselnya tercatat salah dan ia sering tidak menerima informasi. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak dengan alasan isi aplikasi bantuan sosial hanya boleh dilihat petugas, lalu memintanya menunggu kabar berikutnya.",
+        "score": 2,
+        "rationale": "Mengabaikan hak subjek data atas datanya sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Memotret layar data dirinya memakai ponsel pribadi Anda, lalu mengirimkannya ke WhatsApp warga itu agar ia bisa memeriksa semua datanya dengan tenang di rumah.",
+        "score": 1,
+        "rationale": "Niat membantu, tetapi menyalin data pribadi ke perangkat dan kanal yang tidak aman."
+      },
+      {
+        "key": "C",
+        "text": "Mengarahkannya mengajukan permohonan tertulis lebih dulu, lalu menunggu jawaban resmi sesuai jangka waktu yang berlaku.",
+        "score": 3,
+        "rationale": "Prosedural, tetapi berbelit untuk hal yang bisa dilayani di loket."
+      },
+      {
+        "key": "D",
+        "text": "Memverifikasi identitasnya, menunjukkan datanya sesuai prosedur, dan memperbaiki nomornya.",
+        "score": 5,
+        "rationale": "Memenuhi hak warga atas datanya sendiri secara aman dan menuntaskan masalahnya."
+      },
+      {
+        "key": "E",
+        "text": "Memperbarui nomor ponselnya setelah memeriksa KTP, tanpa menunjukkan data lain karena khawatir menyalahi aturan.",
+        "score": 4,
+        "rationale": "Masalah utama selesai, tetapi hak warga untuk mengetahui datanya belum dipenuhi."
+      }
+    ],
+    "explanation": "UU 27/2022 tentang Pelindungan Data Pribadi memberi warga hak mengetahui dan memperbaiki data dirinya. Nilai yang dinilai: Berorientasi Pelayanan, Akuntabel (verifikasi identitas dan kanal aman), dan Adaptif terhadap aturan pelindungan data.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0168",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Media memberitakan dugaan kebocoran data dari aplikasi layanan instansi Anda. Pagi ini beberapa warga di loket bertanya dengan cemas apakah data mereka ikut bocor dan apa yang harus mereka lakukan. Instansi baru menyatakan sedang menyelidiki. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan pernyataan resmi instansi apa adanya, menyarankan langkah berjaga seperti mengganti kata sandi dan mewaspadai pesan penipuan, serta mencatat pertanyaan warga untuk diteruskan.",
+        "score": 5,
+        "rationale": "Jujur, menenangkan dengan langkah nyata, dan menyalurkan pertanyaan ke pihak berwenang."
+      },
+      {
+        "key": "B",
+        "text": "Meyakinkan warga bahwa data mereka pasti aman agar suasana tetap tenang.",
+        "score": 2,
+        "rationale": "Memberi jaminan yang tidak berdasar."
+      },
+      {
+        "key": "C",
+        "text": "Menceritakan kabar dari rekan TI tentang besarnya kebocoran itu.",
+        "score": 1,
+        "rationale": "Menyebarkan informasi internal yang belum pasti dan membocorkan rahasia jabatan."
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan bahwa instansi sedang menyelidiki dan meminta warga memantau pengumuman resmi.",
+        "score": 4,
+        "rationale": "Benar, tetapi warga belum dibekali langkah melindungi diri."
+      },
+      {
+        "key": "E",
+        "text": "Meminta warga bertanya langsung ke bagian humas karena Anda tidak berwenang menjawab.",
+        "score": 3,
+        "rationale": "Tidak salah, tetapi melempar warga yang sudah datang ke loket."
+      }
+    ],
+    "explanation": "Saat insiden data, petugas depan harus jujur, tidak berspekulasi, dan membantu warga melindungi diri. Nilai yang dinilai: Akuntabel (tidak memberi informasi salah), Loyal (menjaga informasi internal), dan Berorientasi Pelayanan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0169",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Menjelang pilkada, seorang pejabat di instansi Anda meminta Anda mengekspor nomor ponsel seluruh warga yang pernah memakai aplikasi layanan perizinan. Nomor itu akan dipakai mengirim ucapan dan foto bupati yang kembali mencalonkan diri. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengekspor data sesuai permintaan karena pesan ucapan tidak merugikan warga.",
+        "score": 1,
+        "rationale": "Menyalahgunakan data warga dan melanggar netralitas ASN."
+      },
+      {
+        "key": "B",
+        "text": "Menolak dengan sopan, menjelaskan data itu hanya untuk layanan perizinan, dan melapor bila terus didesak.",
+        "score": 5,
+        "rationale": "Menjaga tujuan pemakaian data dan netralitas, dengan langkah lanjut yang jelas."
+      },
+      {
+        "key": "C",
+        "text": "Mengekspor nomor ponsel saja tanpa nama agar identitas warga terlindungi.",
+        "score": 2,
+        "rationale": "Nomor ponsel tetap data pribadi dan tetap dipakai untuk tujuan politik."
+      },
+      {
+        "key": "D",
+        "text": "Meminta perintah tertulis lebih dulu sebelum memutuskan mau mengekspor data itu atau tidak, supaya tanggung jawab atas pemakaian datanya tercatat jelas pada pejabat yang meminta.",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi masih membuka kemungkinan menuruti permintaan yang jelas melanggar."
+      },
+      {
+        "key": "E",
+        "text": "Menolak mengekspor data tersebut dengan merujuk pada aturan pelindungan data pribadi dan kewajiban netralitas ASN.",
+        "score": 4,
+        "rationale": "Benar, tetapi belum mengantisipasi bila permintaan itu terus berulang."
+      }
+    ],
+    "explanation": "Data yang dikumpulkan untuk layanan tidak boleh dipakai untuk tujuan lain, apalagi kampanye. Nilai yang dinilai: Akuntabel (tidak menyalahgunakan kewenangan), netralitas ASN, dan prinsip pembatasan tujuan dalam UU 27/2022.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0170",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Seorang warga marah-marah dan membanting map di loket karena berkasnya ditolak. Rekan Anda, admin media sosial kantor, ingin mengunggah rekaman CCTV kejadian itu ke akun resmi dengan keterangan 'contoh warga yang tidak tertib' agar jadi pelajaran. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mendukung unggahan itu dan ikut membagikannya ke grup warga.",
+        "score": 1,
+        "rationale": "Ikut mempermalukan warga di ruang publik."
+      },
+      {
+        "key": "B",
+        "text": "Menyarankan rekan menyamarkan wajah warga itu lebih dulu agar unggahan tetap mendidik tanpa melanggar privasi, lalu mengganti keterangan unggahannya dengan kalimat yang lebih halus.",
+        "score": 3,
+        "rationale": "Mengurangi risiko, tetapi tetap memakai rekaman warga untuk mempermalukan."
+      },
+      {
+        "key": "C",
+        "text": "Mencegah unggahan itu dan mengusulkan konten edukasi syarat berkas tanpa menampilkan warga mana pun.",
+        "score": 5,
+        "rationale": "Melindungi martabat warga sekaligus menjawab akar masalahnya, yaitu syarat yang belum dipahami."
+      },
+      {
+        "key": "D",
+        "text": "Mengingatkan rekan bahwa rekaman CCTV tidak boleh disebarkan dan menyerahkannya kepada atasan bila kejadian itu perlu ditindaklanjuti.",
+        "score": 4,
+        "rationale": "Mencegah pelanggaran, tetapi belum menawarkan cara edukasi yang lebih baik."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan rekan mengunggahnya karena akun media sosial bukan tugas Anda.",
+        "score": 2,
+        "rationale": "Pasif terhadap tindakan yang merugikan warga dan instansi."
+      }
+    ],
+    "explanation": "Rekaman CCTV kantor dipakai untuk keamanan, bukan untuk mempermalukan warga. Nilai yang dinilai: Harmonis (menghargai martabat setiap orang), Loyal (menjaga nama baik instansi), dan pemakaian teknologi yang etis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0171",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda administrator sistem email dinas. Kepala bidang menduga seorang staf membocorkan dokumen rapat ke wartawan dan meminta Anda diam-diam membuka isi kotak masuk staf itu lalu melaporkan hasilnya kepadanya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa isi email pegawai hanya boleh dibuka melalui pemeriksaan resmi oleh pihak yang berwenang, lalu membantu kepala bidang menyiapkan permintaan pemeriksaan sesuai prosedur.",
+        "score": 5,
+        "rationale": "Menjaga batas kewenangan admin sambil tetap membantu dugaan pelanggaran ditangani."
+      },
+      {
+        "key": "B",
+        "text": "Membuka email itu hanya bila kepala bidang memberi perintah tertulis.",
+        "score": 3,
+        "rationale": "Ada jejak, tetapi perintah tertulis tidak membuat pemeriksaan sepihak menjadi sah."
+      },
+      {
+        "key": "C",
+        "text": "Menolak dengan sopan karena membuka email pegawai tanpa dasar resmi melanggar privasi.",
+        "score": 4,
+        "rationale": "Benar, tetapi tidak menunjukkan jalan yang sah untuk menindaklanjuti dugaan itu."
+      },
+      {
+        "key": "D",
+        "text": "Membuka email itu, tetapi hanya mencari kata kunci yang terkait dokumen bocor.",
+        "score": 2,
+        "rationale": "Tetap mengakses isi email pegawai tanpa dasar yang sah."
+      },
+      {
+        "key": "E",
+        "text": "Membuka seluruh kotak masuk dan mengirim tangkapan layar pesan yang mencurigakan.",
+        "score": 1,
+        "rationale": "Menyalahgunakan hak akses admin dan melanggar privasi pegawai."
+      }
+    ],
+    "explanation": "Hak akses administrator diberikan untuk menjaga sistem, bukan untuk memata-matai pegawai. Nilai yang dinilai: Akuntabel (tidak menyalahgunakan kewenangan), Loyal (menangani dugaan pelanggaran lewat jalur resmi), dan etika privasi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0172",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Saat Anda mencari data seorang warga berdasarkan NIK di aplikasi layanan, layar justru menampilkan data milik orang lain. Ini sudah terjadi dua kali pagi ini. Warga yang sedang dilayani bisa melihat layar Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memotret layar dengan ponsel pribadi sebagai bukti, lalu membagikannya ke grup pegawai untuk bertanya apakah ada yang mengalami hal serupa.",
+        "score": 1,
+        "rationale": "Menyebarkan data pribadi warga ke lebih banyak orang."
+      },
+      {
+        "key": "B",
+        "text": "Menutup tampilan itu, mencatat waktu dan NIK yang dicari, melaporkannya ke tim TI, lalu melayani dengan cek ulang.",
+        "score": 5,
+        "rationale": "Melindungi data, memberi bukti untuk perbaikan, dan layanan tetap berjalan dengan hati-hati."
+      },
+      {
+        "key": "C",
+        "text": "Menutup tampilan itu, melaporkan gangguan ke tim TI melalui telepon, lalu mencari ulang data warga setelah aplikasi dimuat ulang dan memastikan identitasnya sudah sesuai dengan KTP warga.",
+        "score": 4,
+        "rationale": "Langkah tepat, tetapi tanpa catatan rinci yang dibutuhkan tim TI untuk menelusuri galat."
+      },
+      {
+        "key": "D",
+        "text": "Memutar layar menjauh dari warga dan terus bekerja tanpa melaporkannya.",
+        "score": 2,
+        "rationale": "Menyembunyikan gejala tanpa menyelesaikan masalah yang membahayakan data warga."
+      },
+      {
+        "key": "E",
+        "text": "Memuat ulang aplikasi sampai data yang benar muncul, lalu melayani seperti biasa.",
+        "score": 3,
+        "rationale": "Layanan berjalan, tetapi kebocoran data dibiarkan berulang."
+      }
+    ],
+    "explanation": "Galat yang menampilkan data orang lain adalah insiden data, bukan sekadar gangguan teknis. Nilai yang dinilai: Akuntabel (melapor dengan bukti), Loyal (menjaga kerahasiaan data), dan Berorientasi Pelayanan (layanan tetap berjalan).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0173",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda menerima surel berlogo instansi berjudul 'Pembaruan Keamanan Email Dinas'. Isinya hanya gambar kode QR dan perintah memindainya dengan ponsel dalam 24 jam agar akun tidak dinonaktifkan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memindainya memakai ponsel pribadi, bukan komputer kantor, agar jaringan kantor tetap aman dan akun dinas tetap bisa diperbarui sebelum tenggat 24 jam itu habis.",
+        "score": 2,
+        "rationale": "Merasa aman karena memakai perangkat lain, padahal kata sandi tetap bisa dicuri."
+      },
+      {
+        "key": "B",
+        "text": "Menghapus surel itu tanpa memberi tahu siapa pun karena yang penting Anda sendiri tidak tertipu.",
+        "score": 3,
+        "rationale": "Aman untuk diri sendiri saja."
+      },
+      {
+        "key": "C",
+        "text": "Tidak memindainya, melapor ke tim keamanan TI, dan mengingatkan rekan.",
+        "score": 5,
+        "rationale": "Aman, melapor, dan mencegah korban lain."
+      },
+      {
+        "key": "D",
+        "text": "Memindai kode itu dengan ponsel dan mengikuti semua petunjuknya agar akun dinas tidak dinonaktifkan.",
+        "score": 1,
+        "rationale": "Terjebak modus phishing kode QR."
+      },
+      {
+        "key": "E",
+        "text": "Tidak memindainya, lalu menelepon bagian TI untuk memastikan ada pembaruan atau tidak.",
+        "score": 4,
+        "rationale": "Memverifikasi dengan benar, tetapi belum mencegah rekan lain terjebak."
+      }
+    ],
+    "explanation": "Kode QR bisa dipakai menyembunyikan tautan palsu dari penyaring surel. Nilai yang dinilai: Akuntabel (menjaga akun dinas), Kolaboratif (melapor dan mengingatkan rekan), dan Adaptif terhadap modus penipuan baru.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0174",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Pukul 23.00 ponsel Anda terus menerima notifikasi aplikasi autentikator yang meminta persetujuan login ke aplikasi kepegawaian, padahal Anda tidak sedang login. Notifikasi sudah muncul lebih dari sepuluh kali. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mematikan ponsel supaya tidak terganggu dan memeriksa akun keesokan harinya, karena tanpa persetujuan di autentikator orang lain toh tetap tidak bisa masuk ke akun Anda.",
+        "score": 3,
+        "rationale": "Akun belum dibobol, tetapi tanda bahaya diabaikan."
+      },
+      {
+        "key": "B",
+        "text": "Mencopot aplikasi autentikator dari ponsel agar notifikasi persetujuan login itu tidak muncul lagi.",
+        "score": 2,
+        "rationale": "Menghilangkan pengaman akun saat sedang diserang."
+      },
+      {
+        "key": "C",
+        "text": "Menolak semua permintaan dan melaporkannya ke tim TI keesokan pagi.",
+        "score": 4,
+        "rationale": "Benar, tetapi kata sandi yang bocor dibiarkan sampai pagi."
+      },
+      {
+        "key": "D",
+        "text": "Menolak semua permintaan, segera mengganti kata sandi, dan melapor ke tim TI malam itu juga.",
+        "score": 5,
+        "rationale": "Menutup celah segera karena kata sandi kemungkinan sudah diketahui orang lain."
+      },
+      {
+        "key": "E",
+        "text": "Menyetujui satu permintaan saja agar notifikasi berhenti dan Anda bisa kembali tidur dengan tenang.",
+        "score": 1,
+        "rationale": "Justru membukakan pintu bagi penyerang."
+      }
+    ],
+    "explanation": "Rentetan permintaan persetujuan login adalah modus agar korban lelah lalu menekan 'setuju'. Nilai yang dinilai: Akuntabel (menjaga akun dinas), Adaptif terhadap modus serangan baru, dan sigap melapor.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0175",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda mendapat pemberitahuan bahwa data akun belanja daring pribadi Anda ikut bocor dalam peretasan sebuah situs. Kata sandi akun itu sama dengan kata sandi email dinas dan aplikasi presensi Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengganti semua kata sandi itu dengan satu kata sandi baru yang lebih rumit.",
+        "score": 3,
+        "rationale": "Lebih kuat, tetapi tetap dipakai ulang sehingga satu kebocoran membuka semua akun."
+      },
+      {
+        "key": "B",
+        "text": "Mengganti kata sandi akun belanja dan email dinas, tetapi membiarkan kata sandi aplikasi presensi karena aplikasi itu hanya berisi data kehadiran dan jarang dibuka di luar kantor.",
+        "score": 4,
+        "rationale": "Sebagian besar risiko tertutup, tetapi satu akun dinas tetap terbuka."
+      },
+      {
+        "key": "C",
+        "text": "Mengganti kata sandi akun belanja saja karena hanya situs itu yang bocor.",
+        "score": 2,
+        "rationale": "Akun dinas yang memakai kata sandi sama tetap terancam."
+      },
+      {
+        "key": "D",
+        "text": "Membiarkannya karena akun dinas berada di sistem yang berbeda.",
+        "score": 1,
+        "rationale": "Mengabaikan risiko nyata terhadap akun dinas."
+      },
+      {
+        "key": "E",
+        "text": "Segera mengganti ketiga kata sandi itu dengan kata sandi berbeda dan mengaktifkan verifikasi dua langkah.",
+        "score": 5,
+        "rationale": "Menutup semua akun yang terancam dan menambah lapisan pengaman."
+      }
+    ],
+    "explanation": "Kata sandi yang dipakai ulang membuat kebocoran di satu situs membuka akun lain, termasuk akun dinas. Nilai yang dinilai: Akuntabel (menjaga akses ke sistem instansi) dan Kompeten (menerapkan kebiasaan keamanan digital).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0176",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Di grup WhatsApp kantor, akun seorang rekan mengirim file bernama 'Undangan_Syukuran.apk' dengan pesan 'dibuka ya, ada daftar tamunya'. Beberapa anggota grup bertanya kenapa file itu tidak bisa dibuka seperti foto biasa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memasang file itu karena dikirim rekan yang Anda kenal baik.",
+        "score": 1,
+        "rationale": "Terjebak modus penipuan berkas aplikasi."
+      },
+      {
+        "key": "B",
+        "text": "Tidak membukanya dan keluar dari grup sementara sampai keadaan aman.",
+        "score": 3,
+        "rationale": "Aman untuk diri sendiri, tetapi tidak menolong rekan lain."
+      },
+      {
+        "key": "C",
+        "text": "Tidak membukanya dan memperingatkan anggota grup agar tidak memasangnya.",
+        "score": 4,
+        "rationale": "Mencegah korban, tetapi belum membantu rekan yang akunnya mungkin diambil alih."
+      },
+      {
+        "key": "D",
+        "text": "Membukanya di ponsel lama yang jarang dipakai agar ponsel utama aman.",
+        "score": 2,
+        "rationale": "Tetap menjalankan program yang mungkin jahat."
+      },
+      {
+        "key": "E",
+        "text": "Tidak membukanya, memperingatkan grup bahwa file .apk bisa berisi program jahat, dan menelepon rekan itu untuk memastikan akunnya tidak diretas.",
+        "score": 5,
+        "rationale": "Mencegah korban, memverifikasi lewat kanal lain, dan membantu rekan yang mungkin diretas."
+      }
+    ],
+    "explanation": "File aplikasi yang menyamar sebagai undangan dipakai untuk mencuri data dan menguras rekening. Nilai yang dinilai: Kolaboratif (melindungi rekan), Akuntabel (menjaga perangkat yang dipakai bekerja), dan Adaptif terhadap modus baru.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0177",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Di loket pelayanan tempat Anda bertugas, tiga petugas bergantian memakai satu komputer. Agar tidak repot keluar-masuk aplikasi, mereka sepakat memakai satu akun milik koordinator loket sepanjang hari. Anda baru bergabung dan diminta ikut cara itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti kebiasaan itu karena koordinator sendiri yang memberikan akunnya.",
+        "score": 2,
+        "rationale": "Mengikuti kebiasaan keliru sehingga tidak jelas siapa yang memproses apa."
+      },
+      {
+        "key": "B",
+        "text": "Mengikuti kebiasaan itu dan memanfaatkan akun koordinator untuk mendahulukan permohonan kerabat Anda, karena jejaknya tidak akan tercatat atas nama Anda sendiri.",
+        "score": 1,
+        "rationale": "Menyalahgunakan akun orang lain untuk kepentingan pribadi."
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti kebiasaan itu untuk sementara sambil menanyakan kepada bagian TI apakah cara itu diperbolehkan.",
+        "score": 3,
+        "rationale": "Ada upaya bertanya, tetapi sambil ikut melanggar."
+      },
+      {
+        "key": "D",
+        "text": "Memakai akun sendiri, mengajari cara berganti akun cepat, dan mengusulkan tiap petugas login sendiri.",
+        "score": 5,
+        "rationale": "Menjaga jejak kerja per orang sekaligus memudahkan rekan mengubah kebiasaan."
+      },
+      {
+        "key": "E",
+        "text": "Memakai akun sendiri setiap kali mendapat giliran bertugas, tanpa mempersoalkan kebiasaan rekan-rekan lain.",
+        "score": 4,
+        "rationale": "Benar untuk diri sendiri, tetapi kebiasaan berisiko tetap berjalan."
+      }
+    ],
+    "explanation": "Akun pribadi di aplikasi layanan adalah jejak tanggung jawab tiap petugas. Nilai yang dinilai: Akuntabel (jejak kerja dapat ditelusuri), Kolaboratif (membantu rekan beralih ke cara yang aman), dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0178",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Seorang pria berseragam yang mengaku teknisi vendor jaringan datang ke ruangan Anda saat jam istirahat. Ia meminta izin menancapkan perangkat kecil ke komputer kepala bidang untuk 'pembaruan rutin', tetapi tidak membawa surat tugas dan nama vendornya tidak Anda kenal. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengizinkannya asalkan Anda mengawasi langsung apa yang ia lakukan di komputer itu, karena dengan begitu Anda tetap bisa menghentikannya kapan saja bila ada yang tampak mencurigakan.",
+        "score": 3,
+        "rationale": "Merasa berjaga, padahal perangkat jahat bekerja dalam hitungan detik."
+      },
+      {
+        "key": "B",
+        "text": "Menahan permintaan itu dengan sopan, mengecek ke bagian TI, dan hanya mengizinkan bila dibenarkan dan didampingi.",
+        "score": 5,
+        "rationale": "Memverifikasi lewat jalur resmi tanpa bersikap kasar."
+      },
+      {
+        "key": "C",
+        "text": "Menolak dan meminta ia kembali setelah membawa surat tugas resmi.",
+        "score": 4,
+        "rationale": "Aman, tetapi surat tugas pun bisa dipalsukan dan bagian TI tidak diberi tahu."
+      },
+      {
+        "key": "D",
+        "text": "Mempersilakannya karena seragam dan peralatannya tampak meyakinkan.",
+        "score": 1,
+        "rationale": "Membuka akses fisik ke sistem kantor bagi orang yang belum diverifikasi."
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan keputusan kepada rekan lain yang ada di ruangan karena komputer itu bukan milik Anda dan Anda tidak berwenang.",
+        "score": 2,
+        "rationale": "Menghindar dari tanggung jawab menjaga ruang kerja."
+      }
+    ],
+    "explanation": "Rekayasa sosial tidak hanya lewat telepon atau surel, tetapi juga datang langsung dengan seragam meyakinkan. Nilai yang dinilai: Akuntabel (menjaga barang milik negara dan data), Loyal, dan kesadaran keamanan informasi.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0179",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda staf puskesmas. Kepala bidang di dinas kesehatan, atasan yang Anda hormati, membagikan pesan di grup kerja bahwa air rebusan daun tertentu bisa menyembuhkan demam berdarah tanpa perlu ke fasilitas kesehatan. Ia meminta pesan itu diteruskan ke grup kader posyandu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Meneruskannya dengan tambahan 'belum tentu benar, mohon dicek sendiri'.",
+        "score": 2,
+        "rationale": "Tetap menyebarkan informasi berbahaya kepada kader yang dipercaya warga."
+      },
+      {
+        "key": "B",
+        "text": "Tidak meneruskannya, lalu secara pribadi menyampaikan informasi resmi Kementerian Kesehatan kepada kepala bidang dan mengusulkan ralat.",
+        "score": 5,
+        "rationale": "Mencegah hoaks sampai ke warga sambil meluruskan atasan secara santun."
+      },
+      {
+        "key": "C",
+        "text": "Tidak meneruskan pesan itu dan diam agar tidak dianggap menggurui atasan.",
+        "score": 3,
+        "rationale": "Hoaks tidak menyebar lewat Anda, tetapi tetap beredar tanpa diluruskan."
+      },
+      {
+        "key": "D",
+        "text": "Tidak meneruskannya dan mengirim tautan informasi resmi tentang penanganan demam berdarah di grup kerja tanpa menyinggung pesan atasan, supaya rekan-rekan lain tetap mendapat informasi yang benar.",
+        "score": 4,
+        "rationale": "Meluruskan informasi bagi rekan, tetapi atasan tidak diajak bicara langsung."
+      },
+      {
+        "key": "E",
+        "text": "Meneruskannya ke grup kader karena perintah atasan dan niatnya membantu.",
+        "score": 1,
+        "rationale": "Menyebarkan hoaks kesehatan yang bisa membahayakan nyawa warga."
+      }
+    ],
+    "explanation": "Perintah atasan yang wajib dipatuhi adalah perintah yang sah dan wajar; menyebarkan informasi kesehatan keliru bukan termasuk. Nilai yang dinilai: verifikasi informasi, Berorientasi Pelayanan (keselamatan warga), dan Harmonis (meluruskan atasan dengan santun).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0180",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda staf BPBD kabupaten. Video banjir besar yang disebut terjadi pagi ini di salah satu kecamatan ramai dibagikan warga. Atasan meminta Anda segera menyiapkan pengiriman perahu karet ke sana. Anda melihat papan toko di video itu sudah tidak ada sejak dua tahun lalu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengunggah video itu di akun pribadi dengan keterangan 'hoaks' sebelum dicek.",
+        "score": 1,
+        "rationale": "Ikut menyebarkan konten dan memberi label tanpa verifikasi."
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan temuan itu kepada atasan sambil segera mengecek kondisi terkini lewat petugas kecamatan, dan tetap menyiagakan perahu sampai ada kepastian dari lapangan.",
+        "score": 5,
+        "rationale": "Memverifikasi dengan cepat tanpa mengabaikan kemungkinan banjir yang nyata."
+      },
+      {
+        "key": "C",
+        "text": "Menghubungi camat dan petugas lapangan untuk memastikan kondisi sebelum perahu berangkat.",
+        "score": 4,
+        "rationale": "Verifikasi tepat, tetapi atasan tidak diberi tahu alasan penundaan."
+      },
+      {
+        "key": "D",
+        "text": "Menyiapkan dan memberangkatkan perahu tanpa menyampaikan keraguan Anda.",
+        "score": 3,
+        "rationale": "Patuh, tetapi berisiko memboroskan sumber daya karena informasi yang belum dicek."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan kepada atasan bahwa video itu lama dan pengiriman tidak perlu.",
+        "score": 2,
+        "rationale": "Menyimpulkan tanpa mengecek lapangan, padahal banjir baru bisa saja terjadi."
+      }
+    ],
+    "explanation": "Video lama yang diberi keterangan baru adalah modus hoaks yang sering muncul saat bencana. Nilai yang dinilai: verifikasi informasi, Akuntabel (sumber daya negara dipakai tepat), dan Berorientasi Pelayanan (tetap siaga bagi warga).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0181",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Rekan di bagian tata usaha biasa menempelkan gambar hasil pindaian tanda tangan kepala dinas ke surat keluar berformat PDF agar surat cepat terkirim. Ia menyebut cara itu 'tanda tangan elektronik' dan menyarankan Anda menirunya selama kepala dinas bertugas ke luar kota. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak menirunya, menjelaskan beda gambar tanda tangan dengan TTE tersertifikasi, dan mengirim surat untuk ditandatangani lewat aplikasi.",
+        "score": 5,
+        "rationale": "Surat tetap terbit dengan sah dan rekan memahami kekeliruannya."
+      },
+      {
+        "key": "B",
+        "text": "Tidak menirunya dan meminta kepala dinas menandatangani surat lewat aplikasi TTE dari luar kota.",
+        "score": 4,
+        "rationale": "Surat terbit dengan sah, tetapi praktik keliru rekan dibiarkan."
+      },
+      {
+        "key": "C",
+        "text": "Menirunya untuk semua surat karena cara itu sudah biasa dilakukan.",
+        "score": 1,
+        "rationale": "Membubuhkan tanda tangan pejabat tanpa sepengetahuannya sama dengan memalsukan."
+      },
+      {
+        "key": "D",
+        "text": "Menirunya hanya untuk surat yang isinya rutin, karena kepala dinas tentu sudah menyetujui isi surat semacam itu dan selama ini tidak pernah ada yang mempersoalkannya.",
+        "score": 2,
+        "rationale": "Tetap memakai tanda tangan pejabat tanpa persetujuan atas dokumen yang spesifik."
+      },
+      {
+        "key": "E",
+        "text": "Menunda pengiriman surat sampai kepala dinas kembali ke kantor.",
+        "score": 3,
+        "rationale": "Tidak melanggar, tetapi mengabaikan TTE yang bisa dipakai dari mana saja."
+      }
+    ],
+    "explanation": "Gambar tanda tangan yang ditempel tidak menjamin siapa penanda tangan dan apakah dokumen berubah; TTE tersertifikasi menjamin keduanya. Nilai yang dinilai: Akuntabel (keaslian dokumen dinas), Adaptif (memakai TTE dengan benar), dan Kolaboratif (meluruskan rekan).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0182",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Saat mencari dokumen perjanjian kerja sama tahun 2009, Anda mendapati file arsip digitalnya tersimpan dalam format aplikasi lama yang kini tidak bisa dibuka di komputer kantor. Masih ada ratusan arsip lain dengan format serupa. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencari salinan kertas perjanjian itu di gudang arsip, lalu melupakan file digitalnya karena tidak bisa dibuka.",
+        "score": 3,
+        "rationale": "Dokumen ditemukan, tetapi arsip digital dibiarkan rusak."
+      },
+      {
+        "key": "B",
+        "text": "Mengunduh aplikasi pembuka file gratis dari situs yang tidak dikenal.",
+        "score": 2,
+        "rationale": "Cepat, tetapi berisiko memasukkan program jahat ke komputer kantor."
+      },
+      {
+        "key": "C",
+        "text": "Meminta bagian TI membantu membuka dan mengonversi khusus file perjanjian yang sedang Anda butuhkan hari ini.",
+        "score": 4,
+        "rationale": "Masalah hari ini selesai, tetapi ratusan arsip lain tetap terancam."
+      },
+      {
+        "key": "D",
+        "text": "Menghapus semua file berformat lama itu karena tidak bisa dibuka dan hanya memenuhi ruang penyimpanan, toh sebagian besar dokumennya juga sudah lewat masa berlakunya.",
+        "score": 1,
+        "rationale": "Memusnahkan arsip tanpa prosedur penilaian dan penyusutan arsip."
+      },
+      {
+        "key": "E",
+        "text": "Membuka file itu dengan bantuan bagian TI dan mengusulkan arsip serupa dialihkan ke format standar.",
+        "score": 5,
+        "rationale": "Kebutuhan saat ini terpenuhi dan arsip lain diselamatkan sebelum terlambat."
+      }
+    ],
+    "explanation": "Arsip digital bisa hilang bukan karena terhapus, tetapi karena formatnya usang. Nilai yang dinilai: Akuntabel (menjaga arsip negara), Adaptif (alih format ke standar yang terbuka), dan proaktif mencegah masalah yang lebih besar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0183",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda akan dimutasi ke kecamatan lain minggu depan. Selama tiga tahun, banyak dokumen kerja dan korespondensi unit tersimpan di laptop kantor dan email dinas Anda. Apa yang Anda lakukan sebelum pindah?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyerahkan laptop kepada pengganti apa adanya dan menjelaskan lokasi file-file penting secara lisan.",
+        "score": 4,
+        "rationale": "Data tidak hilang, tetapi bergantung pada ingatan dan satu perangkat."
+      },
+      {
+        "key": "B",
+        "text": "Menyalin semua dokumen ke flashdisk dan menitipkannya kepada atasan agar sewaktu-waktu bisa diserahkan kepada pengganti Anda bila ada dokumen yang ia butuhkan.",
+        "score": 3,
+        "rationale": "Ada serah terima, tetapi data menumpuk di media yang mudah hilang dan tidak tertata."
+      },
+      {
+        "key": "C",
+        "text": "Menghapus semua file di laptop dan email agar pengganti memulai dengan perangkat yang benar-benar bersih.",
+        "score": 2,
+        "rationale": "Menghilangkan arsip unit yang masih dibutuhkan."
+      },
+      {
+        "key": "D",
+        "text": "Menyalin semua dokumen ke penyimpanan awan pribadi agar Anda tetap bisa membukanya kapan saja setelah pindah.",
+        "score": 1,
+        "rationale": "Membawa arsip dan data instansi ke luar kendali instansi."
+      },
+      {
+        "key": "E",
+        "text": "Menata dokumen di penyimpanan resmi unit dan menyerahkan daftar isinya kepada pengganti.",
+        "score": 5,
+        "rationale": "Arsip tetap milik unit, mudah ditemukan, dan pekerjaan berlanjut."
+      }
+    ],
+    "explanation": "Dokumen kerja adalah arsip instansi, bukan milik pribadi pegawai. Nilai yang dinilai: Akuntabel (serah terima yang tertib), Kolaboratif (memudahkan pengganti), dan Loyal (menjaga data instansi).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0184",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda memimpin rapat hibrida: sepuluh orang hadir di ruang rapat dan delapan peserta dari kecamatan bergabung secara daring. Setelah setengah jam, peserta daring belum mendapat giliran bicara dan beberapa menulis di kolom obrolan bahwa suara dari ruangan tidak terdengar jelas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membetulkan posisi mikrofon, meminta rekan memantau kolom obrolan, dan memberi giliran bicara bergantian.",
+        "score": 5,
+        "rationale": "Memperbaiki kendala teknis dan memastikan semua peserta bisa berkontribusi."
+      },
+      {
+        "key": "B",
+        "text": "Melanjutkan rapat seperti biasa dan mengirimkan notulen lengkap kepada peserta daring setelah rapat selesai, karena sebagian besar keputusan memang dibahas oleh peserta di ruangan.",
+        "score": 2,
+        "rationale": "Mengabaikan keluhan dan menjadikan peserta daring sekadar penonton."
+      },
+      {
+        "key": "C",
+        "text": "Meminta peserta daring menuliskan semua masukan di kolom obrolan.",
+        "score": 3,
+        "rationale": "Masukan tertampung, tetapi peserta daring tidak ikut berdiskusi."
+      },
+      {
+        "key": "D",
+        "text": "Meminta peserta daring keluar dari rapat dan cukup membaca notulen nanti.",
+        "score": 1,
+        "rationale": "Menyingkirkan peserta yang berhak ikut memutuskan."
+      },
+      {
+        "key": "E",
+        "text": "Membetulkan posisi mikrofon dan membacakan pertanyaan kolom obrolan di akhir rapat.",
+        "score": 4,
+        "rationale": "Kendala teknis teratasi, tetapi peserta daring tetap baru didengar di akhir."
+      }
+    ],
+    "explanation": "Rapat hibrida menuntut pemimpin rapat memastikan peserta daring setara dengan yang hadir. Nilai yang dinilai: Kolaboratif (memberi kesempatan semua pihak berkontribusi), Harmonis, dan Adaptif terhadap pola kerja hibrida.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0185",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Instansi mengizinkan email dinas dibuka di ponsel pribadi, asalkan pegawai memasang aplikasi pengelola perangkat yang bisa menghapus data dinas dari jarak jauh bila ponsel hilang. Anda khawatir aplikasi itu juga bisa melihat foto dan pesan pribadi Anda. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Langsung memasang aplikasi itu tanpa membaca izin yang dimintanya, karena sudah menjadi kebijakan instansi dan bagian TI tentu sudah memeriksa keamanannya lebih dulu.",
+        "score": 4,
+        "rationale": "Patuh dan adaptif, tetapi tidak memahami apa yang Anda setujui."
+      },
+      {
+        "key": "B",
+        "text": "Membuka email dinas lewat peramban ponsel agar tidak perlu memasang aplikasi.",
+        "score": 2,
+        "rationale": "Mengakali kebijakan keamanan instansi."
+      },
+      {
+        "key": "C",
+        "text": "Tidak memasangnya dan hanya membuka email dinas di komputer kantor.",
+        "score": 3,
+        "rationale": "Aman dan sah, tetapi menghindar tanpa mencari tahu kebenaran kekhawatiran Anda."
+      },
+      {
+        "key": "D",
+        "text": "Meminta kenalan di bagian TI mengecualikan ponsel Anda dari aturan itu karena Anda yakin ponsel Anda sudah aman.",
+        "score": 1,
+        "rationale": "Memakai kedekatan pribadi untuk melewati aturan keamanan."
+      },
+      {
+        "key": "E",
+        "text": "Membaca kebijakan dan izin aplikasinya, bertanya ke bagian TI, lalu memutuskan memasangnya atau cukup memakai perangkat kantor.",
+        "score": 5,
+        "rationale": "Mengambil keputusan berdasarkan informasi sambil tetap mematuhi aturan keamanan."
+      }
+    ],
+    "explanation": "Pemakaian perangkat pribadi untuk kerja menuntut keseimbangan antara keamanan data dinas dan privasi pegawai. Nilai yang dinilai: Akuntabel (mematuhi aturan keamanan), Adaptif (memahami teknologi yang dipakai), dan Kompeten.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0186",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Akun media sosial dinas Anda dinilai kurang populer dalam evaluasi kinerja humas. Atasan menyarankan membeli 10.000 pengikut dan komentar otomatis dari jasa daring agar angka capaian naik sebelum laporan akhir tahun. Anda pengelola akun itu. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Membeli sebagian kecil pengikut saja agar kenaikan angkanya tampak wajar dan tidak mencurigakan.",
+        "score": 2,
+        "rationale": "Tetap memalsukan capaian, hanya lebih tersamar."
+      },
+      {
+        "key": "B",
+        "text": "Mengadakan kuis berhadiah pulsa dengan syarat mengikuti akun dinas agar jumlah pengikut cepat naik.",
+        "score": 3,
+        "rationale": "Sah, tetapi hanya menaikkan angka sesaat tanpa memperbaiki isi."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan bahwa angka palsu menyesatkan, lalu mengusulkan konten yang dibutuhkan warga.",
+        "score": 5,
+        "rationale": "Jujur sekaligus menawarkan jalan untuk memperbaiki kinerja yang sebenarnya."
+      },
+      {
+        "key": "D",
+        "text": "Menolak saran itu dengan sopan karena pengikut palsu tidak mencerminkan capaian akun yang sebenarnya.",
+        "score": 4,
+        "rationale": "Jujur, tetapi belum memberi solusi atas masalah kinerja akun."
+      },
+      {
+        "key": "E",
+        "text": "Membeli paket pengikut dan komentar otomatis sesuai saran atasan, lalu melaporkan kenaikan angka itu sebagai hasil strategi konten yang Anda jalankan selama setahun.",
+        "score": 1,
+        "rationale": "Memalsukan laporan kinerja dan memboroskan anggaran."
+      }
+    ],
+    "explanation": "Media sosial instansi ada untuk melayani informasi warga, bukan mengejar angka. Nilai yang dinilai: Akuntabel (jujur dalam laporan kinerja), Berorientasi Pelayanan, dan pemakaian media digital yang etis.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0187",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Unggahan akun resmi dinas pekerjaan umum tentang perbaikan jalan dibanjiri komentar warga yang mengkritik jalan rusak di wilayah mereka. Kepala dinas meminta Anda, admin akun, menghapus semua komentar kritis dan memblokir akun-akun yang menulisnya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menonaktifkan kolom komentar unggahan itu agar kritik tidak bertambah.",
+        "score": 3,
+        "rationale": "Meredam keributan, tetapi menutup saluran aspirasi warga."
+      },
+      {
+        "key": "B",
+        "text": "Menghapus semua komentar dan memblokir akun sesuai perintah.",
+        "score": 1,
+        "rationale": "Membungkam warga dan merusak kepercayaan publik."
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa menghapus kritik bisa memperburuk citra, lalu menunggu keputusan.",
+        "score": 4,
+        "rationale": "Memberi masukan yang benar, tetapi belum menawarkan cara menanganinya."
+      },
+      {
+        "key": "D",
+        "text": "Menghapus komentar kritis tanpa memblokir akun warga yang menulisnya.",
+        "score": 2,
+        "rationale": "Tetap menyensor kritik yang sah."
+      },
+      {
+        "key": "E",
+        "text": "Mengusulkan agar kritik dijawab dan lokasi yang disebut warga dicatat untuk ditindaklanjuti bidang teknis, sementara yang disembunyikan hanya komentar kasar atau berisi data pribadi.",
+        "score": 5,
+        "rationale": "Mengubah kritik menjadi bahan perbaikan sambil tetap menjaga kolom komentar tertib."
+      }
+    ],
+    "explanation": "Keterbukaan dan partisipasi adalah asas pelayanan publik (UU 25/2009). Nilai yang dinilai: Berorientasi Pelayanan (kritik ditindaklanjuti), Loyal (nama baik instansi dijaga dengan respons, bukan sensor), dan pengelolaan media sosial yang bijak.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0188",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Video seorang warga yang salah menyebut nama program bantuan sedang viral dan ditertawakan warganet. Tim humas ingin membuat konten tren memakai potongan video itu di akun resmi agar program lebih dikenal. Anda anggota tim humas. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai potongan video itu dengan menyamarkan wajah dan suaranya, karena videonya sudah telanjur viral sehingga warga itu toh sudah dikenal banyak orang di media sosial.",
+        "score": 2,
+        "rationale": "Penyamaran tidak menghapus kesan instansi mengejek warganya sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Membuat konten tren tanpa video warga itu, sambil menjelaskan nama dan cara daftar program.",
+        "score": 5,
+        "rationale": "Memanfaatkan tren tanpa merendahkan siapa pun dan tetap informatif."
+      },
+      {
+        "key": "C",
+        "text": "Memakai potongan video itu setelah lebih dulu meminta izin kepada warga tersebut lewat pesan langsung.",
+        "score": 3,
+        "rationale": "Ada izin, tetapi akun resmi tetap ikut menertawakan warga."
+      },
+      {
+        "key": "D",
+        "text": "Memakai potongan video itu apa adanya karena sedang viral dan pasti menaikkan jangkauan akun resmi.",
+        "score": 1,
+        "rationale": "Merendahkan warga demi jangkauan akun."
+      },
+      {
+        "key": "E",
+        "text": "Menolak memakai video itu dan mengusulkan konten informasi biasa.",
+        "score": 4,
+        "rationale": "Etis, tetapi melewatkan peluang memakai tren dengan cara yang benar."
+      }
+    ],
+    "explanation": "Mengikuti tren media sosial boleh, asalkan tidak merendahkan warga. Nilai yang dinilai: Harmonis (menghargai setiap orang), Loyal (menjaga nama baik instansi), dan Adaptif (kreatif memakai tren secara etis).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0189",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Rekan di bagian humas mengajak beberapa pegawai membuat akun media sosial anonim untuk membela program pemerintah daerah dan membalas para pengkritiknya. Ia sudah menyiapkan daftar nama akun dan contoh kalimat balasan. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut membuat akun dan membalas pengkritik dengan kalimat yang disiapkan.",
+        "score": 1,
+        "rationale": "Terlibat langsung dalam manipulasi opini publik."
+      },
+      {
+        "key": "B",
+        "text": "Menolak ikut dengan sopan, lalu tetap mendukung program itu secara terbuka lewat akun pribadi yang memakai identitas asli.",
+        "score": 4,
+        "rationale": "Jujur, tetapi tidak mencegah rencana rekan."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ikut membuat akun, tetapi juga tidak berkomentar apa pun supaya hubungan dengan rekan-rekan humas tetap baik dan Anda tidak dianggap menentang program pimpinan.",
+        "score": 3,
+        "rationale": "Tidak terlibat, tetapi membiarkan praktik yang menyesatkan publik."
+      },
+      {
+        "key": "D",
+        "text": "Menolak ikut, menjelaskan bahwa akun palsu menyesatkan publik, dan menyarankan program dijelaskan lewat akun resmi.",
+        "score": 5,
+        "rationale": "Menolak manipulasi dan menunjukkan cara komunikasi yang jujur."
+      },
+      {
+        "key": "E",
+        "text": "Ikut membuat satu akun, tetapi hanya untuk menyebarkan informasi program.",
+        "score": 2,
+        "rationale": "Tetap memakai identitas palsu untuk menggiring opini."
+      }
+    ],
+    "explanation": "Komunikasi pemerintah harus jujur dan dapat dipertanggungjawabkan, bukan lewat akun palsu. Nilai yang dinilai: Akuntabel (jujur kepada publik), Harmonis (menghargai pengkritik), dan etika bermedia sosial ASN.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0190",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda kepala urusan pelayanan di kantor desa. Banyak warga lansia membayar Rp25.000 kepada seorang pemuda yang menawarkan jasa mendaftarkan mereka ke aplikasi layanan kesehatan. Pemuda itu meminta foto KTP dan nomor KK, lalu menyimpan kata sandi akun mereka. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajak pemuda itu bekerja sama secara resmi dengan desa dan meminta bagian dari setiap biaya pendaftaran untuk kas desa, supaya jasanya tetap ada dan desa ikut mendapat pemasukan.",
+        "score": 1,
+        "rationale": "Melegalkan pungutan atas layanan yang seharusnya gratis dan membiarkan data warga dikuasai orang lain."
+      },
+      {
+        "key": "B",
+        "text": "Mengingatkan warga akan risikonya, membuka pendampingan gratis di kantor desa, dan membantu mengganti kata sandi.",
+        "score": 5,
+        "rationale": "Melindungi data warga sekaligus menyediakan jalan yang aman dan gratis."
+      },
+      {
+        "key": "C",
+        "text": "Melaporkan pemuda itu kepada kepala desa dan menyerahkan penanganannya.",
+        "score": 3,
+        "rationale": "Melapor, tetapi tidak menyentuh kebutuhan warga yang belum bisa memakai aplikasi."
+      },
+      {
+        "key": "D",
+        "text": "Membuka pendampingan pendaftaran gratis dan mengumumkannya lewat grup RT.",
+        "score": 4,
+        "rationale": "Memberi alternatif, tetapi akun yang kata sandinya sudah diserahkan tetap terancam."
+      },
+      {
+        "key": "E",
+        "text": "Membiarkannya karena pemuda itu membantu warga yang tidak bisa memakai aplikasi.",
+        "score": 2,
+        "rationale": "Mengabaikan risiko penyalahgunaan data dan pungutan kepada warga rentan."
+      }
+    ],
+    "explanation": "Layanan digital harus terjangkau bagi kelompok rentan tanpa membuka celah pungutan dan penyalahgunaan data. Nilai yang dinilai: Berorientasi Pelayanan (perlakuan khusus bagi kelompok rentan), Akuntabel, dan pelindungan data pribadi warga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0191",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Seorang warga tuli datang ke loket Anda tanpa pendamping. Ia menulis di kertas bahwa ingin mengurus pindah domisili, padahal penjelasan syaratnya cukup panjang. Di komputer loket tersedia aplikasi pengubah suara menjadi teks. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Memakai aplikasi pengubah suara menjadi teks, memastikan ia paham, dan memberinya daftar syarat.",
+        "score": 5,
+        "rationale": "Memanfaatkan teknologi untuk melayani setara dan memastikan informasi diterima."
+      },
+      {
+        "key": "B",
+        "text": "Memberinya brosur syarat dan menunjuk bagian yang perlu ia baca.",
+        "score": 3,
+        "rationale": "Informasi tersampaikan, tetapi tanpa memastikan ia paham."
+      },
+      {
+        "key": "C",
+        "text": "Memintanya kembali lain hari bersama anggota keluarga yang bisa menjadi juru bahasa isyarat baginya.",
+        "score": 2,
+        "rationale": "Memindahkan beban kepada warga, padahal ada cara melayaninya sekarang."
+      },
+      {
+        "key": "D",
+        "text": "Menuliskan syarat pindah domisili di kertas satu per satu dan menjawab setiap pertanyaannya secara tertulis sampai ia benar-benar paham, meskipun antrean di belakangnya menjadi lebih lama.",
+        "score": 4,
+        "rationale": "Melayani dengan sabar, tetapi tidak memakai alat yang tersedia untuk mempercepat."
+      },
+      {
+        "key": "E",
+        "text": "Mendahulukan warga lain di antrean karena melayaninya akan memakan waktu terlalu lama bagi loket.",
+        "score": 1,
+        "rationale": "Diskriminatif terhadap warga penyandang disabilitas."
+      }
+    ],
+    "explanation": "Asas pelayanan publik menjamin fasilitas dan perlakuan khusus bagi kelompok rentan (UU 25/2009). Nilai yang dinilai: Berorientasi Pelayanan, Harmonis (menghargai setiap orang), dan Adaptif (memakai teknologi untuk layanan yang inklusif).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0192",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Setelah aplikasi pengaduan diluncurkan, atasan berencana menutup layanan pengaduan lewat telepon dan SMS untuk menghemat anggaran. Data Anda menunjukkan 40% pengadu lewat telepon adalah warga berusia di atas 60 tahun dan warga desa terpencil. Anda diminta menyiapkan pengumuman penutupannya. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunda menyiapkan pengumuman tanpa memberi alasan apa pun kepada atasan, dengan harapan rencana itu terlupakan karena masih banyak pekerjaan lain yang lebih mendesak di unit.",
+        "score": 2,
+        "rationale": "Tidak menjalankan tugas dan tidak menyampaikan keberatan secara terbuka."
+      },
+      {
+        "key": "B",
+        "text": "Menyiapkan pengumuman sesuai perintah, lalu mencantumkan alamat kantor sebagai tempat mengadu bagi warga yang tidak bisa memakai aplikasi.",
+        "score": 3,
+        "rationale": "Ada alternatif, tetapi berat bagi lansia dan warga desa terpencil."
+      },
+      {
+        "key": "C",
+        "text": "Membocorkan data itu ke media agar rencana atasan batal karena tekanan publik.",
+        "score": 1,
+        "rationale": "Membocorkan data internal dan melompati jalur resmi."
+      },
+      {
+        "key": "D",
+        "text": "Menyiapkan pengumuman dengan masa peralihan dan panduan memakai aplikasi pengaduan.",
+        "score": 4,
+        "rationale": "Melaksanakan tugas dengan baik, tetapi data penting tidak disampaikan kepada pengambil keputusan."
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan data itu kepada atasan dan mengusulkan layanan telepon tetap dibuka terbatas, dengan aduan dicatat ke aplikasi.",
+        "score": 5,
+        "rationale": "Memberi dasar data untuk keputusan dan menawarkan jalan tengah yang hemat sekaligus inklusif."
+      }
+    ],
+    "explanation": "Transformasi digital tidak boleh meninggalkan warga yang belum bisa memakai teknologi; kesamaan hak dan keterjangkauan adalah asas pelayanan publik. Nilai yang dinilai: Berorientasi Pelayanan, Loyal (masukan lewat atasan), dan Adaptif.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0193",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Seorang warga menunjukkan bukti transfer pembayaran retribusi izin dari aplikasi bank resmi, tetapi status di sistem layanan masih 'belum dibayar' sehingga izinnya tidak bisa diterbitkan. Warga harus berangkat ke luar kota sore ini. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa izin hanya terbit setelah status sistem berubah dan meminta warga datang lagi besok pagi, karena biasanya pembaruan status pembayaran dari bank memang membutuhkan waktu satu hari kerja.",
+        "score": 3,
+        "rationale": "Sesuai aturan, tetapi pasif terhadap kebutuhan mendesak warga."
+      },
+      {
+        "key": "B",
+        "text": "Mencatat nomor bukti transfer dan kontak warga, lalu berjanji mengabarinya.",
+        "score": 4,
+        "rationale": "Peduli, tetapi tidak aktif mengecek sehingga warga mungkin gagal berangkat dengan izinnya."
+      },
+      {
+        "key": "C",
+        "text": "Mengubah status pembayaran secara manual memakai akses rekan admin.",
+        "score": 1,
+        "rationale": "Mengubah data keuangan tanpa verifikasi dan memakai akses orang lain."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat bukti transfer, mengecek status ke petugas rekonsiliasi atau bank mitra, dan memberi kepastian waktu.",
+        "score": 5,
+        "rationale": "Mencari kepastian lewat jalur resmi dan menjaga harapan warga tetap jelas."
+      },
+      {
+        "key": "E",
+        "text": "Menyarankan warga membayar sekali lagi agar statusnya segera berubah.",
+        "score": 2,
+        "rationale": "Membebani warga dengan pembayaran ganda."
+      }
+    ],
+    "explanation": "Saat sistem tidak sinkron, petugas mencari kepastian lewat jalur resmi, bukan menyuruh warga menunggu atau mengubah data sendiri. Nilai yang dinilai: Berorientasi Pelayanan (solutif), Akuntabel (data keuangan tidak diubah tanpa verifikasi), dan Adaptif.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0194",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Anda diminta mengunggah data realisasi anggaran dinas ke portal satu data daerah. Rekan menyarankan cukup mengunggah hasil pindaian laporan cetak berformat PDF karena lebih cepat, padahal portal menganjurkan format tabel yang bisa diolah. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengunggah tabel sesuai standar portal beserta keterangan kolomnya, setelah angkanya dicocokkan.",
+        "score": 5,
+        "rationale": "Data terbuka yang benar-benar bisa dipakai publik dan sudah diperiksa."
+      },
+      {
+        "key": "B",
+        "text": "Mengunggah PDF hasil pindaian karena yang penting data sudah tersedia di portal dan tugas dianggap selesai.",
+        "score": 2,
+        "rationale": "Memenuhi tugas secara formal, tetapi data hampir tidak bisa dimanfaatkan."
+      },
+      {
+        "key": "C",
+        "text": "Mengunggah ringkasan angka yang dibulatkan dan menghapus pos anggaran yang realisasinya rendah agar dinas tidak menjadi sasaran kritik warganet maupun anggota dewan.",
+        "score": 1,
+        "rationale": "Memanipulasi data publik demi citra."
+      },
+      {
+        "key": "D",
+        "text": "Mengunggah PDF hasil pindaian lebih dulu agar tenggat terpenuhi, lalu menggantinya dengan format tabel.",
+        "score": 4,
+        "rationale": "Tenggat terpenuhi dan ada rencana perbaikan, tetapi data awal sulit diolah."
+      },
+      {
+        "key": "E",
+        "text": "Bertanya kepada pengelola portal apakah PDF boleh diterima, lalu menunggu jawabannya sebelum mengunggah.",
+        "score": 3,
+        "rationale": "Berhati-hati, tetapi menunda padahal standarnya sudah jelas."
+      }
+    ],
+    "explanation": "Satu Data Indonesia (Perpres 39/2019) menuntut data pemerintah tersedia dalam format yang bisa dipakai ulang. Nilai yang dinilai: Akuntabel (data utuh dan akurat), Adaptif (mengikuti standar data baru), dan keterbukaan informasi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tkp-tik-tik-0195",
+    "subtest": "TKP",
+    "group": "tik",
+    "tag": "tik",
+    "stem": "Aplikasi presensi dan kinerja baru di instansi Anda sering lambat dan beberapa kali gagal menyimpan laporan. Rekan-rekan mengajak Anda membuat video singkat yang menyindir aplikasi itu untuk diunggah di media sosial pribadi agar pengelolanya 'sadar'. Apa yang Anda lakukan?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat kendala beserta waktu dan tangkapan layarnya, melapor ke meja bantuan, dan mengajak rekan melapor juga.",
+        "score": 5,
+        "rationale": "Keluhan menjadi bahan perbaikan yang bisa ditindaklanjuti pengelola."
+      },
+      {
+        "key": "B",
+        "text": "Menolak ikut membuat video, tetapi juga tidak melapor ke meja bantuan karena yakin pengelola aplikasi pasti sudah tahu.",
+        "score": 3,
+        "rationale": "Tidak merusak citra instansi, tetapi pasif terhadap masalah."
+      },
+      {
+        "key": "C",
+        "text": "Menolak ajakan membuat video, lalu menyampaikan keluhan tentang lambatnya aplikasi itu ke meja bantuan secara lisan saat ada kesempatan bertemu petugasnya.",
+        "score": 4,
+        "rationale": "Memakai jalur yang benar, tetapi tanpa data yang cukup dan tanpa mengajak rekan."
+      },
+      {
+        "key": "D",
+        "text": "Ikut membuat dan mengunggah video itu agar aplikasi cepat diperbaiki.",
+        "score": 1,
+        "rationale": "Merusak nama baik instansi dan tidak memakai jalur perbaikan yang ada."
+      },
+      {
+        "key": "E",
+        "text": "Ikut membuat video asalkan wajah Anda dan nama instansi tidak ditampilkan.",
+        "score": 2,
+        "rationale": "Tetap ikut menyindir instansi di ruang publik."
+      }
+    ],
+    "explanation": "Sistem baru hampir selalu punya kendala di awal; ASN ikut memperbaikinya lewat umpan balik resmi. Nilai yang dinilai: Loyal (menjaga nama baik instansi), Adaptif, dan Kolaboratif (melaporkan kendala dengan data).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

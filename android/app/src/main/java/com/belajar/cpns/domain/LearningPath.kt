@@ -32,10 +32,10 @@ object LearningPath {
         "sejarah_pergerakan", "proklamasi_kemerdekaan", "identitas_nasional", "wawasan_nusantara",
         "antikorupsi", "kode_etik_asn", "konflik_kepentingan",
         "dasar_hukum", "nilai_bela_negara", "sishankamrata",
-        "ejaan", "kata_baku", "kalimat_efektif", "paragraf",
+        "ejaan", "kata_baku", "kalimat_efektif", "paragraf", "pemahaman_bacaan",
         "berhitung", "deret_angka", "perbandingan_kuantitatif", "soal_cerita",
-        "analogi", "silogisme", "analitis",
-        "analogi_gambar", "ketidaksamaan", "serial",
+        "silogisme", "penalaran_induktif", "analitis",
+        "serial", "analogi_gambar", "matriks",
         "pelayanan_publik", "jejaring_kerja", "sosial_budaya", "tik", "profesionalisme", "anti_radikalisme"
     )
     private val RANK = ORDER.withIndex().associate { it.value to it.index }
@@ -49,11 +49,12 @@ object LearningPath {
         "nilai_bela_negara" to "Nilai bela negara",
         "sishankamrata" to "Sishankamrata",
         "deret_angka" to "Deret angka dan huruf",
-        "analogi" to "Analogi kata",
+        "penalaran_induktif" to "Penalaran induktif",
         "analogi_gambar" to "Analogi gambar",
-        "ketidaksamaan" to "Gambar yang berbeda",
+        "matriks" to "Penalaran matriks",
         "serial" to "Serial gambar",
-        "tik" to "Teknologi informasi",
+        "pemahaman_bacaan" to "Pemahaman bacaan",
+        "tik" to "Adaptasi TIK",
         "anti_radikalisme" to "Anti radikalisme"
     )
 

@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0081",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 3/5\nQ = 0,62\nR = 58%\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R < P < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P = R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ubah ke desimal: P = 3/5 = 0,60, Q = 0,62, dan R = 58% = 0,58. Karena 0,58 < 0,60 < 0,62, maka R < P < Q.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0082",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 2⁵\nQ = 5²\nR = 3³\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R > P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q > R > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R > P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P > R > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P > Q > R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 2⁵ = 32, Q = 5² = 25, R = 3³ = 27. Jadi P > R > Q. Pangkat bukan perkalian basis dengan eksponen: 2⁵ bukan 10 dan 5² bukan 10.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0083",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = rata-rata dari 12, 15, dan 18\nQ = rata-rata dari 10, 14, 18, dan 22\nR = median dari 19, 12, 25, 16, dan 14\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q = R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 45 ÷ 3 = 15 dan Q = 64 ÷ 4 = 16. Untuk R, urutkan dulu datanya: 12, 14, 16, 19, 25, sehingga median = 16 (bukan 25, bilangan di tengah sebelum diurutkan). Jadi P < Q = R.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0084",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = luas persegi dengan sisi 6 cm\nQ = luas persegi panjang dengan panjang 9 cm dan lebar 4 cm\nR = luas segitiga dengan alas 10 cm dan tinggi 7 cm\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 6 × 6 = 36 cm², Q = 9 × 4 = 36 cm², R = ½ × 10 × 7 = 35 cm². Jadi R < P = Q. Jika faktor ½ terlupa, R terhitung 70 cm² dan urutannya menjadi salah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0085",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Sebuah toko menjual sabun mandi yang sama dalam tiga kemasan.\nP = harga satu sabun pada kemasan isi 3 seharga Rp12.600\nQ = harga satu sabun pada kemasan isi 5 seharga Rp20.500\nR = harga satu sabun pada kemasan isi 12 seharga Rp49.200\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q = R < P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 12.600 ÷ 3 = Rp4.200, Q = 20.500 ÷ 5 = Rp4.100, R = 49.200 ÷ 12 = Rp4.100. Jadi Q = R < P. Yang dibandingkan harga per sabun, bukan harga kemasan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0086",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 25% dari 480\nQ = 40% dari 300\nR = 3/8 dari 320\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P = Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q = R",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 1/4 × 480 = 120, Q = 0,4 × 300 = 120, R = 3 × (320 ÷ 8) = 3 × 40 = 120. Ketiganya sama, jadi P = Q = R.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0087",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = √(9 + 16)\nQ = √9 + √16\nR = √(100 − 64)\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hitung isi akar dulu. P = √25 = 5, Q = 3 + 4 = 7, R = √36 = 6. Jadi P < R < Q. Akar dari jumlah tidak sama dengan jumlah akar, dan √(100 − 64) bukan √100 − √64.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0088",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Diketahui data: 9, 6, 12, 6, 7.\nP = rata-rata data tersebut\nQ = median data tersebut\nR = modus data tersebut\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q = R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R < Q < P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R < P = Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah data 40, jadi rata-rata P = 40 ÷ 5 = 8. Data terurut: 6, 6, 7, 9, 12, sehingga median Q = 7 dan modus R = 6. Jadi R < Q < P.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0089",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Tiga pedagang membeli dan menjual barang dengan harga berikut.\nP = persentase untung pedagang yang membeli seharga Rp40.000 dan menjual seharga Rp50.000\nQ = persentase untung pedagang yang membeli seharga Rp60.000 dan menjual seharga Rp75.000\nR = persentase untung pedagang yang membeli seharga Rp50.000 dan menjual seharga Rp65.000\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q = R > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R > Q > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R > P = Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R > P > Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Persentase untung = untung ÷ harga beli × 100%. P = 10.000 ÷ 40.000 = 25%, Q = 15.000 ÷ 60.000 = 25%, R = 15.000 ÷ 50.000 = 30%. Jadi R > P = Q. Besar untung dalam rupiah tidak menentukan persentasenya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0090",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 10% dari 250\nQ = 20% dari 30% dari 500\nR = 30% dari 20% dari 500\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q = R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q = R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 0,1 × 250 = 25. Q = 0,2 × 0,3 × 500 = 0,06 × 500 = 30. R = 0,3 × 0,2 × 500 = 30, karena urutan perkalian tidak mengubah hasil. Jadi P < Q = R.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0091",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Sebuah tangki berisi 360 liter air.\nP = 2/9 bagian isi tangki\nQ = 25% isi tangki\nR = sisa air setelah 7/9 bagian isi tangki dipakai\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R < P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = R < Q",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 2/9 × 360 = 80 liter dan Q = 1/4 × 360 = 90 liter. Setelah 7/9 bagian dipakai, sisanya 2/9 bagian, jadi R = 80 liter. Jadi P = R < Q.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0092",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = harga celana Rp160.000 setelah diskon 30%\nQ = harga jaket Rp180.000 setelah diskon 35%\nR = harga baju Rp150.000 setelah diskon 20%\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R > Q > P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q > P > R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q > R > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R > P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q > P = R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 70% × 160.000 = Rp112.000, Q = 65% × 180.000 = Rp117.000, R = 80% × 150.000 = Rp120.000. Jadi R > Q > P. Barang dengan harga awal tertinggi belum tentu paling mahal setelah diskon.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0093",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "2x + y = 17 dan x + 2y = 13\nP = x\nQ = y²\nR = x + y\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P < Q < R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlahkan kedua persamaan: 3x + 3y = 30, jadi R = x + y = 10. Kurangkan: x − y = 4, sehingga x = 7 dan y = 3. P = 7, Q = 3² = 9, R = 10. Jadi P < Q < R.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0094",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = keliling persegi dengan sisi 9 cm\nQ = keliling persegi panjang dengan panjang 12 cm dan lebar 5 cm\nR = keliling segitiga siku-siku dengan sisi siku-siku 9 cm dan 12 cm\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q < P = R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P = R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P < Q = R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 4 × 9 = 36 cm dan Q = 2 × (12 + 5) = 34 cm. Sisi miring segitiga = √(81 + 144) = √225 = 15 cm, jadi R = 9 + 12 + 15 = 36 cm. Jadi Q < P = R.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0095",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = √1,21\nQ = (1,1)²\nR = ∛1,331\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P = R < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 1,1 karena 1,1² = 1,21, dan R = 1,1 karena 1,1³ = 1,331. Q = 1,21. Untuk bilangan lebih dari 1, kuadratnya lebih besar daripada bilangan itu, jadi P = R < Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0096",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Data awal: 3, 4, 5, 6, 7. Kemudian bilangan 20 ditambahkan ke data tersebut.\nP = rata-rata data baru\nQ = rata-rata data awal\nR = median data baru\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q < R < P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q = R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Q = 25 ÷ 5 = 5. Data baru 3, 4, 5, 6, 7, 20 berjumlah 45, jadi P = 45 ÷ 6 = 7,5. Banyak data genap, sehingga R = (5 + 6) ÷ 2 = 5,5. Jadi Q < R < P. Nilai ekstrem menggeser rata-rata jauh lebih besar daripada median.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0097",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Gunakan π = 22/7.\nP = keliling lingkaran dengan jari-jari 14 cm\nQ = keliling persegi dengan sisi 22 cm\nR = keliling bangun setengah lingkaran (busur dan diameternya) dengan jari-jari 21 cm\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "P = Q < R",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 2 × 22/7 × 14 = 88 cm dan Q = 4 × 22 = 88 cm. Busur setengah lingkaran = 22/7 × 21 = 66 cm, ditambah diameter 42 cm, jadi R = 108 cm. Jadi P = Q < R. Jika diameter tidak dihitung, R tampak lebih kecil.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0098",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = kecepatan mobil yang menempuh 180 km dalam 2,5 jam\nQ = kecepatan kereta 25 meter per detik\nR = kecepatan bus yang menempuh 1,25 km setiap menit\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R > P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P > Q > R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R > Q > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q > R > P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q > P = R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Samakan satuan ke km/jam. P = 180 ÷ 2,5 = 72 km/jam. Q = 25 × 3,6 = 90 km/jam. R = 1,25 × 60 = 75 km/jam. Jadi Q > R > P.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0099",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "0 < x < 1\nP = x\nQ = x²\nR = 1/x\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q < P < R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Untuk 0 < x < 1, kuadratnya lebih kecil (x² < x) dan kebalikannya lebih dari 1 (1/x > 1 > x). Contoh x = 1/2: P = 0,5, Q = 0,25, R = 2. Urutan ini berlaku untuk semua x pada selang tersebut, jadi Q < P < R.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0100",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Harga awal sebuah barang Rp400.000.\nP = harga barang setelah dinaikkan 50%, lalu diturunkan 30%\nQ = harga barang setelah diturunkan 20%, lalu dinaikkan 20%\nR = harga barang setelah diturunkan 4%\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q = R < P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P < Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 400.000 × 1,5 × 0,7 = Rp420.000. Q = 400.000 × 0,8 × 1,2 = Rp384.000. R = 400.000 × 0,96 = Rp384.000. Jadi Q = R < P. Persentase naik dan turun dikalikan sebagai faktor, tidak dijumlahkan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0101",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 2¹⁵\nQ = 3¹⁰\nR = 7⁵\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q > P > R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P > Q > R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q > R > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R > P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Samakan pangkatnya menjadi 5. P = (2³)⁵ = 8⁵, Q = (3²)⁵ = 9⁵, R = 7⁵. Karena 9 > 8 > 7, maka Q > P > R.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0102",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Ketiga bangun datar berikut masing-masing memiliki keliling 24 cm.\nP = luas persegi\nQ = luas persegi panjang dengan panjang 8 cm\nR = luas segitiga siku-siku dengan panjang sisi 6 cm, 8 cm, dan 10 cm\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R < Q < P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sisi persegi = 24 ÷ 4 = 6 cm, jadi P = 36 cm². Lebar persegi panjang = 12 − 8 = 4 cm, jadi Q = 32 cm². Segitiga 6-8-10 siku-siku, jadi R = ½ × 6 × 8 = 24 cm². Jadi R < Q < P. Keliling sama tidak berarti luas sama.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0103",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 0,9\nQ = 7/8\nR = 2/3 + 1/4\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P < R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "R = 8/12 + 3/12 = 11/12 = 0,9166... dan Q = 7/8 = 0,875. Karena 0,875 < 0,9 < 0,9166..., maka Q < P < R. Pecahan dijumlahkan dengan menyamakan penyebut, bukan 2/3 + 1/4 = 3/7.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0104",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 2⁻²\nQ = 4⁻¹\nR = (−4)⁻¹\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R < P = Q",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pangkat negatif berarti kebalikan, bukan bilangan negatif. P = 1/2² = 1/4, Q = 1/4, R = 1/(−4) = −1/4. Jadi R < P = Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0105",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Panjang sisi sebuah persegi diperpanjang 20%.\nP = persentase pertambahan keliling persegi\nQ = persentase pertambahan luas persegi\nR = 40%\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < R < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misalkan sisi awal s. Sisi baru 1,2s, sehingga keliling baru 1,2 kali keliling awal: P = 20%. Luas baru (1,2s)² = 1,44s²: Q = 44%. Hasil ini tidak bergantung pada s, jadi P < R < Q.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0106",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Mobil A dan mobil B berangkat pada saat yang sama dari dua kota yang berjarak 180 km dan bergerak saling mendekat. Kecepatan mobil A 50 km/jam dan kecepatan mobil B 40 km/jam.\nP = setengah jarak kedua kota\nQ = jarak yang ditempuh mobil A sampai berpapasan\nR = jarak yang ditempuh mobil B sampai berpapasan\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R > P > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q > P > R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P > Q > R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Keduanya berpapasan setelah 180 ÷ (50 + 40) = 2 jam. Q = 50 × 2 = 100 km, R = 40 × 2 = 80 km, dan P = 90 km. Jadi Q > P > R. Mobil yang lebih cepat menempuh jarak lebih jauh, jadi titik temunya tidak di tengah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0107",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "a dan b bilangan bulat positif dengan a + b = 10 dan a > b.\nP = b\nQ = 5\nR = a\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q < R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Karena a > b dan a + b = 10, maka b < 5 < a. Pasangan yang mungkin (a, b) = (6, 4), (7, 3), (8, 2), (9, 1); semuanya memberi b < 5 < a. Jadi P < Q < R.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0108",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Jumlah pegawai sebuah kantor naik dari 80 orang menjadi 100 orang, lalu tahun berikutnya turun dari 100 orang menjadi 80 orang.\nP = persentase kenaikan jumlah pegawai\nQ = persentase penurunan jumlah pegawai\nR = 22%\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < R < P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Persentase dihitung dari nilai awal masing-masing. Kenaikan P = 20 ÷ 80 = 25%. Penurunan Q = 20 ÷ 100 = 20%. Jadi Q < R < P. Selisih orangnya sama, tetapi pembaginya berbeda.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0109",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = √48 − √12\nQ = (√3)³\nR = √3 × √12\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "P = 4√3 − 2√3 = 2√3 = √12. Q = √3 × √3 × √3 = 3√3 = √27. R = √36 = 6. Karena √12 < √27 < √36, maka P < Q < R.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0110",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "x bilangan real positif.\nP = x\nQ = x²\nR = 1\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P < R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika x = 2: P = 2, Q = 4, R = 1, sehingga R < P < Q. Jika x = 1/2: P = 0,5, Q = 0,25, R = 1, sehingga Q < P < R. Jika x = 1, P = Q = R. Urutannya bergantung pada x, jadi hubungan tidak dapat ditentukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0111",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Sebuah persegi panjang memiliki keliling 28 cm. Panjang dan lebarnya bilangan bulat dalam cm.\nP = luas persegi panjang tersebut\nQ = 40 cm²\nR = 48 cm²\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Panjang + lebar = 14 cm. Ukuran 10 × 4 memberi P = 40, sehingga P = Q < R. Ukuran 9 × 5 memberi P = 45, sehingga Q < P < R. Ukuran 12 × 2 memberi P = 24, sehingga P < Q < R. Urutannya bergantung pada ukuran, jadi hubungan tidak dapat ditentukan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0112",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "a bilangan real dan a ≠ 0.\nP = a²\nQ = −a²\nR = (−a)²\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q < P = R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Untuk a ≠ 0, a² > 0, dan (−a)² = a², jadi R = P > 0. Tanda minus pada −a² berada di luar pangkat, jadi Q = −a² < 0. Ini berlaku untuk semua a ≠ 0, sehingga Q < P = R.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0113",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Rata-rata nilai siswa kelas A adalah 70 dan rata-rata nilai siswa kelas B adalah 80. Banyak siswa di setiap kelas tidak diketahui.\nP = rata-rata nilai gabungan siswa kedua kelas\nQ = 70\nR = 80\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Q < P < R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika kelas A berisi m siswa dan kelas B berisi n siswa (m, n ≥ 1), P = (70m + 80n) ÷ (m + n). Rata-rata gabungan selalu di antara kedua rata-rata dan tidak sama dengan salah satunya, misalnya m = 3, n = 1 memberi P = 72,5. Banyak siswa hanya menggeser posisi P, jadi Q < P < R.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0114",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Seorang pengendara pergi dari kota A ke kota B dengan kecepatan 60 km/jam dan pulang melalui jalan yang sama dengan kecepatan 40 km/jam.\nP = kecepatan rata-rata pengendara tersebut untuk perjalanan pulang-pergi\nQ = 50 km/jam\nR = kecepatan rata-rata pengendara lain yang melaju 60 km/jam selama separuh waktu perjalanannya dan 40 km/jam selama separuh waktu sisanya\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P = R < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < P = Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P < Q = R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misalkan jarak AB 120 km. Waktu pergi 2 jam dan pulang 3 jam, jadi P = 240 ÷ 5 = 48 km/jam; hasilnya sama untuk jarak berapa pun. Jika waktu dibagi sama, misalnya 1 jam dan 1 jam, jaraknya 60 + 40 = 100 km dalam 2 jam, jadi R = 50 km/jam. Jadi P < Q = R.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0115",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "−1 < x < 0\nP = x\nQ = x²\nR = x³\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < R < Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ambil x = −1/2: P = −0,5, Q = 0,25, R = −0,125. Untuk −1 < x < 0, x² positif, sedangkan x³ negatif dengan nilai mutlak lebih kecil daripada nilai mutlak x, sehingga x < x³ < 0 < x². Jadi P < R < Q.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0116",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = 5/7\nQ = 7/10\nR = 12/17\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q > R > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R > Q > P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P > R > Q",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P > Q > R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "R > P > Q",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kali silang P dan Q: 5 × 10 = 50 > 7 × 7 = 49, jadi P > Q. R = (5 + 7)/(7 + 10) adalah mediant P dan Q, sehingga nilainya di antara keduanya. Cek: 5 × 17 = 85 > 12 × 7 = 84 dan 12 × 10 = 120 > 7 × 17 = 119. Jadi P > R > Q.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0117",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Rata-rata tiga bilangan bulat positif adalah 10.\nP = bilangan terbesar di antara ketiga bilangan tersebut\nQ = median ketiga bilangan tersebut\nR = 10\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Q = R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q < R < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah ketiga bilangan 30. Bilangan 1, 9, 20 memberi Q < R < P. Bilangan 1, 14, 15 memberi R < Q < P. Bilangan 10, 10, 10 memberi P = Q = R. Median tidak selalu sama dengan rata-rata, jadi hubungan tidak dapat ditentukan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0118",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Sebuah persegi panjang memiliki panjang 8 cm dan diagonal 10 cm.\nP = keliling persegi panjang tersebut\nQ = keliling persegi yang luasnya sama dengan luas persegi panjang tersebut\nR = jumlah panjang kedua diagonal persegi panjang tersebut\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q > R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P > Q > R",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Q > P > R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "P > R > Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Q > R > P",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lebar = √(10² − 8²) = 6 cm, jadi P = 2 × (8 + 6) = 28 cm dan luasnya 48 cm². Sisi persegi = √48, jadi Q = 4√48 = √768, sedangkan 28 = √784, sehingga Q < P. R = 2 × 10 = 20 cm. Jadi P > Q > R.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0119",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "P = √5 + √3\nQ = √6 + √2\nR = √7 + 1\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "R < P < Q",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "R < Q < P",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kuadratkan ketiganya: P² = 8 + 2√15, Q² = 8 + 2√12, R² = 8 + 2√7. Bagian 8 sama, jadi cukup bandingkan √15 > √12 > √7. Karena P, Q, R positif, maka R < Q < P.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-numerik-perbandingan_kuantitatif-0120",
+    "subtest": "TIU",
+    "group": "numerik",
+    "tag": "perbandingan_kuantitatif",
+    "stem": "Harga sebuah buku Rp2.000 lebih mahal daripada harga sebuah pensil.\nP = harga 2 pensil\nQ = harga 1 buku\nR = Rp4.000\nHubungan yang tepat antara P, Q, dan R adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "P < Q < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "R < Q < P",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "P = Q = R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Q < P < R",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "hubungan P, Q, dan R tidak dapat ditentukan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Misalkan harga pensil p rupiah, maka P = 2p dan Q = p + 2.000. Jika p = 1.000: P = 2.000 < Q = 3.000 < R. Jika p = 3.000: P = 6.000 > Q = 5.000 > R. Jika p = 2.000, ketiganya Rp4.000. Hubungan tidak dapat ditentukan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

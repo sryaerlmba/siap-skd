@@ -42,22 +42,54 @@ Satu file JSON per batch, isinya array objek soal. Satu skema untuk TWK, TIU, TK
 
 ## Taksonomi (group / tag)
 
+Mengikuti kisi-kisi KepmenPANRB 674/2026. Nama `group` lama dipertahankan karena menjadi bagian dari `id`;
+di aplikasi tampil dengan nama 2026: `pilar_negara` = Empat konsensus kebangsaan, `bahasa_negara` = Bahasa Indonesia,
+`tik` = Adaptasi terhadap perkembangan TIK. Soal analogi kata dan ketidaksamaan gambar dipindah ke `arsip-2024/`.
+
 | subtest | group | tag |
 | --- | --- | --- |
 | TWK | nasionalisme | sejarah_pergerakan, proklamasi_kemerdekaan, identitas_nasional, wawasan_nusantara |
 | TWK | integritas | antikorupsi, kode_etik_asn, konflik_kepentingan |
 | TWK | bela_negara | dasar_hukum, nilai_bela_negara, sishankamrata |
 | TWK | pilar_negara | pancasila, uud_1945, nkri, bhinneka_tunggal_ika |
-| TWK | bahasa_negara | ejaan, kata_baku, kalimat_efektif, paragraf |
-| TIU | verbal | analogi, silogisme, analitis |
+| TWK | bahasa_negara | ejaan, kata_baku, kalimat_efektif, paragraf, pemahaman_bacaan |
+| TIU | verbal | silogisme, analitis, penalaran_induktif |
 | TIU | numerik | berhitung, deret_angka, perbandingan_kuantitatif, soal_cerita |
-| TIU | figural | analogi_gambar, ketidaksamaan, serial |
+| TIU | figural | analogi_gambar, serial, matriks |
 | TKP | pelayanan_publik | pelayanan_publik |
 | TKP | jejaring_kerja | jejaring_kerja |
 | TKP | sosial_budaya | sosial_budaya |
 | TKP | tik | tik |
 | TKP | profesionalisme | profesionalisme |
 | TKP | anti_radikalisme | anti_radikalisme |
+
+## Notasi figural
+
+Soal figural tidak memakai gambar file. Stem diawali penanda notasi, gambar ditulis sebagai teks, dan aplikasi menggambarnya.
+
+- `[grid]`: tiap gambar tiga baris tiga karakter. `.` kosong, `#` kotak hitam, `o` lingkaran, `x` silang, `/` dan `\` diagonal, `^` segitiga tegak.
+- `[bentuk]`: tiap gambar satu baris `bentuk=...; isi=...; rotasi=...; titik=...; panah=...; ukuran=...; garis=...`
+  (lihat `check-tiu-figural-2.py` untuk daftar nilai yang dikenali aplikasi).
+- Di stem, tiap gambar diberi judul `Gambar N:`. Gambar grid ditulis di tiga baris setelah judulnya; gambar bentuk ditulis di baris judul yang sama.
+- Opsi berisi satu gambar dengan notasi yang sama (grid tiga baris dipisah `\n`, atau satu baris bentuk).
+
+### `[matriks]` (penalaran matriks)
+
+Matriks 3 x 3 dengan sel kanan bawah kosong. Stem:
+
+```
+[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.
+Gambar 1:
+<gambar>
+...
+Gambar 8:
+<gambar>
+Gambar yang tepat untuk mengisi tanda ? adalah ...
+```
+
+- Tepat 8 gambar, semuanya grid atau semuanya bentuk. Urutan baris demi baris: Gambar 1 sampai 3 baris pertama,
+  4 sampai 6 baris kedua, 7 dan 8 baris ketiga, lalu sel `?`. Aplikasi menggambarnya sebagai kotak 3 x 3.
+- Aturan boleh per baris, per kolom, atau keduanya. Tepat satu opsi memenuhi semua aturan.
 
 ## Validasi
 

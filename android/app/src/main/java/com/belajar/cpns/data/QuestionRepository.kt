@@ -33,6 +33,12 @@ class QuestionRepository(private val assets: AssetManager, private val db: SkdDa
             if (installed == version && db.questions().count() > 0) return@withLock
             val bank = BankParser.parseBank(json)
             db.questions().insertAll(bank.questions.map { it.toEntity() })
+            // Soal yang keluar dari bank (misalnya materi yang dihapus dari kisi-kisi) ikut dibuang,
+            // beserta antrian pengulangan dan statistik tag yang tidak punya soal lagi.
+            val keep = bank.questions.mapTo(HashSet()) { it.id }
+            db.questions().allIds().filter { it !in keep }.chunked(500).forEach { db.questions().deleteIds(it) }
+            db.reviewQueue().deleteOrphans()
+            db.tagStats().deleteOrphans()
             db.meta().set(MetaEntity(META_BANK_VERSION, bank.version))
         }
     }

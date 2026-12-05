@@ -28,6 +28,8 @@ from pathlib import Path
 
 PATH = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("tiu-verbal.json")
 DATA = {q["id"]: q for q in json.loads(PATH.read_text(encoding="utf-8"))}
+# Soal analogi kata dipindah ke arsip-2024 (tidak diujikan sejak KepmenPANRB 674/2026); tetap ikut dicek dari sana.
+DATA.update({q["id"]: q for q in json.loads((PATH.parent / "arsip-2024" / "tiu-analogi-kata.json").read_text(encoding="utf-8")) if int(q["id"][-4:]) <= 35})
 
 
 # ===================== silogisme: mesin logika =====================

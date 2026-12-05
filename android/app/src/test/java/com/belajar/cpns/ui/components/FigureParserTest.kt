@@ -45,6 +45,17 @@ class FigureParserTest {
     }
 
     @Test
+    fun `stem matriks berisi delapan gambar`() {
+        val cells = (1..8).joinToString("\n") { "Gambar $it: bentuk=persegi; titik=$it" }
+        val f = parseFiguralStem("[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\n$cells\nGambar yang tepat untuk mengisi tanda ? adalah ...")!!
+        assertTrue(f.matrix)
+        assertEquals(8, f.figures.size)
+        assertEquals(8, (f.figures.last().second as Figure.Shape).dots)
+        assertEquals("Gambar yang tepat untuk mengisi tanda ? adalah ...", f.question)
+        assertTrue(!parseFiguralStem("[grid] Gambar 1 : Gambar 2\nGambar 1:\n#..\n...\n...")!!.matrix)
+    }
+
+    @Test
     fun `semua soal figural di bank bisa diparse`() {
         val json = java.io.File("src/main/assets/bank-soal.json").readText()
         val arr = org.json.JSONObject(json).getJSONArray("questions")

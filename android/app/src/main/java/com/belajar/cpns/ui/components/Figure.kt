@@ -4,9 +4,11 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
@@ -23,6 +25,8 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.belajar.cpns.ui.theme.Ink
@@ -39,6 +43,7 @@ import kotlin.math.sqrt
  * - [grid]: tiga baris tiga karakter. "." kosong, "#" kotak hitam, "o" lingkaran, "x" silang,
  *   "/" dan "\" diagonal, "^" segitiga tegak.
  * - [bentuk]: "bentuk=segitiga; isi=hitam; rotasi=90; titik=2; panah=kanan; ukuran=besar; garis=3".
+ * - [matriks]: delapan gambar (grid atau bentuk) yang digambar sebagai kotak 3 x 3, sel kanan bawah "?".
  */
 sealed class Figure {
     data class Grid(val rows: List<String>) : Figure()
@@ -80,14 +85,14 @@ sealed class Figure {
     }
 }
 
-/** Stem figural: notasi, gambar bernomor, dan teks pertanyaan. */
-data class FiguralStem(val figures: List<Pair<String, Figure>>, val intro: String, val question: String)
+/** Stem figural: notasi, gambar bernomor, dan teks pertanyaan. [matrix] = penalaran matriks 3 x 3. */
+data class FiguralStem(val figures: List<Pair<String, Figure>>, val intro: String, val question: String, val matrix: Boolean = false)
 
 private val figureHeader = Regex("^Gambar (\\d+):\\s*(.*)$")
 
-/** Memecah stem "[grid] ..." atau "[bentuk] ..." menjadi gambar-gambar dan teks. Null jika bukan soal figural. */
+/** Memecah stem "[grid] ...", "[bentuk] ..." atau "[matriks] ..." menjadi gambar-gambar dan teks. Null jika bukan soal figural. */
 fun parseFiguralStem(stem: String): FiguralStem? {
-    val m = Regex("^\\[(grid|bentuk)]\\s*").find(stem) ?: return null
+    val m = Regex("^\\[(grid|bentuk|matriks)]\\s*").find(stem) ?: return null
     val body = stem.substring(m.range.last + 1).lines()
     val figures = mutableListOf<Pair<String, Figure>>()
     val intro = StringBuilder()
@@ -112,7 +117,7 @@ fun parseFiguralStem(stem: String): FiguralStem? {
             i++
         }
     }
-    return FiguralStem(figures, intro.toString().trim(), tail.toString().trim())
+    return FiguralStem(figures, intro.toString().trim(), tail.toString().trim(), matrix = m.groupValues[1] == "matriks")
 }
 
 @Composable
@@ -132,7 +137,9 @@ fun FigureView(figure: Figure, size: Dp = 84.dp, modifier: Modifier = Modifier) 
 fun FiguralStemView(stem: FiguralStem, modifier: Modifier = Modifier) {
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         if (stem.intro.isNotBlank()) Text(stem.intro, style = MaterialTheme.typography.bodyLarge)
-        if (stem.figures.isNotEmpty()) {
+        if (stem.matrix) {
+            MatrixView(stem.figures.map { it.second })
+        } else if (stem.figures.isNotEmpty()) {
             val showQuestionBox = stem.intro.contains("?") || stem.question.contains("?") || stem.question.contains("Gambar 5")
             val count = stem.figures.size + if (showQuestionBox) 1 else 0
             val perRow = 4
@@ -151,6 +158,33 @@ fun FiguralStemView(stem: FiguralStem, modifier: Modifier = Modifier) {
             if (showQuestionBox && stem.figures.size % perRow == 0) Row { QuestionBox() }
         }
         if (stem.question.isNotBlank()) Text(stem.question, style = MaterialTheme.typography.bodyLarge)
+    }
+}
+
+/** Penalaran matriks: delapan gambar dalam kotak 3 x 3, sel terakhir berisi tanda tanya. */
+@Composable
+private fun MatrixView(figures: List<Figure>) {
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val gap = 8.dp
+        val cell = ((maxWidth - gap * 2 - 24.dp) / 3).coerceAtMost(96.dp)
+        Column(
+            Modifier.clip(RoundedCornerShape(12.dp)).background(MaterialTheme.colorScheme.surfaceVariant).padding(12.dp)
+                .semantics { contentDescription = "Matriks tiga kali tiga, sel terakhir kosong" },
+            verticalArrangement = Arrangement.spacedBy(gap)
+        ) {
+            (0 until 3).forEach { row ->
+                Row(horizontalArrangement = Arrangement.spacedBy(gap)) {
+                    (0 until 3).forEach { col ->
+                        val fig = figures.getOrNull(row * 3 + col)
+                        if (fig != null) FigureView(fig, cell)
+                        else Column(
+                            Modifier.size(cell).clip(RoundedCornerShape(8.dp)).background(Color.White).border(1.5.dp, Muted, RoundedCornerShape(8.dp)),
+                            verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally
+                        ) { Text("?", style = MaterialTheme.typography.headlineMedium, color = Muted) }
+                    }
+                }
+            }
+        }
     }
 }
 

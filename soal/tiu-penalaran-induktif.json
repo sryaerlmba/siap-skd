@@ -1,0 +1,3082 @@
+[
+  {
+    "id": "tiu-verbal-penalaran_induktif-0001",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Seorang petugas Dukcapil mengambil 50 berkas secara acak dari arsip berkas permohonan KTP yang dikembalikan kepada pemohon selama tahun 2026 karena tidak lengkap. Dari 50 berkas itu, 38 berkas tidak dilampiri fotokopi kartu keluarga.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua berkas yang dikembalikan tahun itu tidak dilampiri fotokopi kartu keluarga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 38 dari setiap 50 permohonan KTP di kantor itu ditolak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pemohon KTP di kantor itu umumnya malas membaca daftar persyaratan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sebagian besar berkas yang dikembalikan tahun itu tidak dilampiri fotokopi KK",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Fotokopi kartu keluarga adalah dokumen yang paling sulit diperoleh warga",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sampel acak 50 berkas mewakili arsip berkas yang dikembalikan, dan 38 dari 50 (76%) cukup untuk menyebut sebagian besar. A berlebihan karena 12 berkas lain melampirkan KK. B salah membaca dasar data: 50 berkas itu adalah berkas yang dikembalikan, bukan semua permohonan. C dan E menebak penyebab yang tidak diukur.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0002",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Di Kecamatan Sukamaju terdapat 600 titik lampu penerangan jalan. Petugas Dinas Perhubungan memeriksa 60 titik yang dipilih secara acak dari seluruh ruas jalan di kecamatan itu. Ternyata 9 titik lampu mati.\nSimpulan yang paling berpeluang benar tentang seluruh lampu di kecamatan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Lampu yang mati di kecamatan itu tepat 9 titik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 90 titik lampu di kecamatan itu mati",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 9 dari setiap 100 lampu di kecamatan itu mati",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Lampu di kecamatan tetangga kemungkinan besar juga mati sekitar 15%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Semua lampu di ruas yang diperiksa harus segera diganti",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "9 dari 60 berarti 15%. Karena sampel diambil acak dari semua ruas, proporsi itu dapat diberlakukan ke 600 titik: 15% x 600 = 90. A menganggap sampel sama dengan seluruh lampu, C salah menghitung persentase (9 dari 60, bukan 9 dari 100), D memperluas ke kecamatan lain yang tidak diperiksa, dan E adalah usulan, bukan simpulan dari data.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0003",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Gudang logistik kabupaten menerima satu kiriman berisi 500 karung beras bantuan. Petugas mengambil 25 karung secara acak dari berbagai tumpukan. Ke-25 karung itu beratnya sesuai label dan berasnya tidak berkutu.\nSimpulan yang paling dapat dipertanggungjawabkan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiriman dari pemasok yang sama bulan depan pasti juga bermutu baik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada satu pun karung dalam kiriman itu yang beratnya kurang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kiriman itu secara keseluruhan sesuai label dan bebas kutu",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pemasok beras itu kemungkinan besar pemasok terbaik di provinsi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hasil pemeriksaan 25 karung tidak memberi gambaran apa pun tentang 475 karung lainnya",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sampel acak dari berbagai tumpukan yang seluruhnya baik mendukung penilaian bahwa kiriman itu secara keseluruhan sesuai label dan bebas kutu. B terlalu mutlak: 25 karung tidak menjamin 500 karung tanpa kecuali. A memperluas ke kiriman lain pada waktu lain. D tidak didukung karena tidak ada pembanding pemasok lain. E terlalu lemah, sebab sampel acak justru memberi gambaran.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0004",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Dinas Perhubungan mewawancarai 200 pengguna bus kota di halte-halte pada 3 kecamatan yang dipilih secara acak dari 10 kecamatan yang dilalui bus. Sebanyak 142 orang (71%) ingin jam operasional bus diperpanjang sampai pukul 22.00.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Lebih dari separuh pengguna bus kota kemungkinan besar ingin jam operasional diperpanjang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua warga kota, termasuk yang tidak pernah naik bus, ingin bus beroperasi sampai pukul 22.00",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga yang tidak memakai bus kemungkinan juga ingin jam operasional diperpanjang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Jumlah penumpang bus akan naik 71% bila jam operasional diperpanjang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pengguna bus di 7 kecamatan lainnya cenderung menolak perpanjangan jam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kecamatan dipilih acak dari wilayah yang dilalui bus dan respondennya pengguna bus, jadi angka 71% wajar digeneralisasi ke pengguna bus kota. B memperluas ke semua warga dan memakai kata 'semua'. C membahas kelompok yang tidak ditanya. D salah membaca 71% sebagai kenaikan penumpang. E bertentangan dengan alasan memilih kecamatan secara acak.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0005",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Bagian umum sebuah dinas mencatat pengiriman surat ke Kantor Kecamatan Batujaya melalui kurir pos. Dari 12 kali pengiriman tahun ini, 11 surat tiba dalam 2 hari kerja dan 1 surat tiba dalam 4 hari kerja, yaitu saat libur panjang.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Surat ke semua kecamatan pasti tiba dalam 2 hari kerja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kurir pos tidak dapat diandalkan karena pernah terlambat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Surat ke Kecamatan Batujaya lewat kurir pos biasanya tiba dalam 2 hari kerja",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Libur panjang selalu membuat surat terlambat tepat 2 hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kurir swasta kemungkinan besar lebih cepat daripada kurir pos",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sebelas dari dua belas pengiriman tiba dalam 2 hari kerja, jadi pola yang kuat adalah 'biasanya 2 hari kerja' untuk rute itu. A memperluas ke semua kecamatan dan memakai kata 'pasti'. B membesar-besarkan satu pengecualian. D menarik aturan 'selalu' dari satu kejadian. E membandingkan dengan kurir swasta yang tidak ada datanya.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0006",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "PDAM mengukur kekeruhan air di 30 titik jaringan setiap minggu selama musim kemarau, Juni sampai Agustus. Semua hasil pengukuran berada di bawah batas kekeruhan yang diizinkan. Pengukuran pada musim hujan belum pernah dilakukan.\nSimpulan yang paling dapat dipertanggungjawabkan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Selama kemarau, kekeruhan air di jaringan itu memenuhi batas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Air di jaringan itu memenuhi batas kekeruhan sepanjang tahun, termasuk musim hujan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pada musim hujan, air di jaringan itu kemungkinan besar keruh",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kekeruhan air di jaringan itu tidak dipengaruhi pergantian musim",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Ke-30 titik itu adalah titik dengan air paling jernih di kota",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Data hanya mencakup musim kemarau, jadi generalisasi yang aman berlaku untuk musim kemarau. B dan D memperluas ke musim hujan yang belum diukur. C juga menebak musim hujan, kali ini ke arah sebaliknya, tanpa data. E membandingkan dengan titik lain yang tidak diukur.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0007",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Tim inspektorat mengunjungi 10 desa yang dipilih secara acak dari 40 desa di Kecamatan Cibeber. Sembilan desa di antaranya sudah memasang papan informasi APBDes di depan kantor desa.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hanya 9 desa di Kecamatan Cibeber yang sudah memasang papan informasi APBDes",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Semua desa di Kecamatan Cibeber pasti sudah memasang papan informasi APBDes",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Desa yang belum memasang papan kemungkinan besar menyalahgunakan dana desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Papan informasi APBDes membuat warga lebih percaya kepada kepala desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sebagian besar desa di Kecamatan Cibeber sudah memasang papan informasi APBDes",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "9 dari 10 desa sampel acak mendukung simpulan bahwa sebagian besar dari 40 desa sudah memasang papan. A keliru menganggap jumlah di sampel sama dengan jumlah di seluruh kecamatan. B terlalu mutlak karena di sampel pun ada satu desa yang belum. C dan D menyimpulkan hal yang tidak diukur, yaitu penyalahgunaan dana dan kepercayaan warga.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0008",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perpustakaan daerah mencatat 10 judul buku yang paling sering dipinjam selama enam bulan terakhir. Delapan dari 10 judul itu adalah buku persiapan tes, seperti tes CPNS dan tes masuk perguruan tinggi.\nSimpulan yang paling kuat didukung data tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian besar peminjam di perpustakaan itu adalah calon peserta tes CPNS",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Buku persiapan tes termasuk koleksi yang paling diminati",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Buku persiapan tes adalah jenis buku yang paling banyak dimiliki perpustakaan itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Minat peminjam terhadap buku fiksi cenderung menurun dalam enam bulan terakhir",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Perpustakaan itu sebaiknya berhenti membeli buku selain buku persiapan tes",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Data berupa peringkat judul yang paling sering dipinjam, jadi yang didukung adalah tingginya minat pada buku persiapan tes. A melompat ke komposisi peminjam: judul yang populer belum tentu dipinjam oleh sebagian besar orang. C mencampur permintaan dengan jumlah koleksi. D menyebut tren yang tidak ada datanya, dan E adalah usulan kebijakan, bukan simpulan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0009",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Sebuah kabupaten terdiri atas empat kecamatan. Jumlah rumah tangga di Kecamatan Kota sama dengan gabungan Kecamatan Sukaraja, Cimanggu, dan Pasirjaya, sedangkan ketiga kecamatan itu masing-masing hampir sama besar. Survei acak 100 rumah tangga di tiap kecamatan menemukan persentase pemakai kompor gas LPG: Kota 80%, Sukaraja 40%, Cimanggu 45%, dan Pasirjaya 35%.\nPerkiraan yang paling berpeluang benar tentang persentase pemakai LPG di seluruh kabupaten adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 50%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 60%",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 80%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 40%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat diperkirakan karena hasil tiap kecamatan berbeda",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kecamatan Kota mencakup separuh rumah tangga kabupaten (80%), dan tiga kecamatan lain mencakup separuh sisanya dengan rata-rata (40 + 45 + 35) : 3 = 40%. Jadi (80% + 40%) : 2 = 60%. A adalah rata-rata biasa empat angka yang mengabaikan bobot jumlah rumah tangga. C dan D hanya memakai sebagian kecamatan. E terlalu lemah karena perbedaan antarkecamatan justru dapat ditimbang.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0010",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Petugas metrologi memeriksa timbangan di 20 kios yang dipilih secara acak dari 200 kios di Pasar Baru. Tiga timbangan menunjukkan selisih lebih dari 50 gram dibandingkan anak timbangan standar.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tiga pedagang di Pasar Baru sengaja mencurangi pembeli",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hampir semua timbangan di kios-kios Pasar Baru tidak akurat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian kecil timbangan di Pasar Baru tidak akurat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Timbangan di pasar lain di kota itu kemungkinan besar lebih buruk",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pemeriksaan 20 kios terlalu sedikit untuk mengetahui apa pun tentang Pasar Baru",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "3 dari 20 timbangan sampel acak (15%) bermasalah, jadi generalisasi yang wajar adalah sebagian kecil timbangan di pasar itu tidak akurat. A menyimpulkan niat curang padahal yang diukur hanya ketepatan alat. B bertentangan dengan data karena 17 timbangan akurat. D membahas pasar lain yang tidak diperiksa, dan E terlalu lemah karena sampel acak 20 dari 200 sudah memberi gambaran.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0011",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Selama setahun, bagian umum sebuah dinas memakai printer dari enam merek berbeda. Pada setiap merek, satu kali isi tinta isi ulang hanya cukup untuk kira-kira separuh jumlah halaman yang dapat dicetak dengan satu tinta asli merek itu.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tinta asli kemungkinan besar lebih hemat biaya daripada tinta isi ulang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Tinta isi ulang selalu menghasilkan cetakan yang lebih buram",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perbedaan itu hanya terjadi pada satu atau dua merek printer tertentu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua kerusakan printer di dinas itu disebabkan oleh tinta isi ulang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tinta isi ulang pada umumnya menghasilkan lebih sedikit halaman daripada tinta asli",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pola yang sama muncul pada enam merek berbeda, sehingga generalisasi bahwa tinta isi ulang pada umumnya menghasilkan lebih sedikit halaman cukup kuat. A tampak masuk akal, tetapi harga tidak disebut; jika tinta isi ulang jauh lebih murah, bisa saja tetap lebih hemat. B membahas mutu cetakan yang tidak diukur, C bertentangan dengan data enam merek, dan D menyimpulkan penyebab kerusakan yang tidak dicatat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0012",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Formulir daring untuk surat pengantar diuji coba di 5 kantor kelurahan dengan kondisi berbeda: dua di pusat kota, dua di pinggiran, dan satu di daerah perbukitan yang sinyalnya lemah. Di kelima kantor itu, waktu layanan rata-rata turun 30 sampai 40%.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Formulir daring hanya bermanfaat di kelurahan yang sinyalnya kuat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Di kelurahan lain di kota itu, formulir daring kemungkinan besar juga mempercepat layanan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Waktu layanan di semua kelurahan pasti turun tepat 35%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pegawai kelurahan cenderung lebih menyukai formulir daring daripada formulir kertas yang lama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kelurahan di pinggiran kota mendapat manfaat paling besar dari formulir daring",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Uji coba dilakukan di lokasi yang beragam, termasuk yang sinyalnya lemah, dan hasilnya konsisten. Keragaman itu membuat generalisasi ke kelurahan lain di kota yang sama cukup kuat. A bertentangan dengan hasil di daerah perbukitan. C terlalu pasti dan angkanya terlalu tepat. D membahas kesukaan pegawai yang tidak diukur, dan E tidak didukung karena hasil per lokasi tidak dirinci.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0013",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Seleksi berkas sebuah instansi diikuti 500 pelamar: 400 dari kota dan 100 dari desa. Yang lulus seleksi berkas ada 50 orang, terdiri atas 40 pelamar kota dan 10 pelamar desa.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelamar dari kota lebih berpeluang lulus seleksi berkas daripada pelamar desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Panitia seleksi cenderung memihak pelamar yang berasal dari kota",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pelamar desa lebih sering gagal karena kurang informasi tentang syarat berkas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pelamar dari desa sebaiknya tidak mendaftar pada seleksi berikutnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Peluang lulus pelamar kota dan pelamar desa kurang lebih sama",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tingkat kelulusan pelamar kota 40 dari 400 = 10%, dan pelamar desa 10 dari 100 = 10%. Jadi peluangnya sama. A dan B terkecoh oleh jumlah lulusan kota yang lebih banyak, padahal pelamar kota juga empat kali lebih banyak. C keliru karena pelamar desa tidak lebih sering gagal, dan penyebabnya pun tidak ada datanya. D adalah saran yang tidak berdasar.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0014",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Petugas kelurahan mewawancarai 30 warga yang datang menyetor sampah ke bank sampah pada hari Minggu. Sebanyak 29 orang mengaku rutin memilah sampah organik dan anorganik di rumah. Kelurahan itu dihuni sekitar 3.000 keluarga, dan yang menjadi nasabah bank sampah sekitar 150 keluarga.\nSimpulan yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga kelurahan itu pada umumnya rutin memilah sampah di rumah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Bank sampah membuat warga yang semula tidak memilah menjadi rajin memilah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga yang tidak datang pada hari Minggu tidak memilah sampah di rumah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Nasabah bank sampah itu pada umumnya rutin memilah sampah di rumah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Satu orang yang tidak memilah sampah datang hanya untuk menjual barang bekas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Responden adalah penyetor bank sampah, jadi hasilnya mewakili nasabah, bukan seluruh 3.000 keluarga. A memperluas ke seluruh warga padahal nasabah hanya sekitar 5% keluarga dan mereka adalah orang yang memang peduli sampah. B menganggap bank sampah sebagai penyebab, padahal bisa sebaliknya: warga yang sudah memilah yang datang. C dan E menebak hal yang tidak ditanyakan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0015",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Sejak loket pembayaran PBB di kantor kecamatan dipindah dari lantai 1 ke lantai 3 yang tidak memiliki lift, jumlah wajib pajak berusia di atas 60 tahun yang membayar langsung di loket turun tajam. Jumlah wajib pajak usia muda yang membayar di loket hampir tidak berubah.\nPenjelasan yang paling mungkin atas data tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Wajib pajak lansia di kecamatan itu tidak lagi mau membayar PBB",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Naik tangga ke lantai 3 menyulitkan wajib pajak lansia",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Petugas di loket yang baru kemungkinan kurang ramah kepada warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Wajib pajak muda lebih taat membayar pajak daripada wajib pajak lansia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jumlah lansia di kecamatan itu berkurang tajam dalam waktu singkat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perubahan yang terjadi adalah letak loket, dan dampaknya hanya pada kelompok yang paling sulit naik tangga. B menjelaskan kedua fakta sekaligus. A melompat ke kesimpulan bahwa lansia berhenti membayar, padahal mereka bisa membayar lewat jalur lain. C seharusnya berdampak pada semua usia. D tidak menjelaskan perubahan, dan E sangat kecil peluangnya terjadi dalam waktu singkat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0016",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Pekan ini puskesmas menerima lonjakan pasien diare dari RT 02 dan RT 03, padahal bulan-bulan sebelumnya jumlahnya normal. Warga kedua RT itu sama-sama mengambil air minum dari satu sumur umum. Di RT 01 dan RT 04 yang memakai air PDAM, tidak ada lonjakan.\nPenjelasan yang paling mungkin adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga RT 02 dan RT 03 umumnya lebih jarang mencuci tangan daripada warga RT lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Cuaca panas pekan ini membuat banyak warga terkena diare",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Puskesmas kehabisan obat diare sehingga pasien datang berulang kali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Air PDAM di RT 01 dan RT 04 sudah pasti bebas dari kuman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Air sumur umum itu kemungkinan tercemar",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lonjakan muncul tiba-tiba dan hanya di RT yang memakai sumur yang sama, sehingga sumber air itulah faktor bersama yang paling mungkin. A menyebut kebiasaan yang tidak berubah mendadak, jadi sulit menjelaskan lonjakan pekan ini. B seharusnya berdampak pada semua RT. C tidak menjelaskan mengapa hanya dua RT, dan D terlalu pasti serta tidak menjelaskan lonjakan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0017",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Setelah aplikasi pengaduan warga diperbarui dengan fitur unggah foto dan pelacakan status, jumlah pengaduan jalan rusak naik tiga kali lipat dalam dua bulan. Survei lapangan Dinas PU pada periode yang sama menunjukkan jumlah titik jalan rusak tidak bertambah.\nPenjelasan yang paling mungkin atas kenaikan pengaduan adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kondisi jalan di kota itu memburuk tiga kali lipat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kepuasan warga terhadap pemerintah kota cenderung menurun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Fitur baru membuat warga lebih mudah dan lebih mau melapor",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Petugas survei lapangan sengaja mengecilkan jumlah jalan rusak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Fitur unggah foto membuat pengaduan palsu meningkat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Masalah di lapangan tetap, yang berubah adalah sarana melapor. Jadi kenaikan pengaduan paling mungkin karena melapor menjadi lebih mudah. A bertentangan dengan survei lapangan. B dan E tidak didukung data apa pun. D menuduh tanpa bukti dan tidak lebih sederhana daripada C.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0018",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perpustakaan keliling mengunjungi enam desa dengan koleksi buku dan petugas yang sama. Mulai bulan lalu, jadwal kunjungan ke Desa Mekar dan Desa Sari dipindah dari Selasa pagi ke Sabtu pagi, sedangkan empat desa lain tetap Selasa pagi. Peminjaman buku anak naik tajam hanya di Desa Mekar dan Desa Sari.\nPenjelasan yang paling mungkin adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Anak-anak di Desa Mekar dan Desa Sari lebih gemar membaca daripada anak di desa lain",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Buku anak yang dibawa ke kedua desa itu lebih menarik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Orang tua di empat desa lain cenderung melarang anak meminjam buku",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pada Sabtu pagi umumnya lebih banyak anak yang tidak bersekolah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Petugas perpustakaan keliling lebih bersemangat bekerja pada hari Sabtu",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Satu-satunya perbedaan adalah hari kunjungan, dan pada Sabtu pagi lebih banyak anak yang libur sekolah sehingga bisa datang. A tidak menjelaskan kenaikan yang baru terjadi setelah jadwal pindah. B bertentangan dengan keterangan bahwa koleksinya sama. C dan E adalah dugaan tanpa dasar.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0019",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Konsumsi listrik (kWh) sebuah kantor pada bulan Juli naik 25% dibanding Juni. Jumlah pegawai, jam kerja, dan peralatan kantor tidak berubah. Suhu udara rata-rata pada bulan Juli 3 derajat lebih tinggi daripada Juni.\nPenjelasan yang paling mungkin atas kenaikan konsumsi listrik adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Tarif listrik per kWh naik sejak bulan Juli",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ada pegawai baru yang membawa peralatan listrik tambahan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Meteran listrik kantor itu pasti rusak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pegawai kemungkinan sering lupa mematikan lampu pada bulan Juli",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pendingin ruangan bekerja lebih berat karena udara lebih panas",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Satu-satunya perubahan yang tercatat adalah suhu, dan suhu yang lebih tinggi membuat pendingin ruangan memakai lebih banyak listrik. A keliru karena tarif memengaruhi tagihan, bukan jumlah kWh. B bertentangan dengan data pegawai dan peralatan yang tetap. C terlalu pasti tanpa bukti. D tidak didukung data apa pun, sedangkan E didukung oleh perubahan suhu.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0020",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Setelah aturan wajib helm diterapkan ketat di sebuah kabupaten, data setahun menunjukkan: jumlah kecelakaan sepeda motor hampir sama dengan tahun sebelumnya, korban yang meninggal di lokasi kecelakaan turun 40%, tetapi pasien cedera kepala yang dirawat di rumah sakit naik 15%.\nPenjelasan yang paling mungkin atas naiknya pasien cedera kepala adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Helm membuat pengendara lebih mudah mengalami cedera kepala",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pengendara cenderung lebih ceroboh karena merasa aman memakai helm",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian korban yang dulu meninggal di lokasi kini selamat dan dirawat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Aturan wajib helm tidak mengurangi dampak kecelakaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rumah sakit kini lebih sering salah mendiagnosis cedera kepala",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kecelakaan tidak bertambah, tetapi kematian di lokasi turun. Korban yang dulu meninggal kini bertahan hidup dan masuk rumah sakit, sehingga pasien cedera kepala bertambah. B tidak cocok dengan jumlah kecelakaan yang tetap. A dan D bertentangan dengan turunnya kematian di lokasi. E tidak didukung data.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0021",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Tempat sampah di taman kota ditambah dari 5 menjadi 20 buah dan diletakkan di dekat bangku. Sebulan kemudian, sampah yang berserakan di rumput jauh berkurang, padahal jumlah pengunjung naik. Jadwal dan jumlah petugas kebersihan tidak berubah.\nPenjelasan yang paling mungkin adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengunjung taman sekarang tidak lagi membawa makanan dan minuman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Petugas kebersihan bekerja dua kali lebih lama daripada sebelumnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pengunjung yang baru datang pasti lebih disiplin daripada pengunjung lama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tempat sampah yang dekat memudahkan pengunjung membuang sampah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jumlah pengunjung yang naik membuat taman lebih bersih",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perubahan yang terjadi adalah jumlah dan letak tempat sampah, dan itu cocok dengan berkurangnya sampah berserakan. B bertentangan dengan keterangan petugas yang tetap. A dan C tidak didukung data, dan C memakai kata 'pasti'. E membalik hubungan: pengunjung yang lebih banyak justru lazimnya menambah sampah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0022",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Selama bertahun-tahun, kasus TBC di sebuah kabupaten hanya dicatat dari pasien yang datang sendiri ke puskesmas. Tahun lalu puskesmas mulai memeriksa warga dari rumah ke rumah. Pada tahun itu, jumlah kasus TBC yang tercatat naik dua kali lipat.\nPenjelasan yang paling mungkin atas kenaikan angka itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Penularan TBC di kabupaten itu meningkat dua kali lipat dalam setahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Petugas yang datang ke rumah-rumah ikut menularkan TBC",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kasus lama yang dulu tidak terdeteksi kemungkinan besar kini ikut ditemukan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pemeriksaan dari rumah ke rumah membuat data menjadi tidak akurat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Obat TBC di puskesmas cenderung kurang manjur",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Cara mencari kasus berubah dari menunggu menjadi mendatangi. Kasus yang dulu tidak tercatat kini ikut terhitung, sehingga angka tercatat naik walaupun penularan belum tentu bertambah. A mengabaikan perubahan cara pencatatan. B dan E tidak didukung data. D keliru karena pemeriksaan aktif justru membuat data lebih lengkap.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0023",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Kelurahan Puri dan Kelurahan Asri memakai aplikasi antrean yang sama. Jumlah loket dan lama layanan rata-rata di kedua kantor hampir sama. Bedanya, Kelurahan Puri mengirim SMS kepada warga 15 menit sebelum gilirannya tiba. Persentase warga yang tidak ada di tempat saat nomornya dipanggil: Puri 5%, Asri 30%.\nPenjelasan yang paling mungkin atas perbedaan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga Kelurahan Asri pada umumnya kurang sabar daripada warga Kelurahan Puri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Aplikasi antrean di Kelurahan Asri sering mengalami gangguan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "SMS pengingat membuat warga Puri kembali tepat waktu sebelum dipanggil",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pegawai Kelurahan Puri melayani warga jauh lebih cepat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sebagian besar warga Kelurahan Asri tidak memiliki telepon genggam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Faktor yang membedakan kedua kantor hanya SMS pengingat. Dengan SMS, warga boleh menunggu di luar, tetapi tetap kembali sebelum dipanggil. D bertentangan dengan keterangan lama layanan yang sama. A, B, dan E adalah dugaan tanpa data.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0024",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Dinas Kesehatan Kabupaten Utara memberi pendampingan khusus kepada 10 puskesmas yang skor kepuasan pasiennya paling rendah tahun lalu. Tahun ini skor kesepuluh puskesmas itu naik rata-rata 12 poin. Di Kabupaten Selatan, 10 puskesmas berskor paling rendah tahun lalu tidak mendapat pendampingan apa pun, tetapi skornya juga naik rata-rata 11 poin.\nPenjelasan yang paling mungkin atas kenaikan skor di Kabupaten Utara adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian besar kenaikan itu disebabkan faktor lain di luar pendampingan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pendampingan khusus berhasil menaikkan skor sekitar 12 poin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kabupaten Selatan diam-diam juga memberi pendampingan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasien di kedua kabupaten pasti menjadi lebih mudah puas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pendampingan khusus cenderung menurunkan mutu layanan puskesmas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Puskesmas berskor terendah di kabupaten lain naik hampir sama besar tanpa pendampingan. Artinya, ada faktor lain yang menaikkan skor puskesmas yang tahun lalu sangat rendah, misalnya skor yang ekstrem rendah lazimnya bergerak kembali ke arah rata-rata. Pendampingan paling banyak hanya menyumbang selisih kecil. B mengabaikan pembanding. C adalah dugaan tanpa bukti. D terlalu pasti, dan E bertentangan dengan skor yang justru naik.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0025",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Permintaan karung pasir di posko BPBD biasanya sekitar 20 karung per pekan. Pada pekan ketika BMKG mengeluarkan peringatan dini hujan lebat dan potensi banjir, permintaannya melonjak menjadi 400 karung.\nPenjelasan yang paling mungkin atas lonjakan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Karung pasir sedang banyak dipakai untuk proyek perbaikan jalan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Warga bersiap menahan air masuk ke rumah jika banjir datang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Banjir sudah pasti terjadi pada pekan itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Harga pasir di toko bangunan sedang naik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Warga kemungkinan besar menimbun karung untuk dijual kembali",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lonjakan terjadi bersamaan dengan peringatan dini banjir, dan karung pasir dipakai untuk menahan air. A dan D tidak berkaitan dengan peringatan. C terlalu pasti, karena peringatan menyatakan potensi, bukan kepastian. E adalah tuduhan tanpa dasar.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0026",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Pada semester lalu, nilai rata-rata ujian matematika kelas 5A dan 5B di sebuah SD hampir sama. Semester ini guru kelas 5A mulai memberi kuis singkat di setiap akhir pelajaran, sedangkan kelas 5B tidak. Soal ujian kedua kelas sama, dan nilai rata-rata 5A kini jauh lebih tinggi.\nPenjelasan yang paling mungkin adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kuis rutin kemungkinan besar membantu siswa 5A memahami materi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Siswa kelas 5A memang lebih cerdas daripada siswa kelas 5B",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Soal ujian untuk kelas 5A lebih mudah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Guru kelas 5B tidak menguasai materi matematika",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Siswa kelas 5B cenderung tidak mengerjakan ujian dengan serius",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kedua kelas setara pada semester lalu dan soalnya sama, sehingga perbedaan yang paling menonjol adalah kuis rutin di 5A. B bertentangan dengan nilai semester lalu yang hampir sama. C bertentangan dengan keterangan soal yang sama. D dan E adalah dugaan tanpa data.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0027",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Data sebuah kabupaten menunjukkan bahwa desa yang memiliki banyak warung internet juga memiliki banyak siswa yang diterima di perguruan tinggi negeri. Desa-desa itu semuanya terletak dekat pusat kabupaten, sedangkan desa yang hampir tidak memiliki warung internet berada di pegunungan yang jauh.\nPenjelasan yang paling mungkin atas hubungan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kedekatan dengan pusat kabupaten mendorong banyaknya warung internet dan siswa yang diterima",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Warung internet membuat siswa diterima di perguruan tinggi negeri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Siswa yang diterima di perguruan tinggi negeri kemudian pulang dan membuka warung internet di desanya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Desa pegunungan cenderung tidak memerlukan internet",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Semua siswa di desa pegunungan tidak mendaftar ke perguruan tinggi negeri",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kedua hal itu sama-sama terkumpul di desa dekat pusat kabupaten. Letak itu membawa akses sekolah, informasi, dan ekonomi yang lebih baik, sehingga dapat mendorong keduanya sekaligus. B menganggap ada hubungan langsung tanpa memperhitungkan letak desa. C membalik arah tanpa dasar. D dan E tidak didukung data, dan E memakai kata 'semua'.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0028",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Sejak jalur khusus sepeda dibangun di Jalan Melati, kecelakaan sepeda di jalan itu turun. Pada periode yang sama, jumlah pesepeda di kota naik tajam karena program 'Bersepeda ke Kantor', dan kecelakaan sepeda di seluruh kota justru bertambah. Jalur khusus sepeda baru ada di Jalan Melati.\nPenjelasan yang paling mungkin atas bertambahnya kecelakaan sepeda di seluruh kota adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jalur khusus sepeda di Jalan Melati justru membahayakan pesepeda",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Data kecelakaan di Jalan Melati kemungkinan besar salah catat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pengendara mobil di kota itu semakin ugal-ugalan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pesepeda bertambah banyak, sementara jalan lain belum punya jalur khusus",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Program 'Bersepeda ke Kantor' membuat kecelakaan di Jalan Melati bertambah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kecelakaan berkurang di satu-satunya jalan yang punya jalur sepeda, tetapi bertambah di kota seiring melonjaknya pesepeda yang melintas di jalan tanpa jalur khusus. A dan E bertentangan dengan turunnya kecelakaan di Jalan Melati. B dan C adalah dugaan tanpa data.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0029",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Jumlah permohonan paspor di sebuah kantor imigrasi pada empat bulan pertama tahun ini:\nJanuari: 420\nFebruari: 460\nMaret: 500\nApril: 540\nJika pola ini berlanjut, perkiraan jumlah permohonan pada bulan Mei yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 540 permohonan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 620 permohonan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 500 permohonan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 660 permohonan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 580 permohonan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap bulan permohonan bertambah 40 (420, 460, 500, 540), jadi Mei sekitar 540 + 40 = 580. A menganggap tidak ada pertambahan, B dan D melompat terlalu jauh, dan C membalik arah tren.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0030",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Jumlah warga yang mengunduh aplikasi layanan kependudukan daring per triwulan tahun ini:\nTriwulan I: 2.000\nTriwulan II: 4.000\nTriwulan III: 8.000\nJika pola pertumbuhannya tetap, perkiraan unduhan pada Triwulan IV yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 12.000 unduhan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 16.000 unduhan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 10.000 unduhan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 24.000 unduhan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 32.000 unduhan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah unduhan selalu menjadi dua kali lipat (2.000, 4.000, 8.000), jadi Triwulan IV sekitar 16.000. A dan C memakai pertambahan tetap, padahal pertambahannya sendiri ikut berlipat (2.000 lalu 4.000). D dan E melipatgandakan terlalu banyak.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0031",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Kunjungan wajib pajak ke sebuah kantor pajak biasanya sekitar 1.000 orang per bulan. Bulan Maret selalu lebih ramai karena menjadi batas akhir lapor SPT tahunan. Data kunjungan bulan Maret:\n2023: 3.000\n2024: 3.300\n2025: 3.600\nPerkiraan jumlah kunjungan pada Maret 2026 yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 1.100 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 3.600 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 2.300 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 4.500 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 3.900 orang",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Untuk bulan yang berpola musiman, bandingkan dengan bulan yang sama pada tahun-tahun sebelumnya. Kunjungan Maret naik 300 per tahun, jadi Maret 2026 sekitar 3.900. A mengabaikan pola musiman Maret, B mengabaikan kenaikan tahunan, C mencampur Maret dengan bulan biasa, dan D melompat terlalu jauh.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0032",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Data peserta pelatihan dasar CPNS di sebuah balai diklat:\n2023: 10 dari 200 peserta tidak lulus\n2024: 13 dari 260 peserta tidak lulus\n2025: 15 dari 300 peserta tidak lulus\nTahun 2026 balai itu akan melatih 360 peserta. Perkiraan jumlah peserta yang tidak lulus yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 18 orang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 15 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 24 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 30 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 36 orang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah yang tidak lulus mengikuti jumlah peserta, sedangkan persentasenya tetap 5% (10/200, 13/260, 15/300). Jadi 5% x 360 = 18. B menganggap jumlahnya tidak berubah walaupun peserta bertambah. E memakai 10%. C dan D melebih-lebihkan kenaikan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0033",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Jumlah kendaraan listrik yang terdaftar di Samsat sebuah kota:\n2021: 50\n2022: 70\n2023: 110\n2024: 170\n2025: 250\nJika pola pertambahannya berlanjut, perkiraan jumlah pada 2026 yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 350 kendaraan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 330 kendaraan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 270 kendaraan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 400 kendaraan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 500 kendaraan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pertambahannya 20, 40, 60, 80, yaitu selalu naik 20. Pertambahan berikutnya 100, jadi 2026 sekitar 250 + 100 = 350. B menganggap pertambahan tetap 80, C hanya menambah 20, E menganggap jumlahnya berlipat dua, dan D melompat terlalu jauh.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0034",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Jumlah pengunjung pojok baca di sebuah kantor kelurahan selama dua pekan:\nPekan 1: Senin 12, Selasa 10, Rabu 11, Kamis 10, Jumat 25\nPekan 2: Senin 13, Selasa 11, Rabu 10, Kamis 11, Jumat 26\nPerkiraan jumlah pengunjung pada hari Jumat pekan ketiga yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 11 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 18 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 40 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 26 orang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 52 orang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Hari Jumat selalu jauh lebih ramai daripada hari lain (25 dan 26), jadi perkiraan terbaik memakai data hari Jumat: sekitar 26. A memakai angka hari biasa, B mencampur hari biasa dengan hari Jumat, sedangkan C dan E melonjak tanpa dasar.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0035",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Partisipasi pemilih dalam tiga pemilihan ketua RW terakhir:\nPemilihan pertama: 300 dari 500 warga terdaftar\nPemilihan kedua: 330 dari 550 warga terdaftar\nPemilihan ketiga: 360 dari 600 warga terdaftar\nPada pemilihan berikutnya, warga terdaftar menjadi 700 orang. Perkiraan jumlah pemilih yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 390 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 360 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 450 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 700 orang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 420 orang",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Yang stabil adalah persentasenya, yaitu 60% dari warga terdaftar. Jadi 60% x 700 = 420. A hanya meneruskan pertambahan 30 pemilih, padahal kali ini warga terdaftar bertambah 100, bukan 50. B menganggap tidak ada perubahan, C terlalu tinggi, dan D menganggap semua warga memilih.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0036",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Gudang arsip sebuah dinas berkapasitas 10.000 boks. Isi gudang pada akhir tahun:\n2022: 6.200 boks\n2023: 6.900 boks\n2024: 7.600 boks\n2025: 8.300 boks\nJika pertambahan arsip setiap tahun tetap seperti itu, gudang paling berpeluang penuh pada tahun ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "2026",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "2027",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "2030",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "2028",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "2029",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Isi gudang bertambah 700 boks per tahun. Akhir 2026 menjadi 9.000, akhir 2027 menjadi 9.700, dan selama 2028 isinya melewati 10.000 (akhir 2028 menjadi 10.400). B terkecoh karena 9.700 sudah dekat, tetapi belum penuh. A terlalu cepat, sedangkan C dan E terlambat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0037",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Jumlah UMKM yang terdaftar di aplikasi pemasaran milik pemda:\n2023: 1.000\n2024: 1.200\n2025: 1.440\nJika pola pertumbuhannya berlanjut, perkiraan jumlah UMKM pada 2026 yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 1.640 UMKM",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 1.440 UMKM",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 1.730 UMKM",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 2.000 UMKM",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 1.880 UMKM",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pertumbuhannya 20% per tahun (1.000 ke 1.200, lalu 1.200 ke 1.440), sehingga 2026 sekitar 1.440 x 1,2 = 1.728, dibulatkan 1.730. A hanya menambah 200 seperti tahun pertama, padahal pertambahannya ikut membesar (200 lalu 240). B menganggap tidak tumbuh, sedangkan D dan E melompat terlalu jauh.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0038",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Setiap siswa baru kelas 1 SD di sebuah kecamatan mendapat 2 stel seragam gratis. Jumlah siswa baru kelas 1:\n2022: 800\n2023: 780\n2024: 820 (termasuk 60 siswa pindahan karena relokasi satu kompleks perumahan, kejadian satu kali)\n2025: 740\nPerkiraan kebutuhan seragam untuk tahun 2026 yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 1.480 stel",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 1.570 stel",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 1.440 stel",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 1.640 stel",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 1.400 stel",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tanpa 60 siswa pindahan, angka 2024 menjadi 760, sehingga polanya turun 20 per tahun: 800, 780, 760, 740. Tahun 2026 sekitar 720 siswa, jadi 720 x 2 = 1.440 stel. A memakai angka 2025 tanpa melihat tren, B memakai rata-rata empat tahun yang tercampur kejadian satu kali, D memakai angka 2024, dan E menurunkan dua langkah sekaligus.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0039",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Persentase pengaduan yang diselesaikan tepat waktu oleh dua unit layanan pada tahun 2025:\nUnit Barat: Triwulan I 60%, II 65%, III 70%, IV 75%\nUnit Timur: Triwulan I 90%, II 88%, III 86%, IV 84%\nJika tren kedua unit berlanjut, kapan persentase Unit Barat paling berpeluang pertama kali melampaui Unit Timur?",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Triwulan I 2026",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Triwulan II 2026",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Triwulan III 2026",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Triwulan IV 2026",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Unit Barat tidak akan pernah melampaui Unit Timur",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Unit Barat naik 5 poin per triwulan, sedangkan Unit Timur turun 2 poin. Triwulan I 2026: Barat 80%, Timur 82%, belum melampaui. Triwulan II 2026: Barat 85%, Timur 80%, Barat sudah melampaui. A terkecoh karena selisihnya sudah tipis, C dan D terlambat, dan E mengabaikan arah tren yang berlawanan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0040",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Kantor Kelurahan Sukasari mencatat jumlah surat keterangan yang diterbitkan:\nJanuari: 264 surat dalam 22 hari kerja\nFebruari: 240 surat dalam 20 hari kerja\nMaret: 252 surat dalam 21 hari kerja\nBulan April hanya memiliki 18 hari kerja karena ada beberapa hari libur nasional dan cuti bersama. Perkiraan jumlah surat yang diterbitkan pada April yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 252 surat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 264 surat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 180 surat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 216 surat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 240 surat",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap bulan rata-rata 12 surat per hari kerja (264 : 22, 240 : 20, 252 : 21). Dengan 18 hari kerja, April sekitar 12 x 18 = 216. A dan E memakai angka bulan sebelumnya tanpa memperhitungkan hari kerja yang lebih sedikit, B memakai bulan tertinggi, dan C terlalu rendah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0041",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Sisa stok vaksin di sebuah puskesmas pada akhir setiap minggu:\nMinggu ke-1: 1.200 dosis\nMinggu ke-2: 1.050 dosis\nMinggu ke-3: 900 dosis\nMinggu ke-4: 750 dosis\nJika pemakaian per minggu tetap dan tidak ada kiriman baru, stok paling berpeluang habis pada ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Akhir minggu ke-8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Akhir minggu ke-9",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Akhir minggu ke-7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Akhir minggu ke-10",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Akhir minggu ke-12",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Stok berkurang 150 dosis per minggu. Sisa 750 dosis cukup untuk 750 : 150 = 5 minggu lagi, jadi habis pada akhir minggu ke-4 + 5 = minggu ke-9. A terkecoh karena pada akhir minggu ke-8 masih tersisa 150 dosis. C terlalu cepat, sedangkan D dan E terlalu lambat.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0042",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Persentase pembayaran retribusi pasar yang dilakukan secara nontunai:\nJanuari: 30%\nFebruari: 36%\nMaret: 42%\nApril: 48%\nPada bulan Mei diperkirakan ada 2.000 transaksi pembayaran retribusi. Perkiraan jumlah transaksi nontunai pada bulan Mei yang paling berpeluang benar adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sekitar 960 transaksi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sekitar 1.200 transaksi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sekitar 1.320 transaksi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekitar 1.080 transaksi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekitar 1.500 transaksi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Persentase nontunai naik 6 poin setiap bulan, jadi Mei sekitar 54%. 54% x 2.000 = 1.080. A memakai persentase April (48%), B memakai 60% yang seharusnya untuk Juni, sedangkan C dan E terlalu tinggi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0043",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Kantor Samsat memasang papan nama loket berukuran besar; warga yang salah antre berkurang.\n2) Puskesmas menempelkan garis berwarna di lantai menuju tiap ruang periksa; pasien yang tersesat berkurang.\n3) Stasiun memasang denah dan tanda panah di setiap pintu keluar; penumpang yang bertanya arah kepada petugas berkurang.\nPrinsip umum yang paling sesuai dengan ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warna adalah petunjuk yang paling efektif untuk semua jenis layanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Petunjuk visual yang jelas mengurangi kebingungan pengguna layanan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga lebih suka mencari jalan sendiri daripada bertanya kepada petugas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua masalah layanan dapat diselesaikan dengan memasang papan petunjuk",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pengguna layanan yang bingung cenderung menyalahkan petugas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ketiga kasus memakai petunjuk yang dapat dilihat (papan, garis, denah) dan hasilnya sama: kebingungan berkurang. A hanya berlaku pada satu kasus. C membahas kesukaan warga yang tidak diukur. D memakai kata 'semua' dan melampaui data. E tidak dibahas dalam kasus mana pun.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0044",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Setelah jadwal ronda diumumkan ulang di grup percakapan warga sehari sebelumnya, kehadiran ronda naik.\n2) Setelah posyandu mengirim SMS pengingat sehari sebelum jadwal penimbangan, kehadiran ibu dan balita naik.\n3) Setelah bagian kepegawaian mengirim surel pengingat tiga hari sebelum batas unggah laporan kinerja, keterlambatan laporan turun.\nPola hubungan yang paling tepat dari ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengingat menjelang jadwal membuat orang lebih tepat memenuhi kewajiban",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Grup percakapan warga adalah media pengingat yang paling efektif",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Orang hanya mau hadir jika diberi pengingat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Media digital selalu lebih baik daripada pengumuman lisan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Keterlambatan laporan umumnya disebabkan pegawai yang malas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ketiga kasus memakai pengingat sebelum jadwal dengan media yang berbeda, dan hasilnya sama: kepatuhan naik. B hanya berlaku pada satu kasus. C memakai kata 'hanya', padahal sebelum ada pengingat pun sebagian orang sudah hadir. D membandingkan dengan pengumuman lisan yang tidak ada dalam kasus. E menebak penyebab yang tidak dibahas.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0045",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Petugas diberi bonus berdasarkan jumlah pengaduan yang ditutup; banyak pengaduan ditutup sebelum masalahnya benar-benar selesai.\n2) Kinerja staf dinilai dari jumlah laporan kegiatan; laporan bertambah banyak, tetapi isinya dangkal.\n3) Sekolah dinilai dari persentase kelulusan; sebagian guru mempermudah soal ujian.\nPrinsip umum yang paling sesuai dengan ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemberian bonus kepada pegawai selalu menurunkan mutu kerja di instansi mana pun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Angka yang dijadikan sasaran membuat orang mengejar angka, bukan tujuannya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pegawai di sektor publik pada umumnya tidak jujur",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Jumlah laporan berbanding lurus dengan mutu laporan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Penilaian kinerja sebaiknya dihapus dari semua instansi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Di ketiga kasus, sebuah angka (pengaduan ditutup, jumlah laporan, persentase lulus) menjadi sasaran, lalu orang memperbaiki angkanya tanpa memperbaiki hal yang ingin diukur. A keliru karena bonus hanya ada di satu kasus dan kata 'selalu' berlebihan. C menghakimi tanpa dasar. D bertentangan dengan kasus 2. E adalah saran ekstrem yang tidak lahir dari pola.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0046",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Ketika harga cabai segar naik tajam, penjualan cabai kering dan sambal botolan di pasar meningkat.\n2) Ketika tarif parkir di pusat kota dinaikkan, lebih banyak pegawai yang berangkat kerja naik bus.\n3) Ketika harga tiket kereta pagi dinaikkan, sebagian penumpang pindah ke kereta siang yang lebih murah.\nPola hubungan yang paling tepat dari ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kenaikan harga selalu menurunkan pendapatan penjual",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Warga kota pada umumnya lebih menyukai angkutan umum",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pemerintah sebaiknya menahan semua harga agar tidak naik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Barang atau layanan pengganti yang lebih murah biasanya bermutu jauh lebih rendah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Biaya yang naik membuat orang cenderung pindah ke pengganti yang lebih murah",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ketiga kasus menunjukkan hal yang sama: biaya naik, lalu sebagian orang pindah ke pengganti yang lebih murah. A tidak dapat disimpulkan karena pendapatan penjual tidak diukur. B hanya berkaitan dengan kasus 2, dan pegawai pindah ke bus karena biaya, bukan karena suka. C adalah saran, bukan pola. D membahas mutu yang tidak ada datanya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0047",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Setelah gang-gang di RW 05 diberi lampu penerangan, kasus penjambretan pada malam hari turun.\n2) Setelah pedagang kaki lima diizinkan berjualan sampai malam di taman kota, pencurian di taman itu berkurang.\n3) Setelah parkiran kantor dipasangi kamera pengawas dan papan pemberitahuan, kehilangan helm berkurang.\nPrinsip umum yang paling sesuai dengan ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kejahatan cenderung berkurang di tempat yang mudah diawasi atau ramai",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Lampu penerangan adalah cara mencegah kejahatan yang paling murah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kamera pengawas mampu menghentikan semua kejahatan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pelaku kejahatan pasti pindah ke tempat lain yang tidak diawasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pedagang kaki lima umumnya ikut menjaga kebersihan taman",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lampu, keramaian pedagang, dan kamera sama-sama membuat tempat lebih mudah diawasi, dan di ketiga tempat kejahatan berkurang. B membandingkan biaya yang tidak ada datanya. C dan D terlalu mutlak; D juga tidak didukung karena tidak ada informasi tentang tempat lain. E tidak berkaitan dengan kejahatan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0048",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan empat program di sebuah kelurahan.\n1) Bank sampah RW 03: dirancang dan dikelola warga, dana kecil dari iuran; masih berjalan setelah 5 tahun.\n2) Kebun gizi RW 07: dirancang dan dikelola warga, dana besar dari perusahaan; masih berjalan setelah 4 tahun.\n3) Taman baca RW 09: dirancang dan dikelola konsultan dari luar, dana besar; berhenti setelah 6 bulan.\n4) Posyandu remaja RW 02: dirancang dinas tanpa melibatkan warga, dana kecil; berhenti setelah 1 tahun.\nPola hubungan yang paling kuat didukung keempat kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Program yang dirancang dan dikelola warga sendiri lebih bertahan lama",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Program dengan dana besar cenderung cepat berhenti",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Program akan berhasil bertahan lama jika dananya berasal dari perusahaan swasta",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Program di RW bernomor ganjil lebih bertahan lama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Besar kecilnya dana menentukan bertahan tidaknya program",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua program yang bertahan sama-sama dirancang dan dikelola warga, sedangkan dua yang berhenti tidak melibatkan warga. Faktor dana tidak cocok: kebun gizi berdana besar tetap bertahan dan posyandu remaja berdana kecil tetap berhenti, sehingga B dan E gugur. C hanya cocok dengan satu kasus. D gugur karena RW 09 juga bernomor ganjil, tetapi programnya berhenti.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0049",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Pegawai yang langsung mencoba aplikasi persuratan baru saat pelatihan lebih jarang menelepon layanan bantuan daripada yang hanya menonton presentasi.\n2) Kader posyandu yang berlatih menimbang balita sendiri saat pelatihan lebih jarang salah mencatat daripada yang hanya mendengarkan materi.\n3) Petugas pemadam kebakaran yang ikut simulasi lapangan bertindak lebih cepat daripada yang hanya mengikuti ceramah.\nPrinsip umum yang paling sesuai dengan ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelatihan berbentuk ceramah sama sekali tidak ada manfaatnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Praktik langsung membuat keterampilan lebih melekat daripada penjelasan saja",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Petugas pemadam kebakaran lebih terampil daripada pegawai kantor",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Layanan bantuan aplikasi sebaiknya ditiadakan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Peserta pelatihan yang lebih muda cenderung lebih cepat menguasai keterampilan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Di ketiga kasus, peserta yang berpraktik langsung hasilnya lebih baik daripada yang hanya menerima penjelasan. A terlalu mutlak karena data hanya menunjukkan ceramah kalah efektif, bukan tidak bermanfaat. C membandingkan profesi yang tugasnya berbeda. D adalah saran yang tidak lahir dari pola. E membahas usia yang tidak ada dalam kasus.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0050",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Printer kantor diatur agar otomatis mencetak bolak-balik; pemakaian kertas turun hampir separuh.\n2) Kantin kantor meletakkan air putih di rak paling depan dan minuman manis di rak belakang; penjualan air putih naik.\n3) Formulir pendaftaran tabungan pegawai sudah terisi setoran 2% (pegawai boleh mengubahnya); jumlah peserta tabungan naik.\nPola hubungan yang paling tepat dari ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pilihan yang dijadikan bawaan atau paling mudah dijangkau lebih sering dipilih",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pegawai pada umumnya tidak peduli pada pilihan yang mereka buat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pegawai pasti menolak jika pilihan bawaan diubah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Larangan tegas lebih efektif daripada imbauan untuk mengubah kebiasaan pegawai kantor",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kertas, minuman, dan tabungan adalah kebutuhan utama pegawai",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Di ketiga kasus, orang tetap bebas memilih, tetapi pilihan yang dijadikan bawaan atau diletakkan paling mudah lebih banyak dipakai. B menghakimi pegawai tanpa data. C tidak ada datanya dan terlalu pasti. D salah karena ketiga kasus sama sekali tidak memakai larangan. E tidak berhubungan dengan pola.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0051",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Saat panen raya, harga sayur di pasar desa turun.\n2) Menjelang Lebaran, harga tiket bus antarkota naik.\n3) Pada musim pernikahan, harga sewa tenda dan kursi naik.\nPola hubungan yang paling tepat dari ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga bergerak mengikuti permintaan dan persediaan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Harga semua barang selalu naik setiap tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pedagang sengaja menaikkan harga untuk merugikan pembeli",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Harga barang dan jasa ditentukan oleh pemerintah daerah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Harga cenderung naik pada akhir pekan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Panen raya membuat persediaan sayur berlimpah, sedangkan Lebaran dan musim pernikahan membuat permintaan melonjak. Pola yang mencakup ketiganya adalah hubungan antara permintaan dan persediaan. B bertentangan dengan kasus 1. C menuduh niat pedagang tanpa data. D tidak dibahas dalam kasus. E tidak berkaitan dengan ketiga kasus.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0052",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Loket pendaftaran di kantor Samsat ditambah dari 2 menjadi 4, tetapi kasirnya tetap satu; lama layanan total warga tidak berubah.\n2) Bagian umum membeli mesin fotokopi yang dua kali lebih cepat, tetapi penjilidan masih dikerjakan manual oleh satu orang; waktu penyiapan dokumen rapat tidak berkurang.\n3) Jalan tol baru dibangun menuju kota, tetapi gerbang masuk kota tetap satu lajur; waktu tempuh pada jam sibuk hampir sama.\nPrinsip umum yang paling sesuai dengan ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Penambahan sarana pada umumnya hanya membuang-buang anggaran instansi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pekerjaan manual selalu lebih lambat daripada pekerjaan mesin",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Seluruh proses hanya secepat tahapnya yang paling lambat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Antrean panjang terjadi karena warga datang pada waktu yang bersamaan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Semua tahap harus dipercepat dengan anggaran yang sama besar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Di ketiga kasus, satu tahap dipercepat, tetapi hasil akhirnya tetap karena tahap lain yang lambat (kasir, penjilidan, gerbang) menahan seluruh proses. A terlalu luas; masalahnya adalah tahap yang dipilih, bukan penambahan sarana itu sendiri. B tidak dibahas dalam kasus. D adalah penyebab lain yang tidak didukung kasus. E adalah saran yang tidak lahir dari data.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0053",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Setelah dipasang papan bertuliskan '80% warga RT ini sudah membayar iuran sampah', warga yang membayar bertambah.\n2) Setelah sekretariat mengumumkan nama unit kerja yang sudah 100% menyerahkan laporan harta kekayaan, unit lain segera menyusul.\n3) Warung makan yang antreannya panjang makin banyak didatangi pembeli baru.\nPola hubungan yang paling tepat dari ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengumuman nama unit kerja membuat pegawai merasa malu dan marah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Makanan di warung yang ramai pasti lebih enak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga kemungkinan membayar iuran karena takut dikenai sanksi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Data persentase kepatuhan warga dan pegawai sebaiknya dirahasiakan dari publik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Orang cenderung mengikuti apa yang dilakukan kebanyakan orang di sekitarnya",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ketiga kasus menunjukkan orang terdorong berbuat sama ketika tahu banyak orang lain sudah melakukannya. A dan C menyebut perasaan atau sanksi yang tidak ada dalam kasus. B terlalu pasti dan hanya tentang satu kasus. D bertentangan dengan kasus 1 dan 2, ketika data justru mendorong kepatuhan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0054",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan dua catatan berikut.\n1) Penyuluh pertanian menguji pupuk pada petak sawah yang sama luasnya. Hasil panen dengan 1, 2, 3, dan 4 karung pupuk berturut-turut 4,0 ton; 5,0 ton; 5,4 ton; dan 5,5 ton.\n2) Kantor pelayanan menambah petugas loket. Rata-rata waktu tunggu dengan 1, 2, 3, dan 4 petugas berturut-turut 60 menit, 30 menit, 22 menit, dan 20 menit.\nPola hubungan yang paling tepat dari kedua catatan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Hasil membaik sebanding dengan banyaknya tambahan yang diberikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Setelah jumlah tertentu, tambahan justru memperburuk hasil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Setiap tambahan berikutnya memberi perbaikan yang makin kecil",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Tambahan pupuk dan petugas sama-sama tidak ada gunanya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Perbaikan terbesar selalu terjadi pada tambahan yang terakhir",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada pupuk, tambahan berturut-turut menaikkan panen 1,0; 0,4; dan 0,1 ton. Pada petugas, waktu tunggu turun 30, 8, dan 2 menit. Perbaikan tetap ada, tetapi makin kecil. A keliru karena perbaikannya tidak sebanding. B keliru karena hasil tidak pernah memburuk. D bertentangan dengan data, dan E membalik pola.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0055",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Perhatikan tiga kasus berikut.\n1) Pelatihan daring berjalan lancar di kantor dengan internet stabil, tetapi sering terputus di kantor dengan internet lemah.\n2) Kelas daring berjalan baik di sekolah yang siswanya punya laptop, tetapi tersendat di sekolah yang siswanya tidak punya perangkat.\n3) Pembayaran memakai kode QR meningkat di pasar kota, tetapi tidak di pasar desa yang sinyalnya lemah.\nPrinsip umum yang paling sesuai dengan ketiga kasus itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga desa pada umumnya menolak teknologi baru",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Layanan digital lebih buruk daripada layanan tatap muka",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kegiatan daring sebaiknya diganti dengan kegiatan tatap muka di semua kantor dan sekolah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Keberhasilan layanan digital bergantung pada tersedianya jaringan dan perangkat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Siswa yang memiliki laptop pasti lebih pintar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Di ketiga kasus, layanan digital berhasil di tempat yang jaringan atau perangkatnya memadai dan tersendat di tempat yang kekurangan. A tidak didukung karena masalahnya sinyal, bukan penolakan. B bertentangan dengan kasus yang berhasil. C adalah saran berlebihan. E tidak berkaitan dengan pola dan terlalu pasti.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0056",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Data empat kantor layanan:\nKantor 1: di kota, 3 loket, memakai antrean daring, kepuasan warga tinggi\nKantor 2: di desa, 5 loket, memakai antrean daring, kepuasan warga tinggi\nKantor 3: di kota, 5 loket, tanpa antrean daring, kepuasan warga rendah\nKantor 4: di desa, 3 loket, tanpa antrean daring, kepuasan warga rendah\nPola hubungan yang paling kuat didukung data tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Makin banyak loket, makin tinggi kepuasan warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Kantor di kota memberi layanan yang lebih memuaskan daripada kantor di desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Antrean daring hanya memuaskan warga bila jumlah loketnya 5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kepuasan warga berkaitan dengan antrean daring, bukan dengan letak atau jumlah loket",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Letak kantor, jumlah loket, dan antrean daring sama-sama tidak berpengaruh",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kepuasan tinggi muncul tepat di kantor yang memakai antrean daring (1 dan 2) dan rendah di kantor tanpa antrean daring (3 dan 4). Letak dan jumlah loket tidak cocok: kantor 1 dan 3 sama-sama di kota tetapi kepuasannya berbeda, kantor 2 dan 3 sama-sama 5 loket tetapi kepuasannya juga berbeda. Jadi A dan B gugur. C gugur karena kantor 1 hanya punya 3 loket, tetapi kepuasannya tinggi. E bertentangan dengan pola antrean daring.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0057",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Untuk mengukur kepuasan layanan, petugas Samsat membagikan kuesioner hanya kepada warga yang sudah selesai dilayani dan sedang menunggu pengambilan STNK. Hasilnya, 95% responden puas. Kepala kantor menyimpulkan hampir semua warga yang datang puas dengan layanan.\nKelemahan utama simpulan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kuesioner dibagikan dalam bentuk kertas, bukan formulir daring",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Persentase 95% terlalu tinggi sehingga tidak dapat dipercaya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Yang ditanya hanya warga yang berhasil dilayani",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kepala kantor tidak ikut membagikan kuesioner kepada warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Warga yang puas cenderung enggan mengisi kuesioner",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Responden hanya warga yang berhasil dilayani, padahal warga yang paling mungkin tidak puas, yaitu yang batal atau ditolak, tidak ditanya. Sampelnya bias ke arah puas. A dan D tidak memengaruhi siapa yang ditanya. B menolak angka tanpa alasan. E, kalau benar, justru membuat persentase puas lebih rendah daripada kenyataan, sehingga tidak melemahkan simpulan bahwa banyak warga puas.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0058",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Seorang kepala bagian mencoba kursi kerja model baru selama satu minggu dan merasa punggungnya tidak pegal lagi. Ia lalu mengusulkan pembelian 200 kursi model itu untuk seluruh pegawai karena kursi itu 'terbukti mengurangi pegal punggung'.\nKelemahan utama alasan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bukti hanya berasal dari pengalaman satu orang dalam waktu singkat",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Harga 200 kursi model baru itu cukup mahal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kepala bagian itu mungkin tidak jujur tentang rasa pegalnya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pegawai lain belum tentu menyukai warna kursi model baru itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Satu minggu adalah waktu yang cukup untuk menilai sebuah kursi",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Klaim 'terbukti' untuk 200 pegawai hanya bersandar pada satu orang selama seminggu, jadi sampelnya terlalu kecil dan waktunya terlalu singkat. B soal biaya, bukan soal benar tidaknya klaim. C menyerang orangnya tanpa dasar. D membahas selera warna, bukan bukti tentang pegal. E justru mendukung alasan tersebut.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0059",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Pada bulan pertama setelah kepala dinas yang baru dilantik, jumlah pengaduan warga turun 30%. Seorang staf menyimpulkan bahwa kepemimpinan kepala dinas baru membuat layanan membaik. Data lima tahun terakhir menunjukkan pengaduan pada bulan yang sama selalu turun sekitar 30% karena libur panjang.\nPenilaian yang paling tepat tentang simpulan staf itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Simpulan kuat karena penurunan 30% cukup besar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Simpulan kuat karena penurunan terjadi tepat setelah pelantikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Simpulan lemah karena kepala dinas baru belum berpengalaman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Simpulan lemah karena penurunan serupa selalu terjadi pada bulan itu",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Simpulan lemah karena pengaduan seharusnya naik saat libur panjang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penurunan sebesar itu selalu terjadi setiap tahun pada bulan yang sama, sehingga tidak dapat dikaitkan dengan kepala dinas baru. A mengabaikan pola tahunan. B menganggap urutan waktu sebagai sebab. C menilai orangnya, bukan buktinya. E bertentangan dengan data lima tahun.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0060",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Data puskesmas menunjukkan bahwa warga yang rutin datang ke posbindu lebih banyak tercatat menderita tekanan darah tinggi daripada warga yang jarang datang. Seorang warga menyimpulkan bahwa rutin datang ke posbindu justru membuat orang terkena tekanan darah tinggi.\nPernyataan yang paling melemahkan simpulan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Petugas posbindu mencatat hasil pemeriksaan dengan tulisan tangan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jumlah warga yang datang ke posbindu bertambah setiap tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Posbindu di kelurahan itu hanya buka sebulan sekali",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Warga yang menarik simpulan itu sendiri tidak pernah sekali pun datang ke posbindu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Penderita tekanan darah tinggi memang diminta rutin datang untuk kontrol",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "E menunjukkan arah sebab-akibat yang terbalik: penyakit itulah yang membuat orang rutin datang, bukan sebaliknya. A, B, dan C tidak berkaitan dengan hubungan sebab-akibat yang disimpulkan. D menyerang orangnya, bukan alasannya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0061",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Data dinas pendidikan menunjukkan nilai ujian siswa yang ikut les tambahan berbayar rata-rata 15 poin lebih tinggi daripada siswa yang tidak ikut les. Dinas lalu berencana mewajibkan les untuk semua siswa dengan alasan les menaikkan nilai.\nPernyataan yang paling melemahkan alasan bahwa les menaikkan nilai adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Biaya les tambahan memberatkan sebagian orang tua",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Selisih nilai 15 poin terlalu kecil untuk diperhatikan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebelum ikut les pun, nilai siswa peserta les sudah lebih tinggi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sebagian guru les juga mengajar di sekolah negeri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Nilai rata-rata siswa yang tidak ikut les cenderung naik setiap tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika siswa peserta les sudah unggul sebelum ikut les, selisih 15 poin dapat terjadi tanpa pengaruh les; yang ikut les memang siswa yang sudah lebih baik. A soal biaya, bukan soal benar tidaknya les menaikkan nilai. B tidak membantah hubungan, hanya mengecilkannya tanpa alasan. D tidak relevan. E membahas kenaikan dari tahun ke tahun, bukan perbedaan kedua kelompok.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0062",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Kelurahan menyimpulkan bahwa pemasangan lampu di gang-gang menurunkan pencurian, karena pencurian di RW yang dipasangi lampu turun 40% dalam enam bulan.\nInformasi tambahan yang paling memperkuat simpulan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Lampu yang dipasang memakai tenaga surya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Warga RW itu umumnya senang dengan lampu baru",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pada periode yang sama, pencurian di seluruh kota juga turun sekitar 40%",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pemasangan lampu dilakukan atas usulan ketua RW",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pada periode yang sama, pencurian di semua RW tanpa lampu baru tidak berubah",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "E memberi pembanding: tanpa lampu, pencurian tidak turun, sehingga penurunan di RW berlampu lebih mungkin disebabkan lampu. C justru melemahkan karena penurunan terjadi di mana-mana. A, B, dan D tidak berkaitan dengan hubungan lampu dan pencurian.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0063",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Dinas pertanian menyimpulkan bahwa varietas padi baru lebih unggul karena petani yang menanamnya panen rata-rata 7 ton per hektare, sedangkan petani yang menanam varietas lama panen 5 ton per hektare.\nInformasi yang paling melemahkan simpulan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga gabah varietas baru dan varietas lama sama di pasar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Benih varietas baru hanya dibagikan kepada petani bersawah irigasi baik",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Panen varietas baru terjadi seminggu lebih lambat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sebagian petani varietas lama ingin mencoba varietas baru",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Di lahan uji coba, hasil varietas baru juga sekitar 7 ton per hektare",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jika varietas baru hanya ditanam di sawah beririgasi baik, hasil yang lebih tinggi bisa disebabkan oleh irigasi, bukan oleh varietasnya. E justru memperkuat simpulan. A, C, dan D tidak berkaitan dengan perbandingan hasil panen.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0064",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Akun media sosial dinas pariwisata membuat jajak pendapat: 'Perlukah festival kuliner diadakan setiap bulan?' Sebanyak 2.400 pengikut akun itu menjawab, dan 88% menjawab perlu. Dinas menyimpulkan bahwa mayoritas warga kota menginginkan festival kuliner setiap bulan.\nKelemahan utama simpulan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jumlah 2.400 penjawab terlalu sedikit untuk kota sebesar itu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Festival kuliner setiap bulan kemungkinan menimbulkan kemacetan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Penjawab hanya pengikut akun pariwisata, belum tentu mewakili warga kota",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Jajak pendapat itu diadakan pada malam hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Hasil jajak pendapat diumumkan di akun yang sama",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pengikut akun dinas pariwisata adalah orang yang tertarik pada acara wisata dan kuliner, dan mereka memilih sendiri untuk menjawab. Sampel seperti ini bias. A keliru: 2.400 orang cukup banyak jika dipilih secara acak; masalahnya cara memilih, bukan jumlahnya. B adalah keberatan terhadap kebijakan, bukan kelemahan simpulan. D dan E tidak relevan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0065",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Uji coba kotak saran digital di Kecamatan Cempaka membuat jumlah saran warga naik dua kali lipat. Pemerintah kabupaten berencana menerapkannya di 20 kecamatan lain karena yakin hasilnya akan sama.\nInformasi yang paling memperkuat keyakinan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Camat Cempaka sangat aktif mempromosikan kotak saran itu kepada warganya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian besar saran yang masuk membahas jalan rusak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kotak saran digital itu dibuat sendiri oleh pegawai pemkab",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Biaya pembuatan kotak saran digital tergolong murah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Penduduk, pendidikan, dan akses internet Cempaka mirip kecamatan lain",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Generalisasi dari satu kecamatan menjadi kuat jika kecamatan itu mewakili kecamatan lain, dan E menunjukkan kemiripan itu. A justru melemahkan karena keberhasilan bisa berasal dari camat yang aktif, yang belum tentu ada di kecamatan lain. B, C, dan D tidak berkaitan dengan apakah hasilnya akan sama.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0066",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Setelah kamera tilang elektronik dipasang di 5 persimpangan, pelanggaran lampu merah di kelima persimpangan itu turun 60%. Kepala dinas menyimpulkan bahwa kamera tilang elektronik membuat pengendara di seluruh kota lebih tertib.\nInformasi yang paling melemahkan simpulan kepala dinas adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Denda tilang elektronik dikirim ke alamat pemilik kendaraan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Di persimpangan tanpa kamera, pelanggaran lampu merah justru naik",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Penurunan pelanggaran di kelima persimpangan itu bertahan selama setahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Jumlah kendaraan yang melintas di kelima persimpangan itu tidak berubah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pengendara di kota itu pada umumnya mendukung tilang elektronik",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Simpulan berbicara tentang seluruh kota, padahal data hanya dari persimpangan berkamera. Jika pelanggaran di tempat lain malah naik, pengendara hanya tertib di depan kamera, bukan lebih tertib secara umum. C dan D justru memperkuat penurunan di lima persimpangan itu. A tidak relevan. E membahas dukungan, bukan perilaku.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0067",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Seorang pegawai bertanya kepada empat rekan satu ruangannya tentang usulan jam masuk kantor pukul 07.00. Tiga orang setuju. Ia lalu melaporkan bahwa 75% dari 600 pegawai dinas setuju dengan usulan itu.\nKelemahan utama laporan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jam masuk pukul 07.00 terlalu pagi bagi pegawai yang rumahnya jauh",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Angka 75% sudah lebih dari separuh jumlah pegawai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Survei seharusnya dilakukan oleh bagian kepegawaian",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Empat orang yang semuanya dari satu ruangan tidak mewakili 600 pegawai",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pegawai yang ditanya kemungkinan besar sudah lama bekerja",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Laporan menggeneralisasi dari empat orang yang semuanya dari satu ruangan ke 600 pegawai. Sampelnya terlalu kecil dan tidak beragam. A adalah pendapat tentang usulan, bukan kelemahan laporan. B tidak membantah apa pun. C mempersoalkan siapa yang melakukan survei, bukan cara mengambil sampel. E tidak relevan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0068",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Sebuah puskesmas mulai mengirim pesan pengingat minum obat kepada pasien TBC. Setahun kemudian, persentase pasien yang menuntaskan pengobatan naik dari 70% menjadi 85%. Kepala puskesmas menyimpulkan bahwa pesan pengingat itulah penyebab kenaikannya.\nInformasi tambahan yang paling memperkuat simpulan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jumlah pasien TBC di puskesmas itu bertambah pada tahun tersebut",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian besar pasien mengaku senang menerima pesan pengingat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pada tahun yang sama, puskesmas juga mulai mengantar obat langsung ke rumah setiap pasien",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pasien yang nomornya tidak aktif dan tidak menerima pesan tetap tuntas sekitar 70%",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pesan pengingat dikirim setiap pagi pukul 07.00",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "D memberi pembanding di puskesmas yang sama pada waktu yang sama: pasien yang tidak menerima pesan tidak mengalami kenaikan. Ini mendukung pesan sebagai penyebab. B hanya menunjukkan pasien menyukai pesan, bukan bahwa pesan membuat mereka tuntas berobat. C justru melemahkan karena ada penyebab lain. A dan E tidak berkaitan dengan sebab kenaikan.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0069",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Pada bulan Desember, saat libur sekolah dan akhir tahun, museum daerah dikunjungi 5.000 orang. Dinas memperkirakan jumlah pengunjung museum dalam setahun sekitar 60.000 orang, yaitu 5.000 x 12.\nKelemahan utama perkiraan tersebut adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Museum daerah itu tidak memungut tiket masuk",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hasil perkalian 5.000 x 12 seharusnya bukan 60.000",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pengunjung bulan Desember kemungkinan besar berasal dari luar kota",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Museum sebaiknya dibuka juga pada malam hari",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Desember musim libur, jadi pengunjungnya kemungkinan tidak mewakili bulan lain",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Perkiraan setahun memakai satu bulan yang tidak biasa, yaitu musim libur, sehingga hasilnya cenderung terlalu tinggi. B keliru karena hitungannya benar. C tidak memengaruhi jumlah pengunjung setahun. A dan D tidak berkaitan dengan perkiraan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-verbal-penalaran_induktif-0070",
+    "subtest": "TIU",
+    "group": "verbal",
+    "tag": "penalaran_induktif",
+    "stem": "Survei di 3 SD unggulan di pusat kota menunjukkan 90% siswa kelas 6 lancar memahami bacaan. Dinas pendidikan menyimpulkan bahwa kemampuan membaca siswa SD di seluruh kabupaten sudah baik.\nInformasi yang paling melemahkan simpulan itu adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian besar SD di kabupaten itu ada di desa dengan buku dan guru terbatas",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Ketiga sekolah itu baru saja direnovasi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Siswa kelas 6 di ketiga sekolah itu rata-rata berusia 11 sampai 12 tahun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kemampuan menulis siswa kemungkinan lebih rendah daripada kemampuan membacanya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tahun lalu, angka di ketiga sekolah itu 85%",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sampel hanya dari sekolah unggulan di kota, sedangkan sebagian besar sekolah berada di desa dengan kondisi berbeda. Jadi angka 90% tidak mewakili kabupaten. D membahas kemampuan lain, bukan membaca. B, C, dan E tidak menyentuh masalah keterwakilan sampel.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

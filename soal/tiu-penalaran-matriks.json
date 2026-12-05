@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "tiu-figural-matriks-0001",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#..\n#..\n##.\nGambar 2:\n###\n#..\n...\nGambar 3:\n.##\n..#\n..#\nGambar 4:\n.o.\n.o.\n.#.\nGambar 5:\n...\n#oo\n...\nGambar 6:\n.#.\n.o.\n.o.\nGambar 7:\n##.\n..o\n...\nGambar 8:\n..#\n..#\n.o.\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "##.\n..o\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".o.\n#..\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\no..\n.##",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "#..\n#..\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..#\n..#\n.o.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, gambar diputar 90 derajat searah jarum jam dari satu sel ke sel berikutnya (Gambar 1 ke 2 ke 3, Gambar 4 ke 5 ke 6). Pada baris ketiga, Gambar 8 adalah Gambar 7 yang diputar 90 derajat, jadi sel ? adalah Gambar 8 yang diputar 90 derajat lagi: dua kotak hitam di tengah bawah dan pojok kanan bawah, serta lingkaran di tengah kiri. Jawabannya C. Pengecoh: A diputar 90 derajat berlawanan arah jarum jam, kembali ke Gambar 7; B diputar 180 derajat dari Gambar 8, kelebihan satu langkah; D Gambar 8 dicerminkan kiri-kanan, bukan diputar; E tidak diputar, sama dengan Gambar 8.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0002",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; isi=putih\nGambar 2: bentuk=segitiga; isi=abu\nGambar 3: bentuk=segitiga; isi=hitam\nGambar 4: bentuk=persegi; isi=putih\nGambar 5: bentuk=persegi; isi=abu\nGambar 6: bentuk=persegi; isi=hitam\nGambar 7: bentuk=segilima; isi=putih\nGambar 8: bentuk=segilima; isi=abu\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segilima; isi=hitam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segilima; isi=putih",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segilima; isi=abu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=persegi; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Baris menentukan bangun: baris pertama segitiga, baris kedua persegi, baris ketiga segilima. Kolom menentukan warna isi: kolom pertama putih, kolom kedua abu-abu, kolom ketiga hitam. Sel ? ada di baris ketiga dan kolom ketiga, jadi segilima hitam. Jawabannya A. Pengecoh: B jumlah sisi dianggap terus bertambah, padahal bangun tetap di sepanjang baris; C warna kembali ke warna kolom pertama (sama dengan Gambar 7); D hanya mengikuti aturan baris, warnanya disalin dari Gambar 8; E hanya mengikuti aturan kolom, bangunnya disalin dari Gambar 6.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0003",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#o.\n...\n...\nGambar 2:\n.x#\n...\n...\nGambar 3:\no.x\n...\n...\nGambar 4:\n...\n#o.\n...\nGambar 5:\n...\n.x#\n...\nGambar 6:\n...\no.x\n...\nGambar 7:\n...\n...\n#o.\nGambar 8:\n...\n...\n.x#\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n...\n.x#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\no.x\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o.x\n...\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n...\nx.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\n...\no.x",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap kolom, pola di baris atas gambar turun satu baris setiap kali turun satu sel matriks. Di Gambar 3 pola lingkaran, kosong, silang ada di baris atas, di Gambar 6 ada di baris tengah, jadi di sel ? pola itu ada di baris bawah dengan urutan tetap: lingkaran, kosong, silang. Jawabannya E. Pengecoh: A menyalin Gambar 8, padahal isi pola mengikuti kolom ketiga; B pola belum turun, sama dengan Gambar 6; C pola kembali ke baris atas seperti Gambar 3; D urutan simbol terbalik kiri-kanan.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0004",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=lingkaran; isi=abu; panah=atas\nGambar 2: bentuk=lingkaran; isi=abu; panah=kanan\nGambar 3: bentuk=lingkaran; isi=abu; panah=bawah\nGambar 4: bentuk=lingkaran; isi=abu; panah=kanan-atas\nGambar 5: bentuk=lingkaran; isi=abu; panah=kanan-bawah\nGambar 6: bentuk=lingkaran; isi=abu; panah=kiri-bawah\nGambar 7: bentuk=lingkaran; isi=abu; panah=kanan\nGambar 8: bentuk=lingkaran; isi=abu; panah=bawah\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=lingkaran; isi=abu; panah=kanan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=lingkaran; isi=abu; panah=kiri",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; isi=abu; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; isi=abu; panah=atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=lingkaran; isi=abu; panah=kiri-bawah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, panah berputar 90 derajat searah jarum jam dari kiri ke kanan (atas, kanan, bawah di baris pertama). Panah awal tiap baris bergeser 45 derajat, jadi setiap kolom juga berputar 45 derajat searah jarum jam ke bawah. Baris ketiga: kanan, bawah, lalu kiri; kolom ketiga: bawah, kiri bawah, lalu kiri. Keduanya memberi panah ke kiri. Jawabannya B. Pengecoh: A diputar berlawanan arah jarum jam dari Gambar 8; C tidak diputar, sama dengan Gambar 8; D diputar 180 derajat, kelebihan satu langkah; E hanya diputar 45 derajat, memakai langkah kolom untuk baris.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0005",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#..\n#..\n#..\nGambar 2:\n#..\n...\n###\nGambar 3:\n#..\n#..\n###\nGambar 4:\n###\n...\n...\nGambar 5:\n..#\n..#\n..#\nGambar 6:\n###\n..#\n..#\nGambar 7:\n...\n###\n...\nGambar 8:\n.#.\n.#.\n.#.\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n.#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n#.#\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".#.\n...\n.#.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".#.\n###\n.#.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".#.\n#.#\n.#.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, gambar ketiga adalah gabungan dua gambar sebelumnya: setiap sel yang berisi kotak hitam pada gambar pertama atau gambar kedua, termasuk sel yang terisi di keduanya, tetap berisi kotak hitam. Contohnya, kolom kiri (Gambar 1) digabung dengan pojok kiri atas dan baris bawah (Gambar 2) menjadi huruf L (Gambar 3). Baris ketiga: garis mendatar di tengah (Gambar 7) digabung garis tegak di tengah (Gambar 8); pusat yang bertumpuk tetap hitam, sehingga terbentuk tanda tambah penuh. Jawabannya D. Pengecoh: A hanya sel yang bertumpuk (irisan); B Gambar 7 dikurangi Gambar 8; C Gambar 8 dikurangi Gambar 7; E sel pusat yang bertumpuk dihapus (aturan selisih, bukan gabungan).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0006",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=persegi; titik=1\nGambar 2: bentuk=segienam; titik=2\nGambar 3: bentuk=lingkaran; titik=3\nGambar 4: bentuk=persegi; titik=3\nGambar 5: bentuk=segienam; titik=4\nGambar 6: bentuk=lingkaran; titik=5\nGambar 7: bentuk=persegi; titik=5\nGambar 8: bentuk=segienam; titik=6\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=lingkaran; titik=9",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; titik=7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; titik=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; titik=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=lingkaran; titik=7",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap kolom memakai satu bangun (persegi, segienam, lingkaran), dan jumlah titiknya bertambah 2 setiap turun satu baris: kolom pertama 1, 3, 5; kolom kedua 2, 4, 6. Kolom ketiga berisi 3, 5, jadi sel ? adalah lingkaran dengan 7 titik. Jawabannya E. Pengecoh: A titik bertambah 4, kelebihan satu langkah; B jumlah titik benar, tetapi bangunnya milik kolom kedua; C titik hanya bertambah 1, memakai selisih antarkolom; D titik tidak bertambah, sama dengan Gambar 6.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0007",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n...\nooo\n...\nGambar 2:\nx..\n.x.\n..x\nGambar 3:\n.#.\n.#.\n.#.\nGambar 4:\nx..\n.x.\n..x\nGambar 5:\n.#.\n.#.\n.#.\nGambar 6:\n...\nooo\n...\nGambar 7:\n.#.\n.#.\n.#.\nGambar 8:\n...\nooo\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "x..\n.x.\n..x",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o..\n.o.\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\nooo\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".#.\n.#.\n.#.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..x\n.x.\nx..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ada tiga pola: lingkaran di baris tengah, silang di diagonal kiri atas-kanan bawah, dan kotak hitam di kolom tengah. Setiap baris dan setiap kolom memuat ketiga pola itu masing-masing tepat satu kali. Baris ketiga sudah berisi kotak hitam (Gambar 7) dan lingkaran (Gambar 8), jadi sel ? adalah pola silang diagonal. Kolom ketiga (kotak hitam, lingkaran) memberi hasil yang sama. Jawabannya A. Pengecoh: B posisi diagonal benar, tetapi simbolnya lingkaran; C pola lingkaran sudah ada di baris ketiga (Gambar 8); D pola kotak hitam sudah ada di baris ketiga (Gambar 7); E diagonalnya terbalik arah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0008",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; isi=hitam\nGambar 2: bentuk=lingkaran; isi=hitam\nGambar 3: bentuk=persegi; isi=hitam\nGambar 4: bentuk=lingkaran; isi=hitam\nGambar 5: bentuk=persegi; isi=hitam\nGambar 6: bentuk=segitiga; isi=hitam\nGambar 7: bentuk=persegi; isi=hitam\nGambar 8: bentuk=segitiga; isi=hitam\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; isi=hitam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; isi=putih",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap baris dan setiap kolom memuat segitiga, lingkaran, dan persegi masing-masing tepat satu kali; semua bangun berwarna hitam. Baris ketiga sudah berisi persegi dan segitiga, jadi sel ? adalah lingkaran hitam. Jawabannya C. Pengecoh: A segitiga sudah ada di baris ketiga (Gambar 8); B persegi sudah ada di baris ketiga (Gambar 7); D bangun benar, tetapi warnanya berubah padahal semua hitam; E segilima tidak termasuk tiga bangun yang dipakai.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0009",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#..\n.#.\n..#\nGambar 2:\n...\n###\n...\nGambar 3:\n#.#\n...\n#.#\nGambar 4:\no..\n.o.\n..o\nGambar 5:\n...\nooo\n...\nGambar 6:\no.o\n...\no.o\nGambar 7:\nx..\n.x.\n..x\nGambar 8:\n...\nxxx\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\nxxx\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "x.x\n...\nx.x",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x..\n.x.\n..x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x.x\n.x.\nx.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o.o\n...\no.o",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Baris menentukan simbol: kotak hitam di baris pertama, lingkaran di baris kedua, silang di baris ketiga. Kolom menentukan posisi: kolom pertama diagonal kiri atas-kanan bawah, kolom kedua baris tengah, kolom ketiga empat pojok. Sel ? adalah silang di empat pojok. Jawabannya B. Pengecoh: A simbol silang benar, tetapi posisinya disalin dari Gambar 8 (hanya aturan baris); C posisi diagonal milik kolom pertama; D pusat ikut terisi, posisi pojok tercampur dengan diagonal; E posisi pojok benar, tetapi lingkaran milik baris kedua (hanya aturan kolom).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0010",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; titik=3\nGambar 2: bentuk=persegi; titik=4\nGambar 3: bentuk=segienam; titik=6\nGambar 4: bentuk=persegi; titik=4\nGambar 5: bentuk=segienam; titik=6\nGambar 6: bentuk=segitiga; titik=3\nGambar 7: bentuk=segienam; titik=6\nGambar 8: bentuk=segitiga; titik=3\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; titik=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segilima; titik=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=persegi; titik=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=persegi; titik=4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=persegi; titik=6",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap baris dan kolom memuat segitiga, persegi, dan segienam masing-masing sekali, dan jumlah titik di dalam bangun selalu sama dengan jumlah sisinya (segitiga 3, persegi 4, segienam 6). Baris ketiga sudah berisi segienam dan segitiga, jadi sel ? adalah persegi dengan 4 titik. Jawabannya D. Pengecoh: A segienam sudah ada di baris ketiga; B titik sesuai sisi, tetapi segilima tidak termasuk tiga bangun yang dipakai; C bangun benar, tetapi titiknya disalin dari Gambar 8; E bangun benar, tetapi titiknya disalin dari Gambar 7.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0011",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#o.\n...\n...\nGambar 2:\n.#o\n...\n...\nGambar 3:\n..#\n..o\n...\nGambar 4:\n...\no#x\n...\nGambar 5:\no..\n.#.\n..x\nGambar 6:\n.o.\n.#.\n.x.\nGambar 7:\nx..\n..#\no..\nGambar 8:\n.x.\no..\n..#\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".x.\n..o\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o.x\n...\n.#.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x..\n..#\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".o.\n..x\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".x.\no..\n..#",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, setiap simbol di tepi grid berpindah satu sel searah jarum jam mengelilingi tepi dari satu gambar ke gambar berikutnya; kotak hitam di pusat (Gambar 4 sampai 6) tidak bergerak. Dari Gambar 8: silang di tengah atas pindah ke pojok kanan atas, kotak hitam di pojok kanan bawah pindah ke tengah bawah, dan lingkaran di tengah kiri pindah ke pojok kiri atas. Jawabannya B. Pengecoh: A Gambar 8 dicerminkan kiri-kanan; C dipindah berlawanan arah jarum jam, kembali ke Gambar 7; D dipindah dua sel, kelebihan satu langkah; E tidak dipindah, sama dengan Gambar 8.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0012",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; isi=putih; rotasi=0\nGambar 2: bentuk=segitiga; isi=putih; rotasi=45\nGambar 3: bentuk=segitiga; isi=putih; rotasi=90\nGambar 4: bentuk=trapesium; isi=abu; rotasi=90\nGambar 5: bentuk=trapesium; isi=abu; rotasi=135\nGambar 6: bentuk=trapesium; isi=abu; rotasi=180\nGambar 7: bentuk=layang-layang; isi=hitam; rotasi=180\nGambar 8: bentuk=layang-layang; isi=hitam; rotasi=225\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=180",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=225",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=315",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=270",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=layang-layang; isi=abu; rotasi=270",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, bangun dan warnanya tetap, sedangkan bangun diputar 45 derajat searah jarum jam setiap bergeser ke kanan (rotasi 0, 45, 90 di baris pertama). Baris ketiga berisi layang-layang hitam dengan rotasi 180 dan 225, jadi sel ? adalah layang-layang hitam dengan rotasi 270. Jawabannya D. Pengecoh: A diputar berlawanan arah jarum jam, kembali ke Gambar 7; B tidak diputar, sama dengan Gambar 8; C diputar 90 derajat, kelebihan satu langkah; E rotasi benar, tetapi warna abu-abu milik baris kedua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0013",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n/#.\n...\n...\nGambar 2:\no..\n\\..\n...\nGambar 3:\n#/.\n...\n..o\nGambar 4:\n...\n#..\n\\..\nGambar 5:\n...\n...\no/.\nGambar 6:\n..o\n\\..\n#..\nGambar 7:\n...\n...\n.#/\nGambar 8:\n...\n..\\\n..o\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "..o\n\\..\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..#\n..\\\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o..\n...\n./#",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o..\n...\n.\\#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#/.\n...\n..o",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap kolom, gambar diputar 90 derajat berlawanan arah jarum jam setiap turun satu baris. Garis miring ikut berputar, sehingga garis / menjadi \\ dan sebaliknya. Gambar 6 adalah Gambar 3 yang diputar 90 derajat berlawanan arah, jadi sel ? adalah Gambar 6 yang diputar sekali lagi (sama dengan Gambar 3 diputar 180 derajat): lingkaran di pojok kiri atas, garis / di tengah bawah, dan kotak hitam di pojok kanan bawah. Jawabannya C. Pengecoh: A tidak diputar, sama dengan Gambar 6; B diputar 180 derajat dari Gambar 6, kelebihan satu langkah; D posisi sudah benar, tetapi garis miring tidak ikut berputar (masih \\); E diputar searah jarum jam, kembali ke Gambar 3.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0014",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=trapesium; isi=putih; rotasi=0\nGambar 2: bentuk=segitiga; isi=abu; rotasi=45\nGambar 3: bentuk=layang-layang; isi=hitam; rotasi=135\nGambar 4: bentuk=trapesium; isi=putih; rotasi=315\nGambar 5: bentuk=segitiga; isi=abu; rotasi=0\nGambar 6: bentuk=layang-layang; isi=hitam; rotasi=90\nGambar 7: bentuk=trapesium; isi=putih; rotasi=270\nGambar 8: bentuk=segitiga; isi=abu; rotasi=315\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=45",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=0",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=layang-layang; isi=abu; rotasi=45",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=135",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=layang-layang; isi=hitam; rotasi=90",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap kolom memakai satu bangun dengan warna tetap (trapesium putih, segitiga abu-abu, layang-layang hitam), dan bangun diputar 45 derajat berlawanan arah jarum jam setiap turun satu baris: kolom pertama rotasi 0, 315, 270. Kolom ketiga berotasi 135 lalu 90, jadi sel ? adalah layang-layang hitam dengan rotasi 45. Jawabannya A. Pengecoh: B diputar 90 derajat, kelebihan satu langkah; C rotasi benar, tetapi warna abu-abu milik kolom kedua; D diputar searah jarum jam, kembali ke Gambar 3; E tidak diputar, sama dengan Gambar 6.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0015",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\nooo\n...\n...\nGambar 2:\no..\no..\no..\nGambar 3:\n.oo\no..\no..\nGambar 4:\n..o\n..o\n..o\nGambar 5:\n...\n...\nooo\nGambar 6:\n..o\n..o\noo.\nGambar 7:\no.o\n...\no.o\nGambar 8:\no..\n.o.\n..o\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n.o.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "o.o\n.o.\no.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o..\n...\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "..o\n...\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..o\n.o.\no..",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, gambar ketiga adalah selisih dua gambar sebelumnya: sel yang berisi lingkaran pada tepat satu gambar tetap berisi lingkaran, sedangkan sel yang berisi lingkaran pada kedua gambar menjadi kosong. Contohnya, pojok kiri atas terisi di Gambar 1 dan Gambar 2 sehingga kosong di Gambar 3. Baris ketiga: pojok kiri atas dan pojok kanan bawah terisi di Gambar 7 dan Gambar 8 sehingga hilang; yang tersisa pojok kanan atas, pusat, dan pojok kiri bawah. Jawabannya E. Pengecoh: A Gambar 8 dikurangi Gambar 7; B sel yang bertumpuk tidak dihapus (aturan gabungan); C hanya sel yang bertumpuk (irisan); D Gambar 7 dikurangi Gambar 8, pusat dari Gambar 8 tidak ikut.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0016",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segilima; panah=kiri\nGambar 2: bentuk=segilima; panah=kanan-atas\nGambar 3: bentuk=segilima; panah=bawah\nGambar 4: bentuk=lingkaran; panah=kiri\nGambar 5: bentuk=lingkaran; panah=kanan-atas\nGambar 6: bentuk=lingkaran; panah=bawah\nGambar 7: bentuk=segienam; panah=kiri\nGambar 8: bentuk=segienam; panah=kanan-atas\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; panah=kanan-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=lingkaran; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; panah=bawah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Baris menentukan bangun (segilima, lingkaran, segienam) dan kolom menentukan arah panah (kolom pertama ke kiri, kolom kedua ke kanan atas, kolom ketiga ke bawah). Sel ? ada di baris ketiga dan kolom ketiga: segienam dengan panah ke bawah. Jawabannya C. Pengecoh: A hanya aturan baris, panah disalin dari Gambar 8; B hanya aturan kolom, bangun disalin dari Gambar 6; D panah dianggap berputar 90 derajat dari Gambar 8; E bangun milik baris pertama (Gambar 3).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0017",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\nxxx\nx..\n...\nGambar 2:\nx.x\n.x.\nx.x\nGambar 3:\nxxx\n.x.\n.x.\nGambar 4:\nx..\nx..\nx..\nGambar 5:\n.x.\n.x.\n.x.\nGambar 6:\n.x.\n.x.\nx.x\nGambar 7:\n.xx\n...\n...\nGambar 8:\nx.x\n...\nx.x\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "xxx\n.x.\nxxx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".x.\n.x.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\n...\nx.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x.x\n...\nxxx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "x.x\n...\n.x.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap kolom, gambar bawah adalah gambar atas dikurangi gambar tengah: silang di gambar atas hilang jika sel yang sama juga berisi silang di gambar tengah, dan silang yang hanya ada di gambar tengah tidak ikut. Kolom ketiga: dari Gambar 3 (huruf T) hapus tengah atas dan pusat yang juga terisi di Gambar 6; tersisa pojok kiri atas, pojok kanan atas, dan tengah bawah. Jawabannya E. Pengecoh: A semua silang digabung; B hanya sel yang terisi di kedua gambar; C pengurangan terbalik, Gambar 6 dikurangi Gambar 3; D silang yang hanya ada di Gambar 6 ikut dimasukkan (aturan selisih simetris).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0018",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=persegi; isi=hitam\nGambar 2: bentuk=segitiga; isi=putih\nGambar 3: bentuk=lingkaran; isi=abu\nGambar 4: bentuk=segitiga; isi=abu\nGambar 5: bentuk=lingkaran; isi=hitam\nGambar 6: bentuk=persegi; isi=putih\nGambar 7: bentuk=lingkaran; isi=putih\nGambar 8: bentuk=persegi; isi=abu\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=lingkaran; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; isi=hitam",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=persegi; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=abu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; isi=putih",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua aturan sebaran berjalan bersamaan. Setiap baris dan kolom memuat persegi, segitiga, dan lingkaran masing-masing sekali, dan juga memuat warna putih, abu-abu, dan hitam masing-masing sekali. Baris ketiga sudah berisi lingkaran putih dan persegi abu-abu, jadi sel ? adalah segitiga hitam. Jawabannya B. Pengecoh: A warna benar, tetapi lingkaran sudah ada di baris ketiga; C warna benar, tetapi persegi sudah ada di baris ketiga; D bangun benar, tetapi abu-abu sudah ada di baris ketiga; E bangun benar, tetapi putih sudah ada di baris ketiga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0019",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n###\n...\n...\nGambar 2:\no..\no..\no..\nGambar 3:\n..x\n.x.\nx..\nGambar 4:\n..o\n.o.\no..\nGambar 5:\nxxx\n...\n...\nGambar 6:\n#..\n#..\n#..\nGambar 7:\nx..\nx..\nx..\nGambar 8:\n..#\n.#.\n#..\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n...\nooo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..o\n.o.\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "xxx\n...\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "ooo\n...\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "###\n...\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap gambar berisi tiga simbol sejenis pada satu garis. Ada dua sebaran sekaligus: setiap baris dan kolom memuat kotak hitam, lingkaran, dan silang masing-masing sekali, dan memuat garis baris atas, kolom kiri, dan diagonal kanan atas-kiri bawah masing-masing sekali. Baris ketiga sudah memakai silang di kolom kiri dan kotak hitam di diagonal, jadi sel ? adalah lingkaran di baris atas. Jawabannya D. Pengecoh: A simbol benar, tetapi baris bawah bukan salah satu dari tiga posisi yang dipakai; B simbol benar, tetapi posisi diagonal sudah dipakai di baris ketiga; C posisi benar, tetapi silang sudah dipakai di baris ketiga; E posisi benar, tetapi kotak hitam sudah dipakai di baris ketiga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0020",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=persegi; titik=1\nGambar 2: bentuk=persegi; titik=2\nGambar 3: bentuk=persegi; titik=3\nGambar 4: bentuk=segienam; titik=2\nGambar 5: bentuk=segienam; titik=3\nGambar 6: bentuk=segienam; titik=5\nGambar 7: bentuk=lingkaran; titik=3\nGambar 8: bentuk=lingkaran; titik=4\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=lingkaran; titik=7",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=lingkaran; titik=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; titik=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; titik=12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; titik=7",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris bangunnya tetap, dan jumlah titik di gambar ketiga sama dengan jumlah titik gambar pertama ditambah gambar kedua: 1 + 2 = 3 dan 2 + 3 = 5. Baris ketiga: 3 + 4 = 7, jadi sel ? adalah lingkaran dengan 7 titik. Jawabannya A. Pengecoh: B titik dianggap deret bertambah 1 (3, 4, 5); C titik dikurangkan (4 - 3), bukan dijumlahkan; D titik dikalikan (3 x 4); E jumlah titik benar, tetapi bangun milik baris kedua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0021",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\no..\no..\noo.\nGambar 2:\nx..\nx..\nxx.\nGambar 3:\n#..\n#..\n##.\nGambar 4:\n.oo\n..o\n...\nGambar 5:\n.xx\n..x\n...\nGambar 6:\n.##\n..#\n...\nGambar 7:\n...\n.o.\nooo\nGambar 8:\n...\n.x.\nxxx\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".##\n..#\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n...\n###",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "###\n.#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.#.\n###",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\n.x.\nxxx",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Baris menentukan posisi: baris pertama kolom kiri ditambah tengah bawah (huruf L), baris kedua tengah atas, pojok kanan atas, dan tengah kanan, baris ketiga pusat ditambah seluruh baris bawah. Kolom menentukan simbol: lingkaran di kolom pertama, silang di kolom kedua, kotak hitam di kolom ketiga. Sel ? adalah kotak hitam di pusat dan seluruh baris bawah. Jawabannya D. Pengecoh: A simbol benar, tetapi posisinya milik baris kedua (hanya aturan kolom); B pusat tidak ikut terisi; C posisi terbalik atas-bawah; E posisi benar, tetapi silang milik kolom kedua (hanya aturan baris).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0022",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; isi=hitam\nGambar 2: bentuk=persegi; isi=hitam\nGambar 3: bentuk=segilima; isi=hitam\nGambar 4: bentuk=persegi; isi=putih\nGambar 5: bentuk=segilima; isi=putih\nGambar 6: bentuk=segienam; isi=putih\nGambar 7: bentuk=segitiga; isi=abu\nGambar 8: bentuk=persegi; isi=abu\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segilima; isi=hitam",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segilima; isi=abu",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; isi=abu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; isi=abu",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=persegi; isi=abu",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, jumlah sisi bangun bertambah satu dari kiri ke kanan dan warnanya tetap (baris pertama segitiga, persegi, segilima hitam). Baris ketiga berisi segitiga abu-abu dan persegi abu-abu, jadi sel ? adalah segilima abu-abu. Jawabannya B. Pengecoh: A bangun benar, tetapi warna hitam milik baris pertama; C bangun kembali ke awal baris (Gambar 7); D sisi bertambah dua, atau bangun disalin dari Gambar 6 di atasnya; E jumlah sisi tidak bertambah, sama dengan Gambar 8.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0023",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\no..\n...\n...\nGambar 2:\nooo\n...\n...\nGambar 3:\nooo\n..o\n..o\nGambar 4:\noo.\n...\n...\nGambar 5:\nooo\n..o\n...\nGambar 6:\nooo\n..o\n.oo\nGambar 7:\nooo\n...\n...\nGambar 8:\nooo\n..o\n..o\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ooo\n..o\nooo",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ooo\n..o\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "ooo\n..o\n.oo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "ooo\no.o\nooo",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ooo\nooo\no..",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lingkaran selalu diisi mengelilingi tepi grid searah jarum jam mulai pojok kiri atas, jadi yang berubah hanya jumlahnya. Jumlah lingkaran bertambah 2 setiap ke kanan (1, 3, 5 di baris pertama) dan bertambah 1 setiap turun satu baris (1, 2, 3 di kolom pertama). Baris ketiga berisi 3 dan 5, jadi sel ? berisi 7 lingkaran: baris atas penuh, tengah kanan, dan baris bawah penuh. Jawabannya A. Pengecoh: B jumlah tidak bertambah, sama dengan Gambar 8; C hanya 6 lingkaran (bertambah 1, memakai langkah antarbaris); D kelebihan satu lingkaran; E jumlah benar, tetapi diisi baris demi baris, bukan mengelilingi tepi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0024",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; titik=3\nGambar 2: bentuk=persegi; titik=5\nGambar 3: bentuk=segilima; titik=7\nGambar 4: bentuk=persegi; titik=4\nGambar 5: bentuk=segilima; titik=6\nGambar 6: bentuk=segitiga; titik=5\nGambar 7: bentuk=segilima; titik=5\nGambar 8: bentuk=segitiga; titik=4\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; titik=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; titik=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; titik=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=persegi; titik=8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=persegi; titik=6",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap baris dan kolom memuat segitiga, persegi, dan segilima masing-masing sekali. Jumlah titik bergantung pada kolom: di kolom pertama titik sama dengan jumlah sisi, di kolom kedua lebih satu, di kolom ketiga lebih dua (segilima 7 titik, segitiga 5 titik). Baris ketiga sudah berisi segilima dan segitiga, jadi sel ? adalah persegi dengan 4 + 2 = 6 titik. Jawabannya E. Pengecoh: A bangun benar, tetapi titik hanya sama dengan sisi (aturan kolom pertama); B titik hanya lebih satu dari sisi (aturan kolom kedua); C titik lebih dua dari sisi, tetapi segitiga sudah ada di baris ketiga; D titik dianggap dua kali jumlah sisi.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0025",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#..\no..\n..x\nGambar 2:\n.#.\n.o.\nx..\nGambar 3:\n..#\n..o\n.x.\nGambar 4:\no.x\n...\n.#.\nGambar 5:\nxo.\n...\n..#\nGambar 6:\n.xo\n...\n#..\nGambar 7:\n#x.\n..o\n...\nGambar 8:\n.#x\no..\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".#x\no..\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "x#.\n..o\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x.#\n.o.\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.#x\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#x.\n..o\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, semua simbol bergeser satu kolom ke kanan dari satu gambar ke gambar berikutnya; simbol yang keluar dari kolom kanan muncul lagi di kolom kiri pada baris yang sama. Dari Gambar 8: kotak hitam pindah ke pojok kanan atas, silang di pojok kanan atas pindah ke pojok kiri atas, dan lingkaran di tengah kiri pindah ke pusat. Jawabannya C. Pengecoh: A tidak digeser, sama dengan Gambar 8; B Gambar 8 dicerminkan kiri-kanan, bukan digeser; D digeser satu baris ke bawah, bukan satu kolom ke kanan; E digeser ke kiri, kembali ke Gambar 7.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0026",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=persegi; ukuran=besar; garis=2\nGambar 2: bentuk=lingkaran; ukuran=besar; garis=4\nGambar 3: bentuk=segienam; ukuran=besar; garis=1\nGambar 4: bentuk=persegi; ukuran=besar; garis=3\nGambar 5: bentuk=lingkaran; ukuran=besar; garis=1\nGambar 6: bentuk=segienam; ukuran=besar; garis=3\nGambar 7: bentuk=persegi; ukuran=besar; garis=1\nGambar 8: bentuk=lingkaran; ukuran=besar; garis=2\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; ukuran=besar; garis=4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; ukuran=besar; garis=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; ukuran=besar; garis=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; ukuran=besar; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; ukuran=besar; garis=2",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap kolom memakai satu bangun (persegi, lingkaran, segienam), semuanya berukuran besar. Jumlah garis dalam satu baris selalu 7: 2 + 4 + 1 dan 3 + 1 + 3. Baris ketiga sudah berisi 1 + 2 = 3 garis, jadi sel ? adalah segienam dengan 4 garis. Jawabannya A. Pengecoh: B total baris dihitung 8, kelebihan satu; C jumlah garis benar, tetapi bangun milik kolom kedua; D garis disalin dari Gambar 6; E garis disalin dari Gambar 8.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0027",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\no..\n.#.\n...\nGambar 2:\n.x.\n...\n..o\nGambar 3:\n..#\n.x.\n.o.\nGambar 4:\n...\no#.\n...\nGambar 5:\nx..\n..o\n...\nGambar 6:\n.#.\n.x.\n..o\nGambar 7:\n...\n.#.\no..\nGambar 8:\n..o\nx..\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": ".#.\n.x.\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..#\n.x.\n.o.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "#..\n.xo\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "..o\n#x.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".#.\n.x.\n..o",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap kolom, simbol di tepi grid berpindah satu sel berlawanan arah jarum jam setiap turun satu baris, sedangkan simbol di pusat tetap. Dari Gambar 6: kotak hitam di tengah atas pindah ke pojok kiri atas, lingkaran di pojok kanan bawah pindah ke tengah kanan, dan silang tetap di pusat. Jawabannya C. Pengecoh: A Gambar 6 dicerminkan kiri-kanan; B dipindah searah jarum jam, kembali ke Gambar 3; D dipindah dua sel, kelebihan satu langkah; E tidak dipindah, sama dengan Gambar 6.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0028",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=persegi; isi=abu; titik=1\nGambar 2: bentuk=persegi; isi=abu; titik=2\nGambar 3: bentuk=persegi; isi=abu; titik=3\nGambar 4: bentuk=persegi; isi=abu; titik=2\nGambar 5: bentuk=persegi; isi=abu; titik=4\nGambar 6: bentuk=persegi; isi=abu; titik=6\nGambar 7: bentuk=persegi; isi=abu; titik=3\nGambar 8: bentuk=persegi; isi=abu; titik=6\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; isi=abu; titik=8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; isi=abu; titik=12",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=persegi; isi=abu; titik=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=persegi; isi=abu; titik=9",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; isi=abu; titik=9",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Jumlah titik sama dengan nomor baris dikali nomor kolom: baris pertama 1, 2, 3; baris kedua 2, 4, 6; baris ketiga 3, 6, lalu 3 x 3 = 9. Cara lain: di baris ketiga titik bertambah 3 setiap ke kanan. Bangun dan warna tetap persegi abu-abu. Jawabannya D. Pengecoh: A titik bertambah 2 seperti di baris kedua; B titik Gambar 8 dikali 2; C titik tidak bertambah, sama dengan Gambar 8; E jumlah titik benar, tetapi bangunnya berubah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0029",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n##.\n##.\n...\nGambar 2:\n.##\n.##\n...\nGambar 3:\n.#.\n.#.\n...\nGambar 4:\n#.#\n.#.\n#.#\nGambar 5:\n###\n...\n###\nGambar 6:\n#.#\n...\n#.#\nGambar 7:\n###\n#.#\n###\nGambar 8:\n.#.\n###\n.#.\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#.#\n.#.\n#.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#.#\n...\n#.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\n.#.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "###\n###\n###",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".#.\n#.#\n.#.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, gambar ketiga hanya memuat sel yang berisi kotak hitam pada gambar pertama dan juga pada gambar kedua (irisan); sel yang terisi di salah satu gambar saja menjadi kosong. Baris ketiga: bingkai (Gambar 7) dan tanda tambah (Gambar 8) sama-sama terisi di empat sel tengah sisi, jadi sel ? berisi kotak hitam di tengah atas, tengah kiri, tengah kanan, dan tengah bawah. Jawabannya E. Pengecoh: A sel yang terisi di salah satu gambar saja (aturan selisih); B Gambar 7 dikurangi Gambar 8; C Gambar 8 dikurangi Gambar 7; D semua sel digabung (aturan gabungan).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0030",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; isi=hitam; panah=atas\nGambar 2: bentuk=persegi; isi=putih; panah=kanan\nGambar 3: bentuk=lingkaran; isi=abu; panah=bawah\nGambar 4: bentuk=lingkaran; isi=hitam; panah=kiri\nGambar 5: bentuk=segitiga; isi=putih; panah=atas\nGambar 6: bentuk=persegi; isi=abu; panah=kanan\nGambar 7: bentuk=persegi; isi=hitam; panah=kiri-atas\nGambar 8: bentuk=lingkaran; isi=putih; panah=kanan-atas\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; isi=putih; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; isi=abu; panah=kanan-bawah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; isi=abu; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=abu; panah=kanan-atas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; isi=abu; panah=kiri-atas",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ada tiga aturan sekaligus. Bangun: setiap baris dan kolom memuat segitiga, persegi, dan lingkaran masing-masing sekali. Warna: kolom pertama hitam, kolom kedua putih, kolom ketiga abu-abu. Panah: pada setiap baris panah berputar 90 derajat searah jarum jam ke kanan. Baris ketiga belum punya segitiga, kolom ketiga berwarna abu-abu, dan panah kanan atas di Gambar 8 diputar 90 derajat menjadi kanan bawah. Jawabannya B. Pengecoh: A warna disalin dari Gambar 8, padahal warna mengikuti kolom; C lingkaran sudah ada di baris ketiga; D panah tidak diputar; E panah diputar berlawanan arah jarum jam.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0031",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n##.\n.o.\n...\nGambar 2:\n..#\n.o#\n...\nGambar 3:\n...\n.o.\n.##\nGambar 4:\n..#\n.o#\n...\nGambar 5:\n...\n.o.\n.##\nGambar 6:\n##.\n.o.\n...\nGambar 7:\n...\n.o.\n.##\nGambar 8:\n##.\n.o.\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "#..\n#o.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n.o.\n.##",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "...\n#o.\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "##.\n.o.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "..#\n.o#\n...",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Ketiga gambar dalam setiap baris adalah bangun yang sama dalam tiga arah: arah awal (dua kotak di atas), diputar 90 derajat, dan diputar 180 derajat. Setiap baris dan kolom memuat ketiga arah itu masing-masing sekali, jadi ini aturan sebaran, bukan putaran bertahap (baris kedua tidak berputar 90 derajat terus). Baris ketiga sudah berisi arah 180 derajat dan arah awal, jadi sel ? adalah arah 90 derajat: kotak hitam di pojok kanan atas dan tengah kanan. Jawabannya E. Pengecoh: A cerminan dari arah 90 derajat, bukan hasil putaran; B arah 180 derajat sudah ada di baris ketiga (Gambar 7); C arah 270 derajat tidak pernah dipakai di matriks; D arah awal sudah ada di baris ketiga (Gambar 8).",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0032",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=belah ketupat; isi=hitam; ukuran=kecil\nGambar 2: bentuk=belah ketupat; isi=hitam; ukuran=sedang\nGambar 3: bentuk=belah ketupat; isi=hitam; ukuran=besar\nGambar 4: bentuk=segienam; isi=abu; ukuran=kecil\nGambar 5: bentuk=segienam; isi=abu; ukuran=sedang\nGambar 6: bentuk=segienam; isi=abu; ukuran=besar\nGambar 7: bentuk=trapesium; isi=putih; ukuran=kecil\nGambar 8: bentuk=trapesium; isi=putih; ukuran=sedang\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=trapesium; isi=putih; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=trapesium; isi=putih; ukuran=besar",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=trapesium; isi=putih; ukuran=kecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=trapesium; isi=hitam; ukuran=besar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; isi=putih; ukuran=besar",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, bangun dan warnanya tetap, sedangkan ukurannya membesar dari kecil, sedang, ke besar. Baris ketiga berisi trapesium putih kecil dan sedang, jadi sel ? adalah trapesium putih besar. Jawabannya B. Pengecoh: A ukuran tidak membesar, sama dengan Gambar 8; C ukuran kembali ke awal (Gambar 7); D ukuran benar, tetapi warna hitam milik baris pertama; E bangun milik baris kedua.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0033",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#..\n...\n.o.\nGambar 2:\n..#\n...\n..o\nGambar 3:\n...\n..o\n..#\nGambar 4:\n.#.\n...\no..\nGambar 5:\n...\n..#\n.o.\nGambar 6:\n...\n...\n.#o\nGambar 7:\n...\n#.o\n...\nGambar 8:\n.#o\n...\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "o..\n..#\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n..#\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".o.\n#..\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".o.\n..#\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": ".o#\n...\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua simbol bergerak di tepi grid dengan aturan berbeda pada setiap baris. Kotak hitam melompat dua sel searah jarum jam (pojok kiri atas, pojok kanan atas, pojok kanan bawah di baris pertama). Lingkaran mundur satu sel berlawanan arah jarum jam (tengah bawah, pojok kanan bawah, tengah kanan). Dari Gambar 8: kotak hitam di tengah atas melompat ke tengah kanan, dan lingkaran di pojok kanan atas mundur ke tengah atas. Jawabannya D. Pengecoh: A lingkaran mundur dua sel, ikut besar langkah kotak hitam; B lingkaran ikut bergerak dua sel searah jarum jam; C kotak hitam bergerak berlawanan arah jarum jam; E kotak hitam hanya maju satu sel.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0034",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=lingkaran; garis=1\nGambar 2: bentuk=persegi; garis=0\nGambar 3: bentuk=segilima; garis=2\nGambar 4: bentuk=lingkaran; garis=2\nGambar 5: bentuk=persegi; garis=1\nGambar 6: bentuk=segilima; garis=3\nGambar 7: bentuk=lingkaran; garis=3\nGambar 8: bentuk=persegi; garis=2\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segilima; garis=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; garis=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segilima; garis=4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segilima; garis=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; garis=5",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap kolom memakai satu bangun (lingkaran, persegi, segilima), dan jumlah garis bertambah satu setiap turun satu baris: kolom pertama 1, 2, 3; kolom kedua 0, 1, 2. Kolom ketiga berisi 2 dan 3, jadi sel ? adalah segilima dengan 4 garis. Jawabannya C. Pengecoh: A garis dianggap berkurang; B jumlah garis benar, tetapi bangun milik kolom kedua; D garis tidak bertambah, sama dengan Gambar 6; E garis bertambah dua.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0035",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n###\n...\n...\nGambar 2:\no..\no..\no..\nGambar 3:\n.xx\nx..\nx..\nGambar 4:\n#..\n.#.\n..#\nGambar 5:\n...\nooo\n...\nGambar 6:\nx..\nx.x\n..x\nGambar 7:\n#.#\n...\n#.#\nGambar 8:\no.o\n.o.\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n.x.\nx.x",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "...\n.#.\n#.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "x.x\n.x.\nx.x",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n.o.\n#.#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "x.x\n...\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Dua aturan berjalan bersamaan. Kolom menentukan simbol: kolom pertama kotak hitam, kolom kedua lingkaran, kolom ketiga silang. Baris menentukan posisi: posisi di gambar ketiga adalah selisih posisi dua gambar pertama, yaitu sel yang terisi pada tepat satu gambar; sel yang terisi pada keduanya menjadi kosong. Baris ketiga: pojok kiri atas dan pojok kanan atas terisi di Gambar 7 dan Gambar 8 sehingga hilang; tersisa pusat, pojok kiri bawah, dan pojok kanan bawah, semuanya silang. Jawabannya A. Pengecoh: B posisi benar, tetapi kotak hitam milik kolom pertama; C sel yang bertumpuk tidak dihapus (aturan gabungan); D posisi benar, tetapi simbol asal tidak diganti silang; E hanya sel yang bertumpuk (irisan).",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0036",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segienam; isi=putih; ukuran=besar\nGambar 2: bentuk=segienam; isi=putih; ukuran=kecil\nGambar 3: bentuk=segienam; isi=putih; ukuran=sedang\nGambar 4: bentuk=segienam; isi=hitam; ukuran=besar\nGambar 5: bentuk=segienam; isi=hitam; ukuran=kecil\nGambar 6: bentuk=segienam; isi=hitam; ukuran=sedang\nGambar 7: bentuk=segienam; isi=abu; ukuran=besar\nGambar 8: bentuk=segienam; isi=abu; ukuran=kecil\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; isi=abu; ukuran=kecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; isi=abu; ukuran=sedang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; isi=hitam; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; isi=abu; ukuran=besar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; isi=putih; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Semua gambar segienam. Baris menentukan warna (putih, hitam, abu-abu) dan kolom menentukan ukuran (besar, kecil, sedang). Sel ? ada di baris ketiga dan kolom ketiga: segienam abu-abu berukuran sedang. Jawabannya B. Pengecoh: A hanya aturan baris, ukuran disalin dari Gambar 8; C hanya aturan kolom, warna disalin dari Gambar 6; D ukuran milik kolom pertama (Gambar 7); E warna milik baris pertama (Gambar 3).",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0037",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n#..\n#..\n##.\nGambar 2:\nooo\no..\n...\nGambar 3:\n.xx\n..x\n..x\nGambar 4:\n.oo\n..o\n..o\nGambar 5:\nx..\nx..\nxx.\nGambar 6:\n###\n#..\n...\nGambar 7:\nxxx\nx..\n...\nGambar 8:\n.##\n..#\n..#\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "x..\nx..\nxx.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#..\n#..\n##.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".oo\n..o\n..o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o..\no..\noo.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "...\n..o\nooo",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap gambar berupa huruf L dari empat simbol sejenis. Ada dua sebaran sekaligus: setiap baris dan kolom memuat L dalam tiga arah (tegak, diputar 90 derajat, diputar 180 derajat) masing-masing sekali, dan memuat kotak hitam, lingkaran, dan silang masing-masing sekali. Baris ketiga sudah memakai arah 90 derajat dengan silang dan arah 180 derajat dengan kotak hitam, jadi sel ? adalah L tegak dari lingkaran. Jawabannya D. Pengecoh: A arah benar, tetapi silang sudah ada di baris ketiga; B arah benar, tetapi kotak hitam sudah ada di baris ketiga; C simbol benar, tetapi arah 180 derajat sudah ada di baris ketiga; E L diputar 90 derajat lagi dari Gambar 8, padahal ini aturan sebaran dan arah 270 derajat tidak dipakai.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0038",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=lingkaran; panah=atas; ukuran=kecil\nGambar 2: bentuk=lingkaran; panah=kanan; ukuran=sedang\nGambar 3: bentuk=lingkaran; panah=kiri; ukuran=besar\nGambar 4: bentuk=lingkaran; panah=kanan; ukuran=besar\nGambar 5: bentuk=lingkaran; panah=kiri; ukuran=kecil\nGambar 6: bentuk=lingkaran; panah=atas; ukuran=sedang\nGambar 7: bentuk=lingkaran; panah=kiri; ukuran=sedang\nGambar 8: bentuk=lingkaran; panah=atas; ukuran=besar\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=lingkaran; panah=kanan; ukuran=kecil",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=lingkaran; panah=kiri; ukuran=kecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; panah=bawah; ukuran=kecil",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; panah=kanan; ukuran=besar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=lingkaran; panah=kanan; ukuran=sedang",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Semua gambar lingkaran. Ada dua sebaran: setiap baris dan kolom memuat panah ke atas, ke kanan, dan ke kiri masing-masing sekali, dan memuat ukuran kecil, sedang, dan besar masing-masing sekali. Baris ketiga sudah memakai panah kiri (sedang) dan panah atas (besar), jadi sel ? adalah lingkaran kecil dengan panah ke kanan. Jawabannya A. Pengecoh: B ukuran benar, tetapi panah kiri sudah ada di baris ketiga; C panah dianggap berputar 180 derajat dari Gambar 8, padahal arah bawah tidak dipakai; D panah benar, tetapi ukuran besar sudah ada di baris ketiga; E panah benar, tetapi ukuran sedang sudah ada di baris ketiga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0039",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n/..\n...\n...\nGambar 2:\n///\n//.\n...\nGambar 3:\n///\n...\n...\nGambar 4:\n///\n/..\n...\nGambar 5:\n///\n...\n...\nGambar 6:\n//.\n...\n...\nGambar 7:\n//.\n...\n...\nGambar 8:\n/..\n...\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "//.\n//.\n//.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "///\n//.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "///\n///\n...",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "///\n///\n/..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "\\\\\\\n\\\\\\\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Garis miring selalu diisi baris demi baris mulai pojok kiri atas, jadi yang berubah hanya jumlahnya. Jumlah garis dalam satu baris matriks selalu 9: 1 + 5 + 3 dan 4 + 3 + 2. Baris ketiga sudah berisi 2 + 1 = 3 garis, jadi sel ? berisi 6 garis, yaitu dua baris atas terisi penuh. Jawabannya C. Pengecoh: A jumlah benar, tetapi diisi kolom demi kolom; B kurang satu garis; D kelebihan satu garis; E jumlah benar, tetapi arah garis miringnya terbalik.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0040",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=lingkaran; ukuran=besar; garis=5\nGambar 2: bentuk=lingkaran; ukuran=besar; garis=1\nGambar 3: bentuk=lingkaran; ukuran=besar; garis=4\nGambar 4: bentuk=persegi; ukuran=besar; garis=2\nGambar 5: bentuk=persegi; ukuran=besar; garis=5\nGambar 6: bentuk=persegi; ukuran=besar; garis=3\nGambar 7: bentuk=segienam; ukuran=besar; garis=1\nGambar 8: bentuk=segienam; ukuran=besar; garis=5\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; ukuran=besar; garis=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; ukuran=besar; garis=5",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segienam; ukuran=besar; garis=1",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=persegi; ukuran=besar; garis=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segienam; ukuran=besar; garis=4",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris bangunnya tetap dan semuanya berukuran besar. Jumlah garis di gambar ketiga adalah selisih garis dua gambar pertama: 5 - 1 = 4 dan 5 - 2 = 3. Baris ketiga: 5 - 1 = 4, jadi sel ? adalah segienam dengan 4 garis. Jawabannya E. Pengecoh: A garis dijumlahkan (1 + 5), bukan diselisihkan; B garis disalin dari Gambar 8; C garis disalin dari Gambar 7; D jumlah garis benar, tetapi bangun milik baris kedua.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0041",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n^..\n...\n..o\nGambar 2:\n..^\n...\no..\nGambar 3:\no..\n...\n..^\nGambar 4:\n.^.\n...\n.o.\nGambar 5:\n...\no.^\n...\nGambar 6:\n.o.\n...\n.^.\nGambar 7:\no..\n^..\n...\nGambar 8:\n.^o\n...\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "...\n..^\n..o",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "..^\n..o\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".^o\n...\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "...\n...\no^.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "o..\n^..\n...",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, setiap simbol berpindah dua sel searah jarum jam mengelilingi tepi grid (dari pojok ke pojok berikutnya, atau dari tengah sisi ke tengah sisi berikutnya). Segitiga tetap tegak karena yang berpindah hanya posisinya. Dari Gambar 8: lingkaran di pojok kanan atas pindah ke pojok kanan bawah, dan segitiga di tengah atas pindah ke tengah kanan. Jawabannya A. Pengecoh: B dipindah satu sel saja; C tidak dipindah, sama dengan Gambar 8; D dipindah empat sel, dua langkah sekaligus; E dipindah berlawanan arah jarum jam, kembali ke Gambar 7.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0042",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=persegi; isi=putih; panah=kanan\nGambar 2: bentuk=segilima; isi=abu; panah=bawah\nGambar 3: bentuk=lingkaran; isi=hitam; panah=kiri\nGambar 4: bentuk=persegi; isi=putih; panah=kanan-atas\nGambar 5: bentuk=segilima; isi=abu; panah=kanan-bawah\nGambar 6: bentuk=lingkaran; isi=hitam; panah=kiri-bawah\nGambar 7: bentuk=persegi; isi=putih; panah=atas\nGambar 8: bentuk=segilima; isi=abu; panah=kanan\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=lingkaran; isi=hitam; panah=kanan-bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=lingkaran; isi=abu; panah=bawah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=lingkaran; isi=hitam; panah=bawah",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=lingkaran; isi=hitam; panah=kiri",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=lingkaran; isi=hitam; panah=kiri-bawah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap kolom memakai satu bangun dengan warna tetap, dan panah berputar 45 derajat berlawanan arah jarum jam setiap turun satu baris: kolom pertama kanan, kanan atas, atas. Kolom ketiga berisi panah kiri dan kiri bawah, jadi sel ? adalah lingkaran hitam dengan panah ke bawah. Jawabannya C. Pengecoh: A panah diputar 90 derajat, kelebihan satu langkah; B panah benar, tetapi warna abu-abu milik kolom kedua; D panah diputar searah jarum jam, kembali ke Gambar 3; E panah tidak diputar, sama dengan Gambar 6.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0043",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\noo.\n...\n...\nGambar 2:\n.o.\n.o.\n.o.\nGambar 3:\no.o\n...\no.o\nGambar 4:\no..\no..\n...\nGambar 5:\n...\nooo\n...\nGambar 6:\no..\n.o.\n..o\nGambar 7:\n#o.\no..\n...\nGambar 8:\n.o.\no#o\n.o.\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "o.#\n.#.\n#.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#.o\n.o.\no.#",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "o.o\n.o.\no.o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "..o\n.o.\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#..\n...\n..#",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap kolom, gambar bawah adalah penjumlahan gambar atas dan gambar tengah: sel yang berisi lingkaran pada salah satu gambar menjadi lingkaran, sedangkan sel yang berisi lingkaran pada kedua gambar menjadi kotak hitam (satu lingkaran ditambah satu lingkaran). Kolom ketiga: pojok kiri atas dan pojok kanan bawah terisi di Gambar 3 dan Gambar 6 sehingga menjadi kotak hitam; pojok kanan atas, pusat, dan pojok kiri bawah tetap lingkaran. Jawabannya B. Pengecoh: A aturannya terbalik: tumpukan menjadi lingkaran, sel tunggal menjadi kotak hitam; C sel yang bertumpuk tetap lingkaran (hanya digabung); D sel yang bertumpuk dihapus (aturan selisih); E hanya sel yang bertumpuk.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0044",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; titik=1\nGambar 2: bentuk=persegi; titik=2\nGambar 3: bentuk=segienam; titik=4\nGambar 4: bentuk=segitiga; titik=3\nGambar 5: bentuk=persegi; titik=4\nGambar 6: bentuk=segienam; titik=6\nGambar 7: bentuk=segitiga; titik=4\nGambar 8: bentuk=persegi; titik=5\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segienam; titik=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; titik=8",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=persegi; titik=7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segienam; titik=7",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; titik=7",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap kolom memakai satu bangun (segitiga, persegi, segienam). Pada setiap baris, titik bertambah 1 lalu bertambah 2 (1, 2, 4 dan 3, 4, 6); pada setiap kolom, titik bertambah 2 lalu 1. Baris ketiga berisi 4 dan 5, lalu 5 + 2 = 7, jadi sel ? adalah segienam dengan 7 titik. Jawabannya D. Pengecoh: A titik dianggap bertambah 1 terus, sama dengan Gambar 6; B titik bertambah 3; C jumlah titik benar, tetapi bangun milik kolom kedua; E jumlah titik benar, tetapi bangun milik kolom pertama.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0045",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n##o\n...\n...\nGambar 2:\n..o\n..o\n..#\nGambar 3:\n...\n...\no##\nGambar 4:\no..\n#..\n.#.\nGambar 5:\n.o#\no..\n...\nGambar 6:\n.#.\n..#\n..o\nGambar 7:\n#o.\n...\n..#\nGambar 8:\n..o\n..#\no..\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "..#\n..o\n#..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "#o.\n...\n..#",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "..o\n..#\no..",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "o..\n...\n.#o",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "#..\n...\n.o#",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pada setiap baris, dua perubahan terjadi sekaligus dari satu gambar ke gambar berikutnya: seluruh gambar diputar 90 derajat searah jarum jam, dan setiap kotak hitam berganti menjadi lingkaran serta setiap lingkaran menjadi kotak hitam. Karena ditukar dua kali, gambar ketiga memakai simbol yang sama dengan gambar pertama tetapi sudah diputar 180 derajat. Terapkan pada baris ketiga: sel ? adalah Gambar 7 yang diputar 180 derajat dengan simbol tetap: kotak hitam di pojok kiri atas, lingkaran di tengah bawah, kotak hitam di pojok kanan bawah. Jawabannya E. Pengecoh: A simbol sudah ditukar, tetapi gambar tidak diputar; B diputar berlawanan arah jarum jam, kembali ke Gambar 7; C tidak diubah, sama dengan Gambar 8; D sudah diputar, tetapi kotak hitam dan lingkaran tidak ditukar.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0046",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=layang-layang; isi=putih; rotasi=0\nGambar 2: bentuk=layang-layang; isi=abu; rotasi=90\nGambar 3: bentuk=layang-layang; isi=hitam; rotasi=180\nGambar 4: bentuk=trapesium; isi=abu; rotasi=45\nGambar 5: bentuk=trapesium; isi=hitam; rotasi=135\nGambar 6: bentuk=trapesium; isi=putih; rotasi=225\nGambar 7: bentuk=segitiga; isi=hitam; rotasi=90\nGambar 8: bentuk=segitiga; isi=putih; rotasi=180\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segitiga; isi=putih; rotasi=270",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segitiga; isi=hitam; rotasi=270",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segitiga; isi=abu; rotasi=90",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=abu; rotasi=270",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segitiga; isi=abu; rotasi=0",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tiga aturan sekaligus. Bangun tetap di setiap baris. Rotasi: pada setiap baris bangun diputar 90 derajat searah jarum jam setiap ke kanan (0, 90, 180 di baris pertama). Warna: setiap baris dan kolom memuat putih, abu-abu, dan hitam masing-masing sekali. Baris ketiga: segitiga berotasi 90 lalu 180, jadi sel ? berotasi 270 (ujungnya menunjuk ke kiri); warna yang belum ada di baris ketiga adalah abu-abu. Jawabannya D. Pengecoh: A rotasi benar, tetapi warna disalin dari Gambar 8; B rotasi benar, tetapi warna disalin dari Gambar 7; C diputar berlawanan arah jarum jam dari Gambar 8; E diputar 180 derajat dari Gambar 8.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0047",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\nx.x\n.#.\nx.x\nGambar 2:\n.x.\nxox\n.x.\nGambar 3:\nxxx\n.^.\nxxx\nGambar 4:\n.x.\nx^x\n.x.\nGambar 5:\nxxx\n.#.\nxxx\nGambar 6:\nx.x\n.o.\nx.x\nGambar 7:\nxxx\n.o.\nxxx\nGambar 8:\nx.x\n.^.\nx.x\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "xxx\n.#.\nxxx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": ".x.\nx#x\n.x.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": ".x.\nxox\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": ".x.\nx^x\n.x.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "x.x\n.#.\nx.x",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Setiap gambar terdiri atas bingkai silang dan satu simbol di pusat. Bingkai ada tiga macam (empat pojok, empat tengah sisi, baris atas dan bawah) dan simbol pusat ada tiga macam (kotak hitam, lingkaran, segitiga). Setiap baris dan kolom memuat tiap macam bingkai dan tiap simbol pusat masing-masing sekali. Baris ketiga belum punya bingkai tengah sisi dan belum punya kotak hitam, jadi sel ? adalah silang di empat tengah sisi dengan kotak hitam di pusat. Jawabannya B. Pengecoh: A pusat benar, tetapi bingkai atas-bawah sudah ada di baris ketiga; C bingkai benar, tetapi lingkaran sudah ada di baris ketiga; D bingkai benar, tetapi segitiga sudah ada di baris ketiga; E pusat benar, tetapi bingkai pojok sudah ada di baris ketiga.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0048",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=persegi; isi=abu; titik=2\nGambar 2: bentuk=lingkaran; isi=putih; titik=3\nGambar 3: bentuk=segitiga; isi=hitam; titik=4\nGambar 4: bentuk=segitiga; isi=abu; titik=5\nGambar 5: bentuk=persegi; isi=putih; titik=1\nGambar 6: bentuk=lingkaran; isi=hitam; titik=3\nGambar 7: bentuk=lingkaran; isi=abu; titik=2\nGambar 8: bentuk=segitiga; isi=putih; titik=5\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=persegi; isi=hitam; titik=7",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=persegi; isi=hitam; titik=3",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=persegi; isi=putih; titik=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segitiga; isi=hitam; titik=2",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=persegi; isi=hitam; titik=2",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tiga aturan sekaligus. Bangun: setiap baris dan kolom memuat persegi, lingkaran, dan segitiga masing-masing sekali. Warna: kolom pertama abu-abu, kolom kedua putih, kolom ketiga hitam. Titik: jumlah titik di setiap baris dan setiap kolom selalu 9 (2 + 3 + 4 dan 5 + 1 + 3; kolom ketiga 4 + 3 + ?). Baris ketiga belum punya persegi, kolom ketiga berwarna hitam, dan titiknya 9 - 2 - 5 = 2. Jawabannya E. Pengecoh: A titik dijumlahkan (2 + 5), bukan dicari dari total 9; B titik diselisihkan (5 - 2); C warna disalin dari Gambar 8, padahal warna mengikuti kolom; D segitiga sudah ada di baris ketiga.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0049",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1:\n##.\n...\n...\nGambar 2:\n#..\n...\n...\nGambar 3:\n###\n...\n...\nGambar 4:\no..\n...\n...\nGambar 5:\nooo\n...\n...\nGambar 6:\nooo\n..o\n...\nGambar 7:\nxxx\n...\n...\nGambar 8:\nxx.\n...\n...\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "xxx\n..x\n..x",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "x..\n...\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "xxx\nxx.\n...",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "x..\nx..\nxxx",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "ooo\n..o\n..o",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tiga aturan sekaligus. Simbol tetap di setiap baris (kotak hitam, lingkaran, silang). Jumlah simbol di gambar ketiga sama dengan jumlah di gambar pertama ditambah gambar kedua (2 + 1 = 3, 1 + 3 = 4). Simbol selalu diisi mengelilingi tepi searah jarum jam mulai pojok kiri atas. Baris ketiga: 3 + 2 = 5 silang, yaitu seluruh baris atas, tengah kanan, dan pojok kanan bawah. Jawabannya A. Pengecoh: B jumlah diselisihkan (3 - 2 = 1); C jumlah benar, tetapi diisi baris demi baris; D jumlah benar, tetapi diisi berlawanan arah jarum jam; E jumlah dan posisi benar, tetapi lingkaran milik baris kedua.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "tiu-figural-matriks-0050",
+    "subtest": "TIU",
+    "group": "figural",
+    "tag": "matriks",
+    "stem": "[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.\nGambar 1: bentuk=segitiga; isi=putih; titik=6\nGambar 2: bentuk=persegi; isi=abu; titik=5\nGambar 3: bentuk=segilima; isi=hitam; titik=8\nGambar 4: bentuk=persegi; isi=hitam; titik=4\nGambar 5: bentuk=segilima; isi=putih; titik=3\nGambar 6: bentuk=segienam; isi=abu; titik=6\nGambar 7: bentuk=segitiga; isi=abu; titik=2\nGambar 8: bentuk=persegi; isi=hitam; titik=1\nGambar yang tepat untuk mengisi tanda ? adalah ...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bentuk=segilima; isi=hitam; titik=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bentuk=segienam; isi=putih; titik=4",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bentuk=segilima; isi=putih; titik=4",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "bentuk=segilima; isi=putih; titik=6",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "bentuk=segilima; isi=putih; titik=2",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Tiga aturan sekaligus. Bangun: pada setiap baris jumlah sisi bertambah satu ke kanan (segitiga, persegi, lalu segilima di baris ketiga). Titik: pada setiap kolom titik berkurang 2 setiap turun satu baris (kolom pertama 6, 4, 2; kolom ketiga 8, 6). Warna: setiap baris dan kolom memuat putih, abu-abu, dan hitam masing-masing sekali. Sel ? adalah segilima putih dengan 6 - 2 = 4 titik. Jawabannya C. Pengecoh: A warna hitam sudah ada di baris ketiga (Gambar 8); B bangun disalin dari Gambar 6, padahal bangun mengikuti baris; D titik tidak berkurang, sama dengan Gambar 6; E titik berkurang 4.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

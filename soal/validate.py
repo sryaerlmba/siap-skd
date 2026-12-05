@@ -15,12 +15,15 @@ TAXONOMY = {
         "integritas": {"antikorupsi", "kode_etik_asn", "konflik_kepentingan"},
         "bela_negara": {"dasar_hukum", "nilai_bela_negara", "sishankamrata"},
         "pilar_negara": {"pancasila", "uud_1945", "nkri", "bhinneka_tunggal_ika"},
-        "bahasa_negara": {"ejaan", "kata_baku", "kalimat_efektif", "paragraf"},
+        # Nama group tetap (dipakai di id soal); sejak KepmenPANRB 674/2026 tampil sebagai "Bahasa Indonesia".
+        "bahasa_negara": {"ejaan", "kata_baku", "kalimat_efektif", "paragraf", "pemahaman_bacaan"},
     },
     "TIU": {
-        "verbal": {"analogi", "silogisme", "analitis"},
+        # Kisi-kisi 2026: analogi kata diganti penalaran induktif (soal lama di arsip-2024/).
+        "verbal": {"silogisme", "analitis", "penalaran_induktif"},
         "numerik": {"berhitung", "deret_angka", "perbandingan_kuantitatif", "soal_cerita"},
-        "figural": {"analogi_gambar", "ketidaksamaan", "serial"},
+        # Kisi-kisi 2026: ketidaksamaan diganti penalaran matriks (soal lama di arsip-2024/).
+        "figural": {"analogi_gambar", "serial", "matriks"},
     },
     "TKP": {
         "pelayanan_publik": {"pelayanan_publik"},

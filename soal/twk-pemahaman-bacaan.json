@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0001",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Sejak awal tahun, puskesmas di Kecamatan X menerima pendaftaran pasien melalui pesan singkat. Pasien cukup mengirim nama dan keluhan, lalu menerima nomor antrean beserta perkiraan jam dilayani. Dengan cara ini, pasien tidak perlu datang sejak subuh dan menunggu berjam-jam di ruang tunggu. Petugas juga dapat memperkirakan jumlah pasien setiap hari sehingga pembagian tugas lebih teratur. Bagi warga yang tidak memiliki telepon genggam, loket pendaftaran langsung tetap dibuka.\n\nGagasan utama teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga tanpa telepon genggam tetap dapat mendaftar melalui loket langsung.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pasien puskesmas terbiasa datang sejak subuh untuk mendapatkan nomor antrean.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pendaftaran melalui pesan singkat memudahkan pasien dan petugas puskesmas.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Semua puskesmas di Indonesia kini melayani pendaftaran pasien secara daring.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jumlah petugas puskesmas belum sebanding dengan banyaknya pasien setiap hari.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat pertama memperkenalkan pendaftaran melalui pesan singkat, lalu kalimat berikutnya merinci manfaatnya bagi pasien (tidak menunggu lama) dan bagi petugas (pembagian tugas teratur). Loket langsung hanya rincian. Cakupan seluruh Indonesia dan kekurangan petugas tidak disebut dalam teks.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0002",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Abrasi menggerus garis pantai di sebuah desa pesisir hingga beberapa meter setiap tahun. Penanaman kembali hutan mangrove menjadi cara paling murah yang dapat dilakukan warga untuk menahan laju abrasi tersebut. Akar mangrove yang rapat meredam hantaman ombak dan menahan lumpur agar tidak terbawa arus. Selain itu, kawasan mangrove menjadi tempat berkembang biak ikan dan kepiting yang ditangkap nelayan. Bibitnya pun dapat disemai sendiri oleh kelompok warga.\n\nIde pokok paragraf tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Penanaman kembali mangrove adalah cara murah bagi warga untuk menahan abrasi.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Abrasi menggerus garis pantai desa pesisir hingga beberapa meter setiap tahun.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kawasan mangrove menjadi tempat berkembang biak ikan dan kepiting bagi nelayan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Akar mangrove yang rapat mampu meredam hantaman ombak dan menahan lumpur.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pemerintah perlu membiayai penanaman mangrove di seluruh pesisir desa.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat pertama hanya latar masalah. Kalimat kedua memuat gagasan yang dijelaskan kalimat-kalimat sesudahnya: akar yang meredam ombak, manfaat bagi nelayan, dan bibit yang dapat disemai sendiri menunjukkan bahwa penanaman mangrove murah dan berguna. Peran pemerintah tidak dibahas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0003",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pesan berantai tentang ramuan yang diklaim dapat menyembuhkan berbagai penyakit kembali beredar di grup percakapan warga. Pesan semacam itu biasanya tidak mencantumkan sumber yang dapat diperiksa dan mendesak pembaca untuk segera menyebarkannya. Sebelum meneruskan pesan, warga sebaiknya mencari informasi yang sama di situs resmi lembaga kesehatan atau bertanya kepada tenaga kesehatan. Jika informasinya tidak ditemukan pada sumber tepercaya, pesan itu cukup berhenti di tangan kita.\n\nGagasan utama teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Ramuan tradisional tidak dapat menyembuhkan penyakit apa pun.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pesan berantai biasanya tidak mencantumkan sumber yang dapat diperiksa.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Grup percakapan warga sebaiknya dibubarkan karena sering menyebarkan hoaks.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Warga perlu memeriksa pesan kesehatan sebelum meneruskannya.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Tenaga kesehatan adalah satu-satunya sumber informasi kesehatan yang tepercaya.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks berisi ciri pesan berantai yang meragukan, lalu menganjurkan pengecekan ke sumber resmi sebelum meneruskan pesan. Ciri pesan tanpa sumber hanya rincian. Teks tidak menilai khasiat ramuan, tidak menyuruh membubarkan grup, dan menyebut situs resmi sebagai sumber lain selain tenaga kesehatan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0004",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Setelah direnovasi, Pasar X kini memiliki lorong yang lebar, saluran air yang tertutup, dan atap yang tidak lagi bocor. Namun, sebagian pedagang mengeluh karena lapak di lantai dua jarang didatangi pembeli. Mereka yang dahulu berjualan di pinggir jalan merasa pendapatannya turun setelah dipindahkan ke lantai atas. Pengelola pasar berencana memindahkan loket pembayaran dan area parkir agar pembeli terdorong naik ke lantai dua.\n\nGagasan utama teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Renovasi membuat Pasar X lebih bersih, rapi, dan nyaman bagi para pembeli.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Renovasi memperbaiki bangunan Pasar X, tetapi lapak di lantai dua masih sepi.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pedagang menolak dipindahkan dari pinggir jalan ke dalam gedung pasar.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pengelola akan memindahkan loket pembayaran dan area parkir pasar.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Renovasi pasar tradisional selalu merugikan pedagang kecil di mana pun.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat pertama menyebut hasil baik renovasi, sedangkan kalimat kedua sampai keempat membahas masalah lapak lantai dua yang sepi. Gagasan utama harus mencakup keduanya. Pilihan tentang bangunan yang nyaman dan rencana pengelola terlalu sempit, penolakan pedagang tidak disebut, dan kata selalu menggeneralisasi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0005",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Sebuah sekolah dasar di Kabupaten X menjadikan tari daerah sebagai kegiatan ekstrakurikuler pilihan. Latihan diadakan setiap Jumat sore dengan pelatih dari sanggar seni setempat. Para siswa tidak hanya belajar gerakan, tetapi juga mendengar cerita di balik setiap tarian. Pada akhir semester, mereka tampil di depan orang tua dalam pentas seni sekolah. Melalui kegiatan ini, sekolah berharap anak-anak mengenal dan mencintai budaya daerahnya sejak dini.\n\nIde pokok teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Latihan tari diadakan setiap Jumat sore bersama pelatih dari sanggar seni.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Siswa tampil di depan orang tua dalam pentas seni pada akhir semester.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Semua sekolah dasar wajib mengajarkan tari daerah kepada siswanya.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sanggar seni setempat kekurangan murid sehingga bekerja sama dengan sekolah.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekolah mengenalkan budaya daerah kepada siswa melalui ekstrakurikuler tari.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Seluruh kalimat membahas ekstrakurikuler tari daerah dan tujuannya pada kalimat terakhir, yaitu mengenalkan budaya daerah sejak dini. Jadwal latihan dan pentas hanya rincian. Kewajiban bagi semua sekolah dan kekurangan murid sanggar tidak disebut.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0006",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Di Desa X, kasus diare pada anak paling banyak muncul pada musim kemarau. Pada musim itu, sebagian keluarga mengambil air dari sungai yang alirannya menyusut dan keruh. Sementara itu, keluarga yang memiliki sumur bor jarang melaporkan anaknya terkena diare. Puskesmas juga mencatat keluhan diare menurun di dusun yang sudah memiliki tandon air bersih bersama. Ketersediaan air bersih tampaknya menjadi kunci pencegahan diare pada anak di desa tersebut.\n\nIde pokok paragraf tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kasus diare pada anak di Desa X paling banyak muncul pada musim kemarau.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Air bersih berperan penting dalam mencegah diare pada anak di Desa X.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Musim kemarau menjadi penyebab utama anak-anak di Desa X terserang diare.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sungai di Desa X menyusut dan airnya keruh setiap kali musim kemarau tiba.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pembangunan sumur bor telah menghapus kasus diare pada anak di Desa X.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Paragraf ini induktif: kalimat pertama sampai keempat berisi fakta pendukung, lalu kalimat terakhir menyimpulkan bahwa air bersih adalah kunci pencegahan diare. Kalimat pertama hanya fakta awal. Musim kemarau bukan penyebab langsung; masalahnya air sungai yang keruh. Sumur bor membuat diare jarang, bukan hilang.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0007",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pemerintah Kabupaten X mengoperasikan bus sekolah gratis di tiga kecamatan sejak Juli. Sebelumnya, banyak siswa di kecamatan tersebut menumpang kendaraan bak terbuka atau berjalan kaki lebih dari lima kilometer. Catatan sekolah menunjukkan jumlah siswa yang terlambat turun dari rata-rata 30 orang menjadi 8 orang per hari setelah bus beroperasi. Di kecamatan lain yang belum dilalui bus, jumlah siswa yang terlambat relatif tidak berubah.\n\nSimpulan yang paling tepat berdasarkan teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Bus sekolah gratis telah menghilangkan keterlambatan siswa di Kabupaten X.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Siswa di kecamatan yang belum dilalui bus kurang disiplin datang ke sekolah.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Keterlambatan siswa di seluruh kecamatan di Kabupaten X turun sejak Juli.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bus sekolah gratis tampaknya membantu mengurangi keterlambatan siswa.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Siswa yang berjalan kaki lebih jarang terlambat daripada siswa yang naik bus.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Keterlambatan turun di kecamatan yang dilalui bus, sedangkan di kecamatan lain tidak berubah, sehingga bus sekolah layak disimpulkan membantu. Keterlambatan belum hilang karena masih ada 8 orang per hari, penurunan tidak terjadi di seluruh kecamatan, teks tidak menilai kedisiplinan siswa, dan tidak ada data yang membandingkan siswa pejalan kaki dengan penumpang bus.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0008",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Kader posyandu di Kelurahan X mencatat bahwa dalam setahun terakhir jumlah balita yang ditimbang setiap bulan naik dari 120 menjadi 180 anak. Kenaikan itu terjadi setelah jadwal posyandu dipindahkan dari pagi hari kerja ke Minggu pagi. Sebelumnya, banyak orang tua tidak dapat datang karena bekerja. Meski demikian, kader belum dapat memastikan apakah kondisi gizi balita membaik karena data berat badan baru dikumpulkan secara rutin.\n\nSimpulan yang paling tepat berdasarkan teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Perpindahan jadwal posyandu ke Minggu pagi telah memperbaiki gizi balita di Kelurahan X.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Orang tua yang bekerja kurang peduli pada pertumbuhan dan kesehatan anak-anaknya.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Jumlah balita yang tinggal di Kelurahan X bertambah 60 anak dalam setahun terakhir.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Posyandu di semua kelurahan sebaiknya dipindahkan ke hari Minggu agar lebih ramai.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jadwal baru menambah balita yang ditimbang, tetapi dampaknya pada gizi belum diketahui.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks menyatakan kenaikan jumlah balita yang ditimbang setelah jadwal pindah, tetapi kalimat terakhir menegaskan perbaikan gizi belum dapat dipastikan. Yang naik adalah jumlah balita yang ditimbang, bukan jumlah balita yang tinggal di kelurahan. Penilaian terhadap orang tua dan anjuran untuk semua kelurahan berada di luar teks.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0009",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Dinas Koperasi Kota X melatih 50 perajin anyaman memasarkan produk melalui toko daring. Tiga bulan setelah pelatihan, 32 perajin sudah memiliki toko daring yang aktif. Sebagian besar dari mereka melaporkan pesanan dari luar provinsi, sesuatu yang hampir tidak pernah terjadi sebelumnya. Sementara itu, perajin yang belum membuka toko daring masih mengandalkan pembeli yang datang ke sentra kerajinan.\n\nSimpulan yang paling tepat berdasarkan teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Toko daring memperluas jangkauan pembeli bagi sebagian besar perajin yang memakainya.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Seluruh peserta pelatihan kini sudah berjualan melalui toko daring yang aktif.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pendapatan semua perajin anyaman di Kota X meningkat setelah pelatihan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sentra kerajinan anyaman di Kota X tidak lagi didatangi pembeli.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Perajin yang tidak membuka toko daring menolak mengikuti pelatihan.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Sebagian besar dari 32 perajin yang membuka toko daring menerima pesanan dari luar provinsi, padahal sebelumnya hampir tidak pernah. Hanya 32 dari 50 peserta yang memiliki toko daring aktif. Pendapatan tidak dibahas, sentra kerajinan masih didatangi pembeli, dan tidak ada keterangan tentang perajin yang menolak pelatihan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0010",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Sejak enam bulan lalu, toko swalayan di Kota X tidak lagi memberikan kantong plastik secara gratis. Pembeli yang memerlukan kantong harus membayar Rp1.000 per lembar. Data asosiasi pengusaha setempat menunjukkan pemakaian kantong plastik di toko swalayan turun sekitar 60 persen. Namun, di pasar tradisional yang tidak menerapkan aturan itu, pemakaian kantong plastik tidak banyak berubah.\n\nSimpulan yang paling tepat dari teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jumlah seluruh sampah plastik di Kota X sudah berkurang sekitar 60 persen.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pedagang pasar tradisional menolak aturan kantong plastik berbayar.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kantong plastik berbayar mengurangi pemakaiannya di tempat yang menerapkan aturan itu.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Harga Rp1.000 per lembar terlalu mahal bagi sebagian besar pembeli.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Aturan itu berhasil menurunkan pemakaian kantong plastik di semua tempat belanja.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pemakaian kantong turun di toko swalayan yang menerapkan aturan, tetapi tidak banyak berubah di pasar tradisional yang tidak menerapkannya. Angka 60 persen hanya untuk kantong plastik di toko swalayan, bukan seluruh sampah plastik. Penolakan pedagang dan penilaian harga tidak disebut.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0011",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Akhir-akhir ini, banyak warga menerima pesan yang mengatasnamakan bank dan meminta mereka mengeklik tautan untuk memperbarui data. Tautan itu mengarah ke halaman yang tampilannya mirip situs resmi bank. Setelah warga memasukkan nomor rekening dan kode rahasia, saldo mereka berpindah ke rekening lain. Pihak bank menegaskan bahwa mereka tidak pernah meminta kode rahasia nasabah melalui pesan atau telepon.\n\nSimpulan yang paling tepat berdasarkan teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Situs resmi bank sering dibobol pelaku penipuan untuk mencuri data nasabah.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pesan yang meminta kode rahasia melalui tautan patut dicurigai sebagai penipuan.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Warga sebaiknya tidak lagi menyimpan uang di bank agar terhindar dari segala bentuk penipuan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Bank sering meminta nasabah memperbarui data melalui pesan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Semua pesan yang berisi tautan pasti merupakan penipuan.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Halaman palsu meniru situs bank, dan bank tidak pernah meminta kode rahasia lewat pesan, sehingga pesan semacam itu patut dicurigai. Yang ditiru adalah tampilan situs, bukan situs resmi yang dibobol. Teks tidak menyebut bank sering meminta pembaruan data lewat pesan, dan pernyataan bahwa semua pesan bertautan pasti penipuan terlalu luas.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0012",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Survei terhadap 400 pengguna layanan perizinan di Kota X menunjukkan 78 persen responden puas terhadap kecepatan layanan. Akan tetapi, hanya 45 persen yang puas terhadap kejelasan informasi persyaratan. Banyak responden mengaku harus datang lebih dari sekali karena berkas yang mereka bawa belum lengkap. Pada survei tahun sebelumnya, kepuasan terhadap kejelasan informasi tercatat 47 persen.\n\nSimpulan yang paling tepat berdasarkan teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kepuasan terhadap kejelasan informasi persyaratan meningkat dari tahun sebelumnya.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Sebagian besar pengguna tidak puas terhadap layanan perizinan secara keseluruhan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Petugas perizinan bekerja lambat sehingga warga harus datang lebih dari sekali.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Lebih dari separuh responden harus datang berkali-kali untuk mengurus izin.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kejelasan informasi persyaratan masih menjadi kelemahan layanan.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kepuasan terhadap kejelasan informasi hanya 45 persen dan bahkan turun dari 47 persen, sedangkan banyak warga bolak-balik karena berkas kurang. Kecepatan justru dinilai baik oleh 78 persen responden, sehingga petugas tidak dapat disebut lambat. Kepuasan keseluruhan tidak diukur, dan teks hanya menyebut banyak responden, bukan lebih dari separuh.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0013",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pemerintah Kota X membangun jalur sepeda sepanjang 12 kilometer yang menghubungkan kawasan permukiman dengan pusat perkantoran. Jalur itu dipisahkan dari jalur kendaraan bermotor dengan pembatas beton setinggi lutut. Pada hari kerja, jalur sepeda dapat dipakai mulai pukul 05.00 sampai 21.00. Pemerintah kota juga menyediakan tempat parkir sepeda di depan kantor kelurahan dan halte bus.\n\nPernyataan yang sesuai dengan isi teks adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jalur sepeda dipisahkan dari kendaraan bermotor dengan pembatas beton.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jalur sepeda dapat dipakai selama 24 jam penuh pada setiap hari kerja.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Tempat parkir sepeda tersedia di depan setiap gedung perkantoran.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Jalur sepeda menghubungkan pusat perkantoran dengan pusat perbelanjaan di kota itu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Jalur sepeda sepanjang 12 kilometer itu dibangun dengan dana pinjaman.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat kedua menyebut pembatas beton yang memisahkan jalur sepeda dari kendaraan bermotor. Jam pakainya pukul 05.00 sampai 21.00, parkir sepeda ada di kantor kelurahan dan halte bus, jalurnya menghubungkan permukiman dengan perkantoran, dan sumber dana tidak disebut.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0014",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pemerintah Provinsi X membuka pendaftaran beasiswa bagi mahasiswa dari keluarga kurang mampu. Pendaftar wajib berusia paling tinggi 23 tahun, memiliki indeks prestasi minimal 3,00, dan tidak sedang menerima beasiswa lain. Berkas diunggah melalui laman dinas pendidikan paling lambat akhir bulan ini. Penerima beasiswa akan mendapat bantuan biaya kuliah selama dua semester dan dapat diperpanjang jika indeks prestasinya tetap memenuhi syarat.\n\nBerdasarkan teks, pernyataan yang benar adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Mahasiswa yang sedang menerima beasiswa lain tetap boleh mendaftar.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pendaftar beasiswa harus berusia sekurang-kurangnya 23 tahun.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Berkas pendaftaran diserahkan langsung ke kantor dinas pendidikan provinsi paling lambat akhir bulan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Beasiswa dapat diperpanjang jika indeks prestasi penerima tetap memenuhi syarat.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Beasiswa diberikan selama empat semester tanpa syarat tambahan apa pun.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat terakhir menyebut beasiswa dapat diperpanjang bila indeks prestasi tetap memenuhi syarat. Pendaftar tidak boleh sedang menerima beasiswa lain, usia 23 tahun adalah batas atas, berkas diunggah melalui laman, dan bantuan diberikan dua semester.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0015",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Festival Panen di Desa X digelar setiap tahun setelah musim panen padi berakhir. Acara dibuka dengan arak-arakan hasil bumi dari setiap dusun menuju balai desa. Selama tiga hari, pengunjung dapat menyaksikan pertunjukan musik bambu, lomba memasak makanan tradisional, dan pameran kerajinan warga. Seluruh kegiatan diurus oleh karang taruna bersama kelompok tani, sedangkan pemerintah desa menyediakan tempat dan perizinan.\n\nPernyataan yang tidak sesuai dengan isi teks adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Festival digelar setelah musim panen padi berakhir.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Arak-arakan hasil bumi bergerak dari setiap dusun menuju balai desa.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pemerintah desa menjadi panitia yang mengurus seluruh kegiatan festival.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Festival berlangsung selama tiga hari dengan beragam kegiatan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Karang taruna dan kelompok tani mengurus kegiatan festival.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat terakhir menyatakan kegiatan diurus karang taruna dan kelompok tani, sedangkan pemerintah desa hanya menyediakan tempat dan perizinan. Pernyataan lain sesuai dengan kalimat pertama sampai keempat.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0016",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Dinas Peternakan Kabupaten X mengadakan vaksinasi rabies gratis untuk anjing, kucing, dan kera peliharaan. Petugas akan berkeliling ke setiap desa sesuai jadwal yang diumumkan melalui kantor desa. Pemilik hewan diminta membawa hewannya dalam keadaan sehat dan memakai tali atau kandang. Hewan yang sudah divaksin akan diberi kalung penanda dan dicatat dalam buku kesehatan hewan.\n\nPernyataan berikut yang tidak sesuai dengan teks adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Vaksinasi diberikan untuk anjing, kucing, dan kera peliharaan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jadwal kunjungan petugas diumumkan melalui kantor desa.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Hewan yang dibawa untuk divaksin harus dalam keadaan sehat.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Hewan yang sudah divaksin diberi kalung penanda dan dicatat.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pemilik dikenai biaya untuk setiap hewan yang divaksin.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat pertama menyebut vaksinasi itu gratis, sehingga pernyataan tentang biaya tidak sesuai. Pernyataan lain sesuai dengan isi teks.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0017",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Tahun lalu, jumlah wisatawan yang berkunjung ke Kabupaten X tercatat 200 ribu orang, naik 25 persen dari tahun sebelumnya. Sebanyak 70 persen wisatawan berasal dari provinsi yang sama, sedangkan sisanya dari provinsi lain dan mancanegara. Rata-rata lama tinggal wisatawan hanya satu malam karena sebagian besar penginapan berada di ibu kota kabupaten yang jauh dari lokasi wisata. Dinas pariwisata menargetkan rata-rata lama tinggal menjadi dua malam dalam dua tahun mendatang.\n\nPernyataan yang sesuai dengan data dalam teks adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Wisatawan mancanegara berjumlah 30 persen dari seluruh wisatawan tahun lalu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Wisatawan dari provinsi lain dan mancanegara tahun lalu sekitar 60 ribu orang.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Jumlah wisatawan tahun lalu naik 50 ribu orang dibandingkan dengan tahun sebelumnya.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Wisatawan hanya menginap satu malam karena tarif penginapan sangat mahal.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Rata-rata lama tinggal wisatawan di Kabupaten X sudah mencapai dua malam.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Wisatawan dari luar provinsi dan mancanegara adalah 30 persen dari 200 ribu, yaitu 60 ribu orang. Angka 30 persen itu gabungan, bukan khusus mancanegara. Jika 200 ribu adalah kenaikan 25 persen, tahun sebelumnya 160 ribu sehingga kenaikannya 40 ribu, bukan 50 ribu. Lama tinggal singkat karena penginapan jauh, dan dua malam baru target.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0018",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Koperasi simpan pinjam di Desa X didirikan oleh 25 warga lima tahun lalu. Kini anggotanya mencapai 300 orang, sebagian besar petani dan pedagang kecil. Anggota dapat meminjam paling banyak tiga kali jumlah simpanannya dengan bunga yang disepakati dalam rapat anggota tahunan. Sisa hasil usaha dibagikan kepada anggota setiap akhir tahun sesuai dengan besar simpanan dan pinjamannya.\n\nPernyataan yang tidak sesuai dengan isi teks adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Besar bunga pinjaman ditetapkan sendiri oleh pengurus koperasi.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Koperasi simpan pinjam itu didirikan oleh 25 orang warga desa.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Sebagian besar anggota koperasi adalah petani dan pedagang kecil.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pinjaman dibatasi paling banyak tiga kali jumlah simpanan anggota.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sisa hasil usaha dibagikan kepada anggota setiap akhir tahun.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks menyatakan bunga disepakati dalam rapat anggota tahunan, bukan ditetapkan sendiri oleh pengurus. Pernyataan lain sesuai dengan isi teks.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0019",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Kelompok tani di Desa X mulai memakai aplikasi prakiraan cuaca untuk menentukan waktu tanam. Musim lalu, sebagian petani yang menanam lebih awal mengalami gagal semai karena hujan tidak kunjung turun. Kini ketua kelompok membagikan ringkasan prakiraan hujan setiap pekan melalui grup percakapan. Petani yang tidak memiliki telepon pintar mendapat informasi itu dari pengumuman di balai dusun setiap Senin pagi.\n\nHal yang tersirat dalam teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Prakiraan cuaca dari aplikasi itu selalu tepat sehingga petani tidak pernah gagal semai.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Petani yang menanam lebih awal pasti gagal panen setiap musim.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Petani tanpa telepon pintar tidak mendapat informasi prakiraan cuaca.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kelompok tani berusaha agar informasi cuaca sampai kepada semua petani.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Ketua kelompok tani menyusun prakiraan cuaca berdasarkan pengalamannya sendiri.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Informasi dibagikan lewat grup percakapan dan juga diumumkan di balai dusun bagi petani tanpa telepon pintar. Dua saluran itu menyiratkan upaya agar semua petani mendapat informasi. Teks tidak menyebut prakiraan selalu tepat, kegagalan musim lalu hanya dialami sebagian petani, dan ketua kelompok meringkas prakiraan dari aplikasi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0020",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Dinas Perhubungan Kota X memasang kamera pengawas di dua puluh persimpangan utama. Pengendara yang menerobos lampu merah akan menerima surat tilang di alamat sesuai data kendaraan. Kepala dinas meyakini jumlah pelanggaran akan turun drastis karena pengendara kini tahu setiap pelanggaran terekam. Ia juga berencana menambah kamera di persimpangan lain tahun depan.\n\nKeyakinan kepala dinas didasari asumsi bahwa...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "sebagian besar pelanggaran lalu lintas terjadi di luar persimpangan utama",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "jumlah petugas lalu lintas di Kota X sudah terlalu banyak",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "pengendara akan lebih patuh jika merasa diawasi dan pasti dikenai sanksi",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pelanggaran lalu lintas di Kota X sudah turun sebelum kamera dipasang",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "pengendara yang menerobos lampu merah umumnya tidak memiliki SIM",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kepala dinas menghubungkan kesadaran bahwa pelanggaran terekam dengan turunnya pelanggaran. Hubungan itu hanya berlaku jika pengendara mengubah perilaku ketika merasa diawasi dan yakin akan ditilang. Pelanggaran di luar persimpangan justru melemahkan keyakinan itu, sedangkan pilihan lain tidak berkaitan dengan alasannya.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0021",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Museum daerah di Kota X kini menyediakan pemandu suara yang dapat didengarkan melalui telepon genggam pengunjung. Pengunjung cukup memindai kode di samping benda koleksi untuk mendengar kisah benda tersebut. Pengelola museum mengatakan bahwa sebelumnya banyak pengunjung hanya berfoto di pintu masuk lalu pulang. Sejak pemandu suara tersedia, lama kunjungan rata-rata bertambah dari 15 menit menjadi 40 menit.\n\nInformasi yang tersirat dalam teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jumlah pengunjung museum daerah meningkat lebih dari dua kali lipat.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Museum itu sebelumnya tidak memiliki benda koleksi yang bernilai sejarah.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pengunjung yang tidak membawa telepon genggam tidak boleh masuk museum.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Pemandu suara telah menggantikan seluruh petugas pemandu di museum.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Kisah di balik koleksi dapat membuat pengunjung bertahan lebih lama.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Lama kunjungan naik setelah pengunjung dapat mendengar kisah koleksi, sehingga tersirat bahwa kisah tentang koleksi membuat pengunjung bertahan lebih lama. Angka 15 dan 40 menit adalah lama kunjungan, bukan jumlah pengunjung. Nilai koleksi, larangan masuk, dan nasib petugas pemandu tidak dibahas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0022",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pemerintah Kota X meminta pelaku usaha mengutamakan bahasa Indonesia pada papan nama toko dan restoran. Bahasa asing tetap boleh dipakai, tetapi ditulis di bawah dan dengan huruf yang lebih kecil. Menurut wali kota, aturan ini akan menumbuhkan rasa bangga warga terhadap bahasa nasional. Ia mencontohkan banyak pusat perbelanjaan yang hampir seluruh papan namanya berbahasa asing.\n\nPendapat wali kota tentang manfaat aturan itu mengandung asumsi bahwa...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "bahasa yang terlihat di ruang publik memengaruhi sikap warga terhadapnya",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "pelaku usaha tidak mampu menerjemahkan nama toko dan restorannya ke dalam bahasa Indonesia",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bahasa asing sebaiknya dilarang sepenuhnya di semua ruang publik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pusat perbelanjaan adalah tempat yang paling sering dikunjungi warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "warga kota lebih memahami bahasa asing daripada bahasa Indonesia",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Wali kota yakin bahwa mengubah bahasa di papan nama akan menumbuhkan rasa bangga. Keyakinan itu hanya masuk akal jika bahasa yang terlihat di ruang publik memengaruhi sikap warga. Aturan masih membolehkan bahasa asing, dan pilihan lain tidak dibutuhkan oleh pendapatnya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0023",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Seorang pedagang sayur di Kota X meminjam uang melalui aplikasi yang ia temukan di media sosial. Pencairannya cepat, tetapi jumlah yang diterima lebih kecil daripada yang tertulis di layar karena dipotong biaya layanan. Ketika terlambat membayar dua hari, ia menerima pesan ancaman dan teman-teman di daftar kontaknya ikut dihubungi penagih. Belakangan ia baru mengetahui bahwa aplikasi itu tidak terdaftar di lembaga pengawas keuangan.\n\nHal yang tersirat dari pengalaman pedagang tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua aplikasi pinjaman yang cepat cair merupakan aplikasi tidak terdaftar.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pedagang itu tidak memeriksa status aplikasi sebelum meminjam.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pedagang itu menerima uang lebih besar daripada jumlah yang ia ajukan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Penagih menghubungi pedagang itu dengan sopan dan tanpa ancaman.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pedagang itu meminjam uang untuk menambah modal usaha sayurnya.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Frasa belakangan ia baru mengetahui menyiratkan bahwa ia tidak memeriksa status aplikasi sebelum meminjam. Uang yang diterima justru lebih kecil, penagih mengirim ancaman, tujuan pinjaman tidak disebut, dan satu kasus tidak cukup untuk menilai semua aplikasi.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0024",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Setiap menjelang musim hujan, warga RW 05 di Kelurahan X bergotong royong membersihkan saluran air di lingkungannya. Mereka mengangkat lumpur, sampah plastik, dan ranting yang menyumbat gorong-gorong. Tahun ini, kerja bakti sempat ditunda karena banyak warga sibuk dengan urusan masing-masing. Ketika hujan deras pertama turun, air meluap ke jalan dan masuk ke beberapa rumah.\n\nHal yang tersirat dari teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga RW 05 sudah tidak peduli lagi terhadap kebersihan lingkungannya.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Hujan deras tahun ini adalah yang terbesar sepanjang sejarah kelurahan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Kerja bakti di RW 05 selama ini hanya dikerjakan oleh pengurus RW.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Kerja bakti rutin selama ini membantu mencegah air meluap ke rumah warga.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pemerintah kelurahan melarang warga membuang sampah ke saluran air.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Air meluap pada tahun ketika kerja bakti ditunda, sehingga tersirat bahwa kerja bakti rutin selama ini mencegah luapan air. Penundaan karena sibuk tidak berarti warga tidak peduli. Besarnya hujan, pelaku kerja bakti, dan larangan kelurahan tidak disebut.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0025",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Sampah dapur seperti sisa sayur dan kulit buah dapat diolah menjadi kompos di rumah. Jika dicampur dengan plastik, sampah itu justru membusuk di tempat pembuangan dan menimbulkan bau. Memisahkan sampah organik dan anorganik hanya membutuhkan dua wadah dan sedikit kebiasaan baru. Mari mulai memilah sampah dari dapur kita sendiri hari ini.\n\nTujuan penulis teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menjelaskan proses pembuatan kompos secara rinci",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengkritik pengelolaan tempat pembuangan sampah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "mengajak pembaca memilah sampah rumah tangga",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "melaporkan jumlah sampah dapur yang dihasilkan warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "membandingkan sampah plastik dengan sampah logam",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks memberi alasan memilah sampah lalu ditutup dengan ajakan mari mulai memilah sampah. Proses pembuatan kompos tidak dijelaskan rinci, dan teks tidak mengkritik, melaporkan angka, atau membandingkan jenis sampah.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0026",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Dinas Kependudukan dan Pencatatan Sipil Kabupaten X membuka layanan keliling di kecamatan yang jauh dari ibu kota kabupaten. Mobil layanan akan singgah di kantor kecamatan setiap Selasa dan Kamis mulai pukul 08.00 sampai 14.00. Warga dapat merekam data KTP elektronik, mencetak kartu keluarga, dan mengurus akta kelahiran tanpa biaya. Pemohon diminta membawa fotokopi kartu keluarga dan dokumen pendukung sesuai jenis layanan.\n\nTujuan teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menginformasikan layanan kependudukan keliling kepada warga",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengajak warga pindah ke ibu kota kabupaten",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "mengkritik lambatnya pelayanan di kantor dinas",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menjelaskan sejarah pembentukan dinas kependudukan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "membandingkan layanan keliling dengan layanan daring",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks berisi jadwal, jenis layanan, dan syarat layanan keliling, sehingga tujuannya memberi informasi kepada warga. Tidak ada ajakan pindah, kritik, sejarah, atau perbandingan dengan layanan daring.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0027",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Taman di tepi sungai itu diresmikan dengan meriah dua tahun lalu dan sempat ramai dikunjungi warga. Kini bangku-bangkunya patah, lampunya padam, dan rumput liar setinggi lutut menutupi jalan setapak. Membangun taman memang penting, tetapi anggaran perawatannya seolah tidak pernah dipikirkan. Tanpa perawatan, taman yang dibangun dengan biaya besar hanya akan menjadi bangunan terbengkalai.\n\nSikap penulis terhadap pengelolaan taman tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mendukung karena taman diresmikan dengan meriah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menolak pembangunan taman di tepi sungai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "netral karena hanya menggambarkan kondisi taman",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "pasrah karena taman tidak mungkin diperbaiki lagi",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kritis karena perawatan taman diabaikan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penulis menggambarkan kerusakan taman dan menilai anggaran perawatannya tidak dipikirkan, jadi sikapnya kritis. Penulis tetap menganggap membangun taman penting sehingga tidak menolak pembangunannya. Adanya penilaian membuat sikapnya tidak netral, dan penulis tidak pasrah karena justru menekankan pentingnya perawatan.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0028",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Banyak pelajar kini memakai aplikasi kecerdasan artifisial untuk membantu mengerjakan tugas. Melarang penggunaannya sama sekali bukan langkah yang realistis karena teknologi ini mudah diakses di mana saja. Namun, membiarkan pelajar menyalin jawaban mentah-mentah juga merugikan mereka sendiri. Sekolah perlu mengajarkan cara memakai aplikasi itu untuk mencari gagasan, lalu meminta pelajar menjelaskan kembali jawabannya dengan kata-kata sendiri.\n\nSikap penulis terhadap penggunaan aplikasi kecerdasan artifisial oleh pelajar adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "menolak karena merugikan pelajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menerima dengan syarat penggunaannya dibimbing",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "mendukung sepenuhnya tanpa batasan apa pun",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "tidak peduli terhadap dampaknya bagi pelajar",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "khawatir sehingga menuntut larangan di sekolah",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penulis menilai larangan total tidak realistis, tetapi juga tidak setuju pelajar menyalin mentah-mentah, lalu menawarkan penggunaan yang diajarkan sekolah. Jadi ia menerima dengan syarat. Pilihan menolak hanya mengambil kalimat ketiga, sedangkan menuntut larangan bertentangan dengan kalimat kedua.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0029",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Sebelum mendonorkan darah, calon pendonor mengisi formulir riwayat kesehatan dan menjalani pemeriksaan tekanan darah serta kadar hemoglobin. Jika hasilnya memenuhi syarat, petugas mengambil darah dalam waktu kurang dari lima belas menit. Setelah itu, pendonor diminta beristirahat sebentar dan diberi makanan ringan. Darah yang terkumpul kemudian diperiksa di laboratorium sebelum disimpan dan disalurkan kepada pasien yang membutuhkan.\n\nTujuan penulis menulis teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "mengajak pembaca agar rutin mendonorkan darah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "menguraikan manfaat donor darah bagi kesehatan pendonor",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "mengkritik lamanya proses pemeriksaan calon pendonor",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "menjelaskan tahapan donor darah dari pemeriksaan sampai penyaluran",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "melaporkan jumlah kantong darah yang terkumpul",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks memaparkan urutan proses: pemeriksaan, pengambilan darah, istirahat, lalu pemeriksaan laboratorium dan penyaluran. Teks tidak memuat ajakan, tidak membahas manfaat bagi pendonor, tidak mengkritik, dan tidak menyebut jumlah kantong darah.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0030",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Dalam tiga tahun terakhir, kedai kopi kecil menjamur di sepanjang jalan menuju kampus di Kota X. Hampir setiap bulan muncul kedai baru dengan nama dan tampilan yang berbeda. Persaingan yang ketat membuat pemilik kedai berlomba menawarkan harga terjangkau dan tempat yang nyaman untuk belajar. Sebagian kedai bahkan menyediakan colokan listrik di setiap meja.\n\nMakna kata \"menjamur\" dalam teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "ditumbuhi jamur karena lembap",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "mengalami kerugian lalu tutup",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "bermunculan dalam jumlah banyak",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "berpindah ke lokasi yang lebih ramai",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "menaikkan harga secara bersamaan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat kedua menjelaskan bahwa hampir setiap bulan muncul kedai baru, jadi menjamur bermakna kiasan, yaitu bermunculan dalam jumlah banyak. Makna harfiah ditumbuhi jamur tidak sesuai konteks.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0031",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pemerintah Kabupaten X mendapati banyak data penerima bantuan sosial yang tumpang tindih. Ada keluarga yang tercatat menerima bantuan dari tiga program sekaligus, sementara keluarga lain yang lebih membutuhkan tidak tercatat sama sekali. Untuk mengatasinya, petugas desa diminta mencocokkan data penerima dengan kondisi di lapangan. Hasil pencocokan akan dipakai sebagai dasar penyaluran bantuan tahun depan.\n\nUngkapan \"tumpang tindih\" dalam teks tersebut bermakna...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "hilang karena tidak tersimpan dengan baik",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "bertumpuk sehingga ada yang tercatat berulang",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "sengaja dipalsukan oleh petugas desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "tersusun rapi menurut urutan program",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "belum diperbarui sejak beberapa tahun",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat kedua memberi contoh keluarga yang tercatat di tiga program sekaligus, yaitu data yang bertumpuk dan berulang. Data hilang, dipalsukan, atau lama tidak diperbarui tidak dijelaskan dalam teks, sedangkan tersusun rapi berlawanan maknanya.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0032",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pemerintah Provinsi X menghapus denda keterlambatan pajak kendaraan selama tiga bulan. Kebijakan ini menjadi angin segar bagi pemilik kendaraan yang menunggak pajak bertahun-tahun karena dendanya sudah menumpuk. Petugas mencatat antrean di kantor pelayanan pajak bertambah panjang sejak hari pertama kebijakan berlaku. Pemerintah berharap penerimaan pajak daerah ikut naik dan data kendaraan menjadi lebih tertib.\n\nUngkapan \"angin segar\" dalam teks tersebut bermakna...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "udara yang sejuk dan bersih",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "ancaman yang menakutkan",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "aturan yang memberatkan warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "berita yang belum pasti kebenarannya",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "kabar yang memberi harapan",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Penghapusan denda meringankan pemilik kendaraan yang menunggak, sehingga angin segar bermakna kabar baik yang memberi harapan. Makna harfiah udara sejuk tidak sesuai, sedangkan ancaman dan aturan yang memberatkan berlawanan dengan konteks.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0033",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Desa X menyusun rencana pembangunan secara partisipatif. Sebelum anggaran ditetapkan, perangkat desa mengundang perwakilan petani, pemuda, perempuan, dan penyandang disabilitas untuk menyampaikan usulan. Usulan yang terkumpul kemudian dibahas bersama dan diurutkan berdasarkan kebutuhan yang paling mendesak. Hasil musyawarah itu ditempelkan di papan informasi balai desa agar dapat dibaca semua warga. Dengan cara ini, warga merasa ikut memiliki hasil pembangunan di desanya.\n\nKata \"partisipatif\" dalam teks tersebut paling tepat diartikan...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "melibatkan warga dalam pengambilan keputusan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "dilakukan oleh perangkat desa saja",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "dibiayai sepenuhnya oleh iuran warga",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "disusun dengan cepat dan singkat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "meniru rencana dari desa lain",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kalimat kedua menjelaskan bahwa perwakilan berbagai kelompok warga diundang menyampaikan usulan sebelum anggaran ditetapkan, jadi partisipatif berarti melibatkan warga. Teks tidak menyebut pembiayaan oleh warga, kecepatan penyusunan, atau meniru desa lain.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0034",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Program pendaftaran tanah milik warga di Kabupaten X dicanangkan tiga tahun lalu. Hingga kini, baru sebagian kecil bidang tanah yang sertifikatnya terbit. Petugas beralasan banyak dokumen asal-usul tanah hilang dan saksi yang mengetahui riwayatnya sudah meninggal. Akibatnya, program yang semula ditargetkan selesai dalam dua tahun itu masih jalan di tempat.\n\nUngkapan \"jalan di tempat\" dalam teks tersebut bermakna...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "dikerjakan langsung di lokasi tanah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "dihentikan secara resmi oleh pemerintah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "berjalan sesuai dengan target awal",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "tidak mengalami kemajuan berarti",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "dialihkan ke kabupaten lain",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Program yang ditargetkan selesai dalam dua tahun baru menghasilkan sebagian kecil sertifikat setelah tiga tahun, jadi jalan di tempat bermakna tidak ada kemajuan berarti. Program tidak disebut dihentikan atau dialihkan, dan berjalan sesuai target berlawanan dengan isi teks.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0035",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Sejak aplikasi pengaduan warga diluncurkan, jumlah aduan tentang jalan rusak di Kota X naik dari 40 menjadi 160 aduan per bulan. Sebelumnya, warga harus datang ke kantor dinas atau mengirim surat untuk menyampaikan keluhan. Seorang anggota dewan menyimpulkan bahwa kondisi jalan di kota itu memburuk dengan cepat dalam setahun terakhir. Ia pun meminta anggaran perbaikan jalan dinaikkan dua kali lipat.\n\nKelemahan utama simpulan anggota dewan tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Aplikasi pengaduan seharusnya tidak dipakai untuk melaporkan kerusakan jalan di kota.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Jumlah 160 aduan per bulan masih terlalu sedikit untuk ukuran sebuah kota besar.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Aduan bisa bertambah karena mengadu kini lebih mudah, bukan karena jalan makin rusak.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Usulan kenaikan anggaran perbaikan jalan belum dibahas bersama anggota dewan lain.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Warga yang mengirim surat ke dinas lebih jujur daripada warga pengguna aplikasi.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Kenaikan aduan terjadi bersamaan dengan hadirnya aplikasi yang membuat mengadu lebih mudah daripada datang ke kantor atau mengirim surat. Karena itu, jumlah aduan belum tentu menggambarkan kondisi jalan. Pilihan lain tidak menyentuh hubungan antara data aduan dan simpulan bahwa jalan memburuk.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0036",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Pemerintah Kota X menanam ribuan pohon peneduh di sepanjang jalan utama selama dua tahun terakhir. Kepala dinas lingkungan hidup menyatakan bahwa program itu berhasil menurunkan suhu udara di kawasan tersebut. Sebagai bukti, ia menunjukkan hasil pengukuran suhu siang hari di jalan utama yang kini lebih rendah 2 derajat Celsius dibandingkan dengan dua tahun lalu.\n\nData tambahan yang paling memperkuat pernyataan kepala dinas adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Jumlah pohon yang ditanam ternyata melebihi target awal program penghijauan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Warga merasa jalan utama kini terlihat lebih hijau dan indah dipandang.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Suhu di seluruh wilayah kota juga turun 2 derajat Celsius pada periode itu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Biaya penanaman pohon peneduh lebih murah daripada pembangunan taman kota.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Suhu di jalan yang tidak ditanami pohon tidak turun pada periode yang sama.",
+        "score": 5,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pembanding berupa jalan tanpa pohon yang suhunya tetap menunjukkan bahwa penurunan suhu berkaitan dengan pohon, bukan faktor lain. Jika seluruh kota juga turun 2 derajat, penurunan itu kemungkinan disebabkan hal lain sehingga pernyataan justru melemah. Jumlah pohon, keindahan, dan biaya tidak membuktikan penurunan suhu.",
+    "difficulty": 3,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0037",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Banyak pasien dari desa terpencil harus menjalani pengobatan berhari-hari di rumah sakit kabupaten. Keluarga yang mendampingi sering tidur di lorong rumah sakit karena tidak mampu menyewa penginapan. Untuk membantu mereka, sebuah yayasan bersama pemerintah kabupaten membuka rumah singgah di dekat rumah sakit. Rumah itu menyediakan kamar, dapur bersama, dan antar-jemput gratis ke rumah sakit.\n\nJudul yang paling tepat untuk teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelayanan Kesehatan di Rumah Sakit Kabupaten",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Rumah Singgah bagi Keluarga Pasien dari Desa",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Fasilitas Dapur Bersama di Rumah Singgah Pasien",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mahalnya Biaya Pengobatan di Desa",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Antar-Jemput Gratis ke Rumah Sakit",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks membahas masalah pasien desa terpencil dan keluarganya, lalu pembukaan rumah singgah sebagai solusinya. Pelayanan rumah sakit terlalu luas, dapur bersama dan antar-jemput hanya rincian fasilitas, dan biaya pengobatan tidak dibahas.",
+    "difficulty": 1,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0038",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Di permukiman padat, air hujan sering langsung mengalir ke selokan karena hampir seluruh halaman tertutup semen. Lubang resapan biopori dapat menjadi solusi sederhana untuk masalah itu. Lubang kecil sedalam kurang lebih satu meter dibuat di tanah, lalu diisi sampah organik. Sampah itu mengundang cacing dan mikroorganisme yang membuat pori-pori tanah sehingga air lebih cepat meresap. Dalam beberapa bulan, sampah organik di dalamnya juga berubah menjadi kompos.\n\nJudul yang paling tepat untuk teks tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Biopori, Cara Sederhana Meresapkan Air Hujan",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Bahaya Banjir di Permukiman Padat",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Cacing sebagai Penggembur Tanah",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Mengolah Sampah Organik Menjadi Kompos",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Pengelolaan Lingkungan di Perkotaan",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks berpusat pada lubang biopori sebagai solusi agar air hujan meresap ke tanah. Bahaya banjir tidak dibahas, cacing dan kompos hanya bagian dari penjelasan, dan pengelolaan lingkungan perkotaan terlalu luas.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0039",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Dua toko buku di pusat Kota X tutup dalam setahun terakhir. Seorang pengamat menyimpulkan bahwa minat baca warga kota itu sudah sangat rendah. Padahal, pada periode yang sama, peminjaman buku elektronik di perpustakaan daerah meningkat dan penjualan buku di toko daring juga ramai. Pengelola kedua toko buku itu sendiri menyebut sewa tempat yang terus naik sebagai alasan utama penutupan.\n\nKelemahan simpulan pengamat tersebut adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengamat tidak menyebutkan nama kedua toko buku yang tutup itu.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Pengamat tidak menjelaskan sejak kapan kedua toko buku itu berdiri.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Perpustakaan daerah seharusnya menyediakan lebih banyak buku cetak.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Toko buku dapat tutup karena hal lain, bukan karena minat baca rendah.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Toko daring menjual buku dengan harga yang lebih mahal daripada toko biasa.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Teks memberi dua penjelasan lain: warga beralih ke buku elektronik dan toko daring, serta sewa tempat yang naik menjadi alasan utama penutupan. Jadi, penutupan toko tidak cukup membuktikan rendahnya minat baca. Nama toko, usia toko, koleksi perpustakaan, dan harga di toko daring tidak berkaitan dengan simpulan itu.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  },
+  {
+    "id": "twk-bahasa_negara-pemahaman_bacaan-0040",
+    "subtest": "TWK",
+    "group": "bahasa_negara",
+    "tag": "pemahaman_bacaan",
+    "stem": "Sebuah SMP di Kabupaten X melarang siswa memakai telepon genggam selama jam pelajaran sejak awal semester. Telepon dikumpulkan di loker kelas pada pagi hari dan dikembalikan saat pulang. Kepala sekolah berpendapat bahwa larangan ini membuat siswa lebih fokus selama pelajaran. Menurutnya, guru kini lebih jarang menegur siswa yang tidak memperhatikan.\n\nData yang paling memperkuat pendapat kepala sekolah adalah...",
+    "image": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian orang tua khawatir tidak dapat menghubungi anaknya selama jam sekolah berlangsung.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "B",
+        "text": "Loker kelas dilengkapi kunci sehingga telepon siswa aman selama disimpan.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "C",
+        "text": "Pengamatan kelas menunjukkan siswa kini lebih lama memperhatikan pelajaran.",
+        "score": 5,
+        "rationale": ""
+      },
+      {
+        "key": "D",
+        "text": "Sekolah lain di kabupaten itu belum menerapkan larangan yang serupa.",
+        "score": 0,
+        "rationale": ""
+      },
+      {
+        "key": "E",
+        "text": "Sekolah menerima tambahan guru baru pada awal semester yang sama.",
+        "score": 0,
+        "rationale": ""
+      }
+    ],
+    "explanation": "Pendapat kepala sekolah menyangkut fokus siswa, sehingga data pengamatan bahwa siswa lebih lama memperhatikan pelajaran paling memperkuatnya. Tambahan guru baru justru membuka penjelasan lain bagi berkurangnya teguran. Kekhawatiran orang tua, keamanan loker, dan sekolah lain tidak membuktikan perubahan fokus siswa.",
+    "difficulty": 2,
+    "source": "ditulis sendiri",
+    "status": "draft"
+  }
+]

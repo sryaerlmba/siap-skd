@@ -16,6 +16,12 @@ interface QuestionDao {
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun count(): Int
 
+    @Query("SELECT id FROM questions")
+    suspend fun allIds(): List<String>
+
+    @Query("DELETE FROM questions WHERE id IN (:ids)")
+    suspend fun deleteIds(ids: List<String>)
+
     @Query("SELECT * FROM questions WHERE id IN (:ids)")
     suspend fun byIds(ids: List<String>): List<QuestionEntity>
 
@@ -122,6 +128,9 @@ interface TagStatDao {
     @Query("SELECT * FROM tag_stats")
     fun all(): Flow<List<TagStatEntity>>
 
+    @Query("DELETE FROM tag_stats WHERE tag NOT IN (SELECT DISTINCT tag FROM questions)")
+    suspend fun deleteOrphans()
+
     @Query("SELECT * FROM tag_stats")
     suspend fun allOnce(): List<TagStatEntity>
 
@@ -152,6 +161,9 @@ interface TagStatDao {
 
 @Dao
 interface ReviewQueueDao {
+    @Query("DELETE FROM review_queue WHERE questionId NOT IN (SELECT id FROM questions)")
+    suspend fun deleteOrphans()
+
     @Query("SELECT * FROM review_queue WHERE dueAt <= :now ORDER BY dueAt")
     suspend fun due(now: Long): List<ReviewQueueEntity>
 

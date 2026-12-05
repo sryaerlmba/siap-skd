@@ -30,7 +30,7 @@ import com.belajar.cpns.ui.theme.Mono
 private val powerRe = Regex("(\\d+|\\))\\^\\(([^)]+)\\)|(\\d+|[a-z]|\\))\\^(\\d+)")
 // Pecahan sederhana a/b; tanggal 17/08/1945 (dua garis miring) dibiarkan.
 private val fractionRe = Regex("(?<![\\d,./])(\\d+)/(\\d+)(?![\\d/])")
-private val numericLineRe = Regex("^[\\s\\d.,:;=+−\\-×÷*/%√∛^()?…,\\sPQ]+$")
+private val numericLineRe = Regex("^[\\s\\d.,:;=+−\\-×÷*/%√∛^()?…,<>≤≥\\sPQR]+$")
 
 fun formatMath(text: String): AnnotatedString = buildAnnotatedString {
     var rest = text.replace(fractionRe) { m -> "${m.groupValues[1]}⁄${m.groupValues[2]}" }

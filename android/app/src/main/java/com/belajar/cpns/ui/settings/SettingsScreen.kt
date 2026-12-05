@@ -97,7 +97,7 @@ fun SettingsScreen(onBack: () -> Unit, viewModel: SettingsViewModel = viewModel(
                     Pill("Acuan ${viewModel.config.year}", Primary, PrimaryTint)
                 }
             }
-            Text("Angka diperbarui saat KepmenPANRB 2026 terbit.", style = MaterialTheme.typography.bodySmall, color = Muted, modifier = Modifier.padding(4.dp))
+            Text("Sesuai KepmenPANRB 674/2026.", style = MaterialTheme.typography.bodySmall, color = Muted, modifier = Modifier.padding(4.dp))
             Spacer(Modifier.height(16.dp))
 
             SectionLabel("Belajar", Modifier.padding(start = 4.dp, bottom = 8.dp))
