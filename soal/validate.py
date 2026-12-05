@@ -111,7 +111,9 @@ def check(path: Path, seen_ids: set) -> list[str]:
                 longest_is_key += 1
         if st == "TKP" and sorted(scores) == [1, 2, 3, 4, 5]:
             longest_scores.append(scores[max(range(5), key=lambda j: len(texts[j]))])
-        stems[str(q.get("stem", ""))[:80].lower()] += 1
+        stem = str(q.get("stem", ""))
+        # Soal figural ([grid], [bentuk], [matriks]) memakai kalimat pembuka yang sama; bedanya ada di gambar, jadi bandingkan stem utuh.
+        stems[stem.lower() if stem.startswith("[") else stem[:80].lower()] += 1
         if not str(q.get("explanation", "")).strip():
             errors.append(f"{where}: explanation kosong")
         blob = json.dumps(q, ensure_ascii=False)
