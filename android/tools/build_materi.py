@@ -90,7 +90,8 @@ map2 = {
     "Integritas": ("integritas", ["antikorupsi", "kode_etik_asn", "konflik_kepentingan"]),
     "Bela Negara": ("bela_negara", ["dasar_hukum", "nilai_bela_negara", "sishankamrata"]),
     "Bhinneka Tunggal Ika": ("pilar_negara", ["bhinneka_tunggal_ika"]),
-    "Bahasa Negara": ("bahasa_negara", ["ejaan", "kata_baku", "kalimat_efektif", "paragraf"]),
+    "Bahasa Indonesia": ("bahasa_negara", ["ejaan", "kata_baku", "kalimat_efektif", "paragraf"]),
+    "Pemahaman dan Evaluasi Bacaan": ("bahasa_negara", ["pemahaman_bacaan"]),
 }
 for i, (title, body) in enumerate(split_sections(twk2, 2)):
     t = strip_number(title)
@@ -102,7 +103,7 @@ for i, (title, body) in enumerate(split_sections(twk2, 2)):
 # ---------- TIU ----------
 tiu = (MATERI / "tiu.md").read_text(encoding="utf-8")
 tiu_tags = {
-    "Analogi Verbal": ("verbal", ["analogi"]),
+    "Penalaran Induktif": ("verbal", ["penalaran_induktif"]),
     "Silogisme (Penarikan Kesimpulan)": ("verbal", ["silogisme"]),
     "Penalaran Analitis": ("verbal", ["analitis"]),
     "Berhitung": ("numerik", ["berhitung"]),
@@ -110,7 +111,7 @@ tiu_tags = {
     "Perbandingan Kuantitatif": ("numerik", ["perbandingan_kuantitatif"]),
     "Soal Cerita": ("numerik", ["soal_cerita"]),
     "Analogi Figural": ("figural", ["analogi_gambar"]),
-    "Ketidaksamaan Figural": ("figural", ["ketidaksamaan"]),
+    "Penalaran Matriks": ("figural", ["matriks"]),
     "Serial Figural": ("figural", ["serial"]),
 }
 order = 200
@@ -137,7 +138,7 @@ tkp_tags = {
     "Pelayanan Publik": "pelayanan_publik",
     "Jejaring Kerja": "jejaring_kerja",
     "Sosial Budaya": "sosial_budaya",
-    "Teknologi Informasi dan Komunikasi": "tik",
+    "Adaptasi terhadap Perkembangan TIK": "tik",
     "Profesionalisme": "profesionalisme",
     "Anti Radikalisme": "anti_radikalisme",
 }

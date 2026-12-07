@@ -106,3 +106,20 @@ Batch 2 menambah 1.100 soal (id melanjutkan batch 1, file berakhiran `-2`), sehi
 | tiu-verbal-2 | silogisme-0058, 0061, 0067 | Kunci "Tidak dapat ditarik kesimpulan" sah secara logika tetapi berlawanan dengan intuisi |
 | tiu-figural-2 | analogi_gambar-0028, 0029, 0034, 0038, 0046, 0048; serial-0026, 0047 | Aturan baru: geser sel melingkar dan geser satu sel di tepi grid; nilai kewajarannya untuk peserta |
 | tiu-figural-2 | serial-0040, 0045; ketidaksamaan-0021, 0036, 0037 | Kesan visual pada bangun simetris; kunci menonjol karena dua ciri sekaligus. Lihat hasil gambar di aplikasi |
+
+## Kisi-kisi 2026 (7 Desember 2026)
+
+KepmenPANRB 674/2026 menghapus analogi kata dan ketidaksamaan gambar (110 soal dipindah ke `arsip-2024/`) dan menambah penalaran induktif, penalaran matriks, perbandingan kuantitatif tiga data, serta menegaskan pemahaman bacaan dan adaptasi TIK. 245 soal baru ditulis; bank menjadi 2.335 soal. Kunci TIU dicek skrip `check-tiu-penalaran-*.py` dan `check-tiu-perbandingan-tiga-data.py`.
+
+| File | Id | Catatan |
+| --- | --- | --- |
+| tiu-penalaran-induktif | penalaran_induktif-0035, 0024, 0064 | Perkiraan 60% vs pertambahan tetap; konsep kembali ke rata-rata; bias cara memilih responden |
+| tiu-penalaran-induktif | penalaran_induktif-0014, 0018, 0019, 0068 | Pengecoh yang terdengar mungkin; anggapan Sabtu pagi libur sekolah |
+| tiu-penalaran-induktif | penalaran_induktif-0009, 0029 s.d. 0042 | Soal tren terasa dekat dengan numerik; putuskan apakah tetap di verbal |
+| tiu-penalaran-matriks | matriks (semua) | Bentuk soal resmi belum ada; cek tampilan kotak 3 x 3 di HP, terutama aturan gabungan/selisih grid |
+| tiu-perbandingan-tiga-data | perbandingan_kuantitatif-0120, 0113, 0111 | Kunci "tidak dapat ditentukan" dan syarat yang tersirat |
+| tiu-perbandingan-tiga-data | perbandingan_kuantitatif-0097, 0114 | Definisi keliling setengah lingkaran; baris R panjang |
+| twk-pemahaman-bacaan | pemahaman_bacaan-0019, 0020, 0022, 0028 | Kata "semua" di kunci tersirat; soal asumsi dan sikap penulis agak subjektif |
+| twk-pemahaman-bacaan | pemahaman_bacaan-0040, 0012, 0002, 0006 | Data yang memperkuat dekat dengan klaim; simpulan data; letak kalimat utama |
+| tkp-tik-3 | tik-0155, 0179, 0185, 0164, 0166 | Urutan skor 4 dan 5 (atau 3 dan 4) bisa diperdebatkan |
+| tkp-tik-3 | tik-0172, 0180 | Skor 4 dan 5 hanya beda satu unsur |

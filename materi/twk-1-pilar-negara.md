@@ -1,4 +1,4 @@
-# TWK Bagian 1: Pancasila, UUD NRI 1945, NKRI, Hierarki Peraturan
+# TWK Bagian 1: Empat Konsensus Kebangsaan (Pancasila, UUD NRI 1945, NKRI) dan Hierarki Peraturan
 
 Data per November 2026. Fakta yang belum pasti ditandai **(perlu verifikasi)**.
 

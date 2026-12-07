@@ -1,19 +1,21 @@
 # Materi TIU SKD CPNS (Tes Intelegensia Umum)
 
+Kisi-kisi mengikuti KepmenPANRB 674/2026: analogi kata dan ketidaksamaan gambar tidak diujikan lagi, diganti penalaran induktif dan penalaran matriks.
+
 **Format:** 35 soal · benar = 5, salah/kosong = 0 · nilai maksimal 175 · ambang batas **80 (minimal 16 benar)** · waktu efektif ±50–60 detik per soal (SKD total 110 soal dalam 100 menit).
 
 | Kelompok | Sub-materi | Yang diuji |
 |---|---|---|
-| Verbal | Analogi | relasi makna dua kata |
 | Verbal | Silogisme | kesimpulan yang sah dari premis |
+| Verbal | Penalaran induktif | pola, tren, atau generalisasi yang paling berpeluang benar |
 | Verbal | Analitis | menyusun urutan, posisi, jadwal dari beberapa syarat |
 | Numerik | Berhitung | operasi hitung cepat dan teliti |
 | Numerik | Deret | pola bilangan dan huruf |
-| Numerik | Perbandingan kuantitatif | membandingkan P dan Q |
+| Numerik | Perbandingan kuantitatif | membandingkan dua atau tiga data (P, Q, R) |
 | Numerik | Soal cerita | matematika terapan |
 | Figural | Analogi | aturan gambar 1→2 diterapkan ke gambar 3 |
-| Figural | Ketidaksamaan | memilih gambar yang aturannya berbeda |
 | Figural | Serial | gambar berikutnya dalam barisan |
+| Figural | Penalaran matriks | sel kosong matriks 3 x 3 dari pola baris dan kolom |
 
 Karena jawaban salah tidak mengurangi nilai, **jangan biarkan satu soal pun kosong**.
 
@@ -21,68 +23,86 @@ Karena jawaban salah tidak mengurangi nilai, **jangan biarkan satu soal pun koso
 
 # BAGIAN A — VERBAL
 
-## 1. Analogi Verbal
+## 1. Penalaran Induktif
 
-**Diukur:** kemampuan melihat hubungan makna dua kata lalu menemukan pasangan lain dengan hubungan yang sama.
-**Bentuk di CAT:** `A : B = C : ...`, `A : B = ... : ...`, atau `A : ... = ... : D`. Opsi berupa kata atau pasangan kata.
+### Apa yang diuji
 
-### Relasi yang wajib dikenali
+KepmenPANRB 674/2026 memasukkan penalaran induktif ke dalam kemampuan verbal TIU, menggantikan analogi kata. Tujuannya:
 
-| No | Relasi | Contoh | Kalimat penghubung |
-|---|---|---|---|
-| 1 | Sinonim | cerdas : pandai | A sama arti dengan B |
-| 2 | Antonim | terang : gelap | A lawan kata B |
-| 3 | Bagian – keseluruhan | roda : mobil | A bagian dari B |
-| 4 | Anggota – kelompok | pemain : tim | A anggota B |
-| 5 | Jenis – kategori | mawar : bunga | A adalah jenis B |
-| 6 | Sebab – akibat | hujan deras : banjir | A menyebabkan B |
-| 7 | Alat – fungsi | gunting : memotong | A dipakai untuk B |
-| 8 | Profesi – alat | pelukis : kuas | A bekerja memakai B |
-| 9 | Profesi – tempat kerja | hakim : pengadilan | A bekerja di B |
-| 10 | Profesi – hasil kerja | penulis : novel | A menghasilkan B |
-| 11 | Bahan – produk | tanah liat : gerabah | A diolah menjadi B |
-| 12 | Tingkatan/intensitas | gerimis : hujan; hangat : panas | B versi lebih kuat dari A |
-| 13 | Urutan/proses | benih : tunas; pagi : siang | A mendahului B |
-| 14 | Alat ukur – besaran | termometer : suhu | A mengukur B |
-| 15 | Habitat/tempat | unta : gurun; buku : rak | A berada di B |
-| 16 | Benda – sifat khas | gula : manis | B sifat khas A |
-| 17 | Simbol – makna | merpati : perdamaian | A melambangkan B |
-| 18 | Kekurangan – akibat | vitamin C : sariawan | kekurangan A menimbulkan B |
-| 19 | Pelaku – tindakan | pilot : menerbangkan | A melakukan B |
+> "mengukur kemampuan mengidentifikasi pola hubungan, tren, atau prinsip umum dari serangkaian informasi yang terpisah untuk merumuskan generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar"
 
-### Trik cepat
-1. Buat **kalimat penghubung** sespesifik mungkin, lalu uji ke tiap opsi. "Pelukis memakai kuas untuk bekerja" lebih tajam daripada "pelukis berhubungan dengan kuas".
-2. Jika dua opsi lolos, **perketat kalimat** (fungsi utama, arah tingkatan, kategori yang sama).
-3. Cek **urutan** (A:B vs B:A) dan **kelas kata** (benda–kerja, sifat–sifat). Kelas kata yang tidak cocok hampir pasti salah.
-4. Format rumpang `A : ... = ... : D`: masukkan pasangan opsi ke dua posisi, baca kedua pasangan, pilih yang relasinya identik.
+Kata kuncinya adalah "paling berpeluang benar". Soal tidak meminta jawaban yang pasti benar. Soal meminta jawaban yang paling didukung data, tanpa melampaui data itu.
 
-### Jebakan
-- Pasangan terbalik (B : A).
-- Relasi mirip tapi beda: penjahit : jarum (alat) ≠ penjahit : butik (tempat) ≠ penjahit : baju (hasil).
-- Kata yang memang berkaitan tetapi relasinya lain: daun : pohon adalah bagian, bukan jenis.
-- Arah intensitas terbalik (panas : hangat).
+### Beda dengan silogisme
+
+| | Silogisme (deduktif) | Penalaran induktif |
+|---|---|---|
+| Bahan | Premis umum ("Semua A adalah B") | Data, sampel, atau beberapa kasus |
+| Arah | Dari umum ke khusus | Dari khusus ke umum atau ke masa depan |
+| Kesimpulan | Pasti benar jika premis benar | Paling mungkin benar, bisa gugur oleh data baru |
+| Pertanyaan khas | "Kesimpulan yang tepat adalah ..." | "paling berpeluang benar", "paling mungkin", "paling memperlemah" |
+| Kesalahan khas | Menegaskan konsekuen, menyangkal anteseden | Generalisasi berlebihan, sampel bias, salah sebab |
+
+Di silogisme, opsi "tidak dapat ditarik kesimpulan" sering menjadi kunci. Di soal induktif, opsi seperti "data itu tidak memberi gambaran apa pun" hampir selalu terlalu lemah, karena sampel yang wajar memang memberi gambaran.
+
+### Jenis-jenis soal
+
+1. **Generalisasi dari sampel atau pengamatan.** Contoh: 9 dari 10 desa sampel acak sudah punya papan informasi. Apa yang berlaku untuk semua desa?
+2. **Penjelasan yang paling mungkin.** Sebuah angka naik atau turun. Cari penyebab yang menjelaskan semua fakta di soal sekaligus.
+3. **Perkiraan dari tren.** Tabel kecil atau deret kejadian. Tentukan nilai berikutnya, kapan batas tercapai, atau kapan dua tren bersilang.
+4. **Prinsip umum dari beberapa kasus.** Tiga atau empat kasus berbeda bidang. Cari satu pola yang cocok dengan semua kasus.
+5. **Menilai kekuatan simpulan.** Ada simpulan dan alasannya. Tentukan kelemahan utamanya, atau informasi yang paling memperkuat atau memperlemah.
+
+### Langkah mengerjakan
+
+1. Baca kalimat pertanyaan lebih dulu: diminta simpulan, penjelasan, perkiraan, atau kelemahan.
+2. Tandai siapa atau apa yang benar-benar diukur: kelompok mana, waktu kapan, besaran apa.
+3. Untuk tren, hitung selisih atau rasio. Untuk sampel, hitung persentasenya.
+4. Coret opsi yang membahas kelompok, waktu, atau besaran lain dari yang diukur.
+5. Coret opsi yang bertentangan dengan salah satu fakta di soal.
+6. Dari sisa opsi, pilih yang menjelaskan paling banyak fakta dengan anggapan paling sedikit.
+
+### Jebakan umum
+
+- **Generalisasi berlebihan.** Data 9 dari 10 tidak mendukung "semua" atau "pasti".
+- **Cakupan melompat.** Survei pengunjung bank sampah hanya berlaku untuk nasabahnya, bukan seluruh warga.
+- **Sampel bias.** Responden yang memilih sendiri, atau hanya yang berhasil dilayani, cenderung condong ke satu arah.
+- **Sampel terlalu kecil.** Satu orang atau satu ruangan tidak mewakili ratusan pegawai.
+- **Sebab terbalik.** Orang sakit rutin ke posbindu; bukan posbindu yang membuat sakit.
+- **Faktor ketiga.** Dua hal naik bersama karena sama-sama dipengaruhi hal lain.
+- **Urutan waktu dianggap sebab.** Terjadi setelah pelantikan belum tentu karena pelantikan.
+- **Lupa pembanding dan pembobotan.** Jumlah lulus lebih banyak belum tentu peluang lulus lebih besar.
+- **Cara mencatat berubah.** Kasus yang dicari aktif tentu lebih banyak tercatat.
+- **Menebak dari kata hati-hati.** Kata "kemungkinan besar" atau "cenderung" juga dipakai di pengecoh. Nilai isinya, bukan bunyinya.
+
+### Tips waktu
+
+- Jatah sekitar 60 detik per soal. Soal tren biasanya cukup 30 sampai 40 detik.
+- Jangan menghitung semua opsi. Hitung satu nilai perkiraan, lalu cari opsi yang paling dekat.
+- Pada soal memperkuat atau memperlemah, ingat dulu simpulannya dalam satu kalimat pendek, baru baca opsi.
+- Jika dua opsi masih tersisa setelah 60 detik, pilih yang tidak memakai anggapan tambahan, lalu lanjut.
 
 ### Contoh soal
 
-**1.** TERMOMETER : SUHU = ... : ...
-A. Barometer : tekanan udara · B. Jam : waktu luang · C. Penggaris : garis · D. Timbangan : beras · E. Kompas : peta
-**Kunci A.** Kalimat: "A mengukur besaran B". Jam mengukur waktu, bukan waktu luang; timbangan mengukur massa, beras hanya objeknya; penggaris mengukur panjang; kompas menunjuk arah.
+**1.** Dari 120 siswa SMP Harapan yang dipilih acak, 84 siswa membaca komik setiap pekan. Simpulan yang paling berpeluang benar adalah ...
+A. Semua siswa SMP Harapan membaca komik setiap pekan · B. Sebagian besar siswa SMP Harapan membaca komik setiap pekan · C. Siswa SD di kota itu kemungkinan besar juga gemar komik · D. Membaca komik menaikkan nilai bahasa siswa · E. Tepat 84 siswa di sekolah itu membaca komik
+**Kunci B.** 84 dari 120 (70%) sampel acak mendukung "sebagian besar". A berlebihan, C membahas kelompok lain, D menyimpulkan sebab yang tidak diukur, dan E menyamakan sampel dengan seluruh sekolah.
 
-**2.** HANGAT : PANAS = ... : ...
-A. Sejuk : dingin · B. Dingin : sejuk · C. Api : asap · D. Es : beku · E. Hujan : basah
-**Kunci A.** Tingkatan dari lemah ke kuat dalam satu ranah. B ranahnya sama tetapi arahnya terbalik.
+**2.** Sejak jam buka puskesmas ditambah sampai pukul 20.00, kunjungan pasien usia kerja naik tajam, sedangkan kunjungan lansia dan balita tetap. Penjelasan yang paling mungkin adalah ...
+A. Warga usia kerja makin sering sakit · B. Dokter jaga malam lebih ramah · C. Pasien usia kerja kini bisa berobat sepulang kerja · D. Lansia dan balita cenderung jarang sakit · E. Harga obat di puskesmas itu turun
+**Kunci C.** Perubahan yang terjadi adalah jam buka, dan dampaknya hanya pada kelompok yang bekerja pada siang hari. A tidak menjelaskan mengapa kenaikannya bertepatan dengan jam baru, B dan E seharusnya berdampak pada semua usia, dan D tidak menjelaskan perubahan apa pun.
 
-**3.** KAPAS : ... = ... : KERTAS
-A. Benang – kayu · B. Putih – buku · C. Kain – tinta · D. Lembut – tulis · E. Tanaman – pena
-**Kunci A.** Kapas : benang = kayu : kertas, keduanya bahan → produk olahan. Pada C, kapas : kain benar, tetapi tinta : kertas bukan bahan–produk.
+**3.** Pendaftar kelas bahasa isyarat gratis di dinas sosial: angkatan 1 sebanyak 15 orang, angkatan 2 sebanyak 21, angkatan 3 sebanyak 27, dan angkatan 4 sebanyak 33. Perkiraan pendaftar angkatan 5 yang paling berpeluang benar adalah ...
+A. Sekitar 33 orang · B. Sekitar 36 orang · C. Sekitar 39 orang · D. Sekitar 45 orang · E. Sekitar 66 orang
+**Kunci C.** Pendaftar bertambah 6 orang setiap angkatan, jadi 33 + 6 = 39. A menganggap tidak bertambah, B hanya menambah setengah langkah, D melompat dua langkah, dan E menganggap jumlahnya berlipat dua.
 
-**4.** MELATI : BUNGA = ... : ...
-A. Burung : merpati · B. Kakap : ikan · C. Daun : pohon · D. Kucing : anjing · E. Sayap : burung
-**Kunci B.** Jenis – kategori. A terbalik, C dan E bagian–keseluruhan, D sesama anggota kategori.
+**4.** Atap kantor yang dicek setiap bulan jarang bocor besar. Kendaraan dinas yang diservis rutin jarang mogok di jalan. Server yang diperbarui berkala jarang mengalami gangguan besar. Prinsip umum yang paling sesuai adalah ...
+A. Kendaraan dinas lebih awet daripada atap kantor · B. Perawatan kecil yang rutin mencegah kerusakan besar · C. Kerusakan besar hanya terjadi pada barang yang sudah tua · D. Perawatan rutin pasti menghapus semua kerusakan · E. Teknisi kantor itu kemungkinan besar sangat ahli
+**Kunci B.** Ketiga kasus sama-sama menunjukkan perawatan rutin diikuti jarangnya kerusakan besar. A membandingkan hal yang tidak sejenis, C dan E tidak ada datanya, dan D terlalu mutlak.
 
-**5.** PENJAHIT : JARUM = ... : ...
-A. Petani : cangkul · B. Guru : murid · C. Nelayan : laut · D. Koki : masakan · E. Polisi : pencuri
-**Kunci A.** Profesi – alat kerja. C = tempat, D = hasil, B dan E = sasaran kerja.
+**5.** Kecamatan menyimpulkan senam lansia mingguan mengurangi kunjungan lansia ke puskesmas, karena peserta senam lebih jarang berobat daripada lansia yang tidak ikut. Informasi yang paling memperlemah simpulan itu adalah ...
+A. Peserta senam umumnya lansia yang sejak awal lebih sehat dan kuat berjalan · B. Senam diadakan setiap Minggu pagi · C. Instruktur senam berasal dari puskesmas · D. Sebagian peserta senam datang bersama cucunya · E. Peserta senam merasa lebih gembira
+**Kunci A.** Jika peserta senam memang lansia yang sudah lebih sehat sejak awal, perbedaan kunjungan bisa terjadi tanpa pengaruh senam. B, C, dan D tidak berkaitan dengan sebab, dan E membahas perasaan, bukan kunjungan berobat. Perhatikan bahwa kunci ini memakai kata "umumnya": kata hati-hati bukan tanda opsi salah atau benar.
 
 ---
 
@@ -366,6 +386,111 @@ A. P > Q · B. P < Q · C. P = Q · D. P = Q − 1 · E. Tidak dapat ditentukan
 A. P > Q · B. P < Q · C. P = Q · D. P = Q + 1 · E. Tidak dapat ditentukan
 **Kunci A.** x = 16 + 4 × (16 − 15) = 20. Cek: 5 × 16 − 4 × 15 = 20. P > Q.
 
+### Tiga data (kisi-kisi 2026)
+
+#### Apa yang diuji
+
+KepmenPANRB 674/2026 memasukkan perbandingan kuantitatif ke dalam kemampuan numerik TIU, "dengan tujuan mengukur kemampuan individu untuk menarik kesimpulan berdasarkan dua atau tiga data kuantitatif".
+
+Soal dua data (P dan Q) sudah dikenal sejak lama. Sejak 2026, peserta juga perlu siap menghadapi tiga data: P, Q, dan R. Yang dicari bukan nilai tiap data, melainkan urutan ketiganya. Kadang urutan itu tidak tetap, dan peserta harus berani menyimpulkan bahwa hubungannya tidak dapat ditentukan.
+
+#### Bentuk soal
+
+Stem berisi satu kalimat konteks atau syarat (boleh tidak ada), tiga baris data, lalu pertanyaan:
+
+```
+x bilangan real positif.
+P = ...
+Q = ...
+R = ...
+Hubungan yang tepat antara P, Q, dan R adalah ...
+```
+
+Opsi berupa rantai urutan, misalnya `P < Q < R`, `R < P = Q`, atau `Q > P > R`. Rantai dibaca dari kiri ke kanan. `Q > P > R` sama artinya dengan `R < P < Q`. Tanda `=` di tengah rantai berarti dua data itu sama besar. Salah satu opsi kadang berbunyi "hubungan P, Q, dan R tidak dapat ditentukan". Opsi ini benar hanya jika urutannya berubah untuk nilai-nilai yang diizinkan soal.
+
+#### Jenis-jenis soal
+
+| Jenis | Contoh data | Kunci cara |
+|---|---|---|
+| Pecahan, desimal, persen | 3/4, 0,74, 76% | Ubah ke satu bentuk |
+| Akar dan pangkat | 2²⁰, 3¹², 5⁸ | Samakan eksponen atau bentuk akar |
+| Statistik | rata-rata, median, modus | Urutkan data sebelum mencari median |
+| Bangun datar | luas, keliling | Rumus dasar dan teorema Pythagoras |
+| Soal cerita | kecepatan, harga, diskon | Samakan satuan, kalikan faktor persen |
+| Aljabar bersyarat | x, x², 1/x dengan 0 < x < 1 | Pahami syarat, uji beberapa nilai |
+
+#### Langkah mengerjakan
+
+1. Baca syarat lebih dulu: bilangan bulat atau real, positif atau boleh negatif, ada batas atau tidak.
+2. Sederhanakan tiap data ke bentuk yang mudah dibandingkan. Hitung data termudah lebih dulu.
+3. Bandingkan dua data, lalu coret semua opsi yang bertentangan dengan hasil itu.
+4. Bandingkan data ketiga dengan data yang paling dekat nilainya.
+5. Cocokkan urutan dengan opsi. Perhatikan arah tanda `<` dan `>`.
+6. Untuk soal bervariabel, uji nilai dari setiap daerah yang diizinkan. Jika urutannya berubah, pilih "tidak dapat ditentukan".
+
+#### Cara cepat mengurutkan tiga besaran
+
+- **Satu bentuk bersama.** Campuran pecahan, desimal, dan persen diubah ke desimal. Kecepatan diubah ke km/jam (1 m/detik = 3,6 km/jam). Pangkat disamakan eksponennya: 2²⁰ = 32⁴, 3¹² = 27⁴, dan 5⁸ = 25⁴, jadi 5⁸ < 3¹² < 2²⁰. Akar ditulis sebagai satu akar: 3√2 = √18 dan 2√5 = √20.
+- **Patokan.** Bandingkan semua data dengan angka mudah seperti 0, 1/2, atau 1. Jika satu data di bawah patokan dan dua di atasnya, cukup bandingkan dua yang di atas.
+- **Sisa dari 1.** 5/6 = 1 − 1/6 dan 9/10 = 1 − 1/10. Sisa yang lebih kecil berarti pecahan yang lebih besar, jadi 5/6 < 9/10.
+- **Kali silang dan mediant.** a/b > c/d jika ad > bc (b dan d positif). Pecahan (a + c)/(b + d) selalu terletak di antara a/b dan c/d.
+- **Kuadratkan.** Jika ketiga data positif, urutan kuadratnya sama dengan urutan data. Cara ini cocok untuk bentuk √a + √b.
+- **Faktor persen.** Naik 25% berarti dikali 1,25, diskon 15% berarti dikali 0,85. Faktor beruntun dikalikan, bukan dijumlahkan.
+- **Rata-rata berbobot.** Rata-rata gabungan dua kelompok selalu berada di antara kedua rata-rata kelompok, berapa pun banyak anggotanya.
+
+Untuk aljabar, hafalkan urutan x, x², dan x³ di setiap daerah:
+
+| Daerah x | Urutan |
+|---|---|
+| x > 1 | x < x² < x³ |
+| 0 < x < 1 | x³ < x² < x |
+| −1 < x < 0 | x < x³ < x² |
+| x < −1 | x³ < x < x² |
+
+Di titik 0 dan 1 ketiganya sama. Jika syarat soal mencakup lebih dari satu daerah, urutannya berubah.
+
+#### Jebakan umum
+
+- **Arah tanda.** Opsi dengan `>` dan opsi dengan `<` bisa berarti sama. Tulis ulang dalam satu arah sebelum mencocokkan.
+- **Selalu memilih "tidak dapat ditentukan" bila ada variabel.** Syarat seperti 0 < x < 1 atau a > b sering membuat urutannya tetap.
+- **Lupa nilai batas.** Jika x boleh bernilai 1, ketiga data bisa sama besar, dan urutannya ikut berubah.
+- **Satuan berbeda.** Meter per detik dengan km/jam, atau menit dengan jam.
+- **Median dari data yang belum diurutkan.** Untuk data genap, median adalah rata-rata dua nilai tengah.
+- **Salah aturan bentuk.** √(a + b) tidak sama dengan √a + √b, pangkat negatif bukan bilangan negatif, dan −a² tidak sama dengan (−a)².
+- **Persen.** Persentase dihitung dari nilai awal. Naik 10% lalu turun 10% tidak kembali ke harga awal.
+- **Kecepatan rata-rata.** Pergi 30 km/jam dan pulang 20 km/jam memberi rata-rata 24 km/jam, bukan 25 km/jam.
+- **Keliling sama tidak berarti luas sama.**
+
+#### Tips waktu
+
+- Targetkan sekitar 60 detik per soal. Soal tiga data hanya menambah satu perbandingan dari soal dua data.
+- Sering kali dua data sudah cukup untuk mencoret tiga opsi. Hitung data ketiga hanya sejauh yang diperlukan.
+- Tidak perlu nilai persis jika selisihnya jelas. Hitung teliti hanya jika dua data berdekatan atau mungkin sama.
+- Untuk soal bervariabel, uji paling banyak tiga nilai, misalnya 1/2, 1, dan 2, sebelum memutuskan.
+- Jika setelah 90 detik masih ragu, pilih opsi yang tersisa dari eliminasi, tandai, lalu lanjut. Jawaban kosong bernilai 0, jadi jangan dikosongkan.
+
+#### Contoh soal
+
+**1.** P = 0,45; Q = 4/9; R = 44%. Hubungan yang tepat antara P, Q, dan R adalah ...
+A. P < Q < R · B. R < Q < P · C. Q < R < P · D. Q = R < P · E. P = Q = R
+**Kunci B.** Q = 4/9 = 0,444..., R = 0,44, dan P = 0,45. Jadi R < Q < P. Q dan R tampak sama jika hanya dilihat dua angka di belakang koma.
+
+**2.** P = 3⁸; Q = 2¹⁶; R = 5⁴. Hubungan yang tepat antara P, Q, dan R adalah ...
+A. Q > P > R · B. P > Q > R · C. Q > R > P · D. R > Q > P · E. P = Q > R
+**Kunci A.** Samakan eksponennya menjadi 4: P = 9⁴, Q = 16⁴, R = 5⁴. Karena 16 > 9 > 5, maka Q > P > R.
+
+**3.** Diketahui data 8, 2, 9, 8, 8. P = rata-rata, Q = median, R = modus. Hubungan yang tepat antara P, Q, dan R adalah ...
+A. P = Q = R · B. Q = R < P · C. P < Q = R · D. P < Q < R · E. R < P < Q
+**Kunci C.** Jumlah data 35, jadi P = 35 ÷ 5 = 7. Data terurut 2, 8, 8, 8, 9 memberi Q = 8 dan R = 8. Nilai 2 yang jauh lebih kecil menurunkan rata-rata, jadi P < Q = R.
+
+**4.** x > 1. P = x; Q = √x; R = x². Hubungan yang tepat antara P, Q, dan R adalah ...
+A. P < Q < R · B. R < P < Q · C. P = Q < R · D. Q < P < R · E. hubungan P, Q, dan R tidak dapat ditentukan
+**Kunci D.** Untuk x > 1, akar lebih kecil dari bilangannya dan kuadrat lebih besar. Contoh x = 4: Q = 2, P = 4, R = 16. Syarat x > 1 membuat urutannya tetap, jadi Q < P < R.
+
+**5.** y bilangan real. P = y; Q = −y; R = 0. Hubungan yang tepat antara P, Q, dan R adalah ...
+A. Q < R < P · B. P < R < Q · C. P = Q = R · D. Q < P = R · E. hubungan P, Q, dan R tidak dapat ditentukan
+**Kunci E.** Jika y = 3, Q < R < P. Jika y = −3, P < R < Q. Jika y = 0, ketiganya sama. Urutannya bergantung pada y.
+
 ---
 
 ## 7. Soal Cerita
@@ -505,40 +630,194 @@ A. 5 bintang (3 hitam, 2 putih) · B. 5 bintang (2 hitam, 3 putih) · C. 4 binta
 
 ---
 
-## 9. Ketidaksamaan Figural
+## 9. Penalaran Matriks
 
-**Diukur:** menemukan aturan yang dimiliki empat gambar dan gambar yang melanggarnya.
-**Bentuk di CAT:** lima gambar A–E, "Manakah gambar yang berbeda?"
+### Apa yang diuji
 
-**Konsep:** aturan tersembunyi yang sering dipakai: jumlah sisi ganjil/genap, jumlah elemen total, simetri, rotasi vs cermin, arah relatif antar-elemen (panah menunjuk titik), garis yang membagi bangun sama besar, jumlah perpotongan garis.
+KepmenPANRB 674/2026 memasukkan penalaran matriks ke dalam kemampuan figural TIU, menggantikan soal ketidaksamaan gambar. Tujuannya:
 
-**Trik:** cari atribut tempat **tepat satu** gambar menyimpang. Atribut yang terbagi 2–3 (misalnya 2 hitam, 3 putih) adalah pengecoh, abaikan. Untuk huruf/bentuk yang diputar, cek apakah ada yang merupakan cermin.
+> "penalaran matriks, dengan tujuan mengukur kemampuan individu dalam memahami pola melalui berbagai macam perspektif dan menentukan perspektif mana yang dapat menyelesaikan permasalahan yang dihadapi"
 
-**Jebakan:** memilih gambar yang "paling beda secara visual" (warna, ukuran) padahal aturannya di jumlah atau arah.
+Soalnya berupa kotak 3 x 3 berisi delapan gambar. Sel kanan bawah kosong dan diberi tanda tanya. Tugasmu mencari gambar yang tepat untuk sel itu.
+
+"Berbagai macam perspektif" berarti matriks bisa dibaca dari beberapa arah: per baris, per kolom, per diagonal, atau per atribut (bentuk, warna, arah, jumlah, posisi). "Menentukan perspektif mana" berarti memilih cara baca yang berlaku untuk semua baris atau semua kolom, bukan hanya cocok di satu tempat.
+
+### Cara membaca soal di aplikasi
+
+Gambar 1 sampai 3 adalah baris pertama, Gambar 4 sampai 6 baris kedua, Gambar 7 dan 8 baris ketiga, lalu sel tanda tanya. Jadi kolom pertama berisi Gambar 1, 4, 7, dan kolom ketiga berisi Gambar 3, 6, dan sel tanda tanya.
+
+Di bab ini, matriks ditulis dengan notasi yang sama dengan bank soal:
+
+| Notasi | Arti |
+|---|---|
+| Grid | Tiga baris tiga karakter: `.` kosong, `#` kotak hitam, `o` lingkaran, `x` silang, `/` dan `\` garis miring, `^` segitiga |
+| Bentuk | `bentuk=...; isi=...; rotasi=...; titik=...; panah=...; ukuran=...; garis=...` |
+
+Pada baris opsi, gambar grid ditulis satu baris dengan tanda `|` sebagai pemisah baris gambar. Contoh `#..|.#.|..#` adalah diagonal kotak hitam dari kiri atas ke kanan bawah.
+
+### Jenis-jenis soal
+
+1. **Perubahan per baris.** Dari kiri ke kanan, gambar diputar, digeser, ditambah elemen, atau diganti warnanya dengan langkah yang sama.
+2. **Perubahan per kolom.** Sama seperti per baris, tetapi langkahnya dari atas ke bawah.
+3. **Aturan baris dan kolom sekaligus.** Satu atribut mengikuti baris, atribut lain mengikuti kolom. Contoh: baris menentukan bangun, kolom menentukan warna.
+4. **Sebaran tiap jenis.** Seperti sudoku kecil: setiap baris dan setiap kolom memuat tiga jenis gambar, masing-masing tepat satu kali. Kadang dua sebaran berjalan bersamaan, misalnya bangun dan warna.
+5. **Gabungan dan selisih.** Gambar ketiga adalah hasil menumpuk dua gambar pertama. Aturan tumpukannya ada di tabel berikut.
+6. **Pola hitung.** Jumlah titik, garis, atau simbol mengikuti hitungan: bertambah tetap, dijumlahkan, total per baris tetap, nomor baris dikali nomor kolom, atau sama dengan jumlah sisi bangun.
+
+| Aturan tumpukan | Sel yang terisi di kedua gambar | Sel yang terisi di satu gambar |
+|---|---|---|
+| Gabungan | tetap terisi | tetap terisi |
+| Selisih | menjadi kosong | tetap terisi |
+| Irisan | tetap terisi | menjadi kosong |
+| Pengurangan (pertama dikurangi kedua) | menjadi kosong | hanya isi gambar pertama yang tetap |
+| Penjumlahan (o + o) | menjadi kotak hitam | tetap lingkaran |
+
+Soal sulit biasanya memakai dua aturan sekaligus. Misalnya warna mengikuti kolom, sedangkan panah berputar per baris.
+
+### Langkah mengerjakan
+
+1. Lihat baris pertama. Tulis perubahannya dalam satu kalimat pendek, misalnya "putar 90 derajat searah jarum jam".
+2. Uji kalimat itu pada baris kedua. Jika tidak cocok, aturannya bukan itu.
+3. Jika baris tidak menjelaskan, ulangi dengan kolom, lalu dengan diagonal.
+4. Pisahkan atribut. Periksa bentuk, warna, arah, jumlah, dan posisi satu per satu. Setiap atribut boleh punya aturan sendiri.
+5. Cocokkan aturan dengan Gambar 7 ke Gambar 8 sebelum menentukan sel tanda tanya.
+6. Bentuk jawabannya di kepala, lalu cari opsinya. Coret opsi yang salah di satu atribut saja.
+
+### Jebakan umum
+
+- **Hanya memakai aturan baris.** Pengecoh favorit benar untuk aturan baris, tetapi salah untuk aturan kolom. Selalu cek kolom ketiga juga.
+- **Arah putar terbalik.** Searah jarum jam dan berlawanan arah jarum jam menghasilkan opsi yang mirip.
+- **Kurang atau lebih satu langkah.** Opsi yang sama dengan Gambar 8 berarti "belum berubah". Opsi yang berubah dua kali berarti "kelebihan langkah".
+- **Sebaran dikira putaran.** Tiga arah bangun dalam satu baris belum tentu putaran bertahap. Cek apakah baris kedua memakai langkah yang sama.
+- **Sel yang bertumpuk.** Gabungan, selisih, dan irisan hanya berbeda pada sel yang terisi di kedua gambar. Lihat sel itu lebih dulu.
+- **Garis miring ikut berputar.** Jika gambar diputar 90 derajat, garis `/` menjadi `\` dan sebaliknya.
+- **Simetri.** Lingkaran yang diputar tampak sama, persegi yang diputar 90 derajat juga tampak sama. Aturan putaran selalu memakai bangun yang perubahannya terlihat, misalnya segitiga, trapesium, layang-layang, atau panah.
+- **Kebetulan cocok.** Kolom ketiga saja bisa tampak seperti deret. Pastikan aturannya berlaku juga di kolom pertama dan kedua.
+
+### Tips waktu
+
+- Jatah sekitar 60 detik per soal. SKD berisi 110 soal dalam 100 menit, dan TIU 35 soal.
+- Jika dalam 30 detik belum ada aturan yang cocok, tandai, pilih tebakan terbaik, lalu lanjut.
+- Mulai dari atribut yang paling mudah dilihat: warna dan bentuk dulu, lalu arah, lalu jumlah.
+- Jangan memeriksa kelima opsi satu per satu dari awal. Tentukan dulu jawabannya, lalu cari opsinya.
 
 ### Contoh soal
 
-**1.** A. persegi dengan diagonal kiri atas–kanan bawah · B. segitiga dengan garis dari puncak ke titik tengah alas · C. segienam beraturan dengan garis menghubungkan dua sudut berhadapan · D. lingkaran dengan diameter mendatar · E. persegi panjang dengan garis dari titik tengah sisi kiri ke sudut kanan atas
-**Kunci E.** Di A–D garis membagi bangun menjadi dua bagian sama luas; di E tidak.
+```
+[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.
+Gambar 1:
+#.#
+.#.
+...
+Gambar 2:
+...
+###
+...
+Gambar 3:
+..#
+.##
+...
+Gambar 4:
+.#.
+.#.
+.#.
+Gambar 5:
+#..
+#..
+#..
+Gambar 6:
+..#
+...
+.##
+Gambar 7:
+###
+...
+.#.
+Gambar 8:
+#..
+.##
+#..
+Gambar yang tepat untuk mengisi tanda ? adalah ...
+```
 
-**2.** A. persegi hitam · B. segienam putih · C. segidelapan hitam · D. belah ketupat putih · E. segilima putih
-**Kunci E.** Jumlah sisi genap kecuali segilima (5). Warna (2 hitam, 3 putih) hanya pengecoh.
+**1.** Perhatikan matriks grid di atas. Gambar yang tepat untuk mengisi tanda ? adalah ...
+A. `..#|.##|.##` · B. `...|.##|.##` · C. `..#|...|...` · D. `...|.##|...` · E. `...|...|.##`
+**Kunci B.** Pada setiap kolom, gambar bawah adalah selisih gambar atas dan tengah: sel yang terisi di keduanya menjadi kosong, sel yang terisi di salah satunya tetap hitam. Di kolom ketiga, pojok kanan atas terisi di Gambar 3 dan 6 sehingga hilang. A adalah gabungan, C irisan, D Gambar 3 dikurangi Gambar 6, dan E Gambar 6 dikurangi Gambar 3.
 
-**3.** A. huruf F tegak · B. F diputar 90° searah · C. F dicerminkan (garis mendatar menghadap kiri) · D. F diputar 180° · E. F diputar 90° berlawanan arah
-**Kunci C.** A, B, D, E adalah rotasi dari F yang sama; cermin tidak bisa didapat dengan rotasi.
+```
+[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.
+Gambar 1: bentuk=lingkaran; ukuran=kecil
+Gambar 2: bentuk=persegi; ukuran=kecil
+Gambar 3: bentuk=segilima; ukuran=kecil
+Gambar 4: bentuk=segilima; ukuran=sedang
+Gambar 5: bentuk=lingkaran; ukuran=sedang
+Gambar 6: bentuk=persegi; ukuran=sedang
+Gambar 7: bentuk=persegi; ukuran=besar
+Gambar 8: bentuk=segilima; ukuran=besar
+Gambar yang tepat untuk mengisi tanda ? adalah ...
+```
 
-**4.** Setiap persegi berisi titik hitam di satu pojok dan panah di tengah. A. titik kanan atas, panah ↗ · B. titik kiri bawah, panah ↙ · C. titik kanan bawah, panah ↖ · D. titik kiri atas, panah ↖ · E. titik kanan bawah, panah ↘
-**Kunci C.** Pada gambar lain panah menunjuk ke titik; pada C panah menjauhi titik.
+**2.** Perhatikan matriks bentuk di atas. Gambar yang tepat untuk mengisi tanda ? adalah ...
+A. lingkaran sedang · B. persegi besar · C. lingkaran besar · D. segilima besar · E. segienam besar
+**Kunci C.** Setiap baris dan kolom memuat lingkaran, persegi, dan segilima masing-masing sekali, dan ukuran ditentukan baris: kecil, sedang, besar. Baris ketiga belum punya lingkaran dan semuanya besar. A memakai ukuran baris kedua, B dan D sudah ada di baris ketiga, dan E bukan salah satu dari tiga bangun.
 
-**5.** A. 2 lingkaran hitam + 4 putih · B. 3 hitam + 3 putih · C. 1 hitam + 5 putih · D. 4 hitam + 3 putih · E. 5 hitam + 1 putih
-**Kunci D.** Jumlah elemen 6 kecuali D (7). Komposisi warna sengaja bervariasi.
+```
+[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.
+Gambar 1: bentuk=persegi; titik=1
+Gambar 2: bentuk=persegi; titik=3
+Gambar 3: bentuk=persegi; titik=4
+Gambar 4: bentuk=persegi; titik=2
+Gambar 5: bentuk=persegi; titik=1
+Gambar 6: bentuk=persegi; titik=3
+Gambar 7: bentuk=persegi; titik=3
+Gambar 8: bentuk=persegi; titik=4
+Gambar yang tepat untuk mengisi tanda ? adalah ...
+```
 
-### Pola siap gambar
-1. Lima huruf R (atau F, L, P): empat hasil rotasi 0°/90°/180°/270°, satu hasil cermin.
-2. Lima bangun dengan jumlah sisi 4, 6, 8, 4, 5 (satu ganjil), warna acak 2:3.
-3. Lima kotak berisi garis-garis; empat memiliki 3 titik potong, satu memiliki 4 titik potong.
-4. Lima jam analog; empat jarum membentuk sudut 90°, satu membentuk 120°.
-5. Lima pasangan bentuk luar-dalam; empat bentuk dalam sama dengan bentuk luar, satu berbeda.
+**3.** Perhatikan jumlah titik pada matriks di atas. Gambar yang tepat untuk mengisi tanda ? adalah ...
+A. persegi 5 titik · B. persegi 1 titik · C. persegi 7 titik · D. persegi 12 titik · E. persegi 3 titik
+**Kunci C.** Pada setiap kolom, titik gambar bawah sama dengan titik atas ditambah titik tengah (1 + 2 = 3, 3 + 1 = 4), jadi kolom ketiga 4 + 3 = 7. Baris juga memberi hasil sama: 3 + 4 = 7. A menganggap deret bertambah 1, B memakai selisih, D memakai perkalian, dan E menyalin Gambar 6.
+
+```
+[matriks] Pilih gambar yang tepat untuk mengisi tanda ? pada matriks berikut.
+Gambar 1:
+#..
+...
+.o.
+Gambar 2:
+.#.
+...
+.o.
+Gambar 3:
+..#
+...
+.o.
+Gambar 4:
+#..
+...
+..o
+Gambar 5:
+.#.
+...
+..o
+Gambar 6:
+..#
+...
+..o
+Gambar 7:
+#..
+..o
+...
+Gambar 8:
+.#.
+..o
+...
+Gambar yang tepat untuk mengisi tanda ? adalah ...
+```
+
+**4.** Perhatikan posisi kotak hitam dan lingkaran pada matriks di atas. Gambar yang tepat untuk mengisi tanda ? adalah ...
+A. `..#|...|..o` · B. `..#|..o|...` · C. `.#.|..o|...` · D. `#..|..o|...` · E. `..o|..#|...`
+**Kunci B.** Dua aturan berjalan bersamaan. Kotak hitam mengikuti kolom: bergeser satu sel ke kanan di baris atas gambar (kiri, tengah, kanan). Lingkaran mengikuti baris matriks: bergeser satu sel berlawanan arah jarum jam di tepi grid (tengah bawah, pojok kanan bawah, tengah kanan). A belum menggeser lingkaran (sama dengan Gambar 6), C dan D menyalin posisi kotak hitam dari Gambar 8 dan Gambar 7, dan E menukar kedua simbol.
 
 ---
 
@@ -594,7 +873,7 @@ A. hitam kanan atas, titik kiri atas · B. hitam kanan atas, titik kanan bawah �
 **Anggaran waktu SKD (100 menit, 110 soal):** TWK 30 soal ±20 menit · **TIU 35 soal ±35–40 menit** · TKP 45 soal ±30–35 menit · sisa ±5 menit untuk mengisi yang kosong. CAT memungkinkan lompat nomor, jadi urutan bebas.
 
 **Urutan mengerjakan TIU (dari tercepat ke terlama):**
-1. Analogi verbal dan silogisme (20–40 detik per soal).
+1. Silogisme dan penalaran induktif (30–45 detik per soal).
 2. Deret dan berhitung (30–50 detik).
 3. Figural (30–60 detik; lewati jika aturan tidak terlihat dalam 30 detik).
 4. Perbandingan kuantitatif (40–60 detik).
@@ -615,7 +894,7 @@ A. hitam kanan atas, titik kiri atas · B. hitam kanan atas, titik kanan bawah �
 | 24 | 120 | target latihan |
 | 28+ | 140+ | kompetitif untuk peringkat |
 
-Agar aman di 100+, targetkan **20 benar** di hari ujian dan latih **24+ benar** pada tryout, karena hasil ujian biasanya di bawah hasil latihan. Cara mencapainya: kunci hampir semua soal cepat (analogi, silogisme, deret, berhitung), lalu ambil sebagian soal cerita, figural, dan analitis.
+Agar aman di 100+, targetkan **20 benar** di hari ujian dan latih **24+ benar** pada tryout, karena hasil ujian biasanya di bawah hasil latihan. Cara mencapainya: kunci hampir semua soal cepat (silogisme, penalaran induktif, deret, berhitung), lalu ambil sebagian soal cerita, figural, dan analitis.
 
 ---
 

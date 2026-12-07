@@ -65,10 +65,12 @@ class FigureParserTest {
             if (q.getString("group") != "figural") continue
             val stem = parseFiguralStem(q.getString("stem"))
             assertNotNull(q.getString("id"), stem)
+            // Matriks: kedelapan sel harus terbaca; sel yang gagal dibaca akan hilang dari kotak 3 x 3.
+            if (stem!!.matrix) assertEquals(q.getString("id"), 8, stem.figures.size)
             val opts = q.getJSONArray("options")
             for (j in 0 until opts.length()) assertNotNull(q.getString("id"), Figure.parse(opts.getJSONObject(j).getString("text")))
             n++
         }
-        assertEquals(140, n)
+        assertEquals(150, n)
     }
 }
