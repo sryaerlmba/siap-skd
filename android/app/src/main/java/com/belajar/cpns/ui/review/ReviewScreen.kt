@@ -40,11 +40,12 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.belajar.cpns.data.model.Question
 import com.belajar.cpns.data.model.Subtest
 import com.belajar.cpns.ui.AppViewModelProvider
+import com.belajar.cpns.ui.components.ExplanationView
 import com.belajar.cpns.ui.components.MonoText
 import com.belajar.cpns.ui.components.OptionView
 import com.belajar.cpns.ui.components.Panel
-import com.belajar.cpns.ui.components.StemView
 import com.belajar.cpns.ui.components.Pill
+import com.belajar.cpns.ui.components.StemView
 import com.belajar.cpns.ui.components.SubtestChip
 import com.belajar.cpns.ui.theme.Fail
 import com.belajar.cpns.ui.theme.FailTint
@@ -137,15 +138,7 @@ fun ReviewScreen(onBack: () -> Unit, viewModel: ReviewViewModel = viewModel(fact
             }
             Spacer(Modifier.height(14.dp))
             if (q.explanation.isNotBlank()) {
-                Panel {
-                    Text(if (q.subtest == Subtest.TKP) "POLA YANG DINILAI" else "PEMBAHASAN", style = MaterialTheme.typography.labelMedium, color = Muted)
-                    Spacer(Modifier.height(6.dp))
-                    Text(q.explanation, style = MaterialTheme.typography.bodyMedium)
-                    if (q.source.isNotBlank() && q.source != "ditulis sendiri") {
-                        Spacer(Modifier.height(6.dp))
-                        Text("Sumber: ${q.source}", style = MaterialTheme.typography.bodySmall, color = Muted)
-                    }
-                }
+                Panel { ExplanationView(q) }
             }
             Spacer(Modifier.height(20.dp).navigationBarsPadding())
         }

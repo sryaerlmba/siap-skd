@@ -8,6 +8,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
@@ -146,8 +147,11 @@ fun TryoutScreen(
 
         HorizontalDivider(color = Line)
         Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            OutlinedButton(onClick = { viewModel.prev() }, enabled = s.index > 0, modifier = Modifier.weight(1f).height(48.dp), shape = RoundedCornerShape(12.dp)) {
-                Icon(Icons.Default.ChevronLeft, null); Text("Sebelumnya")
+            OutlinedButton(
+                onClick = { viewModel.prev() }, enabled = s.index > 0, modifier = Modifier.weight(1f).height(48.dp), shape = RoundedCornerShape(12.dp),
+                contentPadding = PaddingValues(horizontal = 8.dp)
+            ) {
+                Icon(Icons.Default.ChevronLeft, null); Text("Sebelumnya", maxLines = 1, softWrap = false)
             }
             OutlinedButton(onClick = { viewModel.showGrid(true) }, modifier = Modifier.height(48.dp), shape = RoundedCornerShape(12.dp)) {
                 Icon(Icons.Default.GridView, contentDescription = "Daftar nomor soal")

@@ -7,6 +7,7 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -26,6 +27,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -47,6 +50,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -70,6 +74,7 @@ import com.belajar.cpns.data.model.Subtest
 import com.belajar.cpns.domain.Exercise
 import com.belajar.cpns.domain.Exercises
 import com.belajar.cpns.ui.AppViewModelProvider
+import com.belajar.cpns.ui.components.ExplanationView
 import com.belajar.cpns.ui.components.MonoText
 import com.belajar.cpns.ui.components.OptionView
 import com.belajar.cpns.ui.components.StemView
@@ -88,6 +93,7 @@ import com.belajar.cpns.ui.theme.Warn
 import com.belajar.cpns.ui.theme.WarnTint
 import com.belajar.cpns.ui.theme.color
 import com.belajar.cpns.ui.theme.tint
+import kotlinx.coroutines.delay
 
 // Teks hijau/merah di atas latar tint dibuat lebih gelap supaya kontrasnya cukup.
 private val PassText = Color(0xFF166B45)
@@ -128,15 +134,21 @@ fun LessonScreen(
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun LessonBody(s: LessonUiState, vm: LessonViewModel, onClose: () -> Unit) {
     val e = s.exercise ?: return
     val accent = e.question.subtest.color()
     val haptics = LocalHapticFeedback.current
     val scroll = rememberScrollState()
+    val explain = remember { BringIntoViewRequester() }
     LaunchedEffect(e, s.isRetry) { scroll.scrollTo(0) }
     LaunchedEffect(s.checked) {
-        if (s.checked) haptics.performHapticFeedback(if (s.outcome?.correct == true) HapticFeedbackType.TextHandleMove else HapticFeedbackType.LongPress)
+        if (s.checked) {
+            haptics.performHapticFeedback(if (s.outcome?.correct == true) HapticFeedbackType.TextHandleMove else HapticFeedbackType.LongPress)
+            delay(150)
+            explain.bringIntoView()
+        }
     }
 
     Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface).statusBarsPadding()) {
@@ -157,6 +169,13 @@ private fun LessonBody(s: LessonUiState, vm: LessonViewModel, onClose: () -> Uni
                 is Exercise.TrueFalse -> TrueFalseBody(e, s, accent, vm::judge)
                 is Exercise.TypeAnswer -> TypeBody(e, s, vm::type, vm::backspace)
                 is Exercise.PickBetter -> PickBody(e, s, vm::choose)
+            }
+            if (s.checked && e.question.explanation.isNotBlank()) {
+                ExplanationView(
+                    e.question,
+                    Modifier.clip(RoundedCornerShape(16.dp)).background(MaterialTheme.colorScheme.background)
+                        .padding(14.dp).bringIntoViewRequester(explain)
+                )
             }
         }
         AnimatedContent(
@@ -438,12 +457,6 @@ private fun Feedback(s: LessonUiState, e: Exercise, onNext: () -> Unit) {
                 }
                 if (detail != null) Text(detail, style = MaterialTheme.typography.bodyMedium, color = Ink)
             }
-        }
-        if (q.explanation.isNotBlank()) {
-            Text(
-                q.explanation, style = MaterialTheme.typography.bodyMedium, color = Ink,
-                modifier = Modifier.heightIn(max = 150.dp).verticalScroll(rememberScrollState())
-            )
         }
         if (s.willRepeat) Text("Soal ini muncul lagi di akhir pelajaran.", style = MaterialTheme.typography.bodySmall, color = Muted)
         BigButton("LANJUT", button, onClick = onNext)

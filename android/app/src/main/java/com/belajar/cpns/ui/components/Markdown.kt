@@ -135,7 +135,9 @@ fun parseMarkdown(md: String): List<MdBlock> {
     return blocks
 }
 
-fun inline(text: String, monoBg: Color): AnnotatedString = buildAnnotatedString {
+fun inline(source: String, monoBg: Color): AnnotatedString = buildAnnotatedString {
+    // Pecahan angka di materi ditulis bertipografi (³⁄₄), bukan garis miring keyboard. Nomor peraturan seperti UU 23/2014 tetap.
+    val text = prettyFractions(source)
     var i = 0
     var bold = false
     var italic = false
