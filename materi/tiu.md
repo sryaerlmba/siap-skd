@@ -245,7 +245,7 @@ A. K, M, O · B. L, M, N · C. K, L, N · D. L, N, O · E. M, N, O
 - **×5** = ×10 ÷ 2 · **×25** = ×100 ÷ 4 · **×125** = ×1000 ÷ 8.
 - **×11 (dua digit):** 47 × 11 → 4 | 4+7 | 7 = 517.
 - **a% dari b = b% dari a:** 16% dari 25 = 25% dari 16 = 4.
-- **Akar kuadrat sempurna:** lihat digit akhir (1→1/9, 4→2/8, 9→3/7, 6→4/6, 5→5, 0→0), lalu apit dengan puluhan.
+- **Akar kuadrat sempurna:** lihat digit akhir (1→1 atau 9, 4→2 atau 8, 9→3 atau 7, 6→4 atau 6, 5→5, 0→0), lalu apit dengan puluhan.
 - **Akar pangkat tiga:** digit akhir unik: 0↔0, 1↔1, 2↔8, 3↔7, 4↔4, 5↔5, 6↔6, 7↔3, 8↔2, 9↔9.
 - **Eliminasi via digit satuan** atau estimasi kasar sebelum menghitung penuh.
 
